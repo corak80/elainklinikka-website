@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 96 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 97 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2697,6 +2697,11 @@ Orthopedics
 #### Lateral Suture — Cruciate Ligament Repair with Synthetic Support Material
 
 Cranial cruciate ligament (CCL) rupture is one of the most common causes of hind-limb lameness in dogs; it is less co...
+Health
+
+#### Asthma in Cats — Coughing, Signs and Treatment
+
+Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus,...
 Back to homepage
 
 ---
@@ -3905,6 +3910,12 @@ Last updated: 2026-11-28
 
 Veterinary articles from the professionals
 Search articles...
+Health
+28.11.2026
+
+### Asthma in Cats — Coughing, Signs and Treatment
+
+Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus, so the cat coughs or has to work to breathe. It is one of the most common reasons a cat coughs. Asthma cannot be cured, but with treatment most cats live well for years.
 Health
 28.11.2026
 
@@ -5605,6 +5616,83 @@ Back to homepage
 
 ---
 
+# Asthma in Cats: Coughing, Signs and Treatment
+
+URL: https://elainklinikkasaari.fi/en/articles/cat-asthma.html
+Last updated: 2026-11-28
+
+Health
+28.11.2026
+
+## Asthma in Cats — Coughing, Signs and Treatment
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus, so the cat coughs or has to work to breathe. It is one of the most common reasons a cat coughs. Asthma cannot be cured, but with treatment most cats live well for years.
+
+### Signs of Asthma
+
+A coughing cat crouches low with its neck stretched out and makes a hacking sound. Owners often mistake it for a hairball, but none comes up. Other signs are wheezing and fast or laboured breathing, sometimes only after play. The signs may come and go, and dust, smoke or scented sprays can set them off.
+
+### When to Call Straight Away
+
+A severe asthma attack — like any breathing difficulty in a cat — is an emergency. Call us straight away on (06) 321 7300 if your cat breathes fast at rest, breathes with its mouth open or hard with its belly, has a bluish tongue or gums, or is too breathless to move. Don’t wait to see if it passes. Keep your cat calm, handle it as little as possible and bring it in a carrier. We can give oxygen at the clinic. Outside opening hours, call the regional emergency vet on 0600 399 299. If your cat coughs now and then but breathes normally at rest, book a visit.
+
+### How the Vet Finds the Cause
+
+Several diseases look like asthma: lungworm (rare in Finland, but possible in cats that hunt), airway infections, heart disease (in cats, usually without a cough) and tumours in older cats. We take chest X-rays and test your cat’s stool for lungworm. An airway wash, taken from the lungs under anaesthesia, shows the type of inflammation and helps rule out infection. A heart ultrasound checks for heart disease.
+
+### Treatment
+
+The main treatment is cortisone. It is often started as tablets, then continued with an inhaler, which takes the medicine straight to the lungs with fewer side effects. The inhaler is given through a spacer with a cat face mask; most cats get used to it, and we show you how. A reliever inhaler that opens the airways may be added for attacks; it never replaces the cortisone. If the reliever doesn’t help, see a vet at once. Tell us if your cat needs it often. Treatment is usually lifelong, but the dose can often be lowered — never stop it on your own.
+
+### At Home
+
+Cut down on irritants: don’t smoke indoors, choose low-dust, unscented litter and avoid air fresheners, scented candles and sprays near your cat. Keep your cat at a healthy weight. Film coughing fits or fast breathing to show the vet.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi. If it is urgent, call — don’t email.
+
+### Sources
+
+- International Cat Care. Asthma and chronic bronchitis in cats. icatcare.org
+- Cornell Feline Health Center. Feline Asthma: What You Need To Know. Cornell University College of Veterinary Medicine. vet.cornell.edu/feline-asthma-what-you-need-know
+- Cornell Feline Health Center. Feline Asthma: A Risky Business for Many Cats. Cornell University College of Veterinary Medicine. vet.cornell.edu/feline-asthma-risky-business-many-cats
+- Cornell Feline Health Center. Dyspnea (Difficulty Breathing). Cornell University College of Veterinary Medicine. vet.cornell.edu/dyspnea-difficulty-breathing
+- Kuehn NF. Tracheobronchitis (Bronchitis, Bronchial Asthma) in Cats. MSD Veterinary Manual, Cat Owners, 2024. msdvetmanual.com/tracheobronchitis-bronchitis-bronchial-a
+- Kuehn NF. Cancers and Tumors of the Lung and Airway in Cats. MSD Veterinary Manual, Cat Owners, 2024. msdvetmanual.com/cancers-and-tumors-of-the-lung-and-airwa
+- Tonozzi CC. Feline Bronchial Asthma (Allergic Bronchitis). MSD Veterinary Manual, 2024. msdvetmanual.com/feline-bronchial-asthma
+- Barchilon M, Reinero CR. Breathe easy: inhalational therapy for feline inflammatory airway disease. J Feline Med Surg 2023;25(9):1098612X231193054. pmc.ncbi.nlm.nih.gov/PMC10812033
+- Dear JD, Johnson LR. Lower respiratory tract endoscopy in the cat: diagnostic approach to bronchial disease. J Feline Med Surg 2013;15(11):1019–1027. pmc.ncbi.nlm.nih.gov/PMC11383094
+- Chalifoux NV, Drobatz KJ, Reineke EL. Predictors of inflammatory lower airway disease in cats presented to the emergency room in respiratory distress: a case–control study. J Feline Med Surg 2021;23(12):1098–1108. pmc.ncbi.nlm.nih.gov/PMC10812157
+- Dickson D, Little CJL, Harris J, Rishniw M. Rapid assessment with physical examination in dyspnoeic cats: the RAPID CAT study. J Small Anim Pract 2018;59(2):75–84. pubmed.ncbi.nlm.nih.gov/29120036
+- Rapp P, Williamson EM, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Vet Scand 2024;66:52. doi.org/s13028-024-00776-4
+- Elsheikha HM, Schnyder M, Traversa D, et al. Updates on feline aelurostrongylosis and research priorities for the next decade. Parasit Vectors 2016;9:389. doi.org/s13071-016-1671-6
+- Teng KT, McGreevy PD, Toribio JALML, et al. Associations of body condition score with health conditions related to overweight and obesity in cats. J Small Anim Pract 2018;59(10):603–615. pubmed.ncbi.nlm.nih.gov/30033652
+- Hibbert A. Triage of the dyspnoeic cat: is your practice prepared? The Feline Centre, Langford Vets, University of Bristol. langfordvets.co.uk
+Related services: X-ray · Internal Medicine
+
+### Read also
+
+Health
+
+#### Allergies in Cats — Signs, Causes and Treatment
+
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, suc...
+Cat Health
+
+#### A Less Stressful Vet Visit for Your Cat — How We Help and How You Can Prepare
+
+A vet visit is a stressful experience for many cats. An unfamiliar environment, strange smells, the presence of dogs...
+Pet Health
+
+#### Dog Coughing – Causes, When to See a Vet and Treatment
+
+An occasional cough, for example after drinking too fast, is usually harmless. A cough that keeps coming back, gets w...
+Back to homepage
+
+---
+
 # Allergies in Cats: Signs, Causes and Treatment
 
 URL: https://elainklinikkasaari.fi/en/articles/cat-allergies.html
@@ -5674,11 +5762,11 @@ Pet Health
 #### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
 
 Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
-Endoscopy
+Health
 
-#### Ear Flushing Under Anesthesia (Video-Otoscopy) – Dogs and Cats
+#### Asthma in Cats — Coughing, Signs and Treatment
 
-Ear infections are among the most common reasons dogs see a vet. A hand-held otoscope is enough for most ear examinat...
+Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus,...
 Pet Health
 
 #### Coat Care in Dogs and Cats — When It’s a Health Matter and When a Groomer Is the Right Choice

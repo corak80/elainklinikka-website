@@ -2159,6 +2159,78 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email."
   },
 
+  // Article: asthma in cats (new 2026-11)
+  "article.catasthma.title": {
+    fi: "Kissan astma – yskä, oireet ja hoito",
+    sv: "Astma hos katt – hosta, symtom och behandling",
+    en: "Asthma in Cats — Coughing, Signs and Treatment"
+  },
+  "article.catasthma.intro": {
+    fi: "Kissan astma on keuhkojen hengitysteiden pitkäaikainen tulehdus. Hengitystiet turpoavat, supistuvat ja tuottavat ylimääräistä limaa, joten kissa yskii tai joutuu ponnistelemaan hengittääkseen. Astma on yksi yleisimmistä kissan yskän syistä. Astmaa ei voi parantaa, mutta hoidon avulla useimmat kissat voivat hyvin vuosia.",
+    sv: "Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar extra slem, så att katten hostar eller måste anstränga sig för att andas. Astma är en av de vanligaste orsakerna till att en katt hostar. Den går inte att bota, men med behandling lever de flesta katter ett gott liv i många år.",
+    en: "Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus, so the cat coughs or has to work to breathe. It is one of the most common reasons a cat coughs. Asthma cannot be cured, but with treatment most cats live well for years."
+  },
+  "article.catasthma.signs.title": {
+    fi: "Kissan astman oireet",
+    sv: "Symtom på astma hos katt",
+    en: "Signs of Asthma"
+  },
+  "article.catasthma.signs.text": {
+    fi: "Kun kissa yskii, se kyyristyy matalaksi kaula ojennettuna ja kakoo. Omistajat luulevat usein, että kissa yrittää oksentaa karvapalloa, mutta mitään ei tule ylös. Muita oireita ovat hengityksen vinkuminen ja nopea tai vaivalloinen hengitys, joskus vain leikin jälkeen. Oireet voivat tulla ja mennä, ja pöly, savu tai tuoksusumutteet voivat laukaista niitä.",
+    sv: "En katt som hostar hukar sig lågt med halsen utsträckt och ger ifrån sig ett harklande ljud. Ägare tror ofta att det är en hårboll, men det kommer inte upp någon. Andra tecken är väsande andning och att katten andas snabbt eller ansträngt, ibland bara efter lek. Symtomen kan komma och gå, och damm, rök eller doftsprayer kan utlösa dem.",
+    en: "A coughing cat crouches low with its neck stretched out and makes a hacking sound. Owners often mistake it for a hairball, but none comes up. Other signs are wheezing and fast or laboured breathing, sometimes only after play. The signs may come and go, and dust, smoke or scented sprays can set them off."
+  },
+  "article.catasthma.urgent.title": {
+    fi: "Milloin soittaa heti",
+    sv: "När du ska ringa genast",
+    en: "When to Call Straight Away"
+  },
+  "article.catasthma.urgent.text": {
+    fi: "Vaikea astmakohtaus – kuten mikä tahansa kissan hengitysvaikeus – on hätätilanne. Soita meille heti numeroon (06) 321 7300, jos kissasi hengittää levossa nopeasti, hengittää suu auki tai raskaasti vatsalla, sen kieli tai ikenet ovat sinertävät tai se on liian hengästynyt liikkumaan. Älä jää odottamaan, meneekö kohtaus ohi. Pidä kissa rauhallisena, käsittele sitä mahdollisimman vähän ja tuo se meille kuljetuskopassa. Klinikalla voimme antaa kissalle happea. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299. Jos kissasi yskii silloin tällöin, mutta hengittää levossa normaalisti, varaa aika.",
+    sv: "Ett svårt astmaanfall är – liksom alla andningssvårigheter hos katter – ett akutfall. Ring oss genast på (06) 321 7300 om din katt andas snabbt i vila, andas med öppen mun eller tungt med magen, har blåaktig tunga eller blåaktigt tandkött, eller är för andfådd för att röra sig. Vänta inte och se om det går över. Håll katten lugn, hantera den så lite som möjligt och ta med den i en transportbur. På kliniken kan vi ge syrgas. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Boka tid om din katt hostar då och då men andas normalt i vila.",
+    en: "A severe asthma attack — like any breathing difficulty in a cat — is an emergency. Call us straight away on (06) 321 7300 if your cat breathes fast at rest, breathes with its mouth open or hard with its belly, has a bluish tongue or gums, or is too breathless to move. Don’t wait to see if it passes. Keep your cat calm, handle it as little as possible and bring it in a carrier. We can give oxygen at the clinic. Outside opening hours, call the regional emergency vet on 0600 399 299. If your cat coughs now and then but breathes normally at rest, book a visit."
+  },
+  "article.catasthma.vet.title": {
+    fi: "Näin eläinlääkäri selvittää syyn",
+    sv: "Så hittar veterinären orsaken",
+    en: "How the Vet Finds the Cause"
+  },
+  "article.catasthma.vet.text": {
+    fi: "Useat muut sairaudet muistuttavat astmaa: keuhkomadot (harvinaisia Suomessa, mutta mahdollisia saalistavilla kissoilla), hengitystieinfektiot, sydänsairaus (kissoilla yleensä ilman yskää) ja vanhemmilla kissoilla kasvaimet. Otamme keuhkoista röntgenkuvat ja tutkimme kissasi ulostenäytteen keuhkomatojen varalta. Nukutuksessa otettava keuhkohuuhtelunäyte näyttää, millaisesta tulehduksesta on kyse, ja auttaa sulkemaan pois infektion. Sydämen ultraäänitutkimuksella selvitetään, onko kissalla sydänsairaus.",
+    sv: "Flera sjukdomar liknar astma: lungmask (ovanlig i Finland, men möjlig hos katter som jagar), luftvägsinfektioner, hjärtsjukdom (hos katter oftast utan hosta) och tumörer hos äldre katter. Vi röntgar lungorna och letar efter lungmask i ett avföringsprov från katten. Ett sköljprov från luftvägarna i lungorna, som tas under narkos, visar vilken typ av inflammation det är och hjälper till att utesluta infektion. Med ultraljud av hjärtat undersöker vi om katten har en hjärtsjukdom.",
+    en: "Several diseases look like asthma: lungworm (rare in Finland, but possible in cats that hunt), airway infections, heart disease (in cats, usually without a cough) and tumours in older cats. We take chest X-rays and test your cat’s stool for lungworm. An airway wash, taken from the lungs under anaesthesia, shows the type of inflammation and helps rule out infection. A heart ultrasound checks for heart disease."
+  },
+  "article.catasthma.treatment.title": {
+    fi: "Kissan astman hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.catasthma.treatment.text": {
+    fi: "Tärkein hoito on kortisoni. Se aloitetaan usein tabletteina, ja sitä jatketaan inhalaattorilla, joka vie lääkkeen suoraan keuhkoihin, jolloin haittavaikutuksia on vähemmän. Inhalaattoria käytetään tilanjatkeella, jossa on kissan kasvomaski. Useimmat kissat tottuvat siihen, ja näytämme sinulle, miten se tehdään. Kohtauksia varten hoitoon voidaan lisätä hengitysteitä avaava inhalaattori. Se ei koskaan korvaa kortisonia. Jos avaava inhalaattori ei auta, vie kissa heti eläinlääkäriin. Kerro meille, jos kissasi tarvitsee sitä usein. Hoito on yleensä elinikäinen, mutta annosta voidaan usein pienentää – älä koskaan lopeta hoitoa omin päin.",
+    sv: "Den viktigaste behandlingen är kortison. Kortisonet ges ofta först som tabletter och sedan med en inhalator, som för läkemedlet direkt till lungorna och ger färre biverkningar. Inhalatorn används via en inhalationskammare med en ansiktsmask för katt; de flesta katter vänjer sig vid det, och vi visar dig hur du gör. Vid anfall kan katten också få en luftrörsvidgande inhalator, men den ersätter aldrig kortisonet. Om den luftrörsvidgande inhalatorn inte hjälper ska du genast ta katten till en veterinär. Berätta för oss om katten behöver den ofta. Behandlingen är i regel livslång, men dosen kan ofta sänkas – sluta aldrig med den på egen hand.",
+    en: "The main treatment is cortisone. It is often started as tablets, then continued with an inhaler, which takes the medicine straight to the lungs with fewer side effects. The inhaler is given through a spacer with a cat face mask; most cats get used to it, and we show you how. A reliever inhaler that opens the airways may be added for attacks; it never replaces the cortisone. If the reliever doesn’t help, see a vet at once. Tell us if your cat needs it often. Treatment is usually lifelong, but the dose can often be lowered — never stop it on your own."
+  },
+  "article.catasthma.home.title": {
+    fi: "Näin autat kissaasi kotona",
+    sv: "Hemma",
+    en: "At Home"
+  },
+  "article.catasthma.home.text": {
+    fi: "Vähennä hengitysteitä ärsyttäviä tekijöitä: älä tupakoi sisällä, valitse vähäpölyinen, hajusteeton kissanhiekka ja vältä ilmanraikastimia, tuoksukynttilöitä ja sumutteita kissasi lähellä. Pidä kissasi normaalipainossa. Kuvaa yskäkohtaukset tai nopea hengitys videolle, jotta voit näyttää ne eläinlääkärille.",
+    sv: "Minska på irriterande ämnen: rök inte inomhus, välj lågdammande, oparfymerad kattsand och undvik luftfräschare, doftljus och sprayer nära katten. Se till att katten håller normalvikt. Filma hostanfall eller snabb andning så att du kan visa veterinären.",
+    en: "Cut down on irritants: don’t smoke indoors, choose low-dust, unscented litter and avoid air fresheners, scented candles and sprays near your cat. Keep your cat at a healthy weight. Film coughing fits or fast breathing to show the vet."
+  },
+  "article.catasthma.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.catasthma.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300. Voit myös lähettää sähköpostia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi. If it is urgent, call — don’t email."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -4993,6 +5065,7 @@ function setLanguage(lang) {
     'cushingin-tauti': { sv: 'cushings-sjukdom', en: 'cushings-disease' },
     'koiran-hotspot': { sv: 'hotspot-hund', en: 'dog-hotspots' },
     'kissan-allergia': { sv: 'allergi-katt', en: 'cat-allergies' },
+    'kissan-astma': { sv: 'astma-katt', en: 'cat-asthma' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

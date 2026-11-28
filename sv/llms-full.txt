@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 96 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 97 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2688,6 +2688,11 @@ Ortopedi
 #### Lateral sutur – korsbandsoperation med syntetiskt stödmaterial
 
 Ruptur av det främre korsbandet (CCL, cranial cruciate ligament) är en av de vanligaste orsakerna till bakbenshälta h...
+Hälsa
+
+#### Astma hos katt – hosta, symtom och behandling
+
+Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar ext...
 Tillbaka till startsidan
 
 ---
@@ -3895,6 +3900,12 @@ Last updated: 2026-11-28
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+28.11.2026
+
+### Astma hos katt – hosta, symtom och behandling
+
+Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar extra slem, så att katten hostar eller måste anstränga sig för att andas. Astma är en av de vanligaste orsakerna till att en katt hostar. Den går inte att bota, men med behandling lever de flesta katter ett gott liv i många år.
 Hälsa
 28.11.2026
 
@@ -5595,6 +5606,83 @@ Tillbaka till startsidan
 
 ---
 
+# Astma hos katt: hosta, symtom och behandling
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/astma-katt.html
+Last updated: 2026-11-28
+
+Hälsa
+28.11.2026
+
+## Astma hos katt – hosta, symtom och behandling
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar extra slem, så att katten hostar eller måste anstränga sig för att andas. Astma är en av de vanligaste orsakerna till att en katt hostar. Den går inte att bota, men med behandling lever de flesta katter ett gott liv i många år.
+
+### Symtom på astma hos katt
+
+En katt som hostar hukar sig lågt med halsen utsträckt och ger ifrån sig ett harklande ljud. Ägare tror ofta att det är en hårboll, men det kommer inte upp någon. Andra tecken är väsande andning och att katten andas snabbt eller ansträngt, ibland bara efter lek. Symtomen kan komma och gå, och damm, rök eller doftsprayer kan utlösa dem.
+
+### När du ska ringa genast
+
+Ett svårt astmaanfall är – liksom alla andningssvårigheter hos katter – ett akutfall. Ring oss genast på (06) 321 7300 om din katt andas snabbt i vila, andas med öppen mun eller tungt med magen, har blåaktig tunga eller blåaktigt tandkött, eller är för andfådd för att röra sig. Vänta inte och se om det går över. Håll katten lugn, hantera den så lite som möjligt och ta med den i en transportbur. På kliniken kan vi ge syrgas. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Boka tid om din katt hostar då och då men andas normalt i vila.
+
+### Så hittar veterinären orsaken
+
+Flera sjukdomar liknar astma: lungmask (ovanlig i Finland, men möjlig hos katter som jagar), luftvägsinfektioner, hjärtsjukdom (hos katter oftast utan hosta) och tumörer hos äldre katter. Vi röntgar lungorna och letar efter lungmask i ett avföringsprov från katten. Ett sköljprov från luftvägarna i lungorna, som tas under narkos, visar vilken typ av inflammation det är och hjälper till att utesluta infektion. Med ultraljud av hjärtat undersöker vi om katten har en hjärtsjukdom.
+
+### Behandling
+
+Den viktigaste behandlingen är kortison. Kortisonet ges ofta först som tabletter och sedan med en inhalator, som för läkemedlet direkt till lungorna och ger färre biverkningar. Inhalatorn används via en inhalationskammare med en ansiktsmask för katt; de flesta katter vänjer sig vid det, och vi visar dig hur du gör. Vid anfall kan katten också få en luftrörsvidgande inhalator, men den ersätter aldrig kortisonet. Om den luftrörsvidgande inhalatorn inte hjälper ska du genast ta katten till en veterinär. Berätta för oss om katten behöver den ofta. Behandlingen är i regel livslång, men dosen kan ofta sänkas – sluta aldrig med den på egen hand.
+
+### Hemma
+
+Minska på irriterande ämnen: rök inte inomhus, välj lågdammande, oparfymerad kattsand och undvik luftfräschare, doftljus och sprayer nära katten. Se till att katten håller normalvikt. Filma hostanfall eller snabb andning så att du kan visa veterinären.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.
+
+### Källor
+
+- International Cat Care. Asthma and chronic bronchitis in cats. icatcare.org
+- Cornell Feline Health Center. Feline Asthma: What You Need To Know. Cornell University College of Veterinary Medicine. vet.cornell.edu/feline-asthma-what-you-need-know
+- Cornell Feline Health Center. Feline Asthma: A Risky Business for Many Cats. Cornell University College of Veterinary Medicine. vet.cornell.edu/feline-asthma-risky-business-many-cats
+- Cornell Feline Health Center. Dyspnea (Difficulty Breathing). Cornell University College of Veterinary Medicine. vet.cornell.edu/dyspnea-difficulty-breathing
+- Kuehn NF. Tracheobronchitis (Bronchitis, Bronchial Asthma) in Cats. MSD Veterinary Manual, Cat Owners, 2024. msdvetmanual.com/tracheobronchitis-bronchitis-bronchial-a
+- Kuehn NF. Cancers and Tumors of the Lung and Airway in Cats. MSD Veterinary Manual, Cat Owners, 2024. msdvetmanual.com/cancers-and-tumors-of-the-lung-and-airwa
+- Tonozzi CC. Feline Bronchial Asthma (Allergic Bronchitis). MSD Veterinary Manual, 2024. msdvetmanual.com/feline-bronchial-asthma
+- Barchilon M, Reinero CR. Breathe easy: inhalational therapy for feline inflammatory airway disease. J Feline Med Surg 2023;25(9):1098612X231193054. pmc.ncbi.nlm.nih.gov/PMC10812033
+- Dear JD, Johnson LR. Lower respiratory tract endoscopy in the cat: diagnostic approach to bronchial disease. J Feline Med Surg 2013;15(11):1019–1027. pmc.ncbi.nlm.nih.gov/PMC11383094
+- Chalifoux NV, Drobatz KJ, Reineke EL. Predictors of inflammatory lower airway disease in cats presented to the emergency room in respiratory distress: a case–control study. J Feline Med Surg 2021;23(12):1098–1108. pmc.ncbi.nlm.nih.gov/PMC10812157
+- Dickson D, Little CJL, Harris J, Rishniw M. Rapid assessment with physical examination in dyspnoeic cats: the RAPID CAT study. J Small Anim Pract 2018;59(2):75–84. pubmed.ncbi.nlm.nih.gov/29120036
+- Rapp P, Williamson EM, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Vet Scand 2024;66:52. doi.org/s13028-024-00776-4
+- Elsheikha HM, Schnyder M, Traversa D, et al. Updates on feline aelurostrongylosis and research priorities for the next decade. Parasit Vectors 2016;9:389. doi.org/s13071-016-1671-6
+- Teng KT, McGreevy PD, Toribio JALML, et al. Associations of body condition score with health conditions related to overweight and obesity in cats. J Small Anim Pract 2018;59(10):603–615. pubmed.ncbi.nlm.nih.gov/30033652
+- Hibbert A. Triage of the dyspnoeic cat: is your practice prepared? The Feline Centre, Langford Vets, University of Bristol. langfordvets.co.uk
+Relaterade tjänster: Röntgen · Internmedicin
+
+### Läs också
+
+Hälsa
+
+#### Allergi hos katt – symtom, orsaker och behandling
+
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt,...
+Katthälsa
+
+#### Ett mindre stressande veterinärbesök för katten – så hjälper vi och så kan du förbereda dig
+
+Ett veterinärbesök är en stressande upplevelse för många katter. En främmande miljö, okända lukter, hundar i närheten...
+Husdjurshälsa
+
+#### Hunden hostar – orsaker, när till veterinären och behandling
+
+Om hunden hostar någon enstaka gång, till exempel efter att ha druckit för snabbt, är det oftast ofarligt. En hosta s...
+Tillbaka till startsidan
+
+---
+
 # Allergi hos katt: symtom, orsaker och behandling
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/allergi-katt.html
@@ -5664,11 +5752,11 @@ Husdjurshälsa
 #### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
 
 Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
-Endoskopi
+Hälsa
 
-#### Öronspolning i narkos (video-otoskopi) – hund och katt
+#### Astma hos katt – hosta, symtom och behandling
 
-Öroninflammationer hör till de vanligaste orsakerna till att hundar kommer till veterinären. För de flesta öronunders...
+Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar ext...
 Husdjurshälsa
 
 #### Pälsvård hos hund och katt – när det är en hälsofråga och när en trimmare är rätt val

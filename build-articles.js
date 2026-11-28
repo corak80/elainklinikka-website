@@ -1108,6 +1108,41 @@ const articles = [
     }
   },
   {
+    slug: 'kissan-astma',
+    slugSv: 'astma-katt',
+    slugEn: 'cat-asthma',
+    titleKey: 'article.catasthma.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '28.11.2026',
+    publishDate: '2026-11-28',
+    sections: ['intro', 'signs.title', 'signs.text', 'urgent.title', 'urgent.text', 'vet.title', 'vet.text', 'treatment.title', 'treatment.text', 'home.title', 'home.text', 'contact.title', 'contact.text'],
+    prefix: 'article.catasthma',
+    sources: [
+      { text: 'International Cat Care. Asthma and chronic bronchitis in cats.', url: 'https://icatcare.org/articles/asthma-and-chronic-bronchitis-in-cats', label: 'icatcare.org' },
+      { text: 'Cornell Feline Health Center. Feline Asthma: What You Need To Know. Cornell University College of Veterinary Medicine.', url: 'https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-asthma-what-you-need-know', label: 'vet.cornell.edu' },
+      { text: 'Cornell Feline Health Center. Feline Asthma: A Risky Business for Many Cats. Cornell University College of Veterinary Medicine.', url: 'https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-asthma-risky-business-many-cats', label: 'vet.cornell.edu' },
+      { text: 'Cornell Feline Health Center. Dyspnea (Difficulty Breathing). Cornell University College of Veterinary Medicine.', url: 'https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/dyspnea-difficulty-breathing', label: 'vet.cornell.edu' },
+      { text: 'Kuehn NF. Tracheobronchitis (Bronchitis, Bronchial Asthma) in Cats. MSD Veterinary Manual, Cat Owners, 2024.', url: 'https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/tracheobronchitis-bronchitis-bronchial-asthma-in-cats', label: 'msdvetmanual.com' },
+      { text: 'Kuehn NF. Cancers and Tumors of the Lung and Airway in Cats. MSD Veterinary Manual, Cat Owners, 2024.', url: 'https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/cancers-and-tumors-of-the-lung-and-airway-in-cats', label: 'msdvetmanual.com' },
+      { text: 'Tonozzi CC. Feline Bronchial Asthma (Allergic Bronchitis). MSD Veterinary Manual, 2024.', url: 'https://www.msdvetmanual.com/respiratory-system/respiratory-diseases-of-small-animals/feline-bronchial-asthma', label: 'msdvetmanual.com' },
+      { text: 'Barchilon M, Reinero CR. Breathe easy: inhalational therapy for feline inflammatory airway disease. J Feline Med Surg 2023;25(9):1098612X231193054.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10812033/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Dear JD, Johnson LR. Lower respiratory tract endoscopy in the cat: diagnostic approach to bronchial disease. J Feline Med Surg 2013;15(11):1019–1027.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11383094/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Chalifoux NV, Drobatz KJ, Reineke EL. Predictors of inflammatory lower airway disease in cats presented to the emergency room in respiratory distress: a case–control study. J Feline Med Surg 2021;23(12):1098–1108.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10812157/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Dickson D, Little CJL, Harris J, Rishniw M. Rapid assessment with physical examination in dyspnoeic cats: the RAPID CAT study. J Small Anim Pract 2018;59(2):75–84.', url: 'https://pubmed.ncbi.nlm.nih.gov/29120036/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Rapp P, Williamson EM, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Vet Scand 2024;66:52.', url: 'https://doi.org/10.1186/s13028-024-00776-4', label: 'doi.org' },
+      { text: 'Elsheikha HM, Schnyder M, Traversa D, et al. Updates on feline aelurostrongylosis and research priorities for the next decade. Parasit Vectors 2016;9:389.', url: 'https://doi.org/10.1186/s13071-016-1671-6', label: 'doi.org' },
+      { text: 'Teng KT, McGreevy PD, Toribio JALML, et al. Associations of body condition score with health conditions related to overweight and obesity in cats. J Small Anim Pract 2018;59(10):603–615.', url: 'https://pubmed.ncbi.nlm.nih.gov/30033652/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Hibbert A. Triage of the dyspnoeic cat: is your practice prepared? The Feline Centre, Langford Vets, University of Bristol.', url: 'https://langfordvets.co.uk/media/ipxd02ym/triage-of-the-dyspnoeic-cat.pdf', label: 'langfordvets.co.uk' }
+    ],
+    metaDesc: {
+      fi: "Kissan astma: kakomista muistuttava yskä, jota luullaan usein karvapalloksi, sekä vinkuva ja nopea hengitys. Hätämerkit, hoito ja syyn selvittäminen.",
+      sv: "Astma hos katt: harklande hosta som ofta misstas för en hårboll, väsande och snabb andning. Akuta tecken, behandling och hur veterinären hittar orsaken.",
+      en: "Asthma in cats: a hacking cough often mistaken for a hairball, wheezing and fast breathing. Emergency signs, treatment and how the vet finds the cause."
+    },
+    seoTitle: { fi: "Kissan astma: yskä, oireet ja hoito", sv: "Astma hos katt: hosta, symtom och behandling", en: "Asthma in Cats: Coughing, Signs and Treatment" }
+  },
+  {
     slug: 'kissan-allergia',
     slugSv: 'allergi-katt',
     slugEn: 'cat-allergies',
@@ -2337,7 +2372,8 @@ const relatedArticles = {
   'koiran-narastys': ['oksentelu', 'gastroskopia', 'ripuli'],
   'cushingin-tauti': ['virtsatietulehdus', 'munuaisten-vajaatoiminta', 'kilpirauhasen-liikatoiminta'],
   'koiran-hotspot': ['koiran-korvatulehdus', 'ruoka-allergiat', 'koiran-ja-kissan-turkinhoito'],
-  'kissan-allergia': ['ruoka-allergiat', 'video-otoskopia', 'koiran-ja-kissan-turkinhoito'],
+  'kissan-allergia': ['ruoka-allergiat', 'kissan-astma', 'koiran-ja-kissan-turkinhoito'],
+  'kissan-astma': ['kissan-allergia', 'kissaystävällinen-klinikka', 'koira-yskii'],
   'avoin-valtimotiehyt-pda': ['koira-yskii', 'anestesiaturvallisuus', 'kipulääkeinfuusio'],
   'koira-yskii': ['avoin-valtimotiehyt-pda', 'rokotukset', 'myrkytys'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
@@ -2390,6 +2426,7 @@ const articleToServices = {
   'cushingin-tauti': ['verikokeet', 'laboratorio'],
   'koiran-hotspot': ['ihotaudit', 'anaalirauhaset'],
   'kissan-allergia': ['ihotaudit', 'rehumyynti'],
+  'kissan-astma': ['rontgen', 'sisataudit'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -4639,7 +4676,7 @@ const servicePages = [
       back: '\u2190 Back to homepage',
       relatedTitle: 'Related articles',
     },
-    relatedArticles: ['koira-ontuu', 'tta-leikkaus', 'lateral-suture'],
+    relatedArticles: ['koira-ontuu', 'tta-leikkaus', 'lateral-suture', 'kissan-astma'],
     schemaService: 'Veterinary Radiology',
     offers: { lowPrice: '59', highPrice: '453' }
   },
