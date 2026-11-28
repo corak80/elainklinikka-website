@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 101 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 102 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2287,6 +2287,11 @@ Tähystys
 #### Koiran ja kissan korvahuuhtelu nukutuksessa (video-otoskopia)
 
 Korvatulehdus on yksi yleisimmistä syistä, joiden vuoksi koira tuodaan eläinlääkäriin. Useimpiin korvatutkimuksiin ri...
+Terveys
+
+#### Kissan allergia – oireet, syyt ja hoito
+
+Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti...
 Takaisin etusivulle
 
 ---
@@ -4223,12 +4228,18 @@ Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 ## Artikkelit
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+28.11.2026
+
+### Kissan allergia – oireet, syyt ja hoito
+
+Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti johonkin vaarattomaan, kuten siitepölyyn, huonepölypunkkeihin, ruoan proteiiniin tai kirpun sylkeen. Allergiaa ei yleensä voi parantaa, mutta useimmat allergiset kissat saadaan voimaan hyvin.
 Terveys
 25.11.2026
 
@@ -5923,6 +5934,89 @@ Takaisin etusivulle
 
 ---
 
+# Kissan allergia: oireet, syyt ja hoito
+
+URL: https://elainklinikkasaari.fi/articles/kissan-allergia.html
+Last updated: 2026-11-28
+
+Terveys
+28.11.2026
+
+## Kissan allergia – oireet, syyt ja hoito
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti johonkin vaarattomaan, kuten siitepölyyn, huonepölypunkkeihin, ruoan proteiiniin tai kirpun sylkeen. Allergiaa ei yleensä voi parantaa, mutta useimmat allergiset kissat saadaan voimaan hyvin.
+
+### Kissan allergian oireet
+
+Moni kutiava kissa nuolee itseään salaa, joten ensimmäisenä saatat huomata karvan harvenemista tai kaljuja kohtia vatsassa, reisien sisäpinnoilla tai kyljissä – tai tavallista enemmän karvapalloja. Muita oireita ovat rupinen näppyläihottuma selässä ja niskassa, raapimahaavat päässä ja kaulassa, kohonneet ja vereslihalla olevat läiskät vatsassa, toistuvat korvaongelmat ja haavauma ylähuulessa. Osalla allergisista kissoista on yskää tai vinkuvaa hengitystä. Kun kissa nuolee karvansa pois, syy on harvoin pelkkä stressi: yleensä sitä kutiaa.
+
+### Kolme allergiatyyppiä
+
+Ympäristöallergia (atopia) kohdistuu esimerkiksi siitepölyyn tai huonepölypunkkeihin, ja se alkaa usein ennen kolmen vuoden ikää. Ruoka-allergia johtuu useimmiten naudanlihasta, kalasta, maitotuotteista tai kanasta; osa kissoista myös oksentelee tai ripuloi. Nämä kaksi muistuttavat toisiaan, ja kummassakin tapauksessa useimpia kissoja kutiaa ympäri vuoden. Kirput eivät ole Suomessa yleisiä, mutta kirppuallergiselle kissalle jo muutama purema voi aiheuttaa voimakasta kutinaa. Kissa nuolee kirput pois turkistaan, joten et ehkä löydä niitä lainkaan. Kissalla voi olla useampi kuin yksi allergia.
+
+### Näin eläinlääkäri selvittää syyn
+
+Mikään allergiatesti ei pysty näyttämään, onko kissa allerginen. Eläinlääkäri etsii ensin kirppuja, iho- ja korvapunkkeja, silsaa ja tulehduksia: tutkimme iho- ja korvanäytteet mikroskoopilla käynnin aikana. Jos kirppuja ei voida sulkea pois, ensimmäinen vaihe on kirppulääkitys. Seuraavaksi kissa syö vähintään 8 viikon ajan ainoastaan eliminaatiodieettiin tarkoitettua ruokaa: ei makupaloja, muiden lemmikkien ruokaa, maustettuja lääkkeitä eikä saaliseläimiä. Jos kutina rauhoittuu dieetillä mutta palaa, kun kissa saa taas vanhaa ruokaansa, kyse on ruoka-allergiasta. Ympäristöallergia todetaan sulkemalla muut syyt pois. Sen jälkeen allergiaverikoe auttaa suunnittelemaan siedätyshoidon.
+
+### Hoito
+
+Ympäristöallergiassa lääkkeet saavat kutinan yleensä hallintaan, ja myös iho- ja korvatulehdukset hoidetaan. Siedätyshoito – yleensä säännölliset, juuri kissallesi valmistetut pistokset – auttaa monia näistä kissoista, mutta voi mennä jopa vuosi, ennen kuin selviää, tehoaako se. Ruoka-allergia vaatii ruokavalion, jossa ei ole allergiaa aiheuttavaa ruoka-ainetta. Myymme allergisille kissoille tarkoitettuja eläinlääkinnällisiä erikoisruokia. Kirppuallergia vaatii kirppulääkitystä ympäri vuoden. Käytä vain kissoille tarkoitettuja valmisteita: osa koirille tarkoitetuista valmisteista on kissoille myrkyllisiä.
+
+### Milloin eläinlääkäriin
+
+Varaa aika, jos kissasi raapii tai nuolee itseään jatkuvasti, siltä lähtee karvaa, sillä on rupia, se yskii tai sen hengitys vinkuu. Soita meille heti, jos kissa hengittää suu auki tai vaivalloisesti, sen ikenet ovat vaaleat tai sinertävät, se lyyhistyy, sen kasvot turpoavat äkillisesti tai jos se kirppulääkityksen jälkeen vapisee tai kouristelee. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.
+
+### Ota yhteyttä
+
+Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300. Voit myös lähettää sähköpostia ja kuvia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.
+
+### Lähteet
+
+- Hobi S, Linek M, Marignac G, et al. Clinical characteristics and causes of pruritus in cats: a multicentre study on feline hypersensitivity-associated dermatoses. Vet Dermatol 2011;22(5):406–413. pubmed.ncbi.nlm.nih.gov/21410570
+- Halliwell R, Pucheu-Haston CM, Olivry T, et al. Feline allergic diseases: introduction and proposed nomenclature. Vet Dermatol 2021;32(1):8–e2. doi.org/vde.12899
+- Santoro D, Pucheu-Haston CM, Prost C, Mueller RS, Jackson H. Clinical signs and diagnosis of feline atopic syndrome: detailed guidelines for a correct diagnosis. Vet Dermatol 2021;32(1):26–e6. doi.org/vde.12935
+- Mueller RS, Nuttall T, Prost C, Schulz B, Bizikova P. Treatment of the feline atopic syndrome – a systematic review. Vet Dermatol 2021;32(1):43–e8. doi.org/vde.12933
+- Ravens PA, Xu BJ, Vogelnest LJ. Feline atopic dermatitis: a retrospective study of 45 cases (2001–2012). Vet Dermatol 2014;25(2):95–102. pubmed.ncbi.nlm.nih.gov/24597491
+- Mueller RS, Olivry T, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (2): common food allergen sources in dogs and cats. BMC Vet Res 2016;12:9. doi.org/s12917-016-0633-8
+- Olivry T, Mueller RS, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (1): duration of elimination diets. BMC Vet Res 2015;11:225. doi.org/s12917-015-0541-3
+- Mueller RS, Olivry T. Critically appraised topic on adverse food reactions of companion animals (4): can we diagnose adverse food reactions in dogs and cats with in vivo or in vitro tests? BMC Vet Res 2017;13:275. doi.org/s12917-017-1142-0
+- Olivry T, Mueller RS. Critically appraised topic on adverse food reactions of companion animals (9): time to flare of cutaneous signs after a dietary challenge in dogs and cats with food allergies. BMC Vet Res 2020;16:158. doi.org/s12917-020-02379-3
+- Waisglass SE, Landsberg GM, Yager JA, Hall JA. Underlying medical conditions in cats with presumptive psychogenic alopecia. J Am Vet Med Assoc 2006;228(11):1705–1709. pubmed.ncbi.nlm.nih.gov/16740071
+- Boland LA, Angles JM. Feline permethrin toxicity: retrospective study of 42 cases. J Feline Med Surg 2010;12(2):61–71. pubmed.ncbi.nlm.nih.gov/19897392
+- ESCCAP. Guideline 03: Control of Ectoparasites in Dogs and Cats. 7th ed., January 2022. esccap.org
+- Gentry C. Flea Allergy Dermatitis in Dogs and Cats. MSD Veterinary Manual, 2026. msdvetmanual.com/flea-allergy-dermatitis
+- Hoff S. Feline Atopic Skin Syndrome. MSD Veterinary Manual, 2026. msdvetmanual.com/feline-atopic-skin-syndrome
+- Pucheu-Haston CM. Cutaneous Food Allergy in Animals. MSD Veterinary Manual, 2025. msdvetmanual.com/cutaneous-food-allergy-in-animals
+- White SD. Eosinophilic Granuloma Complex in Cats. MSD Veterinary Manual, Cat Owners, 2025. msdvetmanual.com/eosinophilic-granuloma-complex-in-cats
+- Cornell Feline Health Center. Flea Allergy. Cornell University College of Veterinary Medicine. vet.cornell.edu/flea-allergy
+- Cornell Feline Health Center. Cats that Lick Too Much. Cornell University College of Veterinary Medicine. vet.cornell.edu/cats-lick-too-much
+- International Cat Care. Permethrin poisoning. icatcare.org/permethrin-poisoning
+- International Cat Care. Asthma and chronic bronchitis in cats. icatcare.org/asthma-and-chronic-bronchitis-in-cats
+- Helsingin kaupunki. Syöpäläiset: kirput (kodin tuholaiset). hel.fi
+Aiheeseen liittyvät palvelumme: Ihotaudit, allergiat ja korvatulehdukset · Rehumyynti
+
+### Lue myös
+
+Lemmikkien terveys
+
+#### Ruoka-allergiat koirilla ja kissoilla – oireet, diagnoosi ja eliminaatiodieetti
+
+Ruoka-allergia on yksi koirien ja kissojen kutinan syistä. Tutkimuksissa sitä todetaan noin 15–20 %:lla kutiavista le...
+Tähystys
+
+#### Koiran ja kissan korvahuuhtelu nukutuksessa (video-otoskopia)
+
+Korvatulehdus on yksi yleisimmistä syistä, joiden vuoksi koira tuodaan eläinlääkäriin. Useimpiin korvatutkimuksiin ri...
+Lemmikkien terveys
+
+#### Koiran ja kissan turkinhoito – milloin se on terveysasia ja milloin trimmaaja on oikea valinta
+
+Hyvin hoidettu turkki ei ole pelkkä ulkonäköasia. Koiralla ja kissalla turkki suojaa ihoa, ja kun turkki takkuuntuu,...
+Takaisin etusivulle
+
+---
+
 # Koiran hotspot – oireet, ensiapu ja milloin eläinlääkäriin
 
 URL: https://elainklinikkasaari.fi/articles/koiran-hotspot.html
@@ -6991,9 +7085,9 @@ Terveys
 Viljattomista lemmikkiruoista tuli suuri trendi, ja niitä markkinoitiin ”luonnollisempina”. Heinäkuussa 2018 Yhdysval...
 Terveys
 
-#### Kissan, kissanpennun ja koiran ripuli – kotihoito ja milloin soittaa
+#### Kissan allergia – oireet, syyt ja hoito
 
-Koiran ja kissan ripuli menee useimmiten ohi muutamassa päivässä, mutta se voi olla merkki vakavasta sairaudesta.
+Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti...
 Terveys
 
 #### IBD vai lymfooma? – kissan tunnetusti vaikea erotusdiagnoosi

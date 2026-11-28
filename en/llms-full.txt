@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 95 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 96 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2093,6 +2093,11 @@ Endoscopy
 #### Ear Flushing Under Anesthesia (Video-Otoscopy) – Dogs and Cats
 
 Ear infections are among the most common reasons dogs see a vet. A hand-held otoscope is enough for most ear examinat...
+Health
+
+#### Allergies in Cats — Signs, Causes and Treatment
+
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, suc...
 Back to homepage
 
 ---
@@ -3894,12 +3899,18 @@ Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 ## Articles
 
 Veterinary articles from the professionals
 Search articles...
+Health
+28.11.2026
+
+### Allergies in Cats — Signs, Causes and Treatment
+
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, such as pollen, house dust mites, a food protein or flea saliva. Allergy usually cannot be cured, but most allergic cats can be kept comfortable.
 Health
 25.11.2026
 
@@ -5594,6 +5605,89 @@ Back to homepage
 
 ---
 
+# Allergies in Cats: Signs, Causes and Treatment
+
+URL: https://elainklinikkasaari.fi/en/articles/cat-allergies.html
+Last updated: 2026-11-28
+
+Health
+28.11.2026
+
+## Allergies in Cats — Signs, Causes and Treatment
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, such as pollen, house dust mites, a food protein or flea saliva. Allergy usually cannot be cured, but most allergic cats can be kept comfortable.
+
+### Signs of Allergy
+
+Many itchy cats lick in secret, so you may first notice thinning fur or bald patches on the belly, inner thighs or flanks — or more hairballs. Other signs are crusty bumps on the back and neck, scratch wounds on the head and neck, raised raw patches on the belly, recurring ear problems and an ulcer on the upper lip. Some allergic cats cough or wheeze. A cat that licks itself bald is rarely just stressed: it usually itches.
+
+### Three Types of Allergy
+
+Environmental allergy, for example to pollen or house dust mites, often starts before the age of three. Food allergy is most often triggered by beef, fish, dairy or chicken; some cats also vomit or have diarrhoea. The two look alike, and most cats with either itch all year round. Fleas are uncommon in Finland, but in a cat with flea allergy a few bites can cause intense itching. The cat grooms the fleas away, so you may find none. A cat can have more than one allergy.
+
+### How the Vet Finds the Cause
+
+No allergy test can show whether a cat is allergic. The vet first checks for fleas, mites, ringworm and infections; we examine skin and ear samples under the microscope during the visit. If fleas can’t be ruled out, flea treatment comes first. Then the cat eats only an elimination diet for at least 8 weeks: no treats, no other pets’ food, no flavoured medicines and no prey. If the itch settles, then returns when the old food is given again, it is a food allergy. Environmental allergy is diagnosed by ruling out the other causes. An allergy blood test then helps plan desensitisation.
+
+### Treatment
+
+For environmental allergy, medicines usually control the itch, and skin and ear infections are treated too. Desensitisation, usually regular injections made for your cat, helps many of these cats, but it can take up to a year to show whether it works. Food allergy needs a diet free of the trigger; we sell veterinary diets for allergic cats. Flea allergy needs flea treatment all year round. Use only products made for cats: some dog products are poisonous to cats.
+
+### When to See the Vet
+
+Book a visit if your cat keeps scratching or licking, loses fur, has scabs, coughs or wheezes. Call us straight away if it breathes with its mouth open or struggles to breathe, has pale or bluish gums, collapses, suddenly gets a swollen face, or trembles or has fits after a flea treatment. Outside opening hours, call the regional emergency vet on 0600 399 299.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email.
+
+### Sources
+
+- Hobi S, Linek M, Marignac G, et al. Clinical characteristics and causes of pruritus in cats: a multicentre study on feline hypersensitivity-associated dermatoses. Vet Dermatol 2011;22(5):406–413. pubmed.ncbi.nlm.nih.gov/21410570
+- Halliwell R, Pucheu-Haston CM, Olivry T, et al. Feline allergic diseases: introduction and proposed nomenclature. Vet Dermatol 2021;32(1):8–e2. doi.org/vde.12899
+- Santoro D, Pucheu-Haston CM, Prost C, Mueller RS, Jackson H. Clinical signs and diagnosis of feline atopic syndrome: detailed guidelines for a correct diagnosis. Vet Dermatol 2021;32(1):26–e6. doi.org/vde.12935
+- Mueller RS, Nuttall T, Prost C, Schulz B, Bizikova P. Treatment of the feline atopic syndrome – a systematic review. Vet Dermatol 2021;32(1):43–e8. doi.org/vde.12933
+- Ravens PA, Xu BJ, Vogelnest LJ. Feline atopic dermatitis: a retrospective study of 45 cases (2001–2012). Vet Dermatol 2014;25(2):95–102. pubmed.ncbi.nlm.nih.gov/24597491
+- Mueller RS, Olivry T, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (2): common food allergen sources in dogs and cats. BMC Vet Res 2016;12:9. doi.org/s12917-016-0633-8
+- Olivry T, Mueller RS, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (1): duration of elimination diets. BMC Vet Res 2015;11:225. doi.org/s12917-015-0541-3
+- Mueller RS, Olivry T. Critically appraised topic on adverse food reactions of companion animals (4): can we diagnose adverse food reactions in dogs and cats with in vivo or in vitro tests? BMC Vet Res 2017;13:275. doi.org/s12917-017-1142-0
+- Olivry T, Mueller RS. Critically appraised topic on adverse food reactions of companion animals (9): time to flare of cutaneous signs after a dietary challenge in dogs and cats with food allergies. BMC Vet Res 2020;16:158. doi.org/s12917-020-02379-3
+- Waisglass SE, Landsberg GM, Yager JA, Hall JA. Underlying medical conditions in cats with presumptive psychogenic alopecia. J Am Vet Med Assoc 2006;228(11):1705–1709. pubmed.ncbi.nlm.nih.gov/16740071
+- Boland LA, Angles JM. Feline permethrin toxicity: retrospective study of 42 cases. J Feline Med Surg 2010;12(2):61–71. pubmed.ncbi.nlm.nih.gov/19897392
+- ESCCAP. Guideline 03: Control of Ectoparasites in Dogs and Cats. 7th ed., January 2022. esccap.org
+- Gentry C. Flea Allergy Dermatitis in Dogs and Cats. MSD Veterinary Manual, 2026. msdvetmanual.com/flea-allergy-dermatitis
+- Hoff S. Feline Atopic Skin Syndrome. MSD Veterinary Manual, 2026. msdvetmanual.com/feline-atopic-skin-syndrome
+- Pucheu-Haston CM. Cutaneous Food Allergy in Animals. MSD Veterinary Manual, 2025. msdvetmanual.com/cutaneous-food-allergy-in-animals
+- White SD. Eosinophilic Granuloma Complex in Cats. MSD Veterinary Manual, Cat Owners, 2025. msdvetmanual.com/eosinophilic-granuloma-complex-in-cats
+- Cornell Feline Health Center. Flea Allergy. Cornell University College of Veterinary Medicine. vet.cornell.edu/flea-allergy
+- Cornell Feline Health Center. Cats that Lick Too Much. Cornell University College of Veterinary Medicine. vet.cornell.edu/cats-lick-too-much
+- International Cat Care. Permethrin poisoning. icatcare.org/permethrin-poisoning
+- International Cat Care. Asthma and chronic bronchitis in cats. icatcare.org/asthma-and-chronic-bronchitis-in-cats
+- Helsingin kaupunki. Syöpäläiset: kirput (kodin tuholaiset). hel.fi
+Related services: Skin diseases, allergies and ear infections · Therapeutic Diets
+
+### Read also
+
+Pet Health
+
+#### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
+
+Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
+Endoscopy
+
+#### Ear Flushing Under Anesthesia (Video-Otoscopy) – Dogs and Cats
+
+Ear infections are among the most common reasons dogs see a vet. A hand-held otoscope is enough for most ear examinat...
+Pet Health
+
+#### Coat Care in Dogs and Cats — When It’s a Health Matter and When a Groomer Is the Right Choice
+
+A well-kept coat is not just about looks. In dogs and cats, the coat protects the skin, and when it mats, the skin un...
+Back to homepage
+
+---
+
 # Hotspots in Dogs: Signs, First Aid and When to See the Vet
 
 URL: https://elainklinikkasaari.fi/en/articles/dog-hotspots.html
@@ -6662,9 +6756,9 @@ Health
 Grain-free pet food became a major trend, marketed as more “natural”. But in July 2018 the US Food and Drug Administr...
 Health
 
-#### Diarrhoea in Dogs, Cats and Kittens — Home Care and When to Call
+#### Allergies in Cats — Signs, Causes and Treatment
 
-Most diarrhoea in dogs and cats settles within a few days, but it can be a sign of serious illness.
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, suc...
 Health
 
 #### IBD or Lymphoma? — A Notoriously Difficult Differential Diagnosis in Cats

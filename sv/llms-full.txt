@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 95 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 96 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2083,6 +2083,11 @@ Endoskopi
 #### Öronspolning i narkos (video-otoskopi) – hund och katt
 
 Öroninflammationer hör till de vanligaste orsakerna till att hundar kommer till veterinären. För de flesta öronunders...
+Hälsa
+
+#### Allergi hos katt – symtom, orsaker och behandling
+
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt,...
 Tillbaka till startsidan
 
 ---
@@ -3884,12 +3889,18 @@ Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-11-25
+Last updated: 2026-11-28
 
 ## Artiklar
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+28.11.2026
+
+### Allergi hos katt – symtom, orsaker och behandling
+
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt, till exempel pollen, husdammskvalster, ett protein i fodret eller loppsaliv. Allergi går i regel inte att bota, men de flesta allergiska katter kan ändå må bra.
 Hälsa
 25.11.2026
 
@@ -5584,6 +5595,89 @@ Tillbaka till startsidan
 
 ---
 
+# Allergi hos katt: symtom, orsaker och behandling
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/allergi-katt.html
+Last updated: 2026-11-28
+
+Hälsa
+28.11.2026
+
+## Allergi hos katt – symtom, orsaker och behandling
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt, till exempel pollen, husdammskvalster, ett protein i fodret eller loppsaliv. Allergi går i regel inte att bota, men de flesta allergiska katter kan ändå må bra.
+
+### Symtom på allergi
+
+Många katter med klåda slickar sig i smyg, så det första du märker kan vara tunnare päls eller kala fläckar på buken, på insidan av låren eller på flankerna – eller att katten får fler hårbollar. Andra tecken är skorpiga knottror på ryggen och i nacken, rivsår på huvudet och halsen, upphöjda, röda och såriga fläckar på buken, återkommande öronproblem och ett sår på överläppen. En del allergiska katter hostar eller har väsande andning. En katt som slickar sig kal är sällan bara stressad: oftast har den klåda.
+
+### Tre typer av allergi
+
+Miljöallergi (atopi), till exempel mot pollen eller husdammskvalster, börjar ofta före tre års ålder. Födoämnesallergi utlöses oftast av nötkött, fisk, mejeriprodukter eller kyckling; en del katter kräks också eller får diarré. De två liknar varandra, och i båda fallen har de flesta katter klåda året runt. Loppor är ovanliga i Finland, men hos en katt med loppallergi kan några få bett ge kraftig klåda. Katten tvättar bort lopporna, så du hittar kanske inga. En katt kan ha mer än en allergi.
+
+### Så hittar veterinären orsaken
+
+Inget allergitest kan visa om en katt är allergisk. Veterinären kontrollerar först om katten har loppor, hud- eller öronkvalster, ringorm eller infektioner; vi granskar hud- och öronprov i mikroskop under besöket. Om loppor inte kan uteslutas, börjar man med loppbehandling. Sedan äter katten ingenting annat än ett eliminationsfoder i minst 8 veckor: inga godisbitar, ingen mat från andra husdjur, inga smaksatta läkemedel och inga bytesdjur. Om klådan lägger sig och sedan kommer tillbaka när katten får sitt gamla foder igen, är det födoämnesallergi. Miljöallergi fastställs genom att de andra orsakerna utesluts. Därefter hjälper ett allergiblodprov till att planera en hyposensibilisering.
+
+### Behandling
+
+Vid miljöallergi håller läkemedel oftast klådan under kontroll, och hud- och öroninfektioner behandlas också. Hyposensibilisering, vanligtvis regelbundna sprutor som tillverkas för just din katt, hjälper många av dessa katter, men det kan ta upp till ett år innan det syns om den fungerar. Vid födoämnesallergi behöver katten ett foder utan det som utlöser allergin; vi säljer veterinärmedicinska foder för allergiska katter. Vid loppallergi behövs loppbehandling året runt. Använd bara produkter som är avsedda för katter: vissa produkter för hundar är giftiga för katter.
+
+### När du ska till veterinären
+
+Boka tid om din katt fortsätter att klia eller slicka sig, tappar päls, har sårskorpor, hostar eller har väsande andning. Ring oss genast om den andas med öppen mun eller har svårt att andas, har blekt eller blåaktigt tandkött, kollapsar, plötsligt får ett svullet ansikte, eller darrar eller får kramper efter en loppbehandling. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post med bilder till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.
+
+### Källor
+
+- Hobi S, Linek M, Marignac G, et al. Clinical characteristics and causes of pruritus in cats: a multicentre study on feline hypersensitivity-associated dermatoses. Vet Dermatol 2011;22(5):406–413. pubmed.ncbi.nlm.nih.gov/21410570
+- Halliwell R, Pucheu-Haston CM, Olivry T, et al. Feline allergic diseases: introduction and proposed nomenclature. Vet Dermatol 2021;32(1):8–e2. doi.org/vde.12899
+- Santoro D, Pucheu-Haston CM, Prost C, Mueller RS, Jackson H. Clinical signs and diagnosis of feline atopic syndrome: detailed guidelines for a correct diagnosis. Vet Dermatol 2021;32(1):26–e6. doi.org/vde.12935
+- Mueller RS, Nuttall T, Prost C, Schulz B, Bizikova P. Treatment of the feline atopic syndrome – a systematic review. Vet Dermatol 2021;32(1):43–e8. doi.org/vde.12933
+- Ravens PA, Xu BJ, Vogelnest LJ. Feline atopic dermatitis: a retrospective study of 45 cases (2001–2012). Vet Dermatol 2014;25(2):95–102. pubmed.ncbi.nlm.nih.gov/24597491
+- Mueller RS, Olivry T, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (2): common food allergen sources in dogs and cats. BMC Vet Res 2016;12:9. doi.org/s12917-016-0633-8
+- Olivry T, Mueller RS, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (1): duration of elimination diets. BMC Vet Res 2015;11:225. doi.org/s12917-015-0541-3
+- Mueller RS, Olivry T. Critically appraised topic on adverse food reactions of companion animals (4): can we diagnose adverse food reactions in dogs and cats with in vivo or in vitro tests? BMC Vet Res 2017;13:275. doi.org/s12917-017-1142-0
+- Olivry T, Mueller RS. Critically appraised topic on adverse food reactions of companion animals (9): time to flare of cutaneous signs after a dietary challenge in dogs and cats with food allergies. BMC Vet Res 2020;16:158. doi.org/s12917-020-02379-3
+- Waisglass SE, Landsberg GM, Yager JA, Hall JA. Underlying medical conditions in cats with presumptive psychogenic alopecia. J Am Vet Med Assoc 2006;228(11):1705–1709. pubmed.ncbi.nlm.nih.gov/16740071
+- Boland LA, Angles JM. Feline permethrin toxicity: retrospective study of 42 cases. J Feline Med Surg 2010;12(2):61–71. pubmed.ncbi.nlm.nih.gov/19897392
+- ESCCAP. Guideline 03: Control of Ectoparasites in Dogs and Cats. 7th ed., January 2022. esccap.org
+- Gentry C. Flea Allergy Dermatitis in Dogs and Cats. MSD Veterinary Manual, 2026. msdvetmanual.com/flea-allergy-dermatitis
+- Hoff S. Feline Atopic Skin Syndrome. MSD Veterinary Manual, 2026. msdvetmanual.com/feline-atopic-skin-syndrome
+- Pucheu-Haston CM. Cutaneous Food Allergy in Animals. MSD Veterinary Manual, 2025. msdvetmanual.com/cutaneous-food-allergy-in-animals
+- White SD. Eosinophilic Granuloma Complex in Cats. MSD Veterinary Manual, Cat Owners, 2025. msdvetmanual.com/eosinophilic-granuloma-complex-in-cats
+- Cornell Feline Health Center. Flea Allergy. Cornell University College of Veterinary Medicine. vet.cornell.edu/flea-allergy
+- Cornell Feline Health Center. Cats that Lick Too Much. Cornell University College of Veterinary Medicine. vet.cornell.edu/cats-lick-too-much
+- International Cat Care. Permethrin poisoning. icatcare.org/permethrin-poisoning
+- International Cat Care. Asthma and chronic bronchitis in cats. icatcare.org/asthma-and-chronic-bronchitis-in-cats
+- Helsingin kaupunki. Syöpäläiset: kirput (kodin tuholaiset). hel.fi
+Relaterade tjänster: Hudsjukdomar, allergier och öroninflammationer · Foderförsäljning
+
+### Läs också
+
+Husdjurshälsa
+
+#### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
+
+Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
+Endoskopi
+
+#### Öronspolning i narkos (video-otoskopi) – hund och katt
+
+Öroninflammationer hör till de vanligaste orsakerna till att hundar kommer till veterinären. För de flesta öronunders...
+Husdjurshälsa
+
+#### Pälsvård hos hund och katt – när det är en hälsofråga och när en trimmare är rätt val
+
+En välskött päls handlar inte bara om utseendet. Hos hundar och katter skyddar pälsen huden, och när den tovar sig fa...
+Tillbaka till startsidan
+
+---
+
 # Hot spot hos hund: symtom, första hjälpen och veterinärbesök
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/hotspot-hund.html
@@ -6652,9 +6746,9 @@ Hälsa
 Spannmålsfri djurmat blev en stor trend och marknadsfördes som mer ”naturlig”. Men i juli 2018 meddelade amerikanska...
 Hälsa
 
-#### Diarré hos hund, katt och kattunge – vård hemma och när du ska ringa
+#### Allergi hos katt – symtom, orsaker och behandling
 
-De flesta fall av diarré hos hund och katt går över inom några dagar, men diarré kan vara ett tecken på allvarlig sju...
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt,...
 Hälsa
 
 #### IBD eller lymfom? – en notoriskt svår differentialdiagnos hos katter

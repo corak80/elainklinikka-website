@@ -2087,6 +2087,78 @@ const translations = {
     en: "Unsure? Call us on (06) 321 7300 or email info@saarivet.fi with photos. If it is urgent, call — don’t email."
   },
 
+  // Article: allergies in cats (new 2026-11)
+  "article.catallergy.title": {
+    fi: "Kissan allergia – oireet, syyt ja hoito",
+    sv: "Allergi hos katt – symtom, orsaker och behandling",
+    en: "Allergies in Cats — Signs, Causes and Treatment"
+  },
+  "article.catallergy.intro": {
+    fi: "Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti johonkin vaarattomaan, kuten siitepölyyn, huonepölypunkkeihin, ruoan proteiiniin tai kirpun sylkeen. Allergiaa ei yleensä voi parantaa, mutta useimmat allergiset kissat saadaan voimaan hyvin.",
+    sv: "Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt, till exempel pollen, husdammskvalster, ett protein i fodret eller loppsaliv. Allergi går i regel inte att bota, men de flesta allergiska katter kan ändå må bra.",
+    en: "Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, such as pollen, house dust mites, a food protein or flea saliva. Allergy usually cannot be cured, but most allergic cats can be kept comfortable."
+  },
+  "article.catallergy.signs.title": {
+    fi: "Kissan allergian oireet",
+    sv: "Symtom på allergi",
+    en: "Signs of Allergy"
+  },
+  "article.catallergy.signs.text": {
+    fi: "Moni kutiava kissa nuolee itseään salaa, joten ensimmäisenä saatat huomata karvan harvenemista tai kaljuja kohtia vatsassa, reisien sisäpinnoilla tai kyljissä – tai tavallista enemmän karvapalloja. Muita oireita ovat rupinen näppyläihottuma selässä ja niskassa, raapimahaavat päässä ja kaulassa, kohonneet ja vereslihalla olevat läiskät vatsassa, toistuvat korvaongelmat ja haavauma ylähuulessa. Osalla allergisista kissoista on yskää tai vinkuvaa hengitystä. Kun kissa nuolee karvansa pois, syy on harvoin pelkkä stressi: yleensä sitä kutiaa.",
+    sv: "Många katter med klåda slickar sig i smyg, så det första du märker kan vara tunnare päls eller kala fläckar på buken, på insidan av låren eller på flankerna – eller att katten får fler hårbollar. Andra tecken är skorpiga knottror på ryggen och i nacken, rivsår på huvudet och halsen, upphöjda, röda och såriga fläckar på buken, återkommande öronproblem och ett sår på överläppen. En del allergiska katter hostar eller har väsande andning. En katt som slickar sig kal är sällan bara stressad: oftast har den klåda.",
+    en: "Many itchy cats lick in secret, so you may first notice thinning fur or bald patches on the belly, inner thighs or flanks — or more hairballs. Other signs are crusty bumps on the back and neck, scratch wounds on the head and neck, raised raw patches on the belly, recurring ear problems and an ulcer on the upper lip. Some allergic cats cough or wheeze. A cat that licks itself bald is rarely just stressed: it usually itches."
+  },
+  "article.catallergy.causes.title": {
+    fi: "Kolme allergiatyyppiä",
+    sv: "Tre typer av allergi",
+    en: "Three Types of Allergy"
+  },
+  "article.catallergy.causes.text": {
+    fi: "Ympäristöallergia (atopia) kohdistuu esimerkiksi siitepölyyn tai huonepölypunkkeihin, ja se alkaa usein ennen kolmen vuoden ikää. Ruoka-allergia johtuu useimmiten naudanlihasta, kalasta, maitotuotteista tai kanasta; osa kissoista myös oksentelee tai ripuloi. Nämä kaksi muistuttavat toisiaan, ja kummassakin tapauksessa useimpia kissoja kutiaa ympäri vuoden. Kirput eivät ole Suomessa yleisiä, mutta kirppuallergiselle kissalle jo muutama purema voi aiheuttaa voimakasta kutinaa. Kissa nuolee kirput pois turkistaan, joten et ehkä löydä niitä lainkaan. Kissalla voi olla useampi kuin yksi allergia.",
+    sv: "Miljöallergi (atopi), till exempel mot pollen eller husdammskvalster, börjar ofta före tre års ålder. Födoämnesallergi utlöses oftast av nötkött, fisk, mejeriprodukter eller kyckling; en del katter kräks också eller får diarré. De två liknar varandra, och i båda fallen har de flesta katter klåda året runt. Loppor är ovanliga i Finland, men hos en katt med loppallergi kan några få bett ge kraftig klåda. Katten tvättar bort lopporna, så du hittar kanske inga. En katt kan ha mer än en allergi.",
+    en: "Environmental allergy, for example to pollen or house dust mites, often starts before the age of three. Food allergy is most often triggered by beef, fish, dairy or chicken; some cats also vomit or have diarrhoea. The two look alike, and most cats with either itch all year round. Fleas are uncommon in Finland, but in a cat with flea allergy a few bites can cause intense itching. The cat grooms the fleas away, so you may find none. A cat can have more than one allergy."
+  },
+  "article.catallergy.vet.title": {
+    fi: "Näin eläinlääkäri selvittää syyn",
+    sv: "Så hittar veterinären orsaken",
+    en: "How the Vet Finds the Cause"
+  },
+  "article.catallergy.vet.text": {
+    fi: "Mikään allergiatesti ei pysty näyttämään, onko kissa allerginen. Eläinlääkäri etsii ensin kirppuja, iho- ja korvapunkkeja, silsaa ja tulehduksia: tutkimme iho- ja korvanäytteet mikroskoopilla käynnin aikana. Jos kirppuja ei voida sulkea pois, ensimmäinen vaihe on kirppulääkitys. Seuraavaksi kissa syö vähintään 8 viikon ajan ainoastaan eliminaatiodieettiin tarkoitettua ruokaa: ei makupaloja, muiden lemmikkien ruokaa, maustettuja lääkkeitä eikä saaliseläimiä. Jos kutina rauhoittuu dieetillä mutta palaa, kun kissa saa taas vanhaa ruokaansa, kyse on ruoka-allergiasta. Ympäristöallergia todetaan sulkemalla muut syyt pois. Sen jälkeen allergiaverikoe auttaa suunnittelemaan siedätyshoidon.",
+    sv: "Inget allergitest kan visa om en katt är allergisk. Veterinären kontrollerar först om katten har loppor, hud- eller öronkvalster, ringorm eller infektioner; vi granskar hud- och öronprov i mikroskop under besöket. Om loppor inte kan uteslutas, börjar man med loppbehandling. Sedan äter katten ingenting annat än ett eliminationsfoder i minst 8 veckor: inga godisbitar, ingen mat från andra husdjur, inga smaksatta läkemedel och inga bytesdjur. Om klådan lägger sig och sedan kommer tillbaka när katten får sitt gamla foder igen, är det födoämnesallergi. Miljöallergi fastställs genom att de andra orsakerna utesluts. Därefter hjälper ett allergiblodprov till att planera en hyposensibilisering.",
+    en: "No allergy test can show whether a cat is allergic. The vet first checks for fleas, mites, ringworm and infections; we examine skin and ear samples under the microscope during the visit. If fleas can’t be ruled out, flea treatment comes first. Then the cat eats only an elimination diet for at least 8 weeks: no treats, no other pets’ food, no flavoured medicines and no prey. If the itch settles, then returns when the old food is given again, it is a food allergy. Environmental allergy is diagnosed by ruling out the other causes. An allergy blood test then helps plan desensitisation."
+  },
+  "article.catallergy.treatment.title": {
+    fi: "Hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.catallergy.treatment.text": {
+    fi: "Ympäristöallergiassa lääkkeet saavat kutinan yleensä hallintaan, ja myös iho- ja korvatulehdukset hoidetaan. Siedätyshoito – yleensä säännölliset, juuri kissallesi valmistetut pistokset – auttaa monia näistä kissoista, mutta voi mennä jopa vuosi, ennen kuin selviää, tehoaako se. Ruoka-allergia vaatii ruokavalion, jossa ei ole allergiaa aiheuttavaa ruoka-ainetta. Myymme allergisille kissoille tarkoitettuja eläinlääkinnällisiä erikoisruokia. Kirppuallergia vaatii kirppulääkitystä ympäri vuoden. Käytä vain kissoille tarkoitettuja valmisteita: osa koirille tarkoitetuista valmisteista on kissoille myrkyllisiä.",
+    sv: "Vid miljöallergi håller läkemedel oftast klådan under kontroll, och hud- och öroninfektioner behandlas också. Hyposensibilisering, vanligtvis regelbundna sprutor som tillverkas för just din katt, hjälper många av dessa katter, men det kan ta upp till ett år innan det syns om den fungerar. Vid födoämnesallergi behöver katten ett foder utan det som utlöser allergin; vi säljer veterinärmedicinska foder för allergiska katter. Vid loppallergi behövs loppbehandling året runt. Använd bara produkter som är avsedda för katter: vissa produkter för hundar är giftiga för katter.",
+    en: "For environmental allergy, medicines usually control the itch, and skin and ear infections are treated too. Desensitisation, usually regular injections made for your cat, helps many of these cats, but it can take up to a year to show whether it works. Food allergy needs a diet free of the trigger; we sell veterinary diets for allergic cats. Flea allergy needs flea treatment all year round. Use only products made for cats: some dog products are poisonous to cats."
+  },
+  "article.catallergy.urgent.title": {
+    fi: "Milloin eläinlääkäriin",
+    sv: "När du ska till veterinären",
+    en: "When to See the Vet"
+  },
+  "article.catallergy.urgent.text": {
+    fi: "Varaa aika, jos kissasi raapii tai nuolee itseään jatkuvasti, siltä lähtee karvaa, sillä on rupia, se yskii tai sen hengitys vinkuu. Soita meille heti, jos kissa hengittää suu auki tai vaivalloisesti, sen ikenet ovat vaaleat tai sinertävät, se lyyhistyy, sen kasvot turpoavat äkillisesti tai jos se kirppulääkityksen jälkeen vapisee tai kouristelee. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Boka tid om din katt fortsätter att klia eller slicka sig, tappar päls, har sårskorpor, hostar eller har väsande andning. Ring oss genast om den andas med öppen mun eller har svårt att andas, har blekt eller blåaktigt tandkött, kollapsar, plötsligt får ett svullet ansikte, eller darrar eller får kramper efter en loppbehandling. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "Book a visit if your cat keeps scratching or licking, loses fur, has scabs, coughs or wheezes. Call us straight away if it breathes with its mouth open or struggles to breathe, has pale or bluish gums, collapses, suddenly gets a swollen face, or trembles or has fits after a flea treatment. Outside opening hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.catallergy.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.catallergy.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300. Voit myös lähettää sähköpostia ja kuvia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post med bilder till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -4920,6 +4992,7 @@ function setLanguage(lang) {
     'koiran-narastys': { sv: 'halsbranna-hund', en: 'dog-heartburn' },
     'cushingin-tauti': { sv: 'cushings-sjukdom', en: 'cushings-disease' },
     'koiran-hotspot': { sv: 'hotspot-hund', en: 'dog-hotspots' },
+    'kissan-allergia': { sv: 'allergi-katt', en: 'cat-allergies' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },
