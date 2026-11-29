@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 97 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 98 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2088,11 +2088,11 @@ Pet Health
 #### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
 
 Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
-Endoscopy
+Health
 
-#### Ear Flushing Under Anesthesia (Video-Otoscopy) – Dogs and Cats
+#### Allergies in Dogs — Itching, Paw Licking and Treatment
 
-Ear infections are among the most common reasons dogs see a vet. A hand-held otoscope is enough for most ear examinat...
+Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, su...
 Health
 
 #### Allergies in Cats — Signs, Causes and Treatment
@@ -3904,12 +3904,18 @@ Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 ## Articles
 
 Veterinary articles from the professionals
 Search articles...
+Health
+29.11.2026
+
+### Allergies in Dogs — Itching, Paw Licking and Treatment
+
+Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, such as dust mites, pollen or a food. Allergy usually cannot be cured, but with lifelong care most allergic dogs can be kept comfortable.
 Health
 28.11.2026
 
@@ -4452,11 +4458,11 @@ Endoscopy
 #### Ear Flushing Under Anesthesia (Video-Otoscopy) – Dogs and Cats
 
 Ear infections are among the most common reasons dogs see a vet. A hand-held otoscope is enough for most ear examinat...
-Pet Health
+Health
 
-#### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
+#### Allergies in Dogs — Itching, Paw Licking and Treatment
 
-Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
+Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, su...
 Health
 
 #### Hotspots in Dogs — Signs, First Aid and When to See the Vet
@@ -5616,6 +5622,87 @@ Back to homepage
 
 ---
 
+# Allergies in Dogs: Itching, Paw Licking and Treatment
+
+URL: https://elainklinikkasaari.fi/en/articles/dog-allergies.html
+Last updated: 2026-11-29
+
+Health
+29.11.2026
+
+## Allergies in Dogs — Itching, Paw Licking and Treatment
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, such as dust mites, pollen or a food. Allergy usually cannot be cured, but with lifelong care most allergic dogs can be kept comfortable.
+
+### Signs of Allergy
+
+Typical signs are licking or chewing the paws, rubbing the face, scratching the ears, and red skin on the belly, armpits or groin. Saliva can stain light fur reddish brown. Skin and ear infections often recur and worsen the itch.
+
+### Types of Allergy
+
+Environmental allergy (atopy) to dust mites, pollen or moulds is the most common. It usually starts before the age of three. Pollen allergy is seasonal; dust mite allergy can last all year. Some breeds, such as West Highland white terriers, boxers and French bulldogs, are more prone. Food allergy causes the same signs, usually all year; read more in our article on food allergies. Fleas are uncommon in Finland, so flea allergy is rare here.
+
+### How the Vet Finds the Cause
+
+No allergy test can show whether a dog is allergic. The vet first rules out other causes, such as mites, and treats any skin or yeast infection. We examine skin and ear samples under the microscope during the visit. Scabies mites, which dogs can catch from foxes and raccoon dogs, are hard to find, so the vet may treat for them anyway. If the itch is not seasonal, or comes with vomiting or diarrhoea, a diet trial comes next. For at least 8 weeks, the dog eats only a veterinary elimination diet: no treats, chews, table scraps or flavoured medicines. Any slip, even something the dog finds, restarts the 8 weeks. If the itch settles, then returns on the old food, it is a food allergy. Environmental allergy is diagnosed by ruling out the other causes. An allergy blood test then helps plan desensitisation.
+
+### Treatment
+
+Modern anti-itch medicines usually work within days: daily tablets, or an injection that lasts about a month. Infections are treated too, and medicated shampoos help the skin heal. Desensitisation for environmental allergy, usually injections made for your dog, helps many dogs but can take a year to show whether it works. Food allergy needs a diet free of the trigger; we sell veterinary diets for allergic dogs. Never give human allergy medicines without asking a vet.
+
+### At Home
+
+Use the shampoo the vet recommends and wash the bedding often. Skin photos and a diary of flare-ups help the vet find the cause.
+
+### When to See the Vet
+
+Book a visit if your dog keeps licking, scratching or chewing itself, has red or smelly skin, loses fur or has ear problems. Call us straight away if it has a sudden reaction (for example after an insect sting or injection): a swollen face, hives all over, vomiting, diarrhoea, pale gums, breathing trouble or collapse. Outside opening hours, call the regional emergency vet on 0600 399 299.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email.
+
+### Sources
+
+- Hensel P, Santoro D, Favrot C, Hill P, Griffin C. Canine atopic dermatitis: detailed guidelines for diagnosis and allergen identification. BMC Vet Res 2015;11:196. pmc.ncbi.nlm.nih.gov/PMC4531508
+- Mueller RS, Banovic F, Bensignor E, Santoro D, Nuttall T. Treatment of canine atopic dermatitis: updated guidelines from the International Committee on Allergic Diseases of Animals (ICADA). Vet Dermatol 2026;37(6):963–989. pmc.ncbi.nlm.nih.gov/PMC13751063
+- Olivry T, Mueller RS, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (1): duration of elimination diets. BMC Vet Res 2015;11:225. pmc.ncbi.nlm.nih.gov/PMC4551374
+- Mueller RS, Olivry T. Critically appraised topic on adverse food reactions of companion animals (4): can we diagnose adverse food reactions in dogs and cats with in vivo or in vitro tests? BMC Vet Res 2017;13:275. pmc.ncbi.nlm.nih.gov/PMC5577833
+- Olivry T, Mueller RS. Critically appraised topic on adverse food reactions of companion animals (9): time to flare of cutaneous signs after a dietary challenge in dogs and cats with food allergies. BMC Vet Res 2020;16:158. pmc.ncbi.nlm.nih.gov/PMC7247231
+- Anturaniemi J, Uusitalo L, Hielm-Björkman A. Environmental and phenotype-related risk factors for owner-reported allergic/atopic skin symptoms and for canine atopic dermatitis verified by veterinarian in a Finnish dog population. PLoS One 2017;12(6):e0178771. pmc.ncbi.nlm.nih.gov/PMC5453595
+- Nødtvedt A, Egenvall A, Bergvall K, Hedhammar Å. Incidence of and risk factors for atopic dermatitis in a Swedish population of insured dogs. Vet Rec 2006;159(8):241–246. pubmed.ncbi.nlm.nih.gov/16921013
+- Bjelland AA, Dolva FL, Nødtvedt A, Sævik BK. Prevalence of and risk factors for increased serum levels of allergen-specific IgE in a population of Norwegian dogs. Acta Vet Scand 2014;56:81. pmc.ncbi.nlm.nih.gov/PMC4264244
+- Shmuel DL, Cortes Y. Anaphylaxis in dogs and cats. J Vet Emerg Crit Care 2013;23(4):377–394. pubmed.ncbi.nlm.nih.gov/23855441
+- Hoff S. Atopic Dermatitis in Dogs. MSD Veterinary Manual, 2026. msdvetmanual.com/atopic-dermatitis-in-dogs
+- White SD, Moriello KA. Allergies in Dogs. MSD Veterinary Manual, Dog Owners (updated 2024). msdvetmanual.com/allergies-in-dogs
+- Tizard IR. Disorders Involving Anaphylactic Reactions (Type I Reactions, Atopy) in Dogs. MSD Veterinary Manual, Dog Owners (updated 2026). msdvetmanual.com/disorders-involving-anaphylactic-reactio
+- Hayes C. Toxicoses in Animals From Human Cold and Allergy Medications. MSD Veterinary Manual, 2025. msdvetmanual.com/toxicoses-in-animals-from-human-cold-and
+- Ruokavirasto. Kapi. ruokavirasto.fi
+- Helsingin kaupunki. Syöpäläiset. hel.fi
+Related services: Skin diseases, allergies and ear infections · Therapeutic Diets
+
+### Read also
+
+Pet Health
+
+#### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
+
+Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
+Health
+
+#### Hotspots in Dogs — Signs, First Aid and When to See the Vet
+
+A hotspot is a red, wet and painful patch of skin that a dog makes by licking, chewing or scratching one spot. It can...
+Health
+
+#### Ear Infections in Dogs — Symptoms, Causes, Treatment and Cost
+
+An ear infection in dogs — inflammation of the outer ear canal, or otitis externa — is one of the most common reasons...
+Back to homepage
+
+---
+
 # Asthma in Cats: Coughing, Signs and Treatment
 
 URL: https://elainklinikkasaari.fi/en/articles/cat-asthma.html
@@ -5840,11 +5927,11 @@ Pet Health
 #### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
 
 Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
-Pet Health
+Health
 
-#### Coat Care in Dogs and Cats — When It’s a Health Matter and When a Groomer Is the Right Choice
+#### Allergies in Dogs — Itching, Paw Licking and Treatment
 
-A well-kept coat is not just about looks. In dogs and cats, the coat protects the skin, and when it mats, the skin un...
+Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, su...
 Back to homepage
 
 ---

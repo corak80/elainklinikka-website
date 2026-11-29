@@ -2231,6 +2231,88 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi. If it is urgent, call — don’t email."
   },
 
+  // Article: allergies in dogs (new 2026-11)
+  "article.dogallergy.title": {
+    fi: "Koiran allergia – kutina, tassujen nuoleminen ja hoito",
+    sv: "Allergi hos hund – klåda, tasslickande och behandling",
+    en: "Allergies in Dogs — Itching, Paw Licking and Treatment"
+  },
+  "article.dogallergy.intro": {
+    fi: "Allergia on yksi yleisimmistä syistä koiran jatkuvaan kutinaan. Allergiassa koiran immuunijärjestelmä reagoi liian voimakkaasti johonkin vaarattomaan, kuten huonepölypunkkeihin, siitepölyyn tai ruoka-aineeseen. Allergiaa ei yleensä voi parantaa, mutta elinikäisen hoidon avulla useimmat allergiset koirat saadaan voimaan hyvin.",
+    sv: "Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på något ofarligt, till exempel husdammskvalster, pollen eller ett födoämne. Allergi går i regel inte att bota, men med livslång vård kan de flesta allergiska hundar ändå må bra.",
+    en: "Allergy is one of the most common reasons a dog keeps itching: its immune system overreacts to something harmless, such as dust mites, pollen or a food. Allergy usually cannot be cured, but with lifelong care most allergic dogs can be kept comfortable."
+  },
+  "article.dogallergy.signs.title": {
+    fi: "Koiran allergian oireet",
+    sv: "Symtom på allergi hos hund",
+    en: "Signs of Allergy"
+  },
+  "article.dogallergy.signs.text": {
+    fi: "Tyypillisesti koira nuolee tassujaan tai järsii niitä, hieroo kasvojaan ja raapii korviaan, ja sen iho punoittaa vatsassa, kainaloissa tai nivusissa. Sylki voi värjätä vaalean karvan punaruskeaksi. Iho- ja korvatulehdukset uusiutuvat usein ja pahentavat kutinaa.",
+    sv: "Typiska symtom är att hunden slickar eller tuggar på tassarna, gnider ansiktet, kliar sig i öronen och har röd hud på buken, i armhålorna eller i ljumskarna. Saliven kan färga ljus päls rödbrun. Hud- och öroninfektioner kommer ofta tillbaka och förvärrar klådan.",
+    en: "Typical signs are licking or chewing the paws, rubbing the face, scratching the ears, and red skin on the belly, armpits or groin. Saliva can stain light fur reddish brown. Skin and ear infections often recur and worsen the itch."
+  },
+  "article.dogallergy.causes.title": {
+    fi: "Allergiatyypit",
+    sv: "Typer av allergi",
+    en: "Types of Allergy"
+  },
+  "article.dogallergy.causes.text": {
+    fi: "Yleisin on ympäristöallergia (atopia), joka kohdistuu huonepölypunkkeihin, siitepölyyn tai homeisiin. Se alkaa yleensä ennen kolmen vuoden ikää. Siitepölyallergia on kausittainen, mutta pölypunkkiallergia voi olla ympärivuotinen. Jotkin rodut, kuten länsiylämaanterrierit (westiet), bokserit ja ranskanbulldoggit, ovat muita alttiimpia. Ruoka-allergia aiheuttaa samat oireet, yleensä ympäri vuoden – lue lisää <a href=\"/articles/ruoka-allergiat.html\">artikkelistamme ruoka-allergioista</a>. Kirput eivät ole Suomessa yleisiä, joten kirppuallergia on täällä harvinainen.",
+    sv: "Den vanligaste formen är miljöallergi (atopi) mot husdammskvalster, pollen eller mögel. Den börjar oftast före tre års ålder. Pollenallergi är säsongsbunden; allergi mot husdammskvalster kan pågå året runt. Vissa raser, till exempel west highland white terrier, boxer och fransk bulldogg, drabbas oftare. Födoämnesallergi ger samma symtom, oftast året runt; läs mer i <a href=\"/sv/artiklar/foderallergier.html\">vår artikel om födoämnesallergi</a>. Loppor är ovanliga i Finland, så loppallergi är sällsynt här.",
+    en: "Environmental allergy (atopy) to dust mites, pollen or moulds is the most common. It usually starts before the age of three. Pollen allergy is seasonal; dust mite allergy can last all year. Some breeds, such as West Highland white terriers, boxers and French bulldogs, are more prone. Food allergy causes the same signs, usually all year; read more in <a href=\"/en/articles/food-allergies.html\">our article on food allergies</a>. Fleas are uncommon in Finland, so flea allergy is rare here."
+  },
+  "article.dogallergy.vet.title": {
+    fi: "Näin eläinlääkäri selvittää syyn",
+    sv: "Så hittar veterinären orsaken",
+    en: "How the Vet Finds the Cause"
+  },
+  "article.dogallergy.vet.text": {
+    fi: "Mikään allergiatesti ei pysty näyttämään, onko koira allerginen. Eläinlääkäri sulkee ensin pois muut syyt, kuten ihopunkit, ja hoitaa mahdolliset iho- tai hiivatulehdukset. Tutkimme iho- ja korvanäytteet mikroskoopilla käynnin aikana. Koira voi saada ketuista ja supikoirista kapia aiheuttavia syyhypunkkeja. Niitä on vaikea löytää, joten eläinlääkäri voi hoitaa koiran kapin varalta, vaikka punkkeja ei löytyisi. Jos kutina ei ole kausittaista tai jos siihen liittyy oksentelua tai ripulia, seuraava vaihe on eliminaatiodieetti. Koira syö vähintään 8 viikon ajan ainoastaan eliminaatiodieettiin tarkoitettua eläinlääkinnällistä erikoisruokaa: ei makupaloja, puruluita, pöydän tähteitä eikä maustettuja lääkkeitä. Yksikin lipsahdus, myös koiran itse löytämä suupala, tarkoittaa, että 8 viikkoa alkaa alusta. Jos kutina rauhoittuu dieetillä mutta palaa, kun koira saa taas vanhaa ruokaansa, kyse on ruoka-allergiasta. Ympäristöallergia todetaan sulkemalla muut syyt pois. Sen jälkeen allergiaverikoe auttaa suunnittelemaan siedätyshoidon.",
+    sv: "Inget allergitest kan visa om en hund är allergisk. Veterinären utesluter först andra orsaker, till exempel hudkvalster, och behandlar eventuella hud- eller jästsvampsinfektioner. Vi granskar hud- och öronprov i mikroskop under besöket. Skabbkvalster, som ger rävskabb, kan hundar få från rävar och mårdhundar. Kvalstren är svåra att hitta, så veterinären kan behandla mot dem ändå. Om klådan inte är säsongsbunden, eller om den åtföljs av kräkningar eller diarré, är nästa steg en eliminationsdiet. I minst 8 veckor äter hunden ingenting annat än ett veterinärmedicinskt eliminationsfoder: inga godisbitar, tuggben, matrester eller smaksatta läkemedel. Minsta avsteg, även något som hunden hittar själv, gör att de 8 veckorna börjar om. Om klådan lägger sig och sedan kommer tillbaka när hunden får sitt gamla foder igen, är det födoämnesallergi. Miljöallergi fastställs genom att de andra orsakerna utesluts. Därefter hjälper ett allergiblodprov till att planera en hyposensibilisering.",
+    en: "No allergy test can show whether a dog is allergic. The vet first rules out other causes, such as mites, and treats any skin or yeast infection. We examine skin and ear samples under the microscope during the visit. Scabies mites, which dogs can catch from foxes and raccoon dogs, are hard to find, so the vet may treat for them anyway. If the itch is not seasonal, or comes with vomiting or diarrhoea, a diet trial comes next. For at least 8 weeks, the dog eats only a veterinary elimination diet: no treats, chews, table scraps or flavoured medicines. Any slip, even something the dog finds, restarts the 8 weeks. If the itch settles, then returns on the old food, it is a food allergy. Environmental allergy is diagnosed by ruling out the other causes. An allergy blood test then helps plan desensitisation."
+  },
+  "article.dogallergy.treatment.title": {
+    fi: "Hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.dogallergy.treatment.text": {
+    fi: "Nykyaikaiset kutinalääkkeet tehoavat yleensä muutamassa päivässä. Niitä annetaan joko tabletteina päivittäin tai pistoksena, jonka vaikutus kestää noin kuukauden. Myös tulehdukset hoidetaan, ja lääkeshampoot auttavat ihoa paranemaan. Ympäristöallergian siedätyshoito – yleensä juuri koirallesi valmistetut pistokset – auttaa monia koiria, mutta voi mennä vuosi, ennen kuin selviää, tehoaako se. Ruoka-allergia vaatii ruokavalion, jossa ei ole allergiaa aiheuttavaa ruoka-ainetta. Myymme allergisille koirille tarkoitettuja eläinlääkinnällisiä erikoisruokia. Älä koskaan anna koirallesi ihmisten allergialääkkeitä kysymättä ensin eläinlääkäriltä.",
+    sv: "Moderna klådstillande läkemedel ger oftast effekt inom några dagar: dagliga tabletter eller en spruta som verkar i ungefär en månad. Infektioner behandlas också, och medicinska schampon hjälper huden att läka. Hyposensibilisering vid miljöallergi, vanligtvis sprutor som tillverkas för just din hund, hjälper många hundar, men det kan ta ett år innan det syns om den fungerar. Vid födoämnesallergi behöver hunden ett foder utan det som utlöser allergin; vi säljer veterinärmedicinska foder för allergiska hundar. Ge aldrig hunden allergimedicin för människor utan att fråga en veterinär.",
+    en: "Modern anti-itch medicines usually work within days: daily tablets, or an injection that lasts about a month. Infections are treated too, and medicated shampoos help the skin heal. Desensitisation for environmental allergy, usually injections made for your dog, helps many dogs but can take a year to show whether it works. Food allergy needs a diet free of the trigger; we sell veterinary diets for allergic dogs. Never give human allergy medicines without asking a vet."
+  },
+  "article.dogallergy.home.title": {
+    fi: "Näin autat koiraasi kotona",
+    sv: "Hemma",
+    en: "At Home"
+  },
+  "article.dogallergy.home.text": {
+    fi: "Käytä eläinlääkärin suosittelemaa shampoota ja pese koiran makuualusta usein. Päiväkirja oireiden pahenemisvaiheista ja ihosta otetut kuvat auttavat eläinlääkäriä löytämään syyn.",
+    sv: "Använd det schampo som veterinären rekommenderar och tvätta hundens bädd ofta. En dagbok över när symtomen blossar upp och foton av huden hjälper veterinären att hitta orsaken.",
+    en: "Use the shampoo the vet recommends and wash the bedding often. Skin photos and a diary of flare-ups help the vet find the cause."
+  },
+  "article.dogallergy.urgent.title": {
+    fi: "Milloin eläinlääkäriin",
+    sv: "När du ska till veterinären",
+    en: "When to See the Vet"
+  },
+  "article.dogallergy.urgent.text": {
+    fi: "Varaa aika, jos koirasi nuolee, raapii tai järsii itseään jatkuvasti, sen iho punoittaa tai haisee pahalta, siltä lähtee karvaa tai sillä on korvaongelmia. Soita meille heti, jos koirasi saa äkillisen reaktion (esimerkiksi hyönteisen piston tai ruiskeen jälkeen): turvonneet kasvot, nokkosihottuma koko kehossa, oksentelu, ripuli, vaaleat ikenet, hengitysvaikeudet tai lyyhistyminen. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Boka tid om din hund fortsätter att slicka sig, klia sig eller gnaga på sig själv, har röd eller illaluktande hud, tappar päls eller har öronproblem. Ring oss genast om den får en plötslig reaktion (till exempel efter ett insektsstick eller en spruta): svullet ansikte, nässelutslag över hela kroppen, kräkningar, diarré, blekt tandkött, andningssvårigheter eller kollaps. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "Book a visit if your dog keeps licking, scratching or chewing itself, has red or smelly skin, loses fur or has ear problems. Call us straight away if it has a sudden reaction (for example after an insect sting or injection): a swollen face, hives all over, vomiting, diarrhoea, pale gums, breathing trouble or collapse. Outside opening hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.dogallergy.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.dogallergy.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300. Voit myös lähettää sähköpostia ja kuvia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post med bilder till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5066,6 +5148,7 @@ function setLanguage(lang) {
     'koiran-hotspot': { sv: 'hotspot-hund', en: 'dog-hotspots' },
     'kissan-allergia': { sv: 'allergi-katt', en: 'cat-allergies' },
     'kissan-astma': { sv: 'astma-katt', en: 'cat-asthma' },
+    'koiran-allergia': { sv: 'allergi-hund', en: 'dog-allergies' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

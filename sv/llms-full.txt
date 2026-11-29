@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 97 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 98 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2078,11 +2078,11 @@ Husdjurshälsa
 #### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
 
 Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
-Endoskopi
+Hälsa
 
-#### Öronspolning i narkos (video-otoskopi) – hund och katt
+#### Allergi hos hund – klåda, tasslickande och behandling
 
-Öroninflammationer hör till de vanligaste orsakerna till att hundar kommer till veterinären. För de flesta öronunders...
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på...
 Hälsa
 
 #### Allergi hos katt – symtom, orsaker och behandling
@@ -3894,12 +3894,18 @@ Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 ## Artiklar
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+29.11.2026
+
+### Allergi hos hund – klåda, tasslickande och behandling
+
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på något ofarligt, till exempel husdammskvalster, pollen eller ett födoämne. Allergi går i regel inte att bota, men med livslång vård kan de flesta allergiska hundar ändå må bra.
 Hälsa
 28.11.2026
 
@@ -4442,11 +4448,11 @@ Endoskopi
 #### Öronspolning i narkos (video-otoskopi) – hund och katt
 
 Öroninflammationer hör till de vanligaste orsakerna till att hundar kommer till veterinären. För de flesta öronunders...
-Husdjurshälsa
+Hälsa
 
-#### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
+#### Allergi hos hund – klåda, tasslickande och behandling
 
-Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på...
 Hälsa
 
 #### Hot spot hos hund – symtom, första hjälpen och veterinärbesök
@@ -5606,6 +5612,87 @@ Tillbaka till startsidan
 
 ---
 
+# Allergi hos hund: atopi, klåda, tasslickande och behandling
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/allergi-hund.html
+Last updated: 2026-11-29
+
+Hälsa
+29.11.2026
+
+## Allergi hos hund – klåda, tasslickande och behandling
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på något ofarligt, till exempel husdammskvalster, pollen eller ett födoämne. Allergi går i regel inte att bota, men med livslång vård kan de flesta allergiska hundar ändå må bra.
+
+### Symtom på allergi hos hund
+
+Typiska symtom är att hunden slickar eller tuggar på tassarna, gnider ansiktet, kliar sig i öronen och har röd hud på buken, i armhålorna eller i ljumskarna. Saliven kan färga ljus päls rödbrun. Hud- och öroninfektioner kommer ofta tillbaka och förvärrar klådan.
+
+### Typer av allergi
+
+Den vanligaste formen är miljöallergi (atopi) mot husdammskvalster, pollen eller mögel. Den börjar oftast före tre års ålder. Pollenallergi är säsongsbunden; allergi mot husdammskvalster kan pågå året runt. Vissa raser, till exempel west highland white terrier, boxer och fransk bulldogg, drabbas oftare. Födoämnesallergi ger samma symtom, oftast året runt; läs mer i vår artikel om födoämnesallergi. Loppor är ovanliga i Finland, så loppallergi är sällsynt här.
+
+### Så hittar veterinären orsaken
+
+Inget allergitest kan visa om en hund är allergisk. Veterinären utesluter först andra orsaker, till exempel hudkvalster, och behandlar eventuella hud- eller jästsvampsinfektioner. Vi granskar hud- och öronprov i mikroskop under besöket. Skabbkvalster, som ger rävskabb, kan hundar få från rävar och mårdhundar. Kvalstren är svåra att hitta, så veterinären kan behandla mot dem ändå. Om klådan inte är säsongsbunden, eller om den åtföljs av kräkningar eller diarré, är nästa steg en eliminationsdiet. I minst 8 veckor äter hunden ingenting annat än ett veterinärmedicinskt eliminationsfoder: inga godisbitar, tuggben, matrester eller smaksatta läkemedel. Minsta avsteg, även något som hunden hittar själv, gör att de 8 veckorna börjar om. Om klådan lägger sig och sedan kommer tillbaka när hunden får sitt gamla foder igen, är det födoämnesallergi. Miljöallergi fastställs genom att de andra orsakerna utesluts. Därefter hjälper ett allergiblodprov till att planera en hyposensibilisering.
+
+### Behandling
+
+Moderna klådstillande läkemedel ger oftast effekt inom några dagar: dagliga tabletter eller en spruta som verkar i ungefär en månad. Infektioner behandlas också, och medicinska schampon hjälper huden att läka. Hyposensibilisering vid miljöallergi, vanligtvis sprutor som tillverkas för just din hund, hjälper många hundar, men det kan ta ett år innan det syns om den fungerar. Vid födoämnesallergi behöver hunden ett foder utan det som utlöser allergin; vi säljer veterinärmedicinska foder för allergiska hundar. Ge aldrig hunden allergimedicin för människor utan att fråga en veterinär.
+
+### Hemma
+
+Använd det schampo som veterinären rekommenderar och tvätta hundens bädd ofta. En dagbok över när symtomen blossar upp och foton av huden hjälper veterinären att hitta orsaken.
+
+### När du ska till veterinären
+
+Boka tid om din hund fortsätter att slicka sig, klia sig eller gnaga på sig själv, har röd eller illaluktande hud, tappar päls eller har öronproblem. Ring oss genast om den får en plötslig reaktion (till exempel efter ett insektsstick eller en spruta): svullet ansikte, nässelutslag över hela kroppen, kräkningar, diarré, blekt tandkött, andningssvårigheter eller kollaps. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300. Du kan också skicka e-post med bilder till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.
+
+### Källor
+
+- Hensel P, Santoro D, Favrot C, Hill P, Griffin C. Canine atopic dermatitis: detailed guidelines for diagnosis and allergen identification. BMC Vet Res 2015;11:196. pmc.ncbi.nlm.nih.gov/PMC4531508
+- Mueller RS, Banovic F, Bensignor E, Santoro D, Nuttall T. Treatment of canine atopic dermatitis: updated guidelines from the International Committee on Allergic Diseases of Animals (ICADA). Vet Dermatol 2026;37(6):963–989. pmc.ncbi.nlm.nih.gov/PMC13751063
+- Olivry T, Mueller RS, Prélaud P. Critically appraised topic on adverse food reactions of companion animals (1): duration of elimination diets. BMC Vet Res 2015;11:225. pmc.ncbi.nlm.nih.gov/PMC4551374
+- Mueller RS, Olivry T. Critically appraised topic on adverse food reactions of companion animals (4): can we diagnose adverse food reactions in dogs and cats with in vivo or in vitro tests? BMC Vet Res 2017;13:275. pmc.ncbi.nlm.nih.gov/PMC5577833
+- Olivry T, Mueller RS. Critically appraised topic on adverse food reactions of companion animals (9): time to flare of cutaneous signs after a dietary challenge in dogs and cats with food allergies. BMC Vet Res 2020;16:158. pmc.ncbi.nlm.nih.gov/PMC7247231
+- Anturaniemi J, Uusitalo L, Hielm-Björkman A. Environmental and phenotype-related risk factors for owner-reported allergic/atopic skin symptoms and for canine atopic dermatitis verified by veterinarian in a Finnish dog population. PLoS One 2017;12(6):e0178771. pmc.ncbi.nlm.nih.gov/PMC5453595
+- Nødtvedt A, Egenvall A, Bergvall K, Hedhammar Å. Incidence of and risk factors for atopic dermatitis in a Swedish population of insured dogs. Vet Rec 2006;159(8):241–246. pubmed.ncbi.nlm.nih.gov/16921013
+- Bjelland AA, Dolva FL, Nødtvedt A, Sævik BK. Prevalence of and risk factors for increased serum levels of allergen-specific IgE in a population of Norwegian dogs. Acta Vet Scand 2014;56:81. pmc.ncbi.nlm.nih.gov/PMC4264244
+- Shmuel DL, Cortes Y. Anaphylaxis in dogs and cats. J Vet Emerg Crit Care 2013;23(4):377–394. pubmed.ncbi.nlm.nih.gov/23855441
+- Hoff S. Atopic Dermatitis in Dogs. MSD Veterinary Manual, 2026. msdvetmanual.com/atopic-dermatitis-in-dogs
+- White SD, Moriello KA. Allergies in Dogs. MSD Veterinary Manual, Dog Owners (updated 2024). msdvetmanual.com/allergies-in-dogs
+- Tizard IR. Disorders Involving Anaphylactic Reactions (Type I Reactions, Atopy) in Dogs. MSD Veterinary Manual, Dog Owners (updated 2026). msdvetmanual.com/disorders-involving-anaphylactic-reactio
+- Hayes C. Toxicoses in Animals From Human Cold and Allergy Medications. MSD Veterinary Manual, 2025. msdvetmanual.com/toxicoses-in-animals-from-human-cold-and
+- Ruokavirasto. Kapi. ruokavirasto.fi
+- Helsingin kaupunki. Syöpäläiset. hel.fi
+Relaterade tjänster: Hudsjukdomar, allergier och öroninflammationer · Foderförsäljning
+
+### Läs också
+
+Husdjurshälsa
+
+#### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
+
+Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
+Hälsa
+
+#### Hot spot hos hund – symtom, första hjälpen och veterinärbesök
+
+En hot spot, eller fuktigt eksem, är en röd, fuktig och smärtsam fläck på huden som hunden själv orsakar genom att sl...
+Hälsa
+
+#### Öroninflammation hos hund – symtom, orsaker, behandling och pris
+
+Öroninflammation hos hund, det vill säga en inflammation i den yttre hörselgången (otitis externa), är en av de vanli...
+Tillbaka till startsidan
+
+---
+
 # Astma hos katt: hosta, symtom och behandling
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/astma-katt.html
@@ -5830,11 +5917,11 @@ Husdjurshälsa
 #### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
 
 Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
-Husdjurshälsa
+Hälsa
 
-#### Pälsvård hos hund och katt – när det är en hälsofråga och när en trimmare är rätt val
+#### Allergi hos hund – klåda, tasslickande och behandling
 
-En välskött päls handlar inte bara om utseendet. Hos hundar och katter skyddar pälsen huden, och när den tovar sig fa...
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på...
 Tillbaka till startsidan
 
 ---
