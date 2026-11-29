@@ -3746,7 +3746,7 @@ Takaisin etusivulle
 # Koiran ja kissan ulostenäyte Vaasassa | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/palvelut/ulostenayte/
-Last updated: 2026-11-25
+Last updated: 2026-11-29
 
 Takaisin etusivulle
 
@@ -3754,11 +3754,11 @@ Takaisin etusivulle
 
 ### Milloin ulostenäytteestä on hyötyä?
 
-Ulostenäytteestä voi löytyä matoja ja muita suolistoloisia, kuten Giardiaa, mutta negatiivinen tulos ei aina tarkoita, ettei loisia ole. Terveelle ja vähäriskiselle aikuiselle lemmikille voidaan tehdä ulostetutkimus rutiinimadotuksen sijaan, jos se toistetaan yhtä usein kuin lemmikki muuten madotettaisiin. Tutkimuksesta on apua myös silloin, kun ripuli pitkittyy tai palaa yhä uudelleen, kun kotiin tulee uusi lemmikki löytöeläinkodista tai ulkomailta ja kun koiralla on pitkään jatkunut yskä, sillä osa keuhkomadoista löytyy ulosteesta. Ulostetutkimuksessa moni heisimato jää huomaamatta, joten jos lemmikkisi metsästää tai syö raakaa lihaa, jota ei ole ensin pakastettu viikon ajan, se tarvitsee silti säännöllisen heisimatolääkityksen.
+Ulostenäytteestä voi löytyä matoja ja muita suolistoloisia, kuten Giardiaa, mutta negatiivinen tulos ei aina tarkoita, ettei loisia ole. Terveelle ja vähäriskiselle aikuiselle lemmikille voidaan tehdä ulostetutkimus rutiinimadotuksen sijaan, jos se toistetaan yhtä usein kuin lemmikki muuten madotettaisiin. Tutkimuksesta on apua myös silloin, kun ripuli pitkittyy tai palaa yhä uudelleen, kun kotiin tulee uusi lemmikki löytöeläinkodista tai ulkomailta ja kun koiralla tai kissalla on pitkään jatkunut yskä, sillä osa keuhkomadoista löytyy ulosteesta. Ulostetutkimuksessa moni heisimato jää huomaamatta, joten jos lemmikkisi metsästää tai syö raakaa lihaa, jota ei ole ensin pakastettu viikon ajan, se tarvitsee silti säännöllisen heisimatolääkityksen.
 
 ### Näin keräät näytteen
 
-Jos koirasi yskii tai lemmikkisi on selvästi huonovointinen, soita meille ensin, koska silloin voidaan tarvita toisenlainen näyte tai käynti vastaanotolla. Pidä koirasi hihnassa ja kissasi sisällä päivä tai kaksi ennen keräämistä ja koko keräyksen ajan: jos lemmikki syö ulosteita tai saaliseläimiä, tulos voi olla väärä. Monien loisten munia, toukkia tai kystia erittyy ulosteeseen epätasaisesti – joinakin päivinä ei lainkaan – joten kerää ulostetta kolmena peräkkäisenä päivänä samaan puhtaaseen, tiiviisti suljettavaan purkkiin, joka päivä noin ruokalusikallinen. Ota uloste talteen heti, kun lemmikki on tehnyt tarpeensa, niin että mukaan tulee mahdollisimman vähän ruohoa, maata tai kissanhiekkaa. Säilytä purkki jääkaapissa, ei pakastimessa, ja kirjoita siihen lemmikkisi nimi.
+Jos lemmikkisi yskii tai on selvästi huonovointinen, soita meille ensin, koska silloin voidaan tarvita toisenlainen näyte tai käynti vastaanotolla. Pidä koirasi hihnassa ja kissasi sisällä päivä tai kaksi ennen keräämistä ja koko keräyksen ajan: jos lemmikki syö ulosteita tai saaliseläimiä, tulos voi olla väärä. Monien loisten munia, toukkia tai kystia erittyy ulosteeseen epätasaisesti – joinakin päivinä ei lainkaan – joten kerää ulostetta kolmena peräkkäisenä päivänä samaan puhtaaseen, tiiviisti suljettavaan purkkiin, joka päivä noin ruokalusikallinen. Ota uloste talteen heti, kun lemmikki on tehnyt tarpeensa, niin että mukaan tulee mahdollisimman vähän ruohoa, maata tai kissanhiekkaa. Säilytä purkki jääkaapissa, ei pakastimessa, ja kirjoita siihen lemmikkisi nimi.
 
 ### Näytteen tuominen klinikalle
 
