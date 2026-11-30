@@ -7005,7 +7005,7 @@ function generateBookingPage(lang) {
         "cards": [
           {
             "h": "Verkkoajanvaraus",
-            "p": "Verkkoajanvaraus on auki ympäri vuorokauden. Valitse käynnin syy, joka vastaa parhaiten lemmikkisi vaivaa. Jos mikään syy ei sovi, valitse yleinen sairaskäynti tai soita meille. Jos joudut perumaan ajan, peruthan sen viimeistään 24 tuntia ennen käyntiä: myöhemmin perutuista ajoista veloitamme 30–100&nbsp;€."
+            "p": "Verkkoajanvaraus on auki ympäri vuorokauden. Valitse käynnin syy, joka vastaa parhaiten lemmikkisi vaivaa. Jos mikään syy ei sovi, valitse yleinen sairaskäynti tai soita meille. Jos joudut perumaan ajan, peruthan sen viimeistään 24 tuntia ennen käyntiä: myöhemmin perutuista ajoista veloitamme 30–100&nbsp;€. Voit perua ajan soittamalla numeroon <a href=\"tel:+35863217300\">(06) 321 7300</a> tai sähköpostitse osoitteeseen <a href=\"mailto:info@saarivet.fi\">info@saarivet.fi</a>."
           },
           {
             "h": "Kun asia ei voi odottaa",
@@ -7057,7 +7057,7 @@ function generateBookingPage(lang) {
         "cards": [
           {
             "h": "Onlinebokning",
-            "p": "Onlinebokningen är öppen dygnet runt. Välj den besöksorsak som bäst stämmer in på ditt djurs besvär. Om ingen passar, välj det allmänna alternativet för sjukbesök eller ring oss. Om du behöver avboka, gör det senast 24 timmar före besöket: senare avbokningar debiteras 30–100&nbsp;€."
+            "p": "Onlinebokningen är öppen dygnet runt. Välj den besöksorsak som bäst stämmer in på ditt djurs besvär. Om ingen passar, välj det allmänna alternativet för sjukbesök eller ring oss. Om du behöver avboka, gör det senast 24 timmar före besöket: senare avbokningar debiteras 30–100&nbsp;€. Du kan avboka genom att ringa <a href=\"tel:+35863217300\">(06) 321 7300</a> eller per e-post till <a href=\"mailto:info@saarivet.fi\">info@saarivet.fi</a>."
           },
           {
             "h": "När det inte kan vänta",
@@ -7109,7 +7109,7 @@ function generateBookingPage(lang) {
         "cards": [
           {
             "h": "Booking online",
-            "p": "Online booking is open around the clock. Pick the reason closest to your pet’s problem. If none fits, choose the general sick-visit option, or call us. If you need to cancel, please do it at least 24 hours before your appointment: later cancellations are charged €30–100."
+            "p": "Online booking is open around the clock. Pick the reason closest to your pet’s problem. If none fits, choose the general sick-visit option, or call us. If you need to cancel, please do it at least 24 hours before your appointment: later cancellations are charged €30–100. You can cancel by phone on <a href=\"tel:+35863217300\">(06) 321 7300</a> or by email to <a href=\"mailto:info@saarivet.fi\">info@saarivet.fi</a>."
           },
           {
             "h": "When it can’t wait",
