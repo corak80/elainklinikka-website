@@ -2442,9 +2442,9 @@ const translations = {
     en: "Price"
   },
   "article.patella.price.text": {
-    fi: "Patellaluksaatioleikkaus maksaa koiralle 1 103–1 403 € ja kissalle 953 €.",
-    sv: "En operation av patellaluxation kostar 1 103–1 403 € för hundar och 953 € för katter.",
-    en: "Kneecap surgery costs €1,103–1,403 for a dog and €953 for a cat."
+    fi: "Patellaluksaatioleikkaus maksaa polvea kohden koiralle 1 103–1 403 € ja kissalle 953 €.",
+    sv: "En operation av patellaluxation kostar 1 103–1 403 € per knä för hundar och 953 € per knä för katter.",
+    en: "Kneecap surgery costs €1,103–1,403 per knee for a dog and €953 per knee for a cat."
   },
   "article.patella.breeding.title": {
     fi: "Jalostuskoirat",
