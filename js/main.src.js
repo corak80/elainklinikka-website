@@ -2385,6 +2385,88 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
   },
 
+  // Article: patellar luxation in dogs and cats (new 2026-12)
+  "article.patella.title": {
+    fi: "Patellaluksaatio koiralla ja kissalla – oireet, asteet, leikkaus ja hinta",
+    sv: "Patellaluxation hos hund och katt – symtom, grader, operation och pris",
+    en: "Patellar Luxation in Dogs and Cats — Signs, Grades, Surgery and Price"
+  },
+  "article.patella.intro": {
+    fi: "Polvilumpion sijoiltaanmeno (patellaluksaatio) tarkoittaa, että polvilumpio liukuu pois uurteestaan. Se on yksi pienten koirien yleisimmistä ontumisen syistä. Oireet alkavat yleensä nuorella iällä, ja vaiva on usein molemmissa polvissa. Myös suuret koirat ja kissat voivat sairastua.",
+    sv: "Vid knäskålsluxation (patellaluxation) glider knäskålen ur sin fåra. Det är en av de vanligaste orsakerna till att små hundar haltar; symtomen börjar vanligen i ung ålder, och ofta är båda knäna drabbade. Även stora hundar och katter kan få det.",
+    en: "In patellar luxation, the kneecap slips out of its groove. It is one of the most common reasons small dogs limp; signs usually start young, and both knees are often affected. Large dogs and cats can get it too."
+  },
+  "article.patella.signs.title": {
+    fi: "Oireet",
+    sv: "Symtom",
+    en: "Signs"
+  },
+  "article.patella.signs.text": {
+    fi: "Tyypillinen oire on hypähtely: koira pitää takajalkaa ylhäällä muutaman askeleen ajan ja kävelee sitten normaalisti, kun polvilumpio liukuu takaisin paikalleen. Lievä luksaatio on usein kivuton, mutta vaivan pahentuessa koira ontuu useammin. Varaa aika, jos lemmikkisi toistuvasti hypähtelee tai ontuu. Hakeudu eläinlääkäriin samana päivänä, jos se ei varaa jalalle lainkaan.",
+    sv: "Det typiska symtomet är att hunden skuttar: den håller upp ena bakbenet några steg och går sedan normalt så snart knäskålen glider tillbaka. Lindrig luxation är ofta smärtfri; när den förvärras haltar hunden oftare. Boka tid om ditt djur skuttar eller haltar gång på gång. Ta djuret till veterinären samma dag om det inte alls stöder på benet.",
+    en: "The typical sign is a skip: the dog holds up a hind leg for a few steps, then walks normally once the kneecap slips back. Mild luxation is often painless; as it worsens, the dog limps more often. Book a visit if your pet keeps skipping or limping. See a vet the same day if it will not use the leg at all."
+  },
+  "article.patella.grades.title": {
+    fi: "Asteet 1–4",
+    sv: "Grad 1–4",
+    en: "Grades 1–4"
+  },
+  "article.patella.grades.text": {
+    fi: "Eläinlääkäri arvioi luksaation asteen tunnustelemalla polvea. Aste 1: polvilumpion voi työntää sijoiltaan, mutta se liukuu heti takaisin paikalleen. Aste 2: se liukuu sijoiltaan itsestään ja pysyy poissa paikaltaan, kunnes se työnnetään takaisin tai jalka ojennetaan. Aste 3: se on yleensä sijoiltaan, ja jos sen työntää paikalleen, se liukuu pian uudelleen pois. Aste 4: se on aina sijoiltaan, eikä sitä voi työntää paikalleen. Samalla eläinlääkäri tarkistaa eturistisiteen, joka voi myös revetä.",
+    sv: "Veterinären bedömer graden genom att känna på knät. Grad 1: knäskålen kan tryckas ur läge men glider genast tillbaka. Grad 2: den glider ur läge av sig själv och stannar där tills den trycks tillbaka eller benet sträcks ut. Grad 3: den är vanligen ur läge och glider snart ur igen om den trycks tillbaka. Grad 4: den är alltid ur läge och kan inte tryckas tillbaka. Veterinären kontrollerar dessutom det främre korsbandet, som också kan brista.",
+    en: "The vet grades luxation by feeling the knee. Grade 1: the kneecap can be pushed out but slips straight back. Grade 2: it slips out by itself and stays out until pushed back or the leg is straightened. Grade 3: it is usually out and soon slips out again if pushed back. Grade 4: it is always out and cannot be pushed back. The vet also checks the cruciate ligament, which can tear too."
+  },
+  "article.patella.treatment.title": {
+    fi: "Hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.patella.treatment.text": {
+    fi: "Lievää luksaatiota, joka ei aiheuta ontumista, yleensä vain seurataan. Leikkausta suositellaan, jos lemmikkisi ontuu tai luksaatio on korkeampiasteinen. Eläinlääkärimme Pamela Kvarngård, jonka työ painottuu ortopedisiin potilaisiin, syventää uurretta ja siirtää polvilumpion oikeaan linjaan.",
+    sv: "Lindriga fall utan hälta följs vanligen bara upp. Operation rekommenderas när ditt djur haltar eller graden är högre. Vår veterinär Pamela Kvarngård, vars arbete är inriktat på ortopediska patienter, fördjupar fåran och rättar till knäskålens läge.",
+    en: "Mild cases without limping are usually just watched. Surgery is advised when your pet limps or the grade is higher. Our vet Pamela Kvarngård, whose work focuses on orthopaedic patients, deepens the groove and realigns the kneecap."
+  },
+  "article.patella.recovery.title": {
+    fi: "Toipuminen",
+    sv: "Återhämtning",
+    en: "Recovery"
+  },
+  "article.patella.recovery.text": {
+    fi: "Leikkauksen jälkeen koira ulkoilee vain hihnassa 6–8 viikon ajan ja palaa normaaliin liikuntaan yleensä noin 3 kuukauden kuluttua. Kissan toipumisesta kysy meiltä. Useimmat lemmikit toipuvat hyvin, mutta osa polvista tarvitsee uusintaleikkauksen.",
+    sv: "Efter operationen får hundar gå ut bara i koppel i 6–8 veckor och återgår vanligen till normal motion efter ungefär 3 månader; fråga oss vad som gäller för katter. De flesta djur klarar sig bra, men en del knän behöver en ny operation.",
+    en: "After surgery, dogs go out only on a lead for 6–8 weeks and are usually back to normal exercise in about 3 months; for cats, ask us. Most pets do well, though some knees need another operation."
+  },
+  "article.patella.price.title": {
+    fi: "Hinta",
+    sv: "Pris",
+    en: "Price"
+  },
+  "article.patella.price.text": {
+    fi: "Patellaluksaatioleikkaus maksaa koiralle 1 103–1 403 € ja kissalle 953 €.",
+    sv: "En operation av patellaluxation kostar 1 103–1 403 € för hundar och 953 € för katter.",
+    en: "Kneecap surgery costs €1,103–1,403 for a dog and €953 for a cat."
+  },
+  "article.patella.breeding.title": {
+    fi: "Jalostuskoirat",
+    sv: "Avelshundar",
+    en: "Breeding Dogs"
+  },
+  "article.patella.breeding.text": {
+    fi: "Patellaluksaatio on osittain perinnöllinen. Teemme Suomen Kennelliiton viralliset polvitutkimukset ilman rauhoitusta 12 kuukauden iästä alkaen. Luksaation vuoksi leikattu polvi lasketaan jalostuksessa asteeksi 4.",
+    sv: "Patellaluxation är delvis ärftlig. Vi gör Finska Kennelklubbens officiella patellaundersökning från 12 månaders ålder, utan sedering. Ett knä som har opererats för luxation räknas som grad 4 i avelssammanhang.",
+    en: "Patellar luxation is partly inherited. We do the Finnish Kennel Club’s official knee examination from 12 months of age, without sedation. A knee operated on for luxation counts as grade 4 for breeding."
+  },
+  "article.patella.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.patella.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5222,6 +5304,7 @@ function setLanguage(lang) {
     'kissan-astma': { sv: 'astma-katt', en: 'cat-asthma' },
     'koiran-allergia': { sv: 'allergi-hund', en: 'dog-allergies' },
     'koiran-sydanvika': { sv: 'hjartsjukdom-hund', en: 'dog-heart-disease' },
+    'patellaluksaatio': { sv: 'patellaluxation', en: 'patellar-luxation' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

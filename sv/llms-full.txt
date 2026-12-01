@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 99 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 100 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2355,11 +2355,11 @@ Akut fall? Jourveterinär i Vasa →
 
 ### Relaterade artiklar
 
-Anestesi
+Hälsa
 
-#### Anestesisäkerhet – statistik, risker och hur vi minimerar dem
+#### Patellaluxation hos hund och katt – symtom, grader, operation och pris
 
-Anestesi är en nödvändig del av kirurgi, tandvård och många diagnostiska ingrepp. Många djurägare oroar sig inför den...
+Vid knäskålsluxation (patellaluxation) glider knäskålen ur sin fåra. Det är en av de vanligaste orsakerna till att sm...
 Ortopedi
 
 #### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
@@ -3243,6 +3243,11 @@ Ortopedi
 #### Lateral sutur – korsbandsoperation med syntetiskt stödmaterial
 
 Ruptur av det främre korsbandet (CCL, cranial cruciate ligament) är en av de vanligaste orsakerna till bakbenshälta h...
+Hälsa
+
+#### Patellaluxation hos hund och katt – symtom, grader, operation och pris
+
+Vid knäskålsluxation (patellaluxation) glider knäskålen ur sin fåra. Det är en av de vanligaste orsakerna till att sm...
 Tillbaka till startsidan
 
 ---
@@ -3905,6 +3910,12 @@ Last updated: 2026-12-01
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+1.12.2026
+
+### Patellaluxation hos hund och katt – symtom, grader, operation och pris
+
+Vid knäskålsluxation (patellaluxation) glider knäskålen ur sin fåra. Det är en av de vanligaste orsakerna till att små hundar haltar; symtomen börjar vanligen i ung ålder, och ofta är båda knäna drabbade. Även stora hundar och katter kan få det.
 Hälsa
 1.12.2026
 
@@ -5619,6 +5630,83 @@ Ortopedi
 #### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
 
 Sjukdom i det främre korsbandet, i vardagligt tal ofta kallad korsbandsskada, är en av de vanligaste orsakerna till b...
+Tillbaka till startsidan
+
+---
+
+# Patellaluxation hos hund och katt – symtom, operation, pris
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/patellaluxation.html
+Last updated: 2026-12-01
+
+Hälsa
+1.12.2026
+
+## Patellaluxation hos hund och katt – symtom, grader, operation och pris
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Vid knäskålsluxation (patellaluxation) glider knäskålen ur sin fåra. Det är en av de vanligaste orsakerna till att små hundar haltar; symtomen börjar vanligen i ung ålder, och ofta är båda knäna drabbade. Även stora hundar och katter kan få det.
+
+### Symtom
+
+Det typiska symtomet är att hunden skuttar: den håller upp ena bakbenet några steg och går sedan normalt så snart knäskålen glider tillbaka. Lindrig luxation är ofta smärtfri; när den förvärras haltar hunden oftare. Boka tid om ditt djur skuttar eller haltar gång på gång. Ta djuret till veterinären samma dag om det inte alls stöder på benet.
+
+### Grad 1–4
+
+Veterinären bedömer graden genom att känna på knät. Grad 1: knäskålen kan tryckas ur läge men glider genast tillbaka. Grad 2: den glider ur läge av sig själv och stannar där tills den trycks tillbaka eller benet sträcks ut. Grad 3: den är vanligen ur läge och glider snart ur igen om den trycks tillbaka. Grad 4: den är alltid ur läge och kan inte tryckas tillbaka. Veterinären kontrollerar dessutom det främre korsbandet, som också kan brista.
+
+### Behandling
+
+Lindriga fall utan hälta följs vanligen bara upp. Operation rekommenderas när ditt djur haltar eller graden är högre. Vår veterinär Pamela Kvarngård, vars arbete är inriktat på ortopediska patienter, fördjupar fåran och rättar till knäskålens läge.
+
+### Återhämtning
+
+Efter operationen får hundar gå ut bara i koppel i 6–8 veckor och återgår vanligen till normal motion efter ungefär 3 månader; fråga oss vad som gäller för katter. De flesta djur klarar sig bra, men en del knän behöver en ny operation.
+
+### Pris
+
+En operation av patellaluxation kostar 1 103–1 403 € för hundar och 953 € för katter.
+
+### Avelshundar
+
+Patellaluxation är delvis ärftlig. Vi gör Finska Kennelklubbens officiella patellaundersökning från 12 månaders ålder, utan sedering. Ett knä som har opererats för luxation räknas som grad 4 i avelssammanhang.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.
+
+### Källor
+
+- American College of Veterinary Surgeons (ACVS): Patellar Luxations. acvs.org
+- Lafuente P. (2025): Patellar Luxation in Dogs and Cats. Merck Veterinary Manual. merckvetmanual.com/patellar-luxation-in-dogs-and-cats
+- Harari J. (2018, updated 2026): Joint Disorders in Cats (Displacement of the Kneecap). Merck Veterinary Manual, Cat Owners Version. merckvetmanual.com/joint-disorders-in-cats
+- Suomen Kennelliitto (2025): Ohje polvilumpioluksaation tutkimisesta ja luokituksesta (Polvilumpioluksaatio-ohje), voimassa 3.4.2025 alkaen. kennelliitto.fi
+- Di Dona F. ym. (2018): Patellar luxation in dogs. Veterinary Medicine: Research and Reports 9:23–32. pmc.ncbi.nlm.nih.gov/PMC6055913
+- O’Neill D.G. ym. (2016): The epidemiology of patellar luxation in dogs attending primary-care veterinary practices in England. Canine Genetics and Epidemiology 3:4. pmc.ncbi.nlm.nih.gov/PMC4898461
+- Campbell C.A. ym. (2010): Severity of patellar luxation and frequency of concomitant cranial cruciate ligament rupture in dogs: 162 cases (2004–2007). Journal of the American Veterinary Medical Association 236(8):887–891. pubmed.ncbi.nlm.nih.gov/20392187
+- Arthurs G.I., Langley-Hobbs S.J. (2006): Complications associated with corrective surgery for patellar luxation in 109 dogs. Veterinary Surgery 35(6):559–566. pubmed.ncbi.nlm.nih.gov/16911156
+- Loughin C.A. ym. (2006): Clinical signs and results of treatment in cats with patellar luxation: 42 cases (1992–2002). Journal of the American Veterinary Medical Association 228(9):1370–1375. pubmed.ncbi.nlm.nih.gov/16649941
+- Rutherford L. ym. (2015): Complications associated with corrective surgery for patellar luxation in 85 feline surgical cases. Journal of Feline Medicine and Surgery 17(4):312–317. pmc.ncbi.nlm.nih.gov/PMC11104161
+- Nilsson K. ym. (2018): Heritability of patellar luxation in the Chihuahua and Bichon Frise breeds of dogs and effectiveness of a Swedish screening programme. The Veterinary Journal 234:136–141. pubmed.ncbi.nlm.nih.gov/29680386
+Relaterade tjänster: Ortopedisk kirurgi · Officiella undersökningar
+
+### Läs också
+
+Hälsa
+
+#### Hunden haltar – när till veterinären, vanliga orsaker och pris
+
+Hälta är ett symtom, inte en diagnos: något i tassen, benet, en led eller ryggraden gör ont eller fungerar inte som d...
+Ortopedi
+
+#### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
+
+Sjukdom i det främre korsbandet, i vardagligt tal ofta kallad korsbandsskada, är en av de vanligaste orsakerna till b...
+Ortopedi
+
+#### Lateral sutur – korsbandsoperation med syntetiskt stödmaterial
+
+Ruptur av det främre korsbandet (CCL, cranial cruciate ligament) är en av de vanligaste orsakerna till bakbenshälta h...
 Tillbaka till startsidan
 
 ---

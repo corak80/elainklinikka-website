@@ -1108,6 +1108,37 @@ const articles = [
     }
   },
   {
+    slug: 'patellaluksaatio',
+    slugSv: 'patellaluxation',
+    slugEn: 'patellar-luxation',
+    titleKey: 'article.patella.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '1.12.2026',
+    publishDate: '2026-12-01',
+    sections: ['intro', 'signs.title', 'signs.text', 'grades.title', 'grades.text', 'treatment.title', 'treatment.text', 'recovery.title', 'recovery.text', 'price.title', 'price.text', 'breeding.title', 'breeding.text', 'contact.title', 'contact.text'],
+    prefix: 'article.patella',
+    sources: [
+      { text: 'American College of Veterinary Surgeons (ACVS): Patellar Luxations.', url: 'https://www.acvs.org/small-animal/patellar-luxations/', label: 'acvs.org' },
+      { text: 'Lafuente P. (2025): Patellar Luxation in Dogs and Cats. Merck Veterinary Manual.', url: 'https://www.merckvetmanual.com/musculoskeletal-system/arthropathies-and-related-disorders-in-small-animals/patellar-luxation-in-dogs-and-cats', label: 'merckvetmanual.com' },
+      { text: 'Harari J. (2018, updated 2026): Joint Disorders in Cats (Displacement of the Kneecap). Merck Veterinary Manual, Cat Owners Version.', url: 'https://www.merckvetmanual.com/cat-owners/bone-joint-and-muscle-disorders-of-cats/joint-disorders-in-cats', label: 'merckvetmanual.com' },
+      { text: 'Suomen Kennelliitto (2025): Ohje polvilumpioluksaation tutkimisesta ja luokituksesta (Polvilumpioluksaatio-ohje), voimassa 3.4.2025 alkaen.', url: 'https://www.kennelliitto.fi/polvilumpioluksaatio-ohje', label: 'kennelliitto.fi' },
+      { text: 'Di Dona F. ym. (2018): Patellar luxation in dogs. Veterinary Medicine: Research and Reports 9:23–32.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6055913/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'O’Neill D.G. ym. (2016): The epidemiology of patellar luxation in dogs attending primary-care veterinary practices in England. Canine Genetics and Epidemiology 3:4.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4898461/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Campbell C.A. ym. (2010): Severity of patellar luxation and frequency of concomitant cranial cruciate ligament rupture in dogs: 162 cases (2004–2007). Journal of the American Veterinary Medical Association 236(8):887–891.', url: 'https://pubmed.ncbi.nlm.nih.gov/20392187/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Arthurs G.I., Langley-Hobbs S.J. (2006): Complications associated with corrective surgery for patellar luxation in 109 dogs. Veterinary Surgery 35(6):559–566.', url: 'https://pubmed.ncbi.nlm.nih.gov/16911156/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Loughin C.A. ym. (2006): Clinical signs and results of treatment in cats with patellar luxation: 42 cases (1992–2002). Journal of the American Veterinary Medical Association 228(9):1370–1375.', url: 'https://pubmed.ncbi.nlm.nih.gov/16649941/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Rutherford L. ym. (2015): Complications associated with corrective surgery for patellar luxation in 85 feline surgical cases. Journal of Feline Medicine and Surgery 17(4):312–317.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11104161/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Nilsson K. ym. (2018): Heritability of patellar luxation in the Chihuahua and Bichon Frise breeds of dogs and effectiveness of a Swedish screening programme. The Veterinary Journal 234:136–141.', url: 'https://pubmed.ncbi.nlm.nih.gov/29680386/', label: 'pubmed.ncbi.nlm.nih.gov' }
+    ],
+    metaDesc: {
+      fi: "Patellaluksaatio koiralla ja kissalla: hypähtely oireena, asteet 1–4, milloin leikkausta suositellaan, toipuminen, hinta ja virallinen polvitutkimus.",
+      sv: "Patellaluxation hos hund och katt: det typiska skuttet, grad 1–4, när operation rekommenderas, återhämtning, pris och officiell patellaundersökning.",
+      en: "Patellar luxation in dogs and cats: the skipping sign, grades 1–4, when surgery is advised, recovery, the surgery price and official knee examinations."
+    },
+    seoTitle: { fi: "Patellaluksaatio koiralla ja kissalla – leikkaus ja hinta", sv: "Patellaluxation hos hund och katt – symtom, operation, pris", en: "Patellar Luxation in Dogs and Cats: Signs, Surgery, Price" }
+  },
+  {
     slug: 'koiran-sydanvika',
     slugSv: 'hjartsjukdom-hund',
     slugEn: 'dog-heart-disease',
@@ -2444,6 +2475,7 @@ const relatedArticles = {
   'kissan-astma': ['kissan-allergia', 'kissaystävällinen-klinikka', 'koira-yskii'],
   'koiran-allergia': ['ruoka-allergiat', 'koiran-hotspot', 'koiran-korvatulehdus'],
   'koiran-sydanvika': ['koira-yskii', 'avoin-valtimotiehyt-pda', 'munuaisten-vajaatoiminta'],
+  'patellaluksaatio': ['koira-ontuu', 'tta-leikkaus', 'lateral-suture'],
   'avoin-valtimotiehyt-pda': ['koiran-sydanvika', 'koira-yskii', 'anestesiaturvallisuus'],
   'koira-yskii': ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'rokotukset'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
@@ -2499,6 +2531,7 @@ const articleToServices = {
   'kissan-astma': ['rontgen', 'sisataudit'],
   'koiran-allergia': ['ihotaudit', 'rehumyynti'],
   'koiran-sydanvika': ['sydantutkimukset', 'rontgen'],
+  'patellaluksaatio': ['ortopedia', 'viralliset-tutkimukset'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -2579,6 +2612,8 @@ const serviceMeta = {
                     pathFi: '/palvelut/ulostenayte/', pathSv: '/sv/tjanster/avforingsprov/', pathEn: '/en/services/stool-sample/' },
   mikrosirutus:   { fi: 'Mikrosirutus', sv: 'Mikrochipning', en: 'Microchipping',
                     pathFi: '/palvelut/mikrosirutus/', pathSv: '/sv/tjanster/mikrochipning/', pathEn: '/en/services/microchipping/' },
+  'viralliset-tutkimukset': { fi: 'Viralliset tutkimukset', sv: 'Officiella undersökningar', en: 'Official Examinations',
+                   pathFi: '/palvelut/viralliset-tutkimukset/', pathSv: '/sv/tjanster/officiella-undersokningar/', pathEn: '/en/services/official-examinations/' },
 };
 
 // Typography (commit bdc958d7, 20-09-2026): Finnish and Swedish copy uses the en dash,
@@ -4408,7 +4443,7 @@ const servicePages = [
       back: '\u2190 Back to homepage',
       relatedTitle: 'Related articles',
     },
-    relatedArticles: ['anestesiaturvallisuus', 'tta-leikkaus', 'lateral-suture'],
+    relatedArticles: ['patellaluksaatio', 'tta-leikkaus', 'lateral-suture'],
     schemaService: 'Official Veterinary Examinations',
     offers: { lowPrice: '37', highPrice: '453' }
   },
@@ -5354,7 +5389,7 @@ const servicePages = [
         { q: 'Can the cause of lameness be determined without surgery?', a: 'Yes, most causes of lameness can be investigated without surgery. Orthopaedic examination, X-rays, and when needed ultrasound or CT provide an accurate diagnosis. Not all causes of lameness require surgery – for example, mild osteoarthritis and tendon problems are often treated conservatively with medication, rest, and rehabilitation. The veterinarian assesses the best treatment approach individually.' }
       ],
     },
-    relatedArticles: ['koira-ontuu', 'tta-leikkaus', 'lateral-suture'],
+    relatedArticles: ['koira-ontuu', 'tta-leikkaus', 'lateral-suture', 'patellaluksaatio'],
     schemaService: 'Veterinary Orthopedics',
     procedureType: 'SurgicalProcedure',
     offers: { lowPrice: '302', highPrice: '2003' },

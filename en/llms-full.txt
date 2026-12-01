@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 99 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 100 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2364,11 +2364,11 @@ Emergency? Emergency vet in Vaasa →
 
 ### Related articles
 
-Anesthesia
+Health
 
-#### Anesthesia Safety — Statistics, Risks, and How We Minimize Them
+#### Patellar Luxation in Dogs and Cats — Signs, Grades, Surgery and Price
 
-Anesthesia is an essential part of surgery, dentistry, and many diagnostic procedures. Many owners worry about it, an...
+In patellar luxation, the kneecap slips out of its groove. It is one of the most common reasons small dogs limp; sign...
 Orthopedics
 
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
@@ -3252,6 +3252,11 @@ Orthopedics
 #### Lateral Suture — Cruciate Ligament Repair with Synthetic Support Material
 
 Cranial cruciate ligament (CCL) rupture is one of the most common causes of hind-limb lameness in dogs; it is less co...
+Health
+
+#### Patellar Luxation in Dogs and Cats — Signs, Grades, Surgery and Price
+
+In patellar luxation, the kneecap slips out of its groove. It is one of the most common reasons small dogs limp; sign...
 Back to homepage
 
 ---
@@ -3915,6 +3920,12 @@ Last updated: 2026-12-01
 
 Veterinary articles from the professionals
 Search articles...
+Health
+1.12.2026
+
+### Patellar Luxation in Dogs and Cats — Signs, Grades, Surgery and Price
+
+In patellar luxation, the kneecap slips out of its groove. It is one of the most common reasons small dogs limp; signs usually start young, and both knees are often affected. Large dogs and cats can get it too.
 Health
 1.12.2026
 
@@ -5629,6 +5640,83 @@ Orthopedics
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
 
 Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Back to homepage
+
+---
+
+# Patellar Luxation in Dogs and Cats: Signs, Surgery, Price
+
+URL: https://elainklinikkasaari.fi/en/articles/patellar-luxation.html
+Last updated: 2026-12-01
+
+Health
+1.12.2026
+
+## Patellar Luxation in Dogs and Cats — Signs, Grades, Surgery and Price
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+In patellar luxation, the kneecap slips out of its groove. It is one of the most common reasons small dogs limp; signs usually start young, and both knees are often affected. Large dogs and cats can get it too.
+
+### Signs
+
+The typical sign is a skip: the dog holds up a hind leg for a few steps, then walks normally once the kneecap slips back. Mild luxation is often painless; as it worsens, the dog limps more often. Book a visit if your pet keeps skipping or limping. See a vet the same day if it will not use the leg at all.
+
+### Grades 1–4
+
+The vet grades luxation by feeling the knee. Grade 1: the kneecap can be pushed out but slips straight back. Grade 2: it slips out by itself and stays out until pushed back or the leg is straightened. Grade 3: it is usually out and soon slips out again if pushed back. Grade 4: it is always out and cannot be pushed back. The vet also checks the cruciate ligament, which can tear too.
+
+### Treatment
+
+Mild cases without limping are usually just watched. Surgery is advised when your pet limps or the grade is higher. Our vet Pamela Kvarngård, whose work focuses on orthopaedic patients, deepens the groove and realigns the kneecap.
+
+### Recovery
+
+After surgery, dogs go out only on a lead for 6–8 weeks and are usually back to normal exercise in about 3 months; for cats, ask us. Most pets do well, though some knees need another operation.
+
+### Price
+
+Kneecap surgery costs €1,103–1,403 for a dog and €953 for a cat.
+
+### Breeding Dogs
+
+Patellar luxation is partly inherited. We do the Finnish Kennel Club’s official knee examination from 12 months of age, without sedation. A knee operated on for luxation counts as grade 4 for breeding.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300.
+
+### Sources
+
+- American College of Veterinary Surgeons (ACVS): Patellar Luxations. acvs.org
+- Lafuente P. (2025): Patellar Luxation in Dogs and Cats. Merck Veterinary Manual. merckvetmanual.com/patellar-luxation-in-dogs-and-cats
+- Harari J. (2018, updated 2026): Joint Disorders in Cats (Displacement of the Kneecap). Merck Veterinary Manual, Cat Owners Version. merckvetmanual.com/joint-disorders-in-cats
+- Suomen Kennelliitto (2025): Ohje polvilumpioluksaation tutkimisesta ja luokituksesta (Polvilumpioluksaatio-ohje), voimassa 3.4.2025 alkaen. kennelliitto.fi
+- Di Dona F. ym. (2018): Patellar luxation in dogs. Veterinary Medicine: Research and Reports 9:23–32. pmc.ncbi.nlm.nih.gov/PMC6055913
+- O’Neill D.G. ym. (2016): The epidemiology of patellar luxation in dogs attending primary-care veterinary practices in England. Canine Genetics and Epidemiology 3:4. pmc.ncbi.nlm.nih.gov/PMC4898461
+- Campbell C.A. ym. (2010): Severity of patellar luxation and frequency of concomitant cranial cruciate ligament rupture in dogs: 162 cases (2004–2007). Journal of the American Veterinary Medical Association 236(8):887–891. pubmed.ncbi.nlm.nih.gov/20392187
+- Arthurs G.I., Langley-Hobbs S.J. (2006): Complications associated with corrective surgery for patellar luxation in 109 dogs. Veterinary Surgery 35(6):559–566. pubmed.ncbi.nlm.nih.gov/16911156
+- Loughin C.A. ym. (2006): Clinical signs and results of treatment in cats with patellar luxation: 42 cases (1992–2002). Journal of the American Veterinary Medical Association 228(9):1370–1375. pubmed.ncbi.nlm.nih.gov/16649941
+- Rutherford L. ym. (2015): Complications associated with corrective surgery for patellar luxation in 85 feline surgical cases. Journal of Feline Medicine and Surgery 17(4):312–317. pmc.ncbi.nlm.nih.gov/PMC11104161
+- Nilsson K. ym. (2018): Heritability of patellar luxation in the Chihuahua and Bichon Frise breeds of dogs and effectiveness of a Swedish screening programme. The Veterinary Journal 234:136–141. pubmed.ncbi.nlm.nih.gov/29680386
+Related services: Orthopedic Surgery · Official Examinations
+
+### Read also
+
+Health
+
+#### Dog Limping — When to See a Vet, Common Causes and Cost
+
+Limping is a sign, not a diagnosis: something in the paw, leg, joint or spine hurts or is not working properly. Call...
+Orthopedics
+
+#### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
+
+Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Orthopedics
+
+#### Lateral Suture — Cruciate Ligament Repair with Synthetic Support Material
+
+Cranial cruciate ligament (CCL) rupture is one of the most common causes of hind-limb lameness in dogs; it is less co...
 Back to homepage
 
 ---
