@@ -2313,6 +2313,78 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300. You can also email info@saarivet.fi with photos. If it is urgent, call — don’t email."
   },
 
+  // Article: heart disease in dogs (new 2026-12)
+  "article.dogheart.title": {
+    fi: "Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä",
+    sv: "Hjärtsjukdom hos hund – symtom, hjärtsvikt och livslängd",
+    en: "Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy"
+  },
+  "article.dogheart.intro": {
+    fi: "Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä koirilla. Se löytyy usein sydämen sivuäänenä rutiinikäynnillä ja pahenee yleensä hitaasti – moni koira ei koskaan sairastu sydämen vajaatoimintaan. Suurille roduille kehittyy useammin heikko, laajentunut sydänlihas (laajentava kardiomyopatia).",
+    sv: "Den vanligaste hjärtsjukdomen hos hund är en läckande hjärtklaff (mitralisklaffsjukdom), främst hos äldre små hundar. Den upptäcks ofta som ett blåsljud på hjärtat vid en rutinkontroll och förvärras oftast långsamt; många hundar får aldrig hjärtsvikt. Stora raser får oftare en svag, förstorad hjärtmuskel (dilaterad kardiomyopati).",
+    en: "The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It is often found as a murmur at a routine check and usually worsens slowly; many dogs never develop heart failure. Large breeds more often get a weak, enlarged heart muscle (dilated cardiomyopathy)."
+  },
+  "article.dogheart.signs.title": {
+    fi: "Koiran sydänvian oireet",
+    sv: "Symtom på hjärtsjukdom",
+    en: "Signs of Heart Disease"
+  },
+  "article.dogheart.signs.text": {
+    fi: "Koira voi väsyä lenkillä aiempaa nopeammin, yskiä tai olla öisin levoton, ja sen vatsa voi turvota. Sydämen vajaatoiminnassa nestettä kertyy yleensä keuhkoihin tai niiden ympärille, ja paras varoitusmerkki kotona on tiheä hengitys levossa. Laske koirasi hengenvedot minuutin ajan sen nukkuessa: alle 30 on normaalia. Jos lukema on toistuvasti yli 30 tai huomaat näitä oireita, ota meihin yhteyttä samana päivänä.",
+    sv: "Hunden kan tröttna fortare på promenader, hosta, vara orolig på natten eller få en svullen buk. Vid hjärtsvikt samlas vätska, oftast i eller runt lungorna, och det bästa varningstecknet hemma är snabb andning i vila. Räkna hundens andetag i en minut medan den sover: under 30 är normalt. Om du upprepade gånger räknar fler än 30, eller om du märker de här tecknen, kontakta oss samma dag.",
+    en: "A dog may tire sooner on walks, cough, be restless at night or get a swollen belly. In heart failure, fluid builds up, usually in or around the lungs, and the best warning sign at home is fast breathing at rest. Count your dog’s breaths for one minute while it sleeps: under 30 is normal. If counts stay above 30, or you notice these signs, contact us the same day."
+  },
+  "article.dogheart.urgent.title": {
+    fi: "Milloin soittaa heti",
+    sv: "När du ska ringa genast",
+    en: "When to Call Straight Away"
+  },
+  "article.dogheart.urgent.text": {
+    fi: "Soita meille heti numeroon (06) 321 7300, jos koirasi hengittää vaivalloisesti, ei pysty käymään makuulle, lyyhistyy tai pyörtyy tai jos sen ikenet ovat kalpeat tai sinertävät. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Ring oss genast på (06) 321 7300 om din hund har svårt att andas, inte kan lägga sig, har blekt eller blåaktigt tandkött, kollapsar eller svimmar. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "Call us straight away on (06) 321 7300 if your dog struggles to breathe, cannot lie down, has pale or bluish gums, collapses or faints. Out of hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.dogheart.treatment.title": {
+    fi: "Tutkimukset ja hoito",
+    sv: "Diagnos och behandling",
+    en: "Diagnosis and Treatment"
+  },
+  "article.dogheart.treatment.text": {
+    fi: "Sydämen ultraäänitutkimus eli sydänultra tehdään yleensä ilman rauhoitusta, ja se näyttää, kuinka pitkälle sairaus on edennyt. Sen tekee eläinlääkärimme Leena Sandström, joka on suorittanut eurooppalaisen ESAVS-kardiologiasertifikaatin ja jonka Suomen Kennelliitto on hyväksynyt tekemään virallisia sydäntutkimuksia. Läppäviassa sivuääni vaatii vain säännöllisiä tarkastuksia, jos sydän on normaalikokoinen. Kun läppävika on jo selvästi suurentanut sydäntä, ennen oireita aloitettu lääkitys voi lykätä sydämen vajaatoiminnan alkamista keskimäärin yli vuodella. Sydänlääkitys on yleensä elinikäinen – älä koskaan lopeta sitä omin päin.",
+    sv: "Ett hjärtultraljud, oftast utan lugnande medel, visar hur långt sjukdomen har framskridit. Det görs av vår veterinär Leena Sandström, som har avlagt det europeiska ESAVS-certifikatet i kardiologi och är godkänd av Finska Kennelklubben för officiella hjärtundersökningar. Vid klaffsjukdom behöver en hund med blåsljud och normalstort hjärta bara regelbundna kontroller; när hjärtat har blivit tydligt förstorat kan medicin som sätts in innan symtom uppstår fördröja hjärtsvikten med i genomsnitt mer än ett år. Hjärtmediciner ges i regel livet ut – sluta aldrig med dem på egen hand.",
+    en: "A heart ultrasound, usually without sedation, shows how far the disease has gone. It is done by our vet Leena Sandström, who holds the European ESAVS certificate in cardiology and is approved by the Finnish Kennel Club for official heart examinations. In valve disease, a murmur with a normal-sized heart needs only regular checks; once the heart has clearly enlarged, medicine started before signs appear can delay heart failure by more than a year on average. Heart medicines are usually lifelong; never stop them on your own."
+  },
+  "article.dogheart.outlook.title": {
+    fi: "Elinikä ja loppuvaihe",
+    sv: "Livslängd och slutskede",
+    en: "Life Expectancy and the End Stage"
+  },
+  "article.dogheart.outlook.text": {
+    fi: "Hoidettuina läppävikaa sairastavat koirat elävät sydämen vajaatoiminnan alettua tyypillisesti kuudesta kuukaudesta vuoteen – osa vain viikkoja, osa kaksi vuotta tai kauemmin. Laajentavassa kardiomyopatiassa aikaa on yleensä vähemmän. Kun hengitys pysyy hoidosta huolimatta tiheänä, keskustelemme kanssasi elämänlaadusta ja hyvästien jättämisestä.",
+    sv: "Med behandling lever hundar med klaffsjukdom vanligtvis sex månader till ett år efter att hjärtsvikten har börjat – en del bara några veckor, andra två år eller längre. Vid dilaterad kardiomyopati är tiden oftast kortare. När andningen förblir snabb trots behandling talar vi med dig om livskvalitet och om att ta farväl.",
+    en: "With treatment, dogs with valve disease typically live six months to a year after heart failure starts; some live only weeks, others two years or more. Dilated cardiomyopathy usually allows less time. When breathing stays fast despite treatment, we talk with you about quality of life and saying goodbye."
+  },
+  "article.dogheart.breeds.title": {
+    fi: "Alttiit rodut",
+    sv: "Riskraser",
+    en: "Breeds at Risk"
+  },
+  "article.dogheart.breeds.text": {
+    fi: "Cavalier kingcharlesinspanielit sairastuvat läppävikaan erityisen usein ja nuorempina. Dobermannit, tanskandoggit ja irlanninsusikoirat ovat alttiita laajentavalle kardiomyopatialle, joka voi aiheuttaa pyörtymisiä tai äkkikuoleman ennen muita oireita. Suosittelemme kaikkien neljän rodun koirille sydänultraa ennen oireita ja dobermanneille lisäksi 24 tunnin sydänrytmin tallennusta. Yksi normaali tulos ei sulje pois myöhempää sairautta.",
+    sv: "Cavalier king charles spaniel får klaffsjukdom särskilt ofta och i yngre ålder. Dobermann, grand danois och irländsk varghund är benägna att få dilaterad kardiomyopati, som kan orsaka svimning eller plötslig död innan andra symtom visar sig. För alla fyra raserna rekommenderar vi hjärtultraljud innan symtom uppstår, och för dobermann dessutom en 24 timmars registrering av hjärtrytmen. Ett enda normalt resultat utesluter inte att hunden insjuknar senare.",
+    en: "Cavalier King Charles Spaniels get valve disease especially often and younger. Dobermanns, Great Danes and Irish Wolfhounds are prone to dilated cardiomyopathy, which can cause fainting or sudden death before other signs. For all four breeds we recommend a heart ultrasound before signs appear, and for Dobermanns also a 24-hour heart-rhythm recording. One normal result does not rule out later disease."
+  },
+  "article.dogheart.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.dogheart.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5149,6 +5221,7 @@ function setLanguage(lang) {
     'kissan-allergia': { sv: 'allergi-katt', en: 'cat-allergies' },
     'kissan-astma': { sv: 'astma-katt', en: 'cat-asthma' },
     'koiran-allergia': { sv: 'allergi-hund', en: 'dog-allergies' },
+    'koiran-sydanvika': { sv: 'hjartsjukdom-hund', en: 'dog-heart-disease' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

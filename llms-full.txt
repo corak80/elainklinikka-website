@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 104 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 105 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -1909,6 +1909,11 @@ Kiireellinen tapaus? Päivystävä eläinlääkäri Vaasassa →
 
 ### Aiheeseen liittyvät artikkelit
 
+Terveys
+
+#### Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä
+
+Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä ko...
 Kardiologia
 
 #### Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa
@@ -4233,12 +4238,18 @@ Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Artikkelit
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+1.12.2026
+
+### Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä
+
+Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä koirilla. Se löytyy usein sydämen sivuäänenä rutiinikäynnillä ja pahenee yleensä hitaasti – moni koira ei koskaan sairastu sydämen vajaatoimintaan. Suurille roduille kehittyy useammin heikko, laajentunut sydänlihas (laajentava kardiomyopatia).
 Terveys
 29.11.2026
 
@@ -5640,6 +5651,11 @@ Aiheeseen liittyvät palvelumme: Sydäntutkimukset ja sydänultra · Röntgen ·
 
 ### Lue myös
 
+Terveys
+
+#### Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä
+
+Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä ko...
 Kardiologia
 
 #### Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa
@@ -5650,11 +5666,6 @@ Terveys
 #### Koiran ja kissan rokotusohjelma – pennut ja aikuiset
 
 Rokotukset suojaavat lemmikkiä vakavilta tartuntataudeilta. Rokotuskäytännöt vaihtelevat ja muuttuvat ajan myötä. Nou...
-Päivystys
-
-#### Myrkytys koiralla ja kissalla – oireet, ensiapu ja milloin on toimittava heti
-
-Myrkytys on yleinen syy päivystyskäyntiin eläinlääkärillä. Koira tai kissa myrkyttyy usein jostakin meille harmittoma...
 Takaisin etusivulle
 
 ---
@@ -5947,6 +5958,80 @@ Ortopedia
 #### TTA-leikkaus koirilla – eturistisidesairauden hoito sääriluun kyhmyn siirrolla
 
 Eturistisiteen (cranial cruciate ligament, CCL) sairaus on yksi koirien yleisimmistä takajalan ontumisen syistä. Rist...
+Takaisin etusivulle
+
+---
+
+# Koiran sydänvika ja sydämen vajaatoiminta: oireet ja elinikä
+
+URL: https://elainklinikkasaari.fi/articles/koiran-sydanvika.html
+Last updated: 2026-12-01
+
+Terveys
+1.12.2026
+
+## Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä koirilla. Se löytyy usein sydämen sivuäänenä rutiinikäynnillä ja pahenee yleensä hitaasti – moni koira ei koskaan sairastu sydämen vajaatoimintaan. Suurille roduille kehittyy useammin heikko, laajentunut sydänlihas (laajentava kardiomyopatia).
+
+### Koiran sydänvian oireet
+
+Koira voi väsyä lenkillä aiempaa nopeammin, yskiä tai olla öisin levoton, ja sen vatsa voi turvota. Sydämen vajaatoiminnassa nestettä kertyy yleensä keuhkoihin tai niiden ympärille, ja paras varoitusmerkki kotona on tiheä hengitys levossa. Laske koirasi hengenvedot minuutin ajan sen nukkuessa: alle 30 on normaalia. Jos lukema on toistuvasti yli 30 tai huomaat näitä oireita, ota meihin yhteyttä samana päivänä.
+
+### Milloin soittaa heti
+
+Soita meille heti numeroon (06) 321 7300, jos koirasi hengittää vaivalloisesti, ei pysty käymään makuulle, lyyhistyy tai pyörtyy tai jos sen ikenet ovat kalpeat tai sinertävät. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.
+
+### Tutkimukset ja hoito
+
+Sydämen ultraäänitutkimus eli sydänultra tehdään yleensä ilman rauhoitusta, ja se näyttää, kuinka pitkälle sairaus on edennyt. Sen tekee eläinlääkärimme Leena Sandström, joka on suorittanut eurooppalaisen ESAVS-kardiologiasertifikaatin ja jonka Suomen Kennelliitto on hyväksynyt tekemään virallisia sydäntutkimuksia. Läppäviassa sivuääni vaatii vain säännöllisiä tarkastuksia, jos sydän on normaalikokoinen. Kun läppävika on jo selvästi suurentanut sydäntä, ennen oireita aloitettu lääkitys voi lykätä sydämen vajaatoiminnan alkamista keskimäärin yli vuodella. Sydänlääkitys on yleensä elinikäinen – älä koskaan lopeta sitä omin päin.
+
+### Elinikä ja loppuvaihe
+
+Hoidettuina läppävikaa sairastavat koirat elävät sydämen vajaatoiminnan alettua tyypillisesti kuudesta kuukaudesta vuoteen – osa vain viikkoja, osa kaksi vuotta tai kauemmin. Laajentavassa kardiomyopatiassa aikaa on yleensä vähemmän. Kun hengitys pysyy hoidosta huolimatta tiheänä, keskustelemme kanssasi elämänlaadusta ja hyvästien jättämisestä.
+
+### Alttiit rodut
+
+Cavalier kingcharlesinspanielit sairastuvat läppävikaan erityisen usein ja nuorempina. Dobermannit, tanskandoggit ja irlanninsusikoirat ovat alttiita laajentavalle kardiomyopatialle, joka voi aiheuttaa pyörtymisiä tai äkkikuoleman ennen muita oireita. Suosittelemme kaikkien neljän rodun koirille sydänultraa ennen oireita ja dobermanneille lisäksi 24 tunnin sydänrytmin tallennusta. Yksi normaali tulos ei sulje pois myöhempää sairautta.
+
+### Ota yhteyttä
+
+Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.
+
+### Lähteet
+
+- Keene BW, Atkins CE, Bonagura JD, et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. J Vet Intern Med 2019;33(3):1127–1140. pubmed.ncbi.nlm.nih.gov/30974015
+- Boswood A, Häggström J, Gordon SG, et al. Effect of pimobendan in dogs with preclinical myxomatous mitral valve disease and cardiomegaly: the EPIC study—a randomized clinical trial. J Vet Intern Med 2016;30(6):1765–1779. pubmed.ncbi.nlm.nih.gov/27678080
+- Boswood A, Gordon SG, Häggström J, et al. Temporal changes in clinical and radiographic variables in dogs with preclinical myxomatous mitral valve disease: the EPIC study. J Vet Intern Med 2020;34(3):1108–1118. pubmed.ncbi.nlm.nih.gov/32200574
+- Rishniw M, Ljungvall I, Porciello F, Häggström J, Ohad DG. Sleeping respiratory rates in apparently healthy adult dogs. Res Vet Sci 2012;93(2):965–969. pubmed.ncbi.nlm.nih.gov/22240295
+- McAulay G, Hills M, Dukes-McEwan J, et al. Survival of dogs with myxomatous mitral valve disease administered preclinical pimobendan in comparison to pimobendan-naïve dogs from the onset of congestive heart failure. J Vet Cardiol 2026;66:63–73. pubmed.ncbi.nlm.nih.gov/42247930
+- Park SW, Kim K, Do YJ, Lee JW, Ro WB, Lee CM. Impact of administering cardiac medication to small-breed dogs with preclinical myxomatous mitral valve disease on survival after congestive heart failure onset. Vet Q 2025;45(1):2560412. pubmed.ncbi.nlm.nih.gov/40975815
+- Brložnik M, Pečjak A, Nemec Svete A, Domanjko Petrič A. Selected hematological, biochemical, and echocardiographic variables as predictors of survival in canine patients with myxomatous mitral valve disease and congestive heart failure. J Vet Cardiol 2023;46:18–29. pubmed.ncbi.nlm.nih.gov/37023673
+- Tidholm A, Svensson H, Sylvén C. Survival and prognostic factors in 189 dogs with dilated cardiomyopathy. J Am Anim Hosp Assoc 1997;33(4):364–368. pubmed.ncbi.nlm.nih.gov/9204475
+- Wess G, Domenech O, Dukes-McEwan J, Häggström J, Gordon S. European Society of Veterinary Cardiology screening guidelines for dilated cardiomyopathy in Doberman Pinschers. J Vet Cardiol 2017;19(5):405–415. pubmed.ncbi.nlm.nih.gov/28965673
+- Calvert CA, Hall G, Jacobs G, Pickus C. Clinical and pathologic findings in Doberman pinschers with occult cardiomyopathy that died suddenly or developed congestive heart failure: 54 cases (1984–1991). J Am Vet Med Assoc 1997;210(4):505–511. pubmed.ncbi.nlm.nih.gov/9040836
+- Vollmar AC. The prevalence of cardiomyopathy in the Irish wolfhound: a clinical study of 500 dogs. J Am Anim Hosp Assoc 2000;36(2):125–132. pubmed.ncbi.nlm.nih.gov/10730622
+- Kittleson MD. Acquired Heart and Blood Vessel Disorders in Dogs. MSD Veterinary Manual, Pet Owner Version (full review Jun 2018, last updated Nov 2025). msdvetmanual.com
+Aiheeseen liittyvät palvelumme: Sydäntutkimukset ja sydänultra · Röntgen
+
+### Lue myös
+
+Lemmikkien terveys
+
+#### Koira yskii – syyt, milloin eläinlääkäriin ja hoito
+
+Kun koira yskii vain joskus, esimerkiksi liian nopeasti juotuaan, se on yleensä vaaratonta. Jos koiran yskä uusiutuu,...
+Kardiologia
+
+#### Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa
+
+Avoin valtimotiehyt eli PDA on yksi koirien yleisimmistä synnynnäisistä sydänvioista. Valtimotiehyt on verisuoni, jok...
+Lemmikkien terveys
+
+#### Koiran munuaisten vajaatoiminta – oireet, vaiheet, hoito ja elinikä
+
+Krooninen munuaissairaus (CKD), tutummin munuaisten vajaatoiminta, tarkoittaa, että munuaiset menettävät hitaasti ja...
 Takaisin etusivulle
 
 ---
@@ -6880,6 +6965,11 @@ Aiheeseen liittyvät palvelumme: Sydäntutkimukset ja sydänultra · Pehmytkudos
 
 ### Lue myös
 
+Terveys
+
+#### Koiran sydänvika ja sydämen vajaatoiminta – oireet, hoito ja elinikä
+
+Koirien yleisin sydänvika on vuotava sydänläppä (mitraaliläppävika), jota esiintyy pääasiassa vanhemmilla pienillä ko...
 Lemmikkien terveys
 
 #### Koira yskii – syyt, milloin eläinlääkäriin ja hoito
@@ -6890,11 +6980,6 @@ Anestesia
 #### Anestesiaturvallisuus – tilastot, riskit ja miten minimoimme ne
 
 Anestesia on välttämätön osa kirurgiaa, hammashoitoa ja monia diagnostisia toimenpiteitä. Moni omistaja on siitä huol...
-Anestesia
-
-#### Jatkuva kipulääkeinfuusio (CRI) – tasainen kivunhallinta leikkausten aikana
-
-Kivunhallinta on yksi jokaisen leikkauksen tärkeimmistä osa-alueista. Klinikallamme kipulääkeinfuusio kuuluu rutiinis...
 Takaisin etusivulle
 
 ---

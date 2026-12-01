@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 98 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 99 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -1715,6 +1715,11 @@ Emergency? Emergency vet in Vaasa →
 
 ### Related articles
 
+Health
+
+#### Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy
+
+The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It...
 Cardiology
 
 #### Patent Ductus Arteriosus (PDA) in Dogs — A Congenital Heart Defect That Can Usually Be Cured
@@ -3904,12 +3909,18 @@ Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Articles
 
 Veterinary articles from the professionals
 Search articles...
+Health
+1.12.2026
+
+### Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy
+
+The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It is often found as a murmur at a routine check and usually worsens slowly; many dogs never develop heart failure. Large breeds more often get a weak, enlarged heart muscle (dilated cardiomyopathy).
 Health
 29.11.2026
 
@@ -5311,6 +5322,11 @@ Related services: Cardiac examinations and heart ultrasound · X-ray · Endoscop
 
 ### Read also
 
+Health
+
+#### Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy
+
+The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It...
 Cardiology
 
 #### Patent Ductus Arteriosus (PDA) in Dogs — A Congenital Heart Defect That Can Usually Be Cured
@@ -5321,11 +5337,6 @@ Health
 #### Dog and Cat Vaccination Schedule — Puppies, Kittens and Adults
 
 Vaccinations protect pets from serious infectious diseases. Vaccination protocols vary and change over time. We follo...
-Emergency
-
-#### Poisoning in Dogs and Cats: Symptoms, First Aid and When to Act Straight Away
-
-Poisoning is a common reason for emergency visits to the vet. Dogs and cats are often poisoned by something harmless...
 Back to homepage
 
 ---
@@ -5618,6 +5629,80 @@ Orthopedics
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
 
 Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Back to homepage
+
+---
+
+# Heart Disease in Dogs: Signs, Heart Failure, Life Expectancy
+
+URL: https://elainklinikkasaari.fi/en/articles/dog-heart-disease.html
+Last updated: 2026-12-01
+
+Health
+1.12.2026
+
+## Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It is often found as a murmur at a routine check and usually worsens slowly; many dogs never develop heart failure. Large breeds more often get a weak, enlarged heart muscle (dilated cardiomyopathy).
+
+### Signs of Heart Disease
+
+A dog may tire sooner on walks, cough, be restless at night or get a swollen belly. In heart failure, fluid builds up, usually in or around the lungs, and the best warning sign at home is fast breathing at rest. Count your dog’s breaths for one minute while it sleeps: under 30 is normal. If counts stay above 30, or you notice these signs, contact us the same day.
+
+### When to Call Straight Away
+
+Call us straight away on (06) 321 7300 if your dog struggles to breathe, cannot lie down, has pale or bluish gums, collapses or faints. Out of hours, call the regional emergency vet on 0600 399 299.
+
+### Diagnosis and Treatment
+
+A heart ultrasound, usually without sedation, shows how far the disease has gone. It is done by our vet Leena Sandström, who holds the European ESAVS certificate in cardiology and is approved by the Finnish Kennel Club for official heart examinations. In valve disease, a murmur with a normal-sized heart needs only regular checks; once the heart has clearly enlarged, medicine started before signs appear can delay heart failure by more than a year on average. Heart medicines are usually lifelong; never stop them on your own.
+
+### Life Expectancy and the End Stage
+
+With treatment, dogs with valve disease typically live six months to a year after heart failure starts; some live only weeks, others two years or more. Dilated cardiomyopathy usually allows less time. When breathing stays fast despite treatment, we talk with you about quality of life and saying goodbye.
+
+### Breeds at Risk
+
+Cavalier King Charles Spaniels get valve disease especially often and younger. Dobermanns, Great Danes and Irish Wolfhounds are prone to dilated cardiomyopathy, which can cause fainting or sudden death before other signs. For all four breeds we recommend a heart ultrasound before signs appear, and for Dobermanns also a 24-hour heart-rhythm recording. One normal result does not rule out later disease.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300.
+
+### Sources
+
+- Keene BW, Atkins CE, Bonagura JD, et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. J Vet Intern Med 2019;33(3):1127–1140. pubmed.ncbi.nlm.nih.gov/30974015
+- Boswood A, Häggström J, Gordon SG, et al. Effect of pimobendan in dogs with preclinical myxomatous mitral valve disease and cardiomegaly: the EPIC study—a randomized clinical trial. J Vet Intern Med 2016;30(6):1765–1779. pubmed.ncbi.nlm.nih.gov/27678080
+- Boswood A, Gordon SG, Häggström J, et al. Temporal changes in clinical and radiographic variables in dogs with preclinical myxomatous mitral valve disease: the EPIC study. J Vet Intern Med 2020;34(3):1108–1118. pubmed.ncbi.nlm.nih.gov/32200574
+- Rishniw M, Ljungvall I, Porciello F, Häggström J, Ohad DG. Sleeping respiratory rates in apparently healthy adult dogs. Res Vet Sci 2012;93(2):965–969. pubmed.ncbi.nlm.nih.gov/22240295
+- McAulay G, Hills M, Dukes-McEwan J, et al. Survival of dogs with myxomatous mitral valve disease administered preclinical pimobendan in comparison to pimobendan-naïve dogs from the onset of congestive heart failure. J Vet Cardiol 2026;66:63–73. pubmed.ncbi.nlm.nih.gov/42247930
+- Park SW, Kim K, Do YJ, Lee JW, Ro WB, Lee CM. Impact of administering cardiac medication to small-breed dogs with preclinical myxomatous mitral valve disease on survival after congestive heart failure onset. Vet Q 2025;45(1):2560412. pubmed.ncbi.nlm.nih.gov/40975815
+- Brložnik M, Pečjak A, Nemec Svete A, Domanjko Petrič A. Selected hematological, biochemical, and echocardiographic variables as predictors of survival in canine patients with myxomatous mitral valve disease and congestive heart failure. J Vet Cardiol 2023;46:18–29. pubmed.ncbi.nlm.nih.gov/37023673
+- Tidholm A, Svensson H, Sylvén C. Survival and prognostic factors in 189 dogs with dilated cardiomyopathy. J Am Anim Hosp Assoc 1997;33(4):364–368. pubmed.ncbi.nlm.nih.gov/9204475
+- Wess G, Domenech O, Dukes-McEwan J, Häggström J, Gordon S. European Society of Veterinary Cardiology screening guidelines for dilated cardiomyopathy in Doberman Pinschers. J Vet Cardiol 2017;19(5):405–415. pubmed.ncbi.nlm.nih.gov/28965673
+- Calvert CA, Hall G, Jacobs G, Pickus C. Clinical and pathologic findings in Doberman pinschers with occult cardiomyopathy that died suddenly or developed congestive heart failure: 54 cases (1984–1991). J Am Vet Med Assoc 1997;210(4):505–511. pubmed.ncbi.nlm.nih.gov/9040836
+- Vollmar AC. The prevalence of cardiomyopathy in the Irish wolfhound: a clinical study of 500 dogs. J Am Anim Hosp Assoc 2000;36(2):125–132. pubmed.ncbi.nlm.nih.gov/10730622
+- Kittleson MD. Acquired Heart and Blood Vessel Disorders in Dogs. MSD Veterinary Manual, Pet Owner Version (full review Jun 2018, last updated Nov 2025). msdvetmanual.com
+Related services: Cardiac examinations and heart ultrasound · X-ray
+
+### Read also
+
+Pet Health
+
+#### Dog Coughing – Causes, When to See a Vet and Treatment
+
+An occasional cough, for example after drinking too fast, is usually harmless. A cough that keeps coming back, gets w...
+Cardiology
+
+#### Patent Ductus Arteriosus (PDA) in Dogs — A Congenital Heart Defect That Can Usually Be Cured
+
+Patent ductus arteriosus (PDA) is one of the most common congenital heart defects in dogs. The ductus is a blood vess...
+Pet Health
+
+#### Chronic kidney disease (kidney failure) in dogs — symptoms, stages, treatment and life expectancy
+
+Chronic kidney disease (CKD), often called kidney failure, means that the kidneys slowly and permanently lose their a...
 Back to homepage
 
 ---
@@ -6551,6 +6636,11 @@ Related services: Cardiac examinations and heart ultrasound · Soft Tissue Surge
 
 ### Read also
 
+Health
+
+#### Heart Disease in Dogs — Signs, Heart Failure and Life Expectancy
+
+The most common heart disease in dogs is a leaking heart valve (mitral valve disease), mainly in older small dogs. It...
 Pet Health
 
 #### Dog Coughing – Causes, When to See a Vet and Treatment
@@ -6561,11 +6651,6 @@ Anesthesia
 #### Anesthesia Safety — Statistics, Risks, and How We Minimize Them
 
 Anesthesia is an essential part of surgery, dentistry, and many diagnostic procedures. Many owners worry about it, an...
-Anesthesia
-
-#### Continuous Rate Infusion (CRI) — Steady Pain Management During Surgery
-
-Pain management is one of the most important parts of any surgery. At our clinic, a pain-relief infusion is a routine...
 Back to homepage
 
 ---

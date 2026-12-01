@@ -1108,6 +1108,38 @@ const articles = [
     }
   },
   {
+    slug: 'koiran-sydanvika',
+    slugSv: 'hjartsjukdom-hund',
+    slugEn: 'dog-heart-disease',
+    titleKey: 'article.dogheart.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '1.12.2026',
+    publishDate: '2026-12-01',
+    sections: ['intro', 'signs.title', 'signs.text', 'urgent.title', 'urgent.text', 'treatment.title', 'treatment.text', 'outlook.title', 'outlook.text', 'breeds.title', 'breeds.text', 'contact.title', 'contact.text'],
+    prefix: 'article.dogheart',
+    sources: [
+      { text: 'Keene BW, Atkins CE, Bonagura JD, et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. J Vet Intern Med 2019;33(3):1127–1140.', url: 'https://pubmed.ncbi.nlm.nih.gov/30974015/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Boswood A, Häggström J, Gordon SG, et al. Effect of pimobendan in dogs with preclinical myxomatous mitral valve disease and cardiomegaly: the EPIC study—a randomized clinical trial. J Vet Intern Med 2016;30(6):1765–1779.', url: 'https://pubmed.ncbi.nlm.nih.gov/27678080/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Boswood A, Gordon SG, Häggström J, et al. Temporal changes in clinical and radiographic variables in dogs with preclinical myxomatous mitral valve disease: the EPIC study. J Vet Intern Med 2020;34(3):1108–1118.', url: 'https://pubmed.ncbi.nlm.nih.gov/32200574/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Rishniw M, Ljungvall I, Porciello F, Häggström J, Ohad DG. Sleeping respiratory rates in apparently healthy adult dogs. Res Vet Sci 2012;93(2):965–969.', url: 'https://pubmed.ncbi.nlm.nih.gov/22240295/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'McAulay G, Hills M, Dukes-McEwan J, et al. Survival of dogs with myxomatous mitral valve disease administered preclinical pimobendan in comparison to pimobendan-naïve dogs from the onset of congestive heart failure. J Vet Cardiol 2026;66:63–73.', url: 'https://pubmed.ncbi.nlm.nih.gov/42247930/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Park SW, Kim K, Do YJ, Lee JW, Ro WB, Lee CM. Impact of administering cardiac medication to small-breed dogs with preclinical myxomatous mitral valve disease on survival after congestive heart failure onset. Vet Q 2025;45(1):2560412.', url: 'https://pubmed.ncbi.nlm.nih.gov/40975815/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Brložnik M, Pečjak A, Nemec Svete A, Domanjko Petrič A. Selected hematological, biochemical, and echocardiographic variables as predictors of survival in canine patients with myxomatous mitral valve disease and congestive heart failure. J Vet Cardiol 2023;46:18–29.', url: 'https://pubmed.ncbi.nlm.nih.gov/37023673/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Tidholm A, Svensson H, Sylvén C. Survival and prognostic factors in 189 dogs with dilated cardiomyopathy. J Am Anim Hosp Assoc 1997;33(4):364–368.', url: 'https://pubmed.ncbi.nlm.nih.gov/9204475/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Wess G, Domenech O, Dukes-McEwan J, Häggström J, Gordon S. European Society of Veterinary Cardiology screening guidelines for dilated cardiomyopathy in Doberman Pinschers. J Vet Cardiol 2017;19(5):405–415.', url: 'https://pubmed.ncbi.nlm.nih.gov/28965673/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Calvert CA, Hall G, Jacobs G, Pickus C. Clinical and pathologic findings in Doberman pinschers with occult cardiomyopathy that died suddenly or developed congestive heart failure: 54 cases (1984–1991). J Am Vet Med Assoc 1997;210(4):505–511.', url: 'https://pubmed.ncbi.nlm.nih.gov/9040836/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Vollmar AC. The prevalence of cardiomyopathy in the Irish wolfhound: a clinical study of 500 dogs. J Am Anim Hosp Assoc 2000;36(2):125–132.', url: 'https://pubmed.ncbi.nlm.nih.gov/10730622/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Kittleson MD. Acquired Heart and Blood Vessel Disorders in Dogs. MSD Veterinary Manual, Pet Owner Version (full review Jun 2018, last updated Nov 2025).', url: 'https://www.msdvetmanual.com/dog-owners/heart-and-blood-vessel-disorders-of-dogs/acquired-heart-and-blood-vessel-disorders-in-dogs', label: 'msdvetmanual.com' }
+    ],
+    metaDesc: {
+      fi: "Koiran sydänvika ja sydämen vajaatoiminta: oireet, hengenvetojen laskeminen kotona, milloin soittaa heti, hoito ja elinikä vajaatoiminnan alettua.",
+      sv: "Hjärtsjukdom hos hund: symtomen, att räkna andetagen hemma, när du ska ringa genast, behandling och livslängd efter hjärtsvikt.",
+      en: "Heart disease in dogs: the signs, counting breaths at home, when to call straight away, treatment and life expectancy after heart failure."
+    },
+    seoTitle: { fi: "Koiran sydänvika ja sydämen vajaatoiminta: oireet ja elinikä", sv: "Hjärtsjukdom hos hund – symtom, hjärtsvikt och livslängd", en: "Heart Disease in Dogs: Signs, Heart Failure, Life Expectancy" }
+  },
+  {
     slug: 'koiran-allergia',
     slugSv: 'allergi-hund',
     slugEn: 'dog-allergies',
@@ -2411,8 +2443,9 @@ const relatedArticles = {
   'kissan-allergia': ['ruoka-allergiat', 'kissan-astma', 'koiran-ja-kissan-turkinhoito'],
   'kissan-astma': ['kissan-allergia', 'kissaystävällinen-klinikka', 'koira-yskii'],
   'koiran-allergia': ['ruoka-allergiat', 'koiran-hotspot', 'koiran-korvatulehdus'],
-  'avoin-valtimotiehyt-pda': ['koira-yskii', 'anestesiaturvallisuus', 'kipulääkeinfuusio'],
-  'koira-yskii': ['avoin-valtimotiehyt-pda', 'rokotukset', 'myrkytys'],
+  'koiran-sydanvika': ['koira-yskii', 'avoin-valtimotiehyt-pda', 'munuaisten-vajaatoiminta'],
+  'avoin-valtimotiehyt-pda': ['koiran-sydanvika', 'koira-yskii', 'anestesiaturvallisuus'],
+  'koira-yskii': ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'rokotukset'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
   'koira-pelkaa-ilotulitusta': ['myrkytys', 'kissaystävällinen-klinikka', 'koira-ontuu'],
   'rotanmyrkky-ja-hiirenmyrkky': ['myrkytys', 'kissalle-myrkylliset-kasvit', 'ksylitolimyrkytys'],
@@ -2465,6 +2498,7 @@ const articleToServices = {
   'kissan-allergia': ['ihotaudit', 'rehumyynti'],
   'kissan-astma': ['rontgen', 'sisataudit'],
   'koiran-allergia': ['ihotaudit', 'rehumyynti'],
+  'koiran-sydanvika': ['sydantutkimukset', 'rontgen'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -3737,7 +3771,7 @@ const servicePages = [
         { q: "Does heart medication need to be given for life?", a: "Yes, heart-disease medication is usually lifelong. The role of the medication is to slow disease progression, ease symptoms and improve quality of life — it does not cure the disease itself. Suddenly stopping medication can lead to rapid deterioration." },
       ],
     },
-    relatedArticles: ['avoin-valtimotiehyt-pda', 'anestesiaturvallisuus'],
+    relatedArticles: ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'anestesiaturvallisuus'],
     schemaService: 'Veterinary Cardiology',
     offers: { lowPrice: '37', highPrice: '476' },
     faq: [
