@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 101 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 102 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -1972,6 +1972,11 @@ Health
 #### Dog and Cat Vaccination Schedule — Puppies, Kittens and Adults
 
 Vaccinations protect pets from serious infectious diseases. Vaccination protocols vary and change over time. We follo...
+Health
+
+#### Cat Flu — Sneezing, Runny Eyes and Treatment
+
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria c...
 Cat Health
 
 #### A Less Stressful Vet Visit for Your Cat — How We Help and How You Can Prepare
@@ -2580,6 +2585,11 @@ Emergency? Emergency vet in Vaasa →
 
 ### Related articles
 
+Health
+
+#### Cat Flu — Sneezing, Runny Eyes and Treatment
+
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria c...
 Anesthesia
 
 #### Anesthesia Safety — Statistics, Risks, and How We Minimize Them
@@ -3925,6 +3935,12 @@ Last updated: 2026-12-02
 
 Veterinary articles from the professionals
 Search articles...
+Health
+2.12.2026
+
+### Cat Flu — Sneezing, Runny Eyes and Treatment
+
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria can also play a part. It spreads easily and is most common in kittens, shelters and multi-cat homes. Most cats recover within three weeks.
 Health
 2.12.2026
 
@@ -5655,6 +5671,86 @@ Back to homepage
 
 ---
 
+# Cat Flu: Sneezing, Runny Eyes, Treatment and Care
+
+URL: https://elainklinikkasaari.fi/en/articles/cat-flu.html
+Last updated: 2026-12-02
+
+Health
+2.12.2026
+
+## Cat Flu — Sneezing, Runny Eyes and Treatment
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria can also play a part. It spreads easily and is most common in kittens, shelters and multi-cat homes. Most cats recover within three weeks.
+
+### Signs
+
+Typical signs are sneezing, a runny nose and watery or sticky eyes. Many cats have a fever, and a blocked nose or sore mouth puts them off food. Calicivirus can cause mouth ulcers and drooling; herpesvirus can cause an eye ulcer, so the cat squints.
+
+### When to See a Vet
+
+Book a visit within a day or two for a kitten, or for an adult cat whose signs last more than a few days or get worse. Call the same day if the eyes are glued shut, swollen or cloudy, your cat squints, a kitten is dull or stops eating, or an adult cat eats nothing for a day. Call straight away if your cat struggles to breathe, breathes with its mouth open, or is very weak or cold. Outside opening hours, call the regional emergency vet on 0600 399 299.
+
+### Diagnosis
+
+Cat flu is usually recognised from the signs. If it is severe, keeps coming back or affects several cats, we can send an eye or throat swab to an outside laboratory; results take a few days. Dye on the eye shows any ulcer.
+
+### Treatment
+
+Most cats get better with nursing care and pain relief. Antibiotics help only when bacteria are involved. An eye ulcer needs treatment, often against the herpesvirus. A cat that won’t eat or drink can get a drip and help with eating in our day care.
+
+### Home Care
+
+Wipe the eyes and nose with cotton wool dampened with clean water, a fresh piece for each eye. Offer soft, warmed, strong-smelling food. Keep your cat away from other cats. Never give human medicines or leftover eye drops: some are poisonous to cats or make an ulcer worse. We also sell a liquid supplement for cats with cat flu; ask us at the visit.
+
+### Can It Come Back?
+
+Most cats that catch herpesvirus carry it for life; stress, such as a move, can bring it back. After calicivirus, many cats spread it for weeks or months. Vaccination makes cat flu milder but does not stop infection. The cat flu vaccine is recommended for all cats, indoor cats too; a cat that meets other cats may need it every year.
+
+### Contact Us
+
+Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300.
+
+### Sources
+
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline herpesvirus infection (web guideline, updated by Boucraut-Baralon C, Thiry E; published 01-07-2009, last updated 14-05-2026) abcdcatsvets.org/guideline-for-feline-herpesvirus-infecti
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline calicivirus infection (web guideline, update authorised by Hofmann-Lehmann R and ABCD colleagues; published 01-01-2009, last updated 27-03-2025) abcdcatsvets.org/guideline-for-feline-calicivirus-infecti
+- Hofmann-Lehmann R, Hosie MJ, Hartmann K, Egberink H, Truyen U, Tasker S, et al. Calicivirus infection in cats. Viruses. 2022;14(5):937. doi:10.3390/v14050937 pmc.ncbi.nlm.nih.gov/PMC9145992
+- Gruffydd-Jones T, Addie D, Belák S, Boucraut-Baralon C, Egberink H, Frymus T, et al. Chlamydophila felis infection. ABCD guidelines on prevention and management. J Feline Med Surg. 2009;11(7):605-609. doi:10.1016/j.jfms.2009.05.009 pmc.ncbi.nlm.nih.gov/PMC11132279
+- Lappin MR, Blondeau J, Boothe D, Breitschwerdt EB, Guardabassi L, Lloyd DH, et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats: Antimicrobial Guidelines Working Group of the International Society for Companion Animal Infectious Diseases. J Vet Intern Med. 2017;31(2):279-294. doi:10.1111/jvim.14627 pmc.ncbi.nlm.nih.gov/PMC5354050
+- Squires RA, Crawford C, Marcondes M, Whitley N. 2024 guidelines for the vaccination of dogs and cats - compiled by the Vaccination Guidelines Group (VGG) of the World Small Animal Veterinary Association (WSAVA). J Small Anim Pract. 2024;65(5):277-316. doi:10.1111/jsap.13718 wsava.org
+- Egberink H, Frymus T, Hartmann K, Möstl K, Addie DD, Belák S, et al. Vaccination and antibody testing in cats. Viruses. 2022;14(8):1602. doi:10.3390/v14081602 pmc.ncbi.nlm.nih.gov/PMC9394466
+- Stiles J. Ocular manifestations of feline viral diseases. Vet J. 2014;201(2):166-173. doi:10.1016/j.tvjl.2013.11.018 pmc.ncbi.nlm.nih.gov/PMC7110540
+- International Cat Care. Cat flu – upper respiratory infection (first published 31-10-2024, updated 26-09-2025) icatcare.org/cat-flu-upper-respiratory-infection
+- International Cat Care. Cats and poisons (first published 18-07-2025, updated 26-09-2025) icatcare.org/cats-and-poisons
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Respiratory infections (updated June 2018) vet.cornell.edu/respiratory-infections
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Corneal ulcers vet.cornell.edu/corneal-ulcers
+- Tonozzi CC. Feline respiratory disease complex. Merck Veterinary Manual, professional version (full review Feb 2022, last modified Nov 2024) merckvetmanual.com
+- Gelatt KN. Disorders of the cornea in cats. MSD Veterinary Manual, pet owner version (full review Jul 2018, last modified Sep 2024) msdvetmanual.com
+Related services: Vaccinations · Day Care
+
+### Read also
+
+Health
+
+#### Dog and Cat Vaccination Schedule — Puppies, Kittens and Adults
+
+Vaccinations protect pets from serious infectious diseases. Vaccination protocols vary and change over time. We follo...
+Health
+
+#### Asthma in Cats — Coughing, Signs and Treatment
+
+Asthma is a long-term inflammation of the airways in a cat’s lungs. The airways swell, tighten and make extra mucus,...
+Health
+
+#### Allergies in Cats — Signs, Causes and Treatment
+
+Allergy is one of the most common reasons a cat itches. The cat’s immune system overreacts to something harmless, suc...
+Back to homepage
+
+---
+
 # Hypothyroidism in Dogs: Signs, Diagnosis, Treatment
 
 URL: https://elainklinikkasaari.fi/en/articles/dog-hypothyroidism.html
@@ -6025,11 +6121,11 @@ Cat Health
 #### A Less Stressful Vet Visit for Your Cat — How We Help and How You Can Prepare
 
 A vet visit is a stressful experience for many cats. An unfamiliar environment, strange smells, the presence of dogs...
-Pet Health
+Health
 
-#### Dog Coughing – Causes, When to See a Vet and Treatment
+#### Cat Flu — Sneezing, Runny Eyes and Treatment
 
-An occasional cough, for example after drinking too fast, is usually harmless. A cough that keeps coming back, gets w...
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria c...
 Back to homepage
 
 ---
@@ -8379,6 +8475,11 @@ Related services: Vaccinations · Microchipping
 
 Health
 
+#### Cat Flu — Sneezing, Runny Eyes and Treatment
+
+Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria c...
+Health
+
 #### Fever in Dogs and Cats — Normal Temperature and How to Measure It
 
 A healthy dog’s or cat’s temperature is about 38–39 °C. Above about 39.5 °C is a fever. A warm or dry nose doesn’t sh...
@@ -8387,11 +8488,6 @@ Cat Health
 #### A Less Stressful Vet Visit for Your Cat — How We Help and How You Can Prepare
 
 A vet visit is a stressful experience for many cats. An unfamiliar environment, strange smells, the presence of dogs...
-Emergency
-
-#### Adder Bite — Finland's Only Venomous Snake Bite in Pets
-
-The European adder (Vipera berus) is Finland’s only venomous snake and lives across almost the whole country, includi...
 Back to homepage
 
 ---

@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 107 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 108 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2166,6 +2166,11 @@ Terveys
 #### Koiran ja kissan rokotusohjelma – pennut ja aikuiset
 
 Rokotukset suojaavat lemmikkiä vakavilta tartuntataudeilta. Rokotuskäytännöt vaihtelevat ja muuttuvat ajan myötä. Nou...
+Terveys
+
+#### Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
+
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana vo...
 Kissojen terveys
 
 #### Vähemmän stressiä kissan eläinlääkärikäyntiin – näin autamme ja näin voit valmistautua
@@ -2781,6 +2786,11 @@ Kiireellinen tapaus? Päivystävä eläinlääkäri Vaasassa →
 
 ### Aiheeseen liittyvät artikkelit
 
+Terveys
+
+#### Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
+
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana vo...
 Anestesia
 
 #### Anestesiaturvallisuus – tilastot, riskit ja miten minimoimme ne
@@ -4254,6 +4264,12 @@ Last updated: 2026-12-02
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+2.12.2026
+
+### Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
+
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana voi olla myös bakteereja. Tauti tarttuu helposti, ja sitä esiintyy eniten kissanpennuilla, löytöeläinkodeissa ja monen kissan kodeissa. Useimmat kissat toipuvat kolmen viikon kuluessa.
 Terveys
 2.12.2026
 
@@ -5984,6 +6000,86 @@ Takaisin etusivulle
 
 ---
 
+# Kissanuha eli kissaflunssa: aivastelu, oireet ja hoito
+
+URL: https://elainklinikkasaari.fi/articles/kissaflunssa.html
+Last updated: 2026-12-02
+
+Terveys
+2.12.2026
+
+## Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana voi olla myös bakteereja. Tauti tarttuu helposti, ja sitä esiintyy eniten kissanpennuilla, löytöeläinkodeissa ja monen kissan kodeissa. Useimmat kissat toipuvat kolmen viikon kuluessa.
+
+### Oireet
+
+Tyypillisesti kissa aivastelee, sen nenä vuotaa ja silmät vetistävät tai rähmivät. Monella kissalla on kuumetta, ja tukkoinen nenä tai kipeä suu vie ruokahalun. Calicivirus voi aiheuttaa suun haavaumia ja kuolaamista. Herpesvirus voi aiheuttaa silmän haavauman, jolloin kissa siristää silmiään.
+
+### Milloin eläinlääkäriin
+
+Varaa aika päivän tai kahden sisällä, jos kissanpennulla on oireita tai jos aikuisen kissan oireet kestävät yli muutaman päivän tai pahenevat. Soita saman päivän aikana, jos silmät ovat liimautuneet kiinni, turvoksissa tai sameat, jos kissasi siristää silmiään, jos pentu on vetämätön tai lakkaa syömästä tai jos aikuinen kissa ei syö mitään vuorokauteen. Soita heti, jos kissasi hengittää vaivalloisesti tai suu auki tai jos se on hyvin heikko tai kylmä. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.
+
+### Diagnoosi
+
+Kissanuha tunnistetaan yleensä oireista. Jos tauti on vaikea, uusiutuu toistuvasti tai sitä sairastaa useampi kissa, voimme lähettää silmästä tai kurkusta otetun vanupuikkonäytteen ulkopuoliseen laboratorioon. Tulosten saamiseen menee muutama päivä. Silmään laitettava väriaine näyttää mahdollisen haavauman.
+
+### Hoito
+
+Useimmat kissat paranevat hyvällä hoidolla ja kipulääkityksellä. Antibiooteista on apua vain, kun taudissa on mukana bakteereja. Silmän haavauma vaatii hoitoa, joka kohdistuu usein herpesvirukseen. Jos kissa ei syö tai juo, se voi saada päivähoidossamme tiputuksen ja apua syömiseen.
+
+### Kotihoito
+
+Pyyhi silmät ja nenä puhtaalla vedellä kostutetulla vanulla ja ota kummallekin silmälle uusi pala. Tarjoa pehmeää, lämmitettyä ja voimakkaasti tuoksuvaa ruokaa. Pidä kissasi erillään muista kissoista. Älä koskaan anna kissallesi ihmisille tarkoitettuja lääkkeitä tai ylijääneitä silmätippoja: jotkin niistä ovat kissoille myrkyllisiä tai pahentavat haavaumaa. Myymme myös kissanuhaa sairastaville kissoille tarkoitettua nestemäistä ravintolisää. Kysy siitä käynnin yhteydessä.
+
+### Voiko kissanuha uusiutua?
+
+Useimmat herpesvirustartunnan saaneet kissat kantavat virusta loppuelämänsä. Stressi, esimerkiksi muutto, voi saada taudin uusiutumaan. Calicivirustartunnan jälkeen moni kissa levittää virusta viikkojen tai kuukausien ajan. Rokote lieventää calici- ja herpesvirusten aiheuttamaa kissanuhaa, mutta se ei estä tartuntaa. Kissanuharokotetta suositellaan kaikille kissoille, myös sisäkissoille. Kissa, joka on tekemisissä muiden kissojen kanssa, voi tarvita rokotuksen joka vuosi.
+
+### Ota yhteyttä
+
+Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.
+
+### Lähteet
+
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline herpesvirus infection (web guideline, updated by Boucraut-Baralon C, Thiry E; published 01-07-2009, last updated 14-05-2026) abcdcatsvets.org/guideline-for-feline-herpesvirus-infecti
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline calicivirus infection (web guideline, update authorised by Hofmann-Lehmann R and ABCD colleagues; published 01-01-2009, last updated 27-03-2025) abcdcatsvets.org/guideline-for-feline-calicivirus-infecti
+- Hofmann-Lehmann R, Hosie MJ, Hartmann K, Egberink H, Truyen U, Tasker S, et al. Calicivirus infection in cats. Viruses. 2022;14(5):937. doi:10.3390/v14050937 pmc.ncbi.nlm.nih.gov/PMC9145992
+- Gruffydd-Jones T, Addie D, Belák S, Boucraut-Baralon C, Egberink H, Frymus T, et al. Chlamydophila felis infection. ABCD guidelines on prevention and management. J Feline Med Surg. 2009;11(7):605-609. doi:10.1016/j.jfms.2009.05.009 pmc.ncbi.nlm.nih.gov/PMC11132279
+- Lappin MR, Blondeau J, Boothe D, Breitschwerdt EB, Guardabassi L, Lloyd DH, et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats: Antimicrobial Guidelines Working Group of the International Society for Companion Animal Infectious Diseases. J Vet Intern Med. 2017;31(2):279-294. doi:10.1111/jvim.14627 pmc.ncbi.nlm.nih.gov/PMC5354050
+- Squires RA, Crawford C, Marcondes M, Whitley N. 2024 guidelines for the vaccination of dogs and cats - compiled by the Vaccination Guidelines Group (VGG) of the World Small Animal Veterinary Association (WSAVA). J Small Anim Pract. 2024;65(5):277-316. doi:10.1111/jsap.13718 wsava.org
+- Egberink H, Frymus T, Hartmann K, Möstl K, Addie DD, Belák S, et al. Vaccination and antibody testing in cats. Viruses. 2022;14(8):1602. doi:10.3390/v14081602 pmc.ncbi.nlm.nih.gov/PMC9394466
+- Stiles J. Ocular manifestations of feline viral diseases. Vet J. 2014;201(2):166-173. doi:10.1016/j.tvjl.2013.11.018 pmc.ncbi.nlm.nih.gov/PMC7110540
+- International Cat Care. Cat flu – upper respiratory infection (first published 31-10-2024, updated 26-09-2025) icatcare.org/cat-flu-upper-respiratory-infection
+- International Cat Care. Cats and poisons (first published 18-07-2025, updated 26-09-2025) icatcare.org/cats-and-poisons
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Respiratory infections (updated June 2018) vet.cornell.edu/respiratory-infections
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Corneal ulcers vet.cornell.edu/corneal-ulcers
+- Tonozzi CC. Feline respiratory disease complex. Merck Veterinary Manual, professional version (full review Feb 2022, last modified Nov 2024) merckvetmanual.com
+- Gelatt KN. Disorders of the cornea in cats. MSD Veterinary Manual, pet owner version (full review Jul 2018, last modified Sep 2024) msdvetmanual.com
+Aiheeseen liittyvät palvelumme: Rokotukset · Päivähoito
+
+### Lue myös
+
+Terveys
+
+#### Koiran ja kissan rokotusohjelma – pennut ja aikuiset
+
+Rokotukset suojaavat lemmikkiä vakavilta tartuntataudeilta. Rokotuskäytännöt vaihtelevat ja muuttuvat ajan myötä. Nou...
+Terveys
+
+#### Kissan astma – yskä, oireet ja hoito
+
+Kissan astma on keuhkojen hengitysteiden pitkäaikainen tulehdus. Hengitystiet turpoavat, supistuvat ja tuottavat ylim...
+Terveys
+
+#### Kissan allergia – oireet, syyt ja hoito
+
+Allergia on yksi yleisimmistä kissan kutinan syistä. Allergiassa kissan immuunijärjestelmä reagoi liian voimakkaasti...
+Takaisin etusivulle
+
+---
+
 # Koiran kilpirauhasen vajaatoiminta: oireet ja hoito
 
 URL: https://elainklinikkasaari.fi/articles/koiran-kilpirauhasen-vajaatoiminta.html
@@ -6354,11 +6450,11 @@ Kissojen terveys
 #### Vähemmän stressiä kissan eläinlääkärikäyntiin – näin autamme ja näin voit valmistautua
 
 Eläinlääkärikäynti on monelle kissalle stressaava kokemus. Vieras ympäristö, oudot hajut, koirien läsnäolo ja se, ett...
-Lemmikkien terveys
+Terveys
 
-#### Koira yskii – syyt, milloin eläinlääkäriin ja hoito
+#### Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
 
-Kun koira yskii vain joskus, esimerkiksi liian nopeasti juotuaan, se on yleensä vaaratonta. Jos koiran yskä uusiutuu,...
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana vo...
 Takaisin etusivulle
 
 ---
@@ -8708,6 +8804,11 @@ Aiheeseen liittyvät palvelumme: Rokotukset · Mikrosirutus
 
 Terveys
 
+#### Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito
+
+Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana vo...
+Terveys
+
 #### Koiran ja kissan kuume – normaali lämpö ja sen mittaaminen
 
 Terveen koiran tai kissan ruumiinlämpö on noin 38–39 °C. Kun lämpö on yli noin 39,5 °C, lemmikillä on kuumetta. Lämmi...
@@ -8716,11 +8817,6 @@ Kissojen terveys
 #### Vähemmän stressiä kissan eläinlääkärikäyntiin – näin autamme ja näin voit valmistautua
 
 Eläinlääkärikäynti on monelle kissalle stressaava kokemus. Vieras ympäristö, oudot hajut, koirien läsnäolo ja se, ett...
-Päivystys
-
-#### Kyynpurema – Suomen ainoan myrkyllisen käärmeen purema lemmikille
-
-Kyy (Vipera berus) on Suomen ainoa myrkyllinen käärme, ja sitä tavataan lähes koko maassa, myös Pohjanmaalla. Puremia...
 Takaisin etusivulle
 
 ---

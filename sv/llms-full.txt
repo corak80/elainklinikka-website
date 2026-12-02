@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 101 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 102 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -1962,6 +1962,11 @@ Hälsa
 #### Vaccinationsprogram för hund och katt – valpar, kattungar och vuxna djur
 
 Vaccinationer skyddar husdjur mot allvarliga smittsamma sjukdomar. Vaccinationsprogrammen varierar och ändras med tid...
+Hälsa
+
+#### Kattsnuva – nysningar, rinnande ögon och behandling
+
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och b...
 Katthälsa
 
 #### Ett mindre stressande veterinärbesök för katten – så hjälper vi och så kan du förbereda dig
@@ -2571,6 +2576,11 @@ Akut fall? Jourveterinär i Vasa →
 
 ### Relaterade artiklar
 
+Hälsa
+
+#### Kattsnuva – nysningar, rinnande ögon och behandling
+
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och b...
 Anestesi
 
 #### Anestesisäkerhet – statistik, risker och hur vi minimerar dem
@@ -3915,6 +3925,12 @@ Last updated: 2026-12-02
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+2.12.2026
+
+### Kattsnuva – nysningar, rinnande ögon och behandling
+
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och bakterier kan också spela in. Den smittar lätt och är vanligast hos kattungar, på djurhem och i hem med flera katter. De flesta katter tillfrisknar inom tre veckor.
 Hälsa
 2.12.2026
 
@@ -5645,6 +5661,86 @@ Tillbaka till startsidan
 
 ---
 
+# Kattsnuva: nysningar, rinnande ögon, behandling och vård
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/kattsnuva.html
+Last updated: 2026-12-02
+
+Hälsa
+2.12.2026
+
+## Kattsnuva – nysningar, rinnande ögon och behandling
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och bakterier kan också spela in. Den smittar lätt och är vanligast hos kattungar, på djurhem och i hem med flera katter. De flesta katter tillfrisknar inom tre veckor.
+
+### Symtom
+
+Typiska symtom är att katten nyser, har rinnande näsa och rinnande eller kladdiga ögon. Många katter har feber, och en täppt näsa eller en öm mun gör att de tappar aptiten. Calicivirus kan ge sår i munnen och dregling; herpesvirus kan ge ett hornhinnesår, och då kisar katten.
+
+### När du ska till veterinären
+
+Boka tid inom en dag eller två om en kattunge har symtom, eller om symtomen hos en vuxen katt varar längre än några dagar eller blir värre. Ring samma dag om ögonen är igenklistrade, svullna eller grumliga, om katten kisar, om en kattunge är hängig eller slutar äta, eller om en vuxen katt inte har ätit något på ett dygn. Ring genast om din katt andas med öppen mun, har svårt att andas eller är mycket svag eller kall. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.
+
+### Diagnos
+
+Kattsnuva går vanligen att känna igen på symtomen. Om sjukdomen är svår, återkommer gång på gång eller drabbar flera katter, kan vi skicka ett pinnprov från ögat eller svalget till ett externt laboratorium; svaret tar några dagar. Ett färgämne på ögat visar om det finns ett hornhinnesår.
+
+### Behandling
+
+De flesta katter blir bättre med omvårdnad och smärtlindring. Antibiotika hjälper bara när bakterier är inblandade. Ett hornhinnesår behöver behandling, ofta mot herpesviruset. En katt som inte vill äta eller dricka kan få dropp och hjälp att äta i vår dagvård.
+
+### Vård hemma
+
+Torka ögonen och näsan med en bomullstuss fuktad med rent vatten, och ta en ny tuss för varje öga. Ge katten mjukt, uppvärmt foder som doftar starkt. Håll katten borta från andra katter. Ge aldrig katten läkemedel för människor eller överblivna ögondroppar: vissa är giftiga för katter eller förvärrar ett hornhinnesår. Vi säljer också ett flytande kosttillskott för katter med kattsnuva; fråga oss om det vid besöket.
+
+### Kan kattsnuvan komma tillbaka?
+
+De flesta katter som smittas av herpesvirus bär på viruset hela livet; stress, till exempel en flytt, kan få kattsnuvan att komma tillbaka. Efter en calicivirusinfektion sprider många katter viruset i veckor eller månader. Vaccination gör sjukdomen lindrigare men förhindrar inte smitta. Vaccinet mot kattsnuva rekommenderas för alla katter, även innekatter; en katt som träffar andra katter kan behöva det varje år.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.
+
+### Källor
+
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline herpesvirus infection (web guideline, updated by Boucraut-Baralon C, Thiry E; published 01-07-2009, last updated 14-05-2026) abcdcatsvets.org/guideline-for-feline-herpesvirus-infecti
+- European Advisory Board on Cat Diseases (ABCD). Guideline for feline calicivirus infection (web guideline, update authorised by Hofmann-Lehmann R and ABCD colleagues; published 01-01-2009, last updated 27-03-2025) abcdcatsvets.org/guideline-for-feline-calicivirus-infecti
+- Hofmann-Lehmann R, Hosie MJ, Hartmann K, Egberink H, Truyen U, Tasker S, et al. Calicivirus infection in cats. Viruses. 2022;14(5):937. doi:10.3390/v14050937 pmc.ncbi.nlm.nih.gov/PMC9145992
+- Gruffydd-Jones T, Addie D, Belák S, Boucraut-Baralon C, Egberink H, Frymus T, et al. Chlamydophila felis infection. ABCD guidelines on prevention and management. J Feline Med Surg. 2009;11(7):605-609. doi:10.1016/j.jfms.2009.05.009 pmc.ncbi.nlm.nih.gov/PMC11132279
+- Lappin MR, Blondeau J, Boothe D, Breitschwerdt EB, Guardabassi L, Lloyd DH, et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats: Antimicrobial Guidelines Working Group of the International Society for Companion Animal Infectious Diseases. J Vet Intern Med. 2017;31(2):279-294. doi:10.1111/jvim.14627 pmc.ncbi.nlm.nih.gov/PMC5354050
+- Squires RA, Crawford C, Marcondes M, Whitley N. 2024 guidelines for the vaccination of dogs and cats - compiled by the Vaccination Guidelines Group (VGG) of the World Small Animal Veterinary Association (WSAVA). J Small Anim Pract. 2024;65(5):277-316. doi:10.1111/jsap.13718 wsava.org
+- Egberink H, Frymus T, Hartmann K, Möstl K, Addie DD, Belák S, et al. Vaccination and antibody testing in cats. Viruses. 2022;14(8):1602. doi:10.3390/v14081602 pmc.ncbi.nlm.nih.gov/PMC9394466
+- Stiles J. Ocular manifestations of feline viral diseases. Vet J. 2014;201(2):166-173. doi:10.1016/j.tvjl.2013.11.018 pmc.ncbi.nlm.nih.gov/PMC7110540
+- International Cat Care. Cat flu – upper respiratory infection (first published 31-10-2024, updated 26-09-2025) icatcare.org/cat-flu-upper-respiratory-infection
+- International Cat Care. Cats and poisons (first published 18-07-2025, updated 26-09-2025) icatcare.org/cats-and-poisons
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Respiratory infections (updated June 2018) vet.cornell.edu/respiratory-infections
+- Cornell Feline Health Center, Cornell University College of Veterinary Medicine. Corneal ulcers vet.cornell.edu/corneal-ulcers
+- Tonozzi CC. Feline respiratory disease complex. Merck Veterinary Manual, professional version (full review Feb 2022, last modified Nov 2024) merckvetmanual.com
+- Gelatt KN. Disorders of the cornea in cats. MSD Veterinary Manual, pet owner version (full review Jul 2018, last modified Sep 2024) msdvetmanual.com
+Relaterade tjänster: Vaccinationer · Dagvård
+
+### Läs också
+
+Hälsa
+
+#### Vaccinationsprogram för hund och katt – valpar, kattungar och vuxna djur
+
+Vaccinationer skyddar husdjur mot allvarliga smittsamma sjukdomar. Vaccinationsprogrammen varierar och ändras med tid...
+Hälsa
+
+#### Astma hos katt – hosta, symtom och behandling
+
+Astma är en långvarig inflammation i luftvägarna i kattens lungor. Luftvägarna svullnar, drar ihop sig och bildar ext...
+Hälsa
+
+#### Allergi hos katt – symtom, orsaker och behandling
+
+Allergi är en av de vanligaste orsakerna till klåda hos katter. Kattens immunförsvar överreagerar på något ofarligt,...
+Tillbaka till startsidan
+
+---
+
 # Hypotyreos hos hund – symtom, diagnos och behandling
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/hypotyreos-hund.html
@@ -6015,11 +6111,11 @@ Katthälsa
 #### Ett mindre stressande veterinärbesök för katten – så hjälper vi och så kan du förbereda dig
 
 Ett veterinärbesök är en stressande upplevelse för många katter. En främmande miljö, okända lukter, hundar i närheten...
-Husdjurshälsa
+Hälsa
 
-#### Hunden hostar – orsaker, när till veterinären och behandling
+#### Kattsnuva – nysningar, rinnande ögon och behandling
 
-Om hunden hostar någon enstaka gång, till exempel efter att ha druckit för snabbt, är det oftast ofarligt. En hosta s...
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och b...
 Tillbaka till startsidan
 
 ---
@@ -8369,6 +8465,11 @@ Relaterade tjänster: Vaccinationer · Mikrochipning
 
 Hälsa
 
+#### Kattsnuva – nysningar, rinnande ögon och behandling
+
+Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och b...
+Hälsa
+
 #### Feber hos hund och katt – normal temperatur och hur du mäter den
 
 En frisk hund eller katt har en kroppstemperatur på ungefär 38–39 °C. Över ungefär 39,5 °C är det feber. En varm elle...
@@ -8377,11 +8478,6 @@ Katthälsa
 #### Ett mindre stressande veterinärbesök för katten – så hjälper vi och så kan du förbereda dig
 
 Ett veterinärbesök är en stressande upplevelse för många katter. En främmande miljö, okända lukter, hundar i närheten...
-Akutvård
-
-#### Huggormsbett – bett av Finlands enda giftiga orm
-
-Huggormen (Vipera berus) är Finlands enda giftiga orm och finns i nästan hela landet, också i Österbotten. Bett sker...
 Tillbaka till startsidan
 
 ---

@@ -2529,6 +2529,88 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
   },
 
+  // Article: cat flu (new 2026-12)
+  "article.catflu.title": {
+    fi: "Kissanuha eli kissaflunssa – aivastelu, rähmivät silmät ja hoito",
+    sv: "Kattsnuva – nysningar, rinnande ögon och behandling",
+    en: "Cat Flu — Sneezing, Runny Eyes and Treatment"
+  },
+  "article.catflu.intro": {
+    fi: "Kissanuha on nenän, silmien ja kurkun infektio, jonka aiheuttaa yleensä kissan herpesvirus tai calicivirus. Mukana voi olla myös bakteereja. Tauti tarttuu helposti, ja sitä esiintyy eniten kissanpennuilla, löytöeläinkodeissa ja monen kissan kodeissa. Useimmat kissat toipuvat kolmen viikon kuluessa.",
+    sv: "Kattsnuva är en infektion i näsa, ögon och svalg. Den orsakas vanligen av felint herpesvirus eller calicivirus, och bakterier kan också spela in. Den smittar lätt och är vanligast hos kattungar, på djurhem och i hem med flera katter. De flesta katter tillfrisknar inom tre veckor.",
+    en: "Cat flu is an infection of the nose, eyes and throat, usually caused by feline herpesvirus or calicivirus; bacteria can also play a part. It spreads easily and is most common in kittens, shelters and multi-cat homes. Most cats recover within three weeks."
+  },
+  "article.catflu.signs.title": {
+    fi: "Oireet",
+    sv: "Symtom",
+    en: "Signs"
+  },
+  "article.catflu.signs.text": {
+    fi: "Tyypillisesti kissa aivastelee, sen nenä vuotaa ja silmät vetistävät tai rähmivät. Monella kissalla on kuumetta, ja tukkoinen nenä tai kipeä suu vie ruokahalun. Calicivirus voi aiheuttaa suun haavaumia ja kuolaamista. Herpesvirus voi aiheuttaa silmän haavauman, jolloin kissa siristää silmiään.",
+    sv: "Typiska symtom är att katten nyser, har rinnande näsa och rinnande eller kladdiga ögon. Många katter har feber, och en täppt näsa eller en öm mun gör att de tappar aptiten. Calicivirus kan ge sår i munnen och dregling; herpesvirus kan ge ett hornhinnesår, och då kisar katten.",
+    en: "Typical signs are sneezing, a runny nose and watery or sticky eyes. Many cats have a fever, and a blocked nose or sore mouth puts them off food. Calicivirus can cause mouth ulcers and drooling; herpesvirus can cause an eye ulcer, so the cat squints."
+  },
+  "article.catflu.vet.title": {
+    fi: "Milloin eläinlääkäriin",
+    sv: "När du ska till veterinären",
+    en: "When to See a Vet"
+  },
+  "article.catflu.vet.text": {
+    fi: "Varaa aika päivän tai kahden sisällä, jos kissanpennulla on oireita tai jos aikuisen kissan oireet kestävät yli muutaman päivän tai pahenevat. Soita saman päivän aikana, jos silmät ovat liimautuneet kiinni, turvoksissa tai sameat, jos kissasi siristää silmiään, jos pentu on vetämätön tai lakkaa syömästä tai jos aikuinen kissa ei syö mitään vuorokauteen. Soita heti, jos kissasi hengittää vaivalloisesti tai suu auki tai jos se on hyvin heikko tai kylmä. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Boka tid inom en dag eller två om en kattunge har symtom, eller om symtomen hos en vuxen katt varar längre än några dagar eller blir värre. Ring samma dag om ögonen är igenklistrade, svullna eller grumliga, om katten kisar, om en kattunge är hängig eller slutar äta, eller om en vuxen katt inte har ätit något på ett dygn. Ring genast om din katt andas med öppen mun, har svårt att andas eller är mycket svag eller kall. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "Book a visit within a day or two for a kitten, or for an adult cat whose signs last more than a few days or get worse. Call the same day if the eyes are glued shut, swollen or cloudy, your cat squints, a kitten is dull or stops eating, or an adult cat eats nothing for a day. Call straight away if your cat struggles to breathe, breathes with its mouth open, or is very weak or cold. Outside opening hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.catflu.diagnosis.title": {
+    fi: "Diagnoosi",
+    sv: "Diagnos",
+    en: "Diagnosis"
+  },
+  "article.catflu.diagnosis.text": {
+    fi: "Kissanuha tunnistetaan yleensä oireista. Jos tauti on vaikea, uusiutuu toistuvasti tai sitä sairastaa useampi kissa, voimme lähettää silmästä tai kurkusta otetun vanupuikkonäytteen ulkopuoliseen laboratorioon. Tulosten saamiseen menee muutama päivä. Silmään laitettava väriaine näyttää mahdollisen haavauman.",
+    sv: "Kattsnuva går vanligen att känna igen på symtomen. Om sjukdomen är svår, återkommer gång på gång eller drabbar flera katter, kan vi skicka ett pinnprov från ögat eller svalget till ett externt laboratorium; svaret tar några dagar. Ett färgämne på ögat visar om det finns ett hornhinnesår.",
+    en: "Cat flu is usually recognised from the signs. If it is severe, keeps coming back or affects several cats, we can send an eye or throat swab to an outside laboratory; results take a few days. Dye on the eye shows any ulcer."
+  },
+  "article.catflu.treatment.title": {
+    fi: "Hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.catflu.treatment.text": {
+    fi: "Useimmat kissat paranevat hyvällä hoidolla ja kipulääkityksellä. Antibiooteista on apua vain, kun taudissa on mukana bakteereja. Silmän haavauma vaatii hoitoa, joka kohdistuu usein herpesvirukseen. Jos kissa ei syö tai juo, se voi saada päivähoidossamme tiputuksen ja apua syömiseen.",
+    sv: "De flesta katter blir bättre med omvårdnad och smärtlindring. Antibiotika hjälper bara när bakterier är inblandade. Ett hornhinnesår behöver behandling, ofta mot herpesviruset. En katt som inte vill äta eller dricka kan få dropp och hjälp att äta i vår dagvård.",
+    en: "Most cats get better with nursing care and pain relief. Antibiotics help only when bacteria are involved. An eye ulcer needs treatment, often against the herpesvirus. A cat that won’t eat or drink can get a drip and help with eating in our day care."
+  },
+  "article.catflu.homecare.title": {
+    fi: "Kotihoito",
+    sv: "Vård hemma",
+    en: "Home Care"
+  },
+  "article.catflu.homecare.text": {
+    fi: "Pyyhi silmät ja nenä puhtaalla vedellä kostutetulla vanulla ja ota kummallekin silmälle uusi pala. Tarjoa pehmeää, lämmitettyä ja voimakkaasti tuoksuvaa ruokaa. Pidä kissasi erillään muista kissoista. Älä koskaan anna kissallesi ihmisille tarkoitettuja lääkkeitä tai ylijääneitä silmätippoja: jotkin niistä ovat kissoille myrkyllisiä tai pahentavat haavaumaa. Myymme myös kissanuhaa sairastaville kissoille tarkoitettua nestemäistä ravintolisää. Kysy siitä käynnin yhteydessä.",
+    sv: "Torka ögonen och näsan med en bomullstuss fuktad med rent vatten, och ta en ny tuss för varje öga. Ge katten mjukt, uppvärmt foder som doftar starkt. Håll katten borta från andra katter. Ge aldrig katten läkemedel för människor eller överblivna ögondroppar: vissa är giftiga för katter eller förvärrar ett hornhinnesår. Vi säljer också ett flytande kosttillskott för katter med kattsnuva; fråga oss om det vid besöket.",
+    en: "Wipe the eyes and nose with cotton wool dampened with clean water, a fresh piece for each eye. Offer soft, warmed, strong-smelling food. Keep your cat away from other cats. Never give human medicines or leftover eye drops: some are poisonous to cats or make an ulcer worse. We also sell a liquid supplement for cats with cat flu; ask us at the visit."
+  },
+  "article.catflu.prevention.title": {
+    fi: "Voiko kissanuha uusiutua?",
+    sv: "Kan kattsnuvan komma tillbaka?",
+    en: "Can It Come Back?"
+  },
+  "article.catflu.prevention.text": {
+    fi: "Useimmat herpesvirustartunnan saaneet kissat kantavat virusta loppuelämänsä. Stressi, esimerkiksi muutto, voi saada taudin uusiutumaan. Calicivirustartunnan jälkeen moni kissa levittää virusta viikkojen tai kuukausien ajan. Rokote lieventää calici- ja herpesvirusten aiheuttamaa kissanuhaa, mutta se ei estä tartuntaa. Kissanuharokotetta suositellaan kaikille kissoille, myös sisäkissoille. Kissa, joka on tekemisissä muiden kissojen kanssa, voi tarvita rokotuksen joka vuosi.",
+    sv: "De flesta katter som smittas av herpesvirus bär på viruset hela livet; stress, till exempel en flytt, kan få kattsnuvan att komma tillbaka. Efter en calicivirusinfektion sprider många katter viruset i veckor eller månader. Vaccination gör sjukdomen lindrigare men förhindrar inte smitta. Vaccinet mot kattsnuva rekommenderas för alla katter, även innekatter; en katt som träffar andra katter kan behöva det varje år.",
+    en: "Most cats that catch herpesvirus carry it for life; stress, such as a move, can bring it back. After calicivirus, many cats spread it for weeks or months. Vaccination makes cat flu milder but does not stop infection. The cat flu vaccine is recommended for all cats, indoor cats too; a cat that meets other cats may need it every year."
+  },
+  "article.catflu.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.catflu.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5368,6 +5450,7 @@ function setLanguage(lang) {
     'koiran-sydanvika': { sv: 'hjartsjukdom-hund', en: 'dog-heart-disease' },
     'patellaluksaatio': { sv: 'patellaluxation', en: 'patellar-luxation' },
     'koiran-kilpirauhasen-vajaatoiminta': { sv: 'hypotyreos-hund', en: 'dog-hypothyroidism' },
+    'kissaflunssa': { sv: 'kattsnuva', en: 'cat-flu' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },
