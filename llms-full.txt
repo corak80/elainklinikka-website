@@ -1847,7 +1847,7 @@ Koiran sydänultra eli sydämen ultraäänitutkimus (ekokardiografia) on kivuton
 
 ### Mitä sydänultrassa tutkitaan?
 
-Sydänultrassa mitataan sydämen kammioiden ja eteisten koko, seinämien paksuus ja sydänlihaksen supistumiskyky. Doppler-tutkimuksella nähdään verenvirtaus läppien läpi ja tunnistetaan läppävuodot ja ahtaumat. Mittaukset suhteutetaan koiran painoon, joten pienen ja ison koiran tulokset ovat vertailukelpoisia. Sydänultralla todetaan muun muassa mitraaliläpän rappeuma (MMVD), laajentuva kardiomyopatia (DCM), synnynnäiset sydänviat kuten avoin valtimotiehyt (PDA) ja aortta- tai keuhkovaltimoahtauma sekä kissojen hypertrofinen kardiomyopatia (HCM). Tutkimus kertoo myös, onko sydän jo laajentunut niin, että lääkitys kannattaa aloittaa.
+Sydänultrassa mitataan sydämen kammioiden ja eteisten koko, seinämien paksuus ja sydänlihaksen supistumiskyky. Doppler-tutkimuksella nähdään verenvirtaus läppien läpi ja tunnistetaan läppävuodot ja ahtaumat. Mittaukset suhteutetaan koiran painoon, joten pienen ja ison koiran tulokset ovat vertailukelpoisia. Sydänultralla todetaan muun muassa mitraaliläpän rappeuma (MMVD), laajentava kardiomyopatia (DCM), synnynnäiset sydänviat kuten avoin valtimotiehyt (PDA) ja aortta- tai keuhkovaltimoahtauma sekä kissojen hypertrofinen kardiomyopatia (HCM). Tutkimus kertoo myös, onko sydän jo laajentunut niin, että lääkitys kannattaa aloittaa.
 Sydämen ultraäänikuva 13-vuotiaasta koirasta, jolla on mitraaliläppäsairaus (MMVD, ACVIM-luokka C): mitraaliläpän liuskat ovat paksuuntuneet ja vasen eteinen on selvästi laajentunut. Kuva: Eläinklinikka Saari.
 
 ### Virallinen sydänultra koiralle (Kennelliitto)
@@ -1876,9 +1876,9 @@ Sydänultra kertoo sydämen rakenteesta, EKG sen sähköisestä toiminnasta. EKG
 
 ### Yleisimmät sydänsairaudet koirilla ja kissoilla
 
-Koirilla yleisin sydänsairaus on läppävian aiheuttama krooninen mitraaliläppäsairaus (MMVD), joka on erityisen yleinen pienikokoisilla roduilla ja cavalier kingcharlesinspanielilla. Isokokoisilla roduilla (dobermann, isot mäyräkoirat, newfoundlandinkoira) yleisempi on laajentuva kardiomyopatia (DCM), joka heikentää sydänlihaksen supistumiskykyä. Kissoilla yleisin sydänsairaus on hypertrofinen kardiomyopatia (HCM), jossa sydänlihas paksuuntuu liikaa ja vaikeuttaa verenkiertoa – Maine Coon ja ragdoll ovat erityisiä riskirotuja. Jokainen sairaus voidaan todeta sydänultralla ja aloittaa oikea-aikainen hoito.
+Koirilla yleisin sydänsairaus on läppävian aiheuttama krooninen mitraaliläppäsairaus (MMVD), joka on erityisen yleinen pienikokoisilla roduilla ja cavalier kingcharlesinspanielilla. Isokokoisilla roduilla (dobermann, isot mäyräkoirat, newfoundlandinkoira) yleisempi on laajentava kardiomyopatia (DCM), joka heikentää sydänlihaksen supistumiskykyä. Kissoilla yleisin sydänsairaus on hypertrofinen kardiomyopatia (HCM), jossa sydänlihas paksuuntuu liikaa ja vaikeuttaa verenkiertoa – Maine Coon ja ragdoll ovat erityisiä riskirotuja. Jokainen sairaus voidaan todeta sydänultralla ja aloittaa oikea-aikainen hoito.
 Väridopplerkuva 13-vuotiaan koiran sydämestä mitraaliläppäsairaudessa (MMVD): läpän vuoto näkyy kirjavana suihkuna, joka suuntautuu laajentuneeseen vasempaan eteiseen. Kuva: Eläinklinikka Saari.
-Koiran rintakehän sivusuuntainen röntgenkuva: sydämen varjo on suurentunut koiralla, jolla on laajentuvan kardiomyopatian (DCM) kaltainen sydänmuutos. Kuva: Eläinklinikka Saari.
+Koiran rintakehän sivusuuntainen röntgenkuva: sydämen varjo on suurentunut koiralla, jolla on laajentavan kardiomyopatian (DCM) kaltainen sydänmuutos. Kuva: Eläinklinikka Saari.
 
 ### Lääkehoito ja seuranta
 
