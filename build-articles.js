@@ -2666,6 +2666,8 @@ const serviceMeta = {
   kuntoutus: { fi: 'Hyvinvointi ja kuntoutus', sv: 'Välbefinnande och rehabilitering', en: 'Wellness and Rehabilitation',
                       pathFi: '/palvelut/kuntoutus/', pathSv: '/sv/tjanster/rehabilitering/', pathEn: '/en/services/rehabilitation/' },
   // Added 2026-11-25: these slugs were used in articleToServices but had no entry, so their links were silently dropped
+  silmataudit:    { fi: 'Silmätaudit', sv: 'Ögonsjukdomar', en: 'Ophthalmology',
+                    pathFi: '/palvelut/silmataudit/', pathSv: '/sv/tjanster/ogonsjukdomar/', pathEn: '/en/services/ophthalmology/' },
   paivahoito:     { fi: 'Päivähoito', sv: 'Dagvård', en: 'Day Care',
                     pathFi: '/palvelut/paivahoito/', pathSv: '/sv/tjanster/dagvard/', pathEn: '/en/services/day-care/' },
   ultraaani:      { fi: 'Ultraäänitutkimukset', sv: 'Ultraljud', en: 'Ultrasound',
