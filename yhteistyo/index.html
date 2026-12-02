@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Eläinklinikka Saari tekee yhteistyötä Vaasan Kissatalon, VESYn ja villieläinhoitolan kanssa, jotta kodittomat ja loukkaantuneet eläimet saavat hoidon.">
+<meta name="description" content="Eläinklinikka Saari auttaa hoitoa tarvitsevia eläimiä yhdessä Vaasan Kissatalon, VESYn, villieläinhoitolan ja Vähävaraisten lemmikkiapu ry:n kanssa.">
 <link rel="canonical" href="https://elainklinikkasaari.fi/yhteistyo/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elainklinikkasaari.fi/yhteistyo/">
 <meta property="og:title" content="Yhteistyö eläinten hyväksi · Eläinklinikka Saari">
-<meta property="og:description" content="Eläinklinikka Saari tekee yhteistyötä Vaasan Kissatalon, VESYn ja villieläinhoitolan kanssa, jotta kodittomat ja loukkaantuneet eläimet saavat hoidon.">
+<meta property="og:description" content="Eläinklinikka Saari auttaa hoitoa tarvitsevia eläimiä yhdessä Vaasan Kissatalon, VESYn, villieläinhoitolan ja Vähävaraisten lemmikkiapu ry:n kanssa.">
 <meta property="og:image" content="https://elainklinikkasaari.fi/yhteistyo/assets/kissatalo-cat.jpg">
 <meta property="og:locale" content="fi_FI">
 <meta property="og:site_name" content="Eläinklinikka Saari">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yhteistyö eläinten hyväksi · Eläinklinikka Saari">
-<meta name="twitter:description" content="Eläinklinikka Saari tekee yhteistyötä Vaasan Kissatalon, VESYn ja villieläinhoitolan kanssa, jotta kodittomat ja loukkaantuneet eläimet saavat hoidon.">
+<meta name="twitter:description" content="Eläinklinikka Saari auttaa hoitoa tarvitsevia eläimiä yhdessä Vaasan Kissatalon, VESYn, villieläinhoitolan ja Vähävaraisten lemmikkiapu ry:n kanssa.">
 <meta name="twitter:image" content="https://elainklinikkasaari.fi/yhteistyo/assets/kissatalo-cat.jpg">
 <title>Yhteistyö eläinten hyväksi · Eläinklinikka Saari</title>
 <style>
@@ -58,6 +58,7 @@
   .brand{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:-.01em;font-size:.98rem}
   .brand img{height:42px;width:auto;display:block;flex:none}
   .brand .tag{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em;line-height:1.2}
+  .brand .tag:not(.show){display:none}
   .langs{display:flex;gap:.25rem;background:var(--white);border:1px solid var(--border);border-radius:999px;padding:.25rem}
   .langs button{border:0;background:transparent;cursor:pointer;font-family:inherit;font-weight:600;font-size:.8rem;color:var(--muted);padding:.35rem .8rem;border-radius:999px;transition:.2s}
   .langs button:hover{color:var(--ink)}
@@ -89,7 +90,8 @@
   .body-copy p strong{color:var(--ink)}
 
   /* ---------- partner cards ---------- */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem}
+  @media(max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}}
   .pcard{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border);border-radius:22px;overflow:hidden;box-shadow:var(--shadow-sm);transition:.28s;text-decoration:none;color:inherit}
   .pcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--pink)}
   .pcard-img{aspect-ratio:3/2;background:linear-gradient(150deg,var(--amber-light),var(--pink-light));overflow:hidden}
@@ -141,7 +143,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Yhteistyö eläinten hyväksi · Eläinklinikka Saari",
-  "description": "Eläinklinikka Saari tekee yhteistyötä Vaasan Kissatalon, VESYn ja villieläinhoitolan kanssa, jotta kodittomat ja loukkaantuneet eläimet saavat hoidon.",
+  "description": "Eläinklinikka Saari auttaa hoitoa tarvitsevia eläimiä yhdessä Vaasan Kissatalon, VESYn, villieläinhoitolan ja Vähävaraisten lemmikkiapu ry:n kanssa.",
   "url": "https://elainklinikkasaari.fi/yhteistyo/",
   "inLanguage": [
     "fi",
@@ -213,9 +215,9 @@
 
     <h1><span class="show" data-lang="fi">Yhdessä eläinten <em>puolesta</em></span><span data-lang="sv">Tillsammans <em>för djuren</em></span><span data-lang="en">Together <em>for the animals</em></span></h1>
 
-    <p class="lead show" data-lang="fi">Eläinklinikka Saari ei hoida vain lemmikkejä. Teemme yhteistyötä paikallisten eläinsuojelutoimijoiden kanssa – villieläinhoitolan, Vaasan Kissatalon ja Vaasanseudun eläinsuojeluyhdistyksen – jotta myös kodittomat ja loukkaantuneet eläimet saavat tarvitsemansa hoidon.</p>
-    <p class="lead" data-lang="sv">Eläinklinikka Saari vårdar inte bara sällskapsdjur. Vi samarbetar med lokala djurskyddsaktörer – en viltvårdsstation, Katthuset i Vasa och Vasanejdens djurskyddsförening – så att även hemlösa och skadade djur får den vård de behöver.</p>
-    <p class="lead" data-lang="en">Eläinklinikka Saari doesn't only care for pets. We work with local animal-welfare organisations – a wildlife rehabilitation centre, Vaasa Cat House and the Vaasa Region Animal Protection Association – so that homeless and injured animals also get the care they need.</p>
+    <p class="lead show" data-lang="fi">Eläinklinikka Saari ei hoida vain lemmikkejä. Teemme yhteistyötä paikallisten eläinsuojelutoimijoiden kanssa – villieläinhoitolan, Vaasan Kissatalon ja Vaasanseudun eläinsuojeluyhdistyksen – jotta myös kodittomat ja loukkaantuneet eläimet saavat tarvitsemansa hoidon. Vähävaraisten lemmikkiapu ry:n kanssa autamme lisäksi pienituloisten perheiden lemmikkejä pääsemään hoitoon.</p>
+    <p class="lead" data-lang="sv">Djurklinik Saari vårdar inte bara sällskapsdjur. Vi samarbetar med lokala djurskyddsaktörer – en viltvårdsstation, Katthuset i Vasa och Vasanejdens djurskyddsförening – och med Vähävaraisten lemmikkiapu ry, så att även hemlösa och skadade djur får den vård de behöver, liksom husdjuren i familjer med små inkomster.</p>
+    <p class="lead" data-lang="en">Eläinklinikka Saari doesn't only care for pets. We work with local animal-welfare organisations – a wildlife rehabilitation centre, Vaasa Cat House and the Vaasa Region Animal Protection Association – and with Vähävaraisten lemmikkiapu ry, so that homeless and injured animals, and the pets of families on small incomes, also get the care they need.</p>
   </div>
 </section>
 
@@ -247,7 +249,7 @@
   </div>
 </section>
 
-<!-- ====================== THE THREE PARTNERS ====================== -->
+<!-- ====================== THE FOUR PARTNERS ====================== -->
 <section class="sec">
   <div class="wrap">
     <div class="reveal" style="max-width:60ch">
@@ -256,9 +258,9 @@
         <span data-lang="sv">Våra partner</span>
         <span data-lang="en">Our partners</span>
       </span>
-      <h2 class="show" data-lang="fi">Kolme tapaa auttaa eläimiä</h2>
-      <h2 data-lang="sv">Tre sätt att hjälpa djur</h2>
-      <h2 data-lang="en">Three ways we help animals</h2>
+      <h2 class="show" data-lang="fi">Neljä tapaa auttaa eläimiä</h2>
+      <h2 data-lang="sv">Fyra sätt att hjälpa djur</h2>
+      <h2 data-lang="en">Four ways we help animals</h2>
     </div>
 
     <div class="cards">
@@ -318,6 +320,24 @@
           </span>
         </div>
       </a>
+      <!-- Lemmikkiapu -->
+      <a class="pcard reveal" href="/lemmikkiapu/">
+        <div class="pcard-img"><img src="assets/lemmikkiapu-dog.jpg" alt="Vanha koira nojaa omistajansa jalkoihin klinikan odotushuoneessa" loading="lazy" decoding="async" width="780" height="520"></div>
+        <div class="pcard-body">
+          <span class="kicker">Lemmikkiapu</span>
+          <h3 class="show" data-lang="fi">Apua pienituloisille lemmikinomistajille</h3>
+          <h3 data-lang="sv">Hjälp för djurägare med små inkomster</h3>
+          <h3 data-lang="en">Help for pet owners on small incomes</h3>
+          <p class="show" data-lang="fi">Olemme Vähävaraisten lemmikkiapu ry:n yritysjäsen ja annamme alennuksen jokaiselle lemmikille, jonka yhdistys ohjaa meille. Kenenkään ei pitäisi joutua luopumaan perheenjäsenestään rahan takia.</p>
+          <p data-lang="sv">Vi är företagsmedlem i Vähävaraisten lemmikkiapu ry och ger rabatt för varje djur som föreningen skickar till oss. Ingen ska behöva skiljas från en familjemedlem för att pengarna inte räcker.</p>
+          <p data-lang="en">We are a company member of Vähävaraisten lemmikkiapu ry and give a discount on every pet the association refers to us. No one should have to give up a family member because of money.</p>
+          <span class="more">
+            <span class="show" data-lang="fi">Lue lisää →</span>
+            <span data-lang="sv">Läs mer →</span>
+            <span data-lang="en">Read more →</span>
+          </span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -343,9 +363,9 @@
     <span style="color:#9a9ab0;font-size:.85rem">Eläinklinikka Saari · Vaasa</span>
   </div>
   <div class="foot-note">
-    <span class="show" data-lang="fi">Eläinklinikka Saari tekee yhteistyötä paikallisten eläinsuojelutoimijoiden kanssa vapaaehtoisesti ja erityishinnoin. Tämä sivu kertoo yhteistyöstämme villieläinhoitolan, Vaasan Kissatalon ja Vaasanseudun eläinsuojeluyhdistyksen kanssa.</span>
-    <span data-lang="sv">Eläinklinikka Saari samarbetar med lokala djurskyddsaktörer frivilligt och med specialpriser. Den här sidan berättar om vårt samarbete med viltvårdsstationen, Katthuset i Vasa och Vasanejdens djurskyddsförening.</span>
-    <span data-lang="en">Eläinklinikka Saari partners with local animal-welfare organisations on a voluntary basis and with special prices. This page describes our cooperation with the wildlife rehabilitation centre, Vaasa Cat House and the Vaasa Region Animal Protection Association.</span>
+    <span class="show" data-lang="fi">Eläinklinikka Saari tekee yhteistyötä paikallisten eläinsuojelutoimijoiden kanssa vapaaehtoisesti ja erityishinnoin. Tämä sivu kertoo yhteistyöstämme villieläinhoitolan, Vaasan Kissatalon, Vaasanseudun eläinsuojeluyhdistyksen ja Vähävaraisten lemmikkiapu ry:n kanssa.</span>
+    <span data-lang="sv">Eläinklinikka Saari samarbetar med lokala djurskyddsaktörer frivilligt och med specialpriser. Den här sidan berättar om vårt samarbete med viltvårdsstationen, Katthuset i Vasa, Vasanejdens djurskyddsförening och Vähävaraisten lemmikkiapu ry.</span>
+    <span data-lang="en">Eläinklinikka Saari partners with local animal-welfare organisations on a voluntary basis and with special prices. This page describes our cooperation with the wildlife rehabilitation centre, Vaasa Cat House, the Vaasa Region Animal Protection Association and Vähävaraisten lemmikkiapu ry.</span>
   </div>
 </footer>
 
