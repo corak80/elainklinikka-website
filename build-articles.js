@@ -3076,7 +3076,8 @@ function generateArticlePage(article, translations, specialContent, lang) {
   const svUrl = `${BASE_URL}/sv/artiklar/${articleSlug(article, 'sv')}.html`;
   const enUrl = `${BASE_URL}/en/articles/${articleSlug(article, 'en')}.html`;
   const canonicalUrl = lang === 'fi' ? fiUrl : (lang === 'sv' ? svUrl : enUrl);
-  const assetPrefix = lang === 'fi' ? '../' : '../../../';
+  // articles/x.html is one level deep, sv/artiklar/x.html and en/articles/x.html two.
+  const assetPrefix = lang === 'fi' ? '../' : '../../';
   const homeUrl = lang === 'fi' ? '/' : `/${lang}/`;
   const pricesUrl = PRICES_URLS[lang] || PRICES_URLS.fi;
 

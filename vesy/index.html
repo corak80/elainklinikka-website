@@ -43,14 +43,16 @@
   :root{
     --pink:#E58DB4;
     --pink-dark:#c97a9d;
+    --pink-text:#9e3468;
     --pink-light:#fdf2f7;
     --sage:#7ba894;
     --sage-dark:#5c8a76;
+    --sage-text:#3f6b58;
     --sage-light:#eef5f1;
     --cream:#fbf7f3;
     --ink:#1a1a2e;
     --ink-soft:#4a4a5e;
-    --muted:#8a8a99;
+    --muted:#6a6a7c;
     --border:#ece6e0;
     --white:#fff;
     --shadow:0 18px 50px rgba(40,20,30,.10);
@@ -99,7 +101,7 @@
   section{position:relative}
   .eyebrow{
     display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.74rem;
-    letter-spacing:.14em;text-transform:uppercase;color:var(--pink-dark);margin-bottom:1rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--pink-text);margin-bottom:1rem;
   }
   .eyebrow::before{content:"";width:26px;height:2px;background:var(--pink);border-radius:2px}
   h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.08}
@@ -116,7 +118,7 @@
   }
   .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
   .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin-bottom:1.4rem}
-  .hero h1 em{font-style:italic;color:var(--pink-dark)}
+  .hero h1 em{font-style:italic;color:var(--pink-text)}
   .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
   .btn{
     display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem;
@@ -135,14 +137,14 @@
   .hero-photo{
     aspect-ratio:4/3;background:
       linear-gradient(135deg,var(--pink-light),var(--sage-light));
-    display:grid;place-items:center;color:var(--sage-dark);text-align:center;padding:1.5rem;
+    display:grid;place-items:center;color:var(--sage-text);text-align:center;padding:1.5rem;
     font-size:.82rem;font-weight:600;letter-spacing:.02em;position:relative;
   }
   .hero-photo .big{font-size:2.6rem;margin-bottom:.5rem;filter:saturate(.9)}
   .hero-photo img,.photo-slot img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
   .hero-photo.has-img,.photo-slot.has-img{padding:0;overflow:hidden}
   .hero-card-body{padding:1.7rem 1.5rem;display:flex;align-items:center;justify-content:center;gap:1.4rem}
-  .hero-card-body .x{font-family:var(--serif);font-size:1.7rem;color:var(--pink);font-style:italic;flex:none}
+  .hero-card-body .x{font-family:var(--serif);font-size:1.7rem;color:var(--pink-text);font-style:italic;flex:none}
   .partner{flex:1;display:flex;justify-content:center}
   .partner img{height:98px;width:auto;object-fit:contain}
   .partner.vesy img{height:104px}
@@ -160,7 +162,7 @@
   .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
   .photo-slot{
     border-radius:22px;aspect-ratio:5/4;display:grid;place-items:center;text-align:center;
-    background:linear-gradient(150deg,var(--sage-light),var(--pink-light));color:var(--sage-dark);
+    background:linear-gradient(150deg,var(--sage-light),var(--pink-light));color:var(--sage-text);
     font-weight:600;font-size:.85rem;padding:1.5rem;border:1px solid var(--border);
   }
   .photo-slot .big{font-size:2.4rem;margin-bottom:.5rem}
@@ -176,17 +178,17 @@
 
   /* ---------- partnership highlight ---------- */
   .highlight{
-    background:linear-gradient(135deg,var(--pink),var(--pink-dark));color:#fff;
+    background:linear-gradient(135deg,var(--pink),var(--pink-dark));color:var(--ink);
     border-radius:30px;padding:clamp(2.2rem,5vw,3.5rem);box-shadow:var(--shadow);
     position:relative;overflow:hidden;
   }
   .highlight::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;
     border-radius:50%;background:rgba(255,255,255,.12)}
-  .highlight .eyebrow{color:#fff}
-  .highlight .eyebrow::before{background:#fff}
-  .highlight h2{color:#fff;position:relative}
-  .highlight p{color:rgba(255,255,255,.92);font-size:1.1rem;max-width:62ch;position:relative}
-  .highlight .pill{display:inline-block;margin-top:1.5rem;background:#fff;color:var(--pink-dark);
+  .highlight .eyebrow{color:var(--ink)}
+  .highlight .eyebrow::before{background:var(--ink)}
+  .highlight h2{color:var(--ink);position:relative}
+  .highlight p{color:var(--ink);font-size:1.1rem;max-width:62ch;position:relative}
+  .highlight .pill{display:inline-block;margin-top:1.5rem;background:#fff;color:var(--pink-text);
     font-weight:700;padding:.7rem 1.3rem;border-radius:999px;font-size:.95rem;position:relative}
 
   /* ---------- help cards ---------- */
@@ -206,7 +208,7 @@
     background:var(--sage-light);border:1px solid #dceadf;border-radius:24px;
     padding:clamp(1.8rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;
   }
-  .donate h3{font-size:1.6rem;margin-bottom:.6rem;color:var(--sage-dark)}
+  .donate h3{font-size:1.6rem;margin-bottom:.6rem;color:var(--sage-text)}
   .donate p{color:var(--ink-soft)}
   .pay{background:var(--white);border-radius:16px;padding:1.3rem 1.4rem;box-shadow:var(--shadow-sm)}
   .pay-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
