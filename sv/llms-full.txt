@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 100 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 101 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2896,6 +2896,11 @@ Katthälsa
 #### Sköldkörtelöverfunktion hos katter – symtom, diagnos och behandling
 
 Sköldkörtelöverfunktion (hypertyreos) är den vanligaste hormonsjukdomen hos äldre katter. Beroende på studie drabbar...
+Hälsa
+
+#### Sköldkörtelunderfunktion hos hund – symtom, diagnos och behandling
+
+Sköldkörtelunderfunktion (hypotyreos) betyder att sköldkörteln bildar för lite hormon, och då får hunden låg ämnesoms...
 Husdjurshälsa
 
 #### Kronisk njursvikt hos hund – symtom, stadier, behandling och livslängd
@@ -3904,12 +3909,18 @@ Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Artiklar
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+2.12.2026
+
+### Sköldkörtelunderfunktion hos hund – symtom, diagnos och behandling
+
+Sköldkörtelunderfunktion (hypotyreos) betyder att sköldkörteln bildar för lite hormon, och då får hunden låg ämnesomsättning. Den är en av de vanligaste hormonsjukdomarna hos hundar, börjar oftast i medelåldern och går att behandla. Sköldkörtelöverfunktion, som är vanlig hos äldre katter, är sällsynt hos hundar.
 Hälsa
 1.12.2026
 
@@ -5634,6 +5645,76 @@ Tillbaka till startsidan
 
 ---
 
+# Hypotyreos hos hund – symtom, diagnos och behandling
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/hypotyreos-hund.html
+Last updated: 2026-12-02
+
+Hälsa
+2.12.2026
+
+## Sköldkörtelunderfunktion hos hund – symtom, diagnos och behandling
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Sköldkörtelunderfunktion (hypotyreos) betyder att sköldkörteln bildar för lite hormon, och då får hunden låg ämnesomsättning. Den är en av de vanligaste hormonsjukdomarna hos hundar, börjar oftast i medelåldern och går att behandla. Sköldkörtelöverfunktion, som är vanlig hos äldre katter, är sällsynt hos hundar.
+
+### Symtom
+
+Symtomen utvecklas långsamt och är lätta att förväxla med åldrande. Många hundar blir lätt trötta och går upp i vikt utan att äta mer, och en del söker sig till värmen. Pälsen kan bli tunn eller glanslös, med håravfall på kroppen eller svansen. Hunden kan få återkommande hudinfektioner eller öroninflammationer.
+
+### Diagnos
+
+Diagnosen kräver mer än ett blodprov för sköldkörteln. En del av analyserna görs i ett externt laboratorium, så svaret tar några dagar. Andra sjukdomar och vissa mediciner kan sänka sköldkörtelvärdena, så berätta vilka mediciner din hund får. Om din hund är sjuk i något annat tar vi om sköldkörtelprovet när den har blivit frisk. Friska vinthundar, som greyhound och whippet, har ofta lägre sköldkörtelvärden. Blodprovspanelen i vår seniorundersökning innehåller ett sköldkörtelvärde, som kan ge en första fingervisning.
+
+### Behandling
+
+Behandlingen är en tablett med sköldkörtelhormon som hunden får varje dag livet ut. De flesta hundar blir piggare inom en till två veckor; för pälsen och vikten tar det längre tid, ofta några månader. Fällningen kan öka i början. Ungefär 4–6 veckor efter behandlingsstarten tar vi ett kontrollblodprov och justerar dosen vid behov. Sedan följer regelbundna kontroller. Flämtning i vila, rastlöshet eller ökad törst kan betyda att dosen är för hög – hör av dig. Sluta aldrig ge tabletterna på egen hand.
+
+### Riskraser
+
+Alla hundar kan drabbas, men sjukdomen är vanligare hos vissa raser, till exempel dobermann, boxer, golden retriever och shetland sheepdog.
+
+### Kontakta oss
+
+Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.
+
+### Källor
+
+- O’Neill DG, Khoo JSP, Brodbelt DC, Church DB, Pegram C, Geddes RF. Frequency, breed predispositions and other demographic risk factors for diagnosis of hypothyroidism in dogs under primary veterinary care in the UK. Canine Med Genet. 2022;9(1):11. doi:10.1186/s40575-022-00123-8 pmc.ncbi.nlm.nih.gov/PMC9552398
+- Dixon RM, Reid SW, Mooney CT. Epidemiological, clinical, haematological and biochemical characteristics of canine hypothyroidism. Vet Rec. 1999;145(17):481–487. doi:10.1136/vr.145.17.481 pubmed.ncbi.nlm.nih.gov/10596870
+- Mooney CT. Canine hypothyroidism: a review of aetiology and diagnosis. N Z Vet J. 2011;59(3):105–114. doi:10.1080/00480169.2011.563729 pubmed.ncbi.nlm.nih.gov/21541883
+- Bolton TA, Panciera DL. Influence of medications on thyroid function in dogs: an update. J Vet Intern Med. 2023;37(5):1626–1640. doi:10.1111/jvim.16823 pmc.ncbi.nlm.nih.gov/PMC10473007
+- Shiel RE, Brennan SF, Omodo-Eluk AJ, Mooney CT. Thyroid hormone concentrations in young, healthy, pretraining greyhounds. Vet Rec. 2007;161(18):616–619. doi:10.1136/vr.161.18.616 pubmed.ncbi.nlm.nih.gov/17982140
+- van Geffen C, Bavegems V, Duchateau L, De Roover K, Daminet S. Serum thyroid hormone concentrations and thyroglobulin autoantibodies in trained and non-trained healthy whippets. Vet J. 2006;172(1):135–140. doi:10.1016/j.tvjl.2005.03.007 pubmed.ncbi.nlm.nih.gov/16772138
+- Dixon RM, Reid SW, Mooney CT. Treatment and therapeutic monitoring of canine hypothyroidism. J Small Anim Pract. 2002;43(8):334–340. doi:10.1111/j.1748-5827.2002.tb00082.x pubmed.ncbi.nlm.nih.gov/12201441
+- Heseltine J. Hypothyroidism in Animals. MSD Veterinary Manual (Professional Version). Full review May 2024, last updated May 2025. msdvetmanual.com/hypothyroidism-in-animals
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center. Hypothyroidism (canine health information). vet.cornell.edu
+- Bugbee A. Overview of Canine Hypothyroidism. Clinician’s Brief. Updated June 2025. cliniciansbrief.com
+- Texas A&M College of Veterinary Medicine & Biomedical Sciences. Pet Talk: Hypothyroidism in Dogs. 29 October 2009. vetmed.tamu.edu
+- Merck & Co. MSD Veterinary Manual: Hyperthyroidism in Animals. msdvetmanual.com/hyperthyroidism-in-animals
+Relaterade tjänster: Internmedicin · Seniorundersökning
+
+### Läs också
+
+Katthälsa
+
+#### Sköldkörtelöverfunktion hos katter – symtom, diagnos och behandling
+
+Sköldkörtelöverfunktion (hypertyreos) är den vanligaste hormonsjukdomen hos äldre katter. Beroende på studie drabbar...
+Hälsa
+
+#### Allergi hos hund – klåda, tasslickande och behandling
+
+Allergi är en av de vanligaste orsakerna till att en hund kliar sig hela tiden: hundens immunförsvar överreagerar på...
+Hälsa
+
+#### Öroninflammation hos hund – symtom, orsaker, behandling och pris
+
+Öroninflammation hos hund, det vill säga en inflammation i den yttre hörselgången (otitis externa), är en av de vanli...
+Tillbaka till startsidan
+
+---
+
 # Patellaluxation hos hund och katt – symtom, operation, pris
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/patellaluxation.html
@@ -7181,11 +7262,11 @@ Hälsa
 #### Hälsokontroll för seniorkatt – vad ingår, hur ofta och pris
 
 En hälsokontroll för seniorkatt, eller seniorundersökning, är en grundlig undersökning med blodprov – helst också med...
-Anestesi
+Hälsa
 
-#### Anestesisäkerhet – statistik, risker och hur vi minimerar dem
+#### Sköldkörtelunderfunktion hos hund – symtom, diagnos och behandling
 
-Anestesi är en nödvändig del av kirurgi, tandvård och många diagnostiska ingrepp. Många djurägare oroar sig inför den...
+Sköldkörtelunderfunktion (hypotyreos) betyder att sköldkörteln bildar för lite hormon, och då får hunden låg ämnesoms...
 Tillbaka till startsidan
 
 ---

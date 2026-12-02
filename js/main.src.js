@@ -2467,6 +2467,68 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
   },
 
+  // Article: underactive thyroid (hypothyroidism) in dogs (new 2026-12)
+  "article.hypothyroid.title": {
+    fi: "Koiran kilpirauhasen vajaatoiminta – oireet, diagnoosi ja hoito",
+    sv: "Sköldkörtelunderfunktion hos hund – symtom, diagnos och behandling",
+    en: "Underactive Thyroid in Dogs — Signs, Diagnosis and Treatment"
+  },
+  "article.hypothyroid.intro": {
+    fi: "Koiran kilpirauhasen vajaatoiminta (hypotyreoosi) tarkoittaa, että kilpirauhanen tuottaa liian vähän hormonia, jolloin elimistön toiminta hidastuu. Vajaatoiminta on yksi koirien yleisimmistä hormonisairauksista, alkaa yleensä keski-iässä ja on hoidettavissa. Iäkkäillä kissoilla yleinen kilpirauhasen liikatoiminta on koirilla harvinainen.",
+    sv: "Sköldkörtelunderfunktion (hypotyreos) betyder att sköldkörteln bildar för lite hormon, och då får hunden låg ämnesomsättning. Den är en av de vanligaste hormonsjukdomarna hos hundar, börjar oftast i medelåldern och går att behandla. Sköldkörtelöverfunktion, som är vanlig hos äldre katter, är sällsynt hos hundar.",
+    en: "An underactive thyroid (hypothyroidism) means the thyroid gland makes too little hormone, so the dog’s body slows down. It is one of the most common hormone diseases in dogs, usually starts in middle age and is treatable. An overactive thyroid, common in older cats, is rare in dogs."
+  },
+  "article.hypothyroid.signs.title": {
+    fi: "Oireet",
+    sv: "Symtom",
+    en: "Signs"
+  },
+  "article.hypothyroid.signs.text": {
+    fi: "Oireet kehittyvät hitaasti, ja ne on helppo luulla ikääntymisen merkeiksi. Moni koira väsyy helposti ja lihoo, vaikka se ei syö entistä enempää. Osa koirista hakeutuu lämpimiin paikkoihin. Turkki voi ohentua tai muuttua elottomaksi, ja vartalosta tai hännästä voi lähteä karvaa. Iho- tai korvatulehdukset voivat uusiutua yhä uudelleen.",
+    sv: "Symtomen utvecklas långsamt och är lätta att förväxla med åldrande. Många hundar blir lätt trötta och går upp i vikt utan att äta mer, och en del söker sig till värmen. Pälsen kan bli tunn eller glanslös, med håravfall på kroppen eller svansen. Hunden kan få återkommande hudinfektioner eller öroninflammationer.",
+    en: "The signs come on slowly and are easy to mistake for ageing. Many dogs tire easily and gain weight without eating more; some seek warm places. The coat may become thin or dull, with hair loss on the body or tail. Skin or ear infections may keep coming back."
+  },
+  "article.hypothyroid.diagnosis.title": {
+    fi: "Diagnoosi",
+    sv: "Diagnos",
+    en: "Diagnosis"
+  },
+  "article.hypothyroid.diagnosis.text": {
+    fi: "Diagnoosiin tarvitaan useampi kuin yksi kilpirauhasen verikoe. Osa tutkimuksista tehdään ulkopuolisessa laboratoriossa, joten tulosten saamiseen menee muutama päivä. Muut sairaudet ja jotkin lääkkeet voivat laskea kilpirauhasarvoja, joten kerro meille, mitä lääkkeitä koirasi saa. Jos koirasi sairastaa jotakin muuta, uusimme kilpirauhasen verikokeen, kun se on toipunut. Terveillä vinttikoirilla, kuten greyhoundeilla ja whippeteillä, on usein matalammat kilpirauhasarvot. Senioritutkimuksemme verikokeisiin kuuluu kilpirauhasarvo, joka voi antaa ensimmäisen vihjeen sairaudesta.",
+    sv: "Diagnosen kräver mer än ett blodprov för sköldkörteln. En del av analyserna görs i ett externt laboratorium, så svaret tar några dagar. Andra sjukdomar och vissa mediciner kan sänka sköldkörtelvärdena, så berätta vilka mediciner din hund får. Om din hund är sjuk i något annat tar vi om sköldkörtelprovet när den har blivit frisk. Friska vinthundar, som greyhound och whippet, har ofta lägre sköldkörtelvärden. Blodprovspanelen i vår seniorundersökning innehåller ett sköldkörtelvärde, som kan ge en första fingervisning.",
+    en: "Diagnosis needs more than one thyroid blood test. Part of the testing is done at an outside laboratory, so results take a few days. Other illnesses and some medicines can lower thyroid values, so tell us what your dog takes. If your dog is ill with something else, we repeat the thyroid test once it has recovered. Healthy sighthounds, such as greyhounds and whippets, often have lower thyroid values. Our senior check-up blood panel includes a thyroid value, which can give the first hint."
+  },
+  "article.hypothyroid.treatment.title": {
+    fi: "Hoito",
+    sv: "Behandling",
+    en: "Treatment"
+  },
+  "article.hypothyroid.treatment.text": {
+    fi: "Hoitona on kilpirauhashormonitabletti, jota koira saa joka päivä loppuelämänsä ajan. Useimmat koirat ovat virkeämpiä viikon tai kahden kuluessa. Turkki ja paino korjaantuvat hitaammin, usein muutamassa kuukaudessa. Karvanlähtö voi aluksi lisääntyä. Noin 4–6 viikon kuluttua hoidon aloittamisesta otamme kontrolliverikokeen ja säädämme annosta tarvittaessa. Sen jälkeen koira käy säännöllisissä kontrolleissa. Jos koira läähättää levossa, on levoton tai tavallista janoisempi, annos voi olla liian suuri – kerro siitä meille. Älä koskaan lopeta tabletteja omin päin.",
+    sv: "Behandlingen är en tablett med sköldkörtelhormon som hunden får varje dag livet ut. De flesta hundar blir piggare inom en till två veckor; för pälsen och vikten tar det längre tid, ofta några månader. Fällningen kan öka i början. Ungefär 4–6 veckor efter behandlingsstarten tar vi ett kontrollblodprov och justerar dosen vid behov. Sedan följer regelbundna kontroller. Flämtning i vila, rastlöshet eller ökad törst kan betyda att dosen är för hög – hör av dig. Sluta aldrig ge tabletterna på egen hand.",
+    en: "Treatment is a thyroid hormone tablet given every day for life. Most dogs are livelier within one to two weeks; the coat and weight take longer, often a few months. Shedding may increase at first. About 4–6 weeks after starting, we recheck with a blood test and adjust the dose if needed. Regular check-ups follow. Panting at rest, restlessness or extra thirst can mean the dose is too high — tell us. Never stop the tablets on your own."
+  },
+  "article.hypothyroid.breeds.title": {
+    fi: "Alttiit rodut",
+    sv: "Riskraser",
+    en: "Breeds at Risk"
+  },
+  "article.hypothyroid.breeds.text": {
+    fi: "Mikä tahansa koira voi sairastua, mutta vajaatoiminta on yleisempi joillakin roduilla, kuten dobermanneilla, boksereilla, kultaisillanoutajilla ja shetlanninlammaskoirilla.",
+    sv: "Alla hundar kan drabbas, men sjukdomen är vanligare hos vissa raser, till exempel dobermann, boxer, golden retriever och shetland sheepdog.",
+    en: "Any dog can get it, but it is more common in some breeds, such as the Dobermann, Boxer, Golden Retriever and Shetland Sheepdog."
+  },
+  "article.hypothyroid.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.hypothyroid.contact.text": {
+    fi: "Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.",
+    sv: "Boka tid på nätet (Akut & sjukt djur → Sjukbesök, annat besvär) eller ring oss på (06) 321 7300.",
+    en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5305,6 +5367,7 @@ function setLanguage(lang) {
     'koiran-allergia': { sv: 'allergi-hund', en: 'dog-allergies' },
     'koiran-sydanvika': { sv: 'hjartsjukdom-hund', en: 'dog-heart-disease' },
     'patellaluksaatio': { sv: 'patellaluxation', en: 'patellar-luxation' },
+    'koiran-kilpirauhasen-vajaatoiminta': { sv: 'hypotyreos-hund', en: 'dog-hypothyroidism' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

@@ -1108,6 +1108,38 @@ const articles = [
     }
   },
   {
+    slug: 'koiran-kilpirauhasen-vajaatoiminta',
+    slugSv: 'hypotyreos-hund',
+    slugEn: 'dog-hypothyroidism',
+    titleKey: 'article.hypothyroid.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '2.12.2026',
+    publishDate: '2026-12-02',
+    sections: ['intro', 'signs.title', 'signs.text', 'diagnosis.title', 'diagnosis.text', 'treatment.title', 'treatment.text', 'breeds.title', 'breeds.text', 'contact.title', 'contact.text'],
+    prefix: 'article.hypothyroid',
+    sources: [
+      { text: 'O’Neill DG, Khoo JSP, Brodbelt DC, Church DB, Pegram C, Geddes RF. Frequency, breed predispositions and other demographic risk factors for diagnosis of hypothyroidism in dogs under primary veterinary care in the UK. Canine Med Genet. 2022;9(1):11. doi:10.1186/s40575-022-00123-8', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9552398/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Dixon RM, Reid SW, Mooney CT. Epidemiological, clinical, haematological and biochemical characteristics of canine hypothyroidism. Vet Rec. 1999;145(17):481–487. doi:10.1136/vr.145.17.481', url: 'https://pubmed.ncbi.nlm.nih.gov/10596870/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Mooney CT. Canine hypothyroidism: a review of aetiology and diagnosis. N Z Vet J. 2011;59(3):105–114. doi:10.1080/00480169.2011.563729', url: 'https://pubmed.ncbi.nlm.nih.gov/21541883/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Bolton TA, Panciera DL. Influence of medications on thyroid function in dogs: an update. J Vet Intern Med. 2023;37(5):1626–1640. doi:10.1111/jvim.16823', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10473007/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Shiel RE, Brennan SF, Omodo-Eluk AJ, Mooney CT. Thyroid hormone concentrations in young, healthy, pretraining greyhounds. Vet Rec. 2007;161(18):616–619. doi:10.1136/vr.161.18.616', url: 'https://pubmed.ncbi.nlm.nih.gov/17982140/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'van Geffen C, Bavegems V, Duchateau L, De Roover K, Daminet S. Serum thyroid hormone concentrations and thyroglobulin autoantibodies in trained and non-trained healthy whippets. Vet J. 2006;172(1):135–140. doi:10.1016/j.tvjl.2005.03.007', url: 'https://pubmed.ncbi.nlm.nih.gov/16772138/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Dixon RM, Reid SW, Mooney CT. Treatment and therapeutic monitoring of canine hypothyroidism. J Small Anim Pract. 2002;43(8):334–340. doi:10.1111/j.1748-5827.2002.tb00082.x', url: 'https://pubmed.ncbi.nlm.nih.gov/12201441/', label: 'pubmed.ncbi.nlm.nih.gov' },
+      { text: 'Heseltine J. Hypothyroidism in Animals. MSD Veterinary Manual (Professional Version). Full review May 2024, last updated May 2025.', url: 'https://www.msdvetmanual.com/endocrine-system/the-thyroid-gland/hypothyroidism-in-animals', label: 'msdvetmanual.com' },
+      { text: 'Cornell University College of Veterinary Medicine, Riney Canine Health Center. Hypothyroidism (canine health information).', url: 'https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/hypothyroidism', label: 'vet.cornell.edu' },
+      { text: 'Bugbee A. Overview of Canine Hypothyroidism. Clinician’s Brief. Updated June 2025.', url: 'https://www.cliniciansbrief.com/article/diagnose-treat-canine-hypothyroidism', label: 'cliniciansbrief.com' },
+      { text: 'Texas A&M College of Veterinary Medicine & Biomedical Sciences. Pet Talk: Hypothyroidism in Dogs. 29 October 2009.', url: 'https://vetmed.tamu.edu/news/pet-talk/hypothyroidism-in-dogs/', label: 'vetmed.tamu.edu' },
+      { text: 'Merck & Co. MSD Veterinary Manual: Hyperthyroidism in Animals.', url: 'https://www.msdvetmanual.com/endocrine-system/the-thyroid-gland/hyperthyroidism-in-animals', label: 'msdvetmanual.com' }
+    ],
+    metaDesc: {
+      fi: "Koiran kilpirauhasen vajaatoiminta: hitaasti kehittyvät oireet, diagnoosi useammalla verikokeella, päivittäiset tabletit, kontrollit ja alttiit rodut.",
+      sv: "Hypotyreos hos hund (sköldkörtelunderfunktion): smygande symtom, diagnos med mer än ett blodprov, dagliga tabletter, kontroller och riskraser.",
+      en: "Hypothyroidism in dogs (underactive thyroid): slow-onset signs, diagnosis with more than one blood test, daily tablets, rechecks and breeds at risk."
+    },
+    seoTitle: { fi: "Koiran kilpirauhasen vajaatoiminta: oireet ja hoito", sv: "Hypotyreos hos hund – symtom, diagnos och behandling", en: "Hypothyroidism in Dogs: Signs, Diagnosis, Treatment" }
+  },
+  {
     slug: 'patellaluksaatio',
     slugSv: 'patellaluxation',
     slugEn: 'patellar-luxation',
@@ -2476,6 +2508,7 @@ const relatedArticles = {
   'koiran-allergia': ['ruoka-allergiat', 'koiran-hotspot', 'koiran-korvatulehdus'],
   'koiran-sydanvika': ['koira-yskii', 'avoin-valtimotiehyt-pda', 'munuaisten-vajaatoiminta'],
   'patellaluksaatio': ['koira-ontuu', 'tta-leikkaus', 'lateral-suture'],
+  'koiran-kilpirauhasen-vajaatoiminta': ['kilpirauhasen-liikatoiminta', 'koiran-allergia', 'koiran-korvatulehdus'],
   'avoin-valtimotiehyt-pda': ['koiran-sydanvika', 'koira-yskii', 'anestesiaturvallisuus'],
   'koira-yskii': ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'rokotukset'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
@@ -2490,7 +2523,7 @@ const relatedArticles = {
   'periovive': ['hampaiden-harjaus', 'hammasresorptio', 'puhkeamattomat-hampaat'],
   'yksityinen-klinikka': ['kissaystävällinen-klinikka', 'anestesiaturvallisuus', 'rokotukset'],
   'ruoka-allergiat': ['viljaton-ruoka', 'kissan-allergia', 'ibd-lymfooma'],
-  'kilpirauhasen-liikatoiminta': ['kissan-munuaisten-vajaatoiminta', 'seniorikissan-terveystarkastus', 'anestesiaturvallisuus'],
+  'kilpirauhasen-liikatoiminta': ['kissan-munuaisten-vajaatoiminta', 'seniorikissan-terveystarkastus', 'koiran-kilpirauhasen-vajaatoiminta'],
   'munuaisten-vajaatoiminta': ['kissan-munuaisten-vajaatoiminta', 'kilpirauhasen-liikatoiminta', 'cushingin-tauti'],
   'kissan-munuaisten-vajaatoiminta': ['munuaisten-vajaatoiminta', 'kilpirauhasen-liikatoiminta', 'seniorikissan-terveystarkastus'],
   'koiran-ja-kissan-turkinhoito': ['koiran-korvatulehdus', 'seniorikissan-terveystarkastus', 'anestesiaturvallisuus'],
@@ -2532,6 +2565,7 @@ const articleToServices = {
   'koiran-allergia': ['ihotaudit', 'rehumyynti'],
   'koiran-sydanvika': ['sydantutkimukset', 'rontgen'],
   'patellaluksaatio': ['ortopedia', 'viralliset-tutkimukset'],
+  'koiran-kilpirauhasen-vajaatoiminta': ['sisataudit', 'senioritarkastus'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -5021,7 +5055,7 @@ const servicePages = [
       back: '\u2190 Back to homepage',
       relatedTitle: 'Related articles',
     },
-    relatedArticles: ['kilpirauhasen-liikatoiminta', 'munuaisten-vajaatoiminta', 'kissan-munuaisten-vajaatoiminta'],
+    relatedArticles: ['kilpirauhasen-liikatoiminta', 'koiran-kilpirauhasen-vajaatoiminta', 'munuaisten-vajaatoiminta', 'kissan-munuaisten-vajaatoiminta'],
     schemaService: 'Veterinary Blood Testing'
   },
   {

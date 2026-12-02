@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 106 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 107 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -3106,6 +3106,11 @@ Kissaterveys
 #### Kilpirauhasen liikatoiminta kissalla – oireet, diagnoosi ja hoito
 
 Kilpirauhasen liikatoiminta (hypertyreoosi) on ikääntyneiden kissojen yleisin hormonisairaus. Tutkimuksesta riippuen...
+Terveys
+
+#### Koiran kilpirauhasen vajaatoiminta – oireet, diagnoosi ja hoito
+
+Koiran kilpirauhasen vajaatoiminta (hypotyreoosi) tarkoittaa, että kilpirauhanen tuottaa liian vähän hormonia, jolloi...
 Lemmikkien terveys
 
 #### Koiran munuaisten vajaatoiminta – oireet, vaiheet, hoito ja elinikä
@@ -4243,12 +4248,18 @@ Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Artikkelit
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+2.12.2026
+
+### Koiran kilpirauhasen vajaatoiminta – oireet, diagnoosi ja hoito
+
+Koiran kilpirauhasen vajaatoiminta (hypotyreoosi) tarkoittaa, että kilpirauhanen tuottaa liian vähän hormonia, jolloin elimistön toiminta hidastuu. Vajaatoiminta on yksi koirien yleisimmistä hormonisairauksista, alkaa yleensä keski-iässä ja on hoidettavissa. Iäkkäillä kissoilla yleinen kilpirauhasen liikatoiminta on koirilla harvinainen.
 Terveys
 1.12.2026
 
@@ -5973,6 +5984,76 @@ Takaisin etusivulle
 
 ---
 
+# Koiran kilpirauhasen vajaatoiminta: oireet ja hoito
+
+URL: https://elainklinikkasaari.fi/articles/koiran-kilpirauhasen-vajaatoiminta.html
+Last updated: 2026-12-02
+
+Terveys
+2.12.2026
+
+## Koiran kilpirauhasen vajaatoiminta – oireet, diagnoosi ja hoito
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Koiran kilpirauhasen vajaatoiminta (hypotyreoosi) tarkoittaa, että kilpirauhanen tuottaa liian vähän hormonia, jolloin elimistön toiminta hidastuu. Vajaatoiminta on yksi koirien yleisimmistä hormonisairauksista, alkaa yleensä keski-iässä ja on hoidettavissa. Iäkkäillä kissoilla yleinen kilpirauhasen liikatoiminta on koirilla harvinainen.
+
+### Oireet
+
+Oireet kehittyvät hitaasti, ja ne on helppo luulla ikääntymisen merkeiksi. Moni koira väsyy helposti ja lihoo, vaikka se ei syö entistä enempää. Osa koirista hakeutuu lämpimiin paikkoihin. Turkki voi ohentua tai muuttua elottomaksi, ja vartalosta tai hännästä voi lähteä karvaa. Iho- tai korvatulehdukset voivat uusiutua yhä uudelleen.
+
+### Diagnoosi
+
+Diagnoosiin tarvitaan useampi kuin yksi kilpirauhasen verikoe. Osa tutkimuksista tehdään ulkopuolisessa laboratoriossa, joten tulosten saamiseen menee muutama päivä. Muut sairaudet ja jotkin lääkkeet voivat laskea kilpirauhasarvoja, joten kerro meille, mitä lääkkeitä koirasi saa. Jos koirasi sairastaa jotakin muuta, uusimme kilpirauhasen verikokeen, kun se on toipunut. Terveillä vinttikoirilla, kuten greyhoundeilla ja whippeteillä, on usein matalammat kilpirauhasarvot. Senioritutkimuksemme verikokeisiin kuuluu kilpirauhasarvo, joka voi antaa ensimmäisen vihjeen sairaudesta.
+
+### Hoito
+
+Hoitona on kilpirauhashormonitabletti, jota koira saa joka päivä loppuelämänsä ajan. Useimmat koirat ovat virkeämpiä viikon tai kahden kuluessa. Turkki ja paino korjaantuvat hitaammin, usein muutamassa kuukaudessa. Karvanlähtö voi aluksi lisääntyä. Noin 4–6 viikon kuluttua hoidon aloittamisesta otamme kontrolliverikokeen ja säädämme annosta tarvittaessa. Sen jälkeen koira käy säännöllisissä kontrolleissa. Jos koira läähättää levossa, on levoton tai tavallista janoisempi, annos voi olla liian suuri – kerro siitä meille. Älä koskaan lopeta tabletteja omin päin.
+
+### Alttiit rodut
+
+Mikä tahansa koira voi sairastua, mutta vajaatoiminta on yleisempi joillakin roduilla, kuten dobermanneilla, boksereilla, kultaisillanoutajilla ja shetlanninlammaskoirilla.
+
+### Ota yhteyttä
+
+Varaa aika verkossa (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) tai soita meille numeroon (06) 321 7300.
+
+### Lähteet
+
+- O’Neill DG, Khoo JSP, Brodbelt DC, Church DB, Pegram C, Geddes RF. Frequency, breed predispositions and other demographic risk factors for diagnosis of hypothyroidism in dogs under primary veterinary care in the UK. Canine Med Genet. 2022;9(1):11. doi:10.1186/s40575-022-00123-8 pmc.ncbi.nlm.nih.gov/PMC9552398
+- Dixon RM, Reid SW, Mooney CT. Epidemiological, clinical, haematological and biochemical characteristics of canine hypothyroidism. Vet Rec. 1999;145(17):481–487. doi:10.1136/vr.145.17.481 pubmed.ncbi.nlm.nih.gov/10596870
+- Mooney CT. Canine hypothyroidism: a review of aetiology and diagnosis. N Z Vet J. 2011;59(3):105–114. doi:10.1080/00480169.2011.563729 pubmed.ncbi.nlm.nih.gov/21541883
+- Bolton TA, Panciera DL. Influence of medications on thyroid function in dogs: an update. J Vet Intern Med. 2023;37(5):1626–1640. doi:10.1111/jvim.16823 pmc.ncbi.nlm.nih.gov/PMC10473007
+- Shiel RE, Brennan SF, Omodo-Eluk AJ, Mooney CT. Thyroid hormone concentrations in young, healthy, pretraining greyhounds. Vet Rec. 2007;161(18):616–619. doi:10.1136/vr.161.18.616 pubmed.ncbi.nlm.nih.gov/17982140
+- van Geffen C, Bavegems V, Duchateau L, De Roover K, Daminet S. Serum thyroid hormone concentrations and thyroglobulin autoantibodies in trained and non-trained healthy whippets. Vet J. 2006;172(1):135–140. doi:10.1016/j.tvjl.2005.03.007 pubmed.ncbi.nlm.nih.gov/16772138
+- Dixon RM, Reid SW, Mooney CT. Treatment and therapeutic monitoring of canine hypothyroidism. J Small Anim Pract. 2002;43(8):334–340. doi:10.1111/j.1748-5827.2002.tb00082.x pubmed.ncbi.nlm.nih.gov/12201441
+- Heseltine J. Hypothyroidism in Animals. MSD Veterinary Manual (Professional Version). Full review May 2024, last updated May 2025. msdvetmanual.com/hypothyroidism-in-animals
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center. Hypothyroidism (canine health information). vet.cornell.edu
+- Bugbee A. Overview of Canine Hypothyroidism. Clinician’s Brief. Updated June 2025. cliniciansbrief.com
+- Texas A&M College of Veterinary Medicine & Biomedical Sciences. Pet Talk: Hypothyroidism in Dogs. 29 October 2009. vetmed.tamu.edu
+- Merck & Co. MSD Veterinary Manual: Hyperthyroidism in Animals. msdvetmanual.com/hyperthyroidism-in-animals
+Aiheeseen liittyvät palvelumme: Sisätaudit · Senioritutkimus
+
+### Lue myös
+
+Kissaterveys
+
+#### Kilpirauhasen liikatoiminta kissalla – oireet, diagnoosi ja hoito
+
+Kilpirauhasen liikatoiminta (hypertyreoosi) on ikääntyneiden kissojen yleisin hormonisairaus. Tutkimuksesta riippuen...
+Terveys
+
+#### Koiran allergia – kutina, tassujen nuoleminen ja hoito
+
+Allergia on yksi yleisimmistä syistä koiran jatkuvaan kutinaan. Allergiassa koiran immuunijärjestelmä reagoi liian vo...
+Terveys
+
+#### Koiran korvatulehdus – oireet, syyt, hoito ja hinta
+
+Koiran korvatulehdus eli ulkokorvatulehdus (otitis externa) on korvakäytävän tulehdus ja yksi yleisimmistä eläinlääkä...
+Takaisin etusivulle
+
+---
+
 # Patellaluksaatio koiralla ja kissalla – leikkaus ja hinta
 
 URL: https://elainklinikkasaari.fi/articles/patellaluksaatio.html
@@ -7520,11 +7601,11 @@ Terveys
 #### Seniorikissan terveystarkastus – sisältö, kuinka usein ja hinta
 
 Seniorikissan terveystarkastus eli senioritutkimus on perusteellinen tutkimus, johon kuuluvat verikokeet ja mieluiten...
-Anestesia
+Terveys
 
-#### Anestesiaturvallisuus – tilastot, riskit ja miten minimoimme ne
+#### Koiran kilpirauhasen vajaatoiminta – oireet, diagnoosi ja hoito
 
-Anestesia on välttämätön osa kirurgiaa, hammashoitoa ja monia diagnostisia toimenpiteitä. Moni omistaja on siitä huol...
+Koiran kilpirauhasen vajaatoiminta (hypotyreoosi) tarkoittaa, että kilpirauhanen tuottaa liian vähän hormonia, jolloi...
 Takaisin etusivulle
 
 ---
