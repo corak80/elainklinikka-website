@@ -82,7 +82,8 @@
   }
   .brand{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:-.01em;font-size:.98rem}
   .brand img{height:42px;width:auto;display:block;flex:none}
-  .brand .tag{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em;line-height:1.2}
+  .brand .tag{display:none;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em;line-height:1.2}
+  .brand .tag.show{display:block}
   .langs{display:flex;gap:.25rem;background:var(--white);border:1px solid var(--border);
     border-radius:999px;padding:.25rem}
   .langs button{
@@ -312,7 +313,7 @@
   <div class="bar-inner">
     <a class="brand" href="https://elainklinikkasaari.fi/">
       <img src="assets/saari-logo.png" alt="Eläinklinikka Saari" width="806" height="300">
-      <span class="tag" data-lang="fi" class="show">Yhteistyössä eläinten hyväksi</span>
+      <span class="tag show" data-lang="fi">Yhteistyössä eläinten hyväksi</span>
       <span class="tag" data-lang="sv">I samarbete för djuren</span>
       <span class="tag" data-lang="en">In partnership for animals</span>
     </a>

@@ -86,24 +86,24 @@ const pageMeta = {
 // --- 3. Person.description translations (for the 5 vets) ---
 const personDescriptions = {
   'Leena Sandström': {
-    fi: 'Eläinlääkäri vuodesta 1997. Erikoistunut koirien ja kissojen sydänsairauksiin ja sisätauteihin. Suomen Kennelliiton valtuutettu sydäntutkija.',
-    sv: 'Veterinär sedan 1997. Specialiserad på hjärtsjukdomar och internmedicin hos hund och katt. Auktoriserad hjärtundersökare för Finska Kennelklubben.',
-    en: 'Veterinarian since 1997. Specialised in canine and feline cardiology and internal medicine. Authorised heart examiner for the Finnish Kennel Club.',
+    fi: 'Eläinlääkäri vuodesta 1997. Erityiset kiinnostuksen kohteet: koirien ja kissojen sydänsairaudet ja sisätaudit. Suomen Kennelliiton valtuutettu sydäntutkija.',
+    sv: 'Veterinär sedan 1997. Särskilda intressen: hjärtsjukdomar och internmedicin hos hund och katt. Auktoriserad hjärtundersökare för Finska Kennelklubben.',
+    en: 'Veterinarian since 1997. Special interests: canine and feline cardiology and internal medicine. Authorised heart examiner for the Finnish Kennel Club.',
   },
   'Pamela Kvarngård': {
-    fi: 'Eläinlääkäri vuodesta 2013. Erikoistunut ortopediseen kirurgiaan, pehmytkudoskirurgiaan ja hammashoitoon.',
-    sv: 'Veterinär sedan 2013. Specialiserad på ortopedisk kirurgi, mjukdelskirurgi och tandvård.',
-    en: 'Veterinarian since 2013. Specialised in orthopaedic surgery, soft tissue surgery and dentistry.',
+    fi: 'Eläinlääkäri vuodesta 2013. Erityiset kiinnostuksen kohteet: ortopedinen kirurgia, pehmytkudoskirurgia ja hammashoito.',
+    sv: 'Veterinär sedan 2013. Särskilda intressen: ortopedisk kirurgi, mjukdelskirurgi och tandvård.',
+    en: 'Veterinarian since 2013. Special interests: orthopaedic surgery, soft tissue surgery and dentistry.',
   },
   'Assaf Wydra': {
-    fi: 'Eläinlääkäri vuodesta 2011. Erikoistunut hammashoitoon, tähystystutkimuksiin ja luonnonvaraisten eläinten hoitoon.',
-    sv: 'Veterinär sedan 2011. Specialiserad på tandvård, endoskopi och vård av vilda djur.',
-    en: 'Veterinarian since 2011. Specialised in dentistry, endoscopy and wildlife medicine.',
+    fi: 'Eläinlääkäri vuodesta 2011. Erityiset kiinnostuksen kohteet: hammashoito, tähystystutkimukset ja luonnonvaraisten eläinten hoito.',
+    sv: 'Veterinär sedan 2011. Särskilda intressen: tandvård, endoskopi och vård av vilda djur.',
+    en: 'Veterinarian since 2011. Special interests: dentistry, endoscopy and wildlife medicine.',
   },
   'Nina Haglund': {
-    fi: 'Eläinlääkäri vuodesta 2016/2017, Eläinklinikka Saarella vuodesta 2020. Erikoistunut kirurgiaan, hammashoitoon ja dermatologiaan. Farmaseutin tausta.',
-    sv: 'Veterinär sedan 2016/2017, vid Djurklinik Saari sedan 2020. Specialiserad på kirurgi, tandvård och dermatologi. Bakgrund som farmaceut.',
-    en: 'Veterinarian since 2016/2017, at Eläinklinikka Saari since 2020. Specialised in surgery, dentistry and dermatology. Pharmacist background.',
+    fi: 'Eläinlääkäri vuodesta 2016/2017, Eläinklinikka Saarella vuodesta 2020. Erityiset kiinnostuksen kohteet: kirurgia, hammashoito ja dermatologia. Farmaseutin tausta.',
+    sv: 'Veterinär sedan 2016/2017, vid Djurklinik Saari sedan 2020. Särskilda intressen: kirurgi, tandvård och dermatologi. Bakgrund som farmaceut.',
+    en: 'Veterinarian since 2016/2017, at Eläinklinikka Saari since 2020. Special interests: surgery, dentistry and dermatology. Pharmacist background.',
   },
   'Merja Autio': {
     fi: 'Eläinlääkäri vuodesta 2024. Erityiset kiinnostuksen kohteet: pehmytkudoskirurgia ja eksoottiset eläimet.',
