@@ -378,6 +378,9 @@ a.hero-badge{text-decoration:none}
 @media(prefers-reduced-motion:reduce){.hero *{animation:none!important;opacity:1!important;transform:none!important}.hero-bg{display:none}}
 
 @media(max-width:719px){.hero{background-image:url('/media/clinic-poster-mobile.jpg')!important}}
+/* Christmas: room below the badges for the paper-cut village (js/xmas-papercut.js) where it sits under the text.
+   Same breakpoint as in that script. Remove together with its script line. */
+@media(max-width:1499px){.hero{padding-bottom:calc(5rem + 70px)!important}}
 </style>
   <!-- Note: no VideoObject schema for the decorative hero background clip (aria-hidden, muted, looped).
        It is not a "watch page" video; indexing it triggered GSC "Video isn't on a watch page". -->
@@ -1058,6 +1061,7 @@ a.hero-badge{text-decoration:none}
 
   <script src="/js/main.js?v=20261202b" defer></script>
   <script src="/js/snow.js?v=20261121a" defer></script>
+  <script src="/js/xmas-papercut.js?v=20261205a" defer></script>
 
 
 <script>(function(){var v=document.getElementById('heroVid');if(!v)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=navigator.connection;if(c&&c.saveData)return;var small=Math.min(screen.width,innerWidth)<720;if(small&&c&&/2g/.test(c.effectiveType||''))return;var started=false;var start=function(){if(started)return;started=true;v.src=v.getAttribute(small?'data-src-mobile':'data-src');v.muted=true;var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};v.addEventListener('canplay',go,{once:true});v.load();document.addEventListener('visibilitychange',function(){if(!document.hidden)go();});};if(document.readyState==='complete')start();else addEventListener('load',start);})();</script>
