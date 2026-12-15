@@ -210,8 +210,8 @@ const translations = {
 
   // Hero rating badge
   'hero.rating.score': { fi: '4,6', sv: '4,6', en: '4.6' },
-  'hero.rating.label': { fi: '359 Google-arvostelua', sv: '359 omdömen på Google', en: '359 Google reviews' },
-  'hero.rating.shortlabel': { fi: '359 arvostelua', sv: '359 omdömen', en: '359 reviews' },
+  'hero.rating.label': { fi: '380 Google-arvostelua', sv: '380 omdömen på Google', en: '380 Google reviews' },
+  'hero.rating.shortlabel': { fi: '380 arvostelua', sv: '380 omdömen', en: '380 reviews' },
 
   // About section eyebrow
   'about.eyebrow': { fi: 'Vuodesta 1989', sv: 'Sedan 1989', en: 'Since 1989' },
