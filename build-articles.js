@@ -1108,6 +1108,36 @@ const articles = [
     }
   },
   {
+    slug: 'kissan-madotus',
+    slugSv: 'avmaskning-katt',
+    slugEn: 'cat-deworming',
+    titleKey: 'article.catworm.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '17.12.2026',
+    publishDate: '2026-12-17',
+    sections: ['intro', 'kitten.title', 'kitten.text', 'adult.title', 'adult.text', 'signs.title', 'signs.text', 'treat.title', 'treat.text', 'hygiene.title', 'hygiene.text', 'contact.title', 'contact.text'],
+    prefix: 'article.catworm',
+    htmlSections: ['intro'],
+    sources: [
+      { text: 'ESCCAP: Worm Control in Dogs and Cats. ESCCAP Guideline 01, 7th edition, June 2025.', url: 'https://www.esccap.org/guidelines/gl1/', label: 'esccap.org' },
+      { text: 'Rapp P, Williamson E-M, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Veterinaria Scandinavica 2024;66:52.', url: 'https://doi.org/10.1186/s13028-024-00776-4', label: 'doi.org' },
+      { text: 'Peregrine AS. Gastrointestinal Parasites of Cats. MSD Veterinary Manual, pet owner version.', url: 'https://www.msdvetmanual.com/cat-owners/digestive-disorders-of-cats/gastrointestinal-parasites-of-cats', label: 'msdvetmanual.com' },
+      { text: 'Cornell Feline Health Center: Gastrointestinal Parasites of Cats.', url: 'https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/gastrointestinal-parasites-cats', label: 'vet.cornell.edu' },
+      { text: 'International Cat Care: Worming your cat.', url: 'https://icatcare.org/articles/worming-your-cat', label: 'icatcare.org' },
+      { text: 'Western College of Veterinary Medicine, University of Saskatchewan: Learn About Parasites — Toxocara cati.', url: 'https://wcvm.usask.ca/learnaboutparasites/parasites/toxocara-cati.php', label: 'wcvm.usask.ca' },
+      { text: 'PDSA: Worms in cats.', url: 'https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/worms-in-cats', label: 'pdsa.org.uk' },
+      { text: 'CDC: How Toxocariasis Spreads.', url: 'https://www.cdc.gov/toxocariasis/spreads/', label: 'cdc.gov' },
+      { text: 'CDC: About Toxocariasis.', url: 'https://www.cdc.gov/toxocariasis/about/', label: 'cdc.gov' }
+    ],
+    metaDesc: {
+      fi: "Kissan madotus: kissanpennut 3 viikon iästä, sisäkissat 1–2 kertaa vuodessa, metsästävät jopa kuukausittain. Matojen oireet ja kissanvessan hygienia.",
+      sv: "Avmaskning av katt: kattungar från 3 veckor, innekatter 1–2 gånger per år, jagande katter upp till en gång i månaden. Tecken på mask och kattlådans hygien.",
+      en: "Cat and kitten deworming: kittens from 3 weeks of age, indoor cats 1–2 times a year, hunters up to monthly. Signs of worms and litter box hygiene."
+    },
+    seoTitle: { fi: "Kissan madotus – kuinka usein, pennut ja matojen oireet", sv: "Avmaskning av katt och kattunge: hur ofta och tecken på mask", en: "Cat and Kitten Deworming — How Often and Signs of Worms" }
+  },
+  {
     slug: 'kissaflunssa',
     slugSv: 'kattsnuva',
     slugEn: 'cat-flu',
@@ -2544,6 +2574,7 @@ const relatedArticles = {
   'patellaluksaatio': ['koira-ontuu', 'tta-leikkaus', 'lateral-suture'],
   'koiran-kilpirauhasen-vajaatoiminta': ['kilpirauhasen-liikatoiminta', 'koiran-allergia', 'koiran-korvatulehdus'],
   'kissaflunssa': ['rokotukset', 'kissan-astma', 'kissan-allergia'],
+  'kissan-madotus': ['koiran-ja-kissan-madotus', 'rokotukset', 'ripuli'],
   'avoin-valtimotiehyt-pda': ['koiran-sydanvika', 'koira-yskii', 'anestesiaturvallisuus'],
   'koira-yskii': ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'rokotukset'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
@@ -2572,7 +2603,7 @@ const relatedArticles = {
   'gastroskopia': ['koiran-narastys', 'ripuli', 'ibd-lymfooma'],
   'hammasresorptio': ['puhkeamattomat-hampaat', 'hampaiden-harjaus', 'periovive'],
   'rokotukset': ['kissaflunssa', 'kuume', 'kissaystävällinen-klinikka'],
-  'koiran-ja-kissan-madotus': ['rokotukset', 'ripuli', 'ruoka-allergiat'],
+  'koiran-ja-kissan-madotus': ['rokotukset', 'ripuli', 'kissan-madotus'],
   'ibd-lymfooma': ['gastroskopia', 'ruoka-allergiat', 'anestesiaturvallisuus'],
   'hypotermia': ['anestesiaturvallisuus', 'kipulääkeinfuusio', 'avoin-valtimotiehyt-pda'],
   'anestesiaturvallisuus': ['kipulääkeinfuusio', 'hypotermia', 'klinikkaeläinhoitaja'],
@@ -2602,6 +2633,7 @@ const articleToServices = {
   'patellaluksaatio': ['ortopedia', 'viralliset-tutkimukset'],
   'koiran-kilpirauhasen-vajaatoiminta': ['sisataudit', 'senioritarkastus'],
   'kissaflunssa': ['silmataudit', 'rokotukset', 'paivahoito'],
+  'kissan-madotus': ['ulostenayte', 'rokotukset'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -5988,7 +6020,7 @@ const servicePages = [
       relatedTitle: "Related articles",
     },
     lastReviewed: '2026-11-29',
-    relatedArticles: ["koiran-ja-kissan-madotus", "ripuli"],
+    relatedArticles: ["koiran-ja-kissan-madotus", "ripuli", "kissan-madotus"],
     schemaService: 'Faecal Parasite Testing'
   },
   // Microchipping for dogs and cats (new 2026-11-26, Assaf approved EN): vet chips awake, scan before/after, owner registers the dog online, free chip reading without appointment; 68 € / 32,40 € with another visit
@@ -8377,6 +8409,12 @@ ${links}  </url>
   </url>
   <url>
     <loc>${BASE_URL}/vesy/</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>${BASE_URL}/lemmikkiapu/</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

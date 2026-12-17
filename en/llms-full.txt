@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 102 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 103 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -3617,6 +3617,11 @@ Health
 #### Diarrhoea in Dogs, Cats and Kittens — Home Care and When to Call
 
 Most diarrhoea in dogs and cats settles within a few days, but it can be a sign of serious illness.
+Health
+
+#### Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats
+
+Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows th...
 Back to homepage
 
 ---
@@ -3929,12 +3934,18 @@ Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-12-02
+Last updated: 2026-12-17
 
 ## Articles
 
 Veterinary articles from the professionals
 Search articles...
+Health
+17.12.2026
+
+### Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats
+
+Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows the European ESCCAP guideline, checked in December 2026. For dogs, see our dog and cat deworming article.
 Health
 2.12.2026
 
@@ -5667,6 +5678,77 @@ Orthopedics
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
 
 Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Back to homepage
+
+---
+
+# Cat and Kitten Deworming — How Often and Signs of Worms
+
+URL: https://elainklinikkasaari.fi/en/articles/cat-deworming.html
+Last updated: 2026-12-17
+
+Health
+17.12.2026
+
+## Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows the European ESCCAP guideline, checked in December 2026. For dogs, see our dog and cat deworming article.
+
+### Kitten Deworming Schedule
+
+Kittens are first dewormed at 3 weeks of age, then every 2 weeks until 2 weeks after weaning. Kittens that go outdoors or are otherwise at risk continue monthly until 6 months of age. Deworm the mother cat at the kittens’ first treatment, and deworm your kitten at least 10 days before vaccination.
+
+### Indoor and Outdoor Cats
+
+An indoor cat that does not hunt or eat raw meat needs deworming 1–2 times a year, or a faecal sample as often. An outdoor cat needs it 4–12 times a year, up to monthly if it hunts. A cat fed raw meat, fish or offal that has not first been frozen for a week needs it at least 4 times a year. In homes with small children, elderly people or anyone with a weakened immune system, monthly deworming or faecal samples may be advised.
+
+### Signs of Worms in Cats
+
+Many adult cats with worms show no signs. A kitten with many roundworms may have a swollen belly, grow poorly, have diarrhoea, and vomit or pass spaghetti-like worms. Tapeworm segments look like grains of rice, may move, and appear around the cat’s bottom or in the bedding.
+
+### Tablet or Spot-on?
+
+Cat dewormers come mainly as tablets or as spot-on drops for the skin at the back of the neck, which are often easier for a cat that refuses tablets. Cats that hunt or eat raw food need a dewormer that also kills tapeworms. The dose depends on weight, so weigh a growing kitten each time. Use only dewormers made for cats and check the age limit. We sell both tablets and spot-ons.
+
+### Litter Box and Hygiene
+
+Scoop the litter box daily, before roundworm eggs become infective. Roundworms can also infect people, especially small children, so wash your hands after cleaning the litter box and cover sandpits.
+
+### Contact Us
+
+Book your kitten’s vaccination online (Rokotus, passi ja matkustus → Rokotus) or call (06) 321 7300. You can bring a faecal sample to our reception without an appointment.
+
+### Sources
+
+- ESCCAP: Worm Control in Dogs and Cats. ESCCAP Guideline 01, 7th edition, June 2025. esccap.org
+- Rapp P, Williamson E-M, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Veterinaria Scandinavica 2024;66:52. doi.org
+- Peregrine AS. Gastrointestinal Parasites of Cats. MSD Veterinary Manual, pet owner version. msdvetmanual.com
+- Cornell Feline Health Center: Gastrointestinal Parasites of Cats. vet.cornell.edu
+- International Cat Care: Worming your cat. icatcare.org
+- Western College of Veterinary Medicine, University of Saskatchewan: Learn About Parasites — Toxocara cati. wcvm.usask.ca
+- PDSA: Worms in cats. pdsa.org.uk
+- CDC: How Toxocariasis Spreads. cdc.gov/spreads
+- CDC: About Toxocariasis. cdc.gov/about
+Related services: Stool Sample Test · Vaccinations
+
+### Read also
+
+Health
+
+#### Dog and Cat Deworming — How Often for Puppies, Kittens and Adults
+
+How often a pet needs deworming depends on its risk. A healthy, low-risk adult can have a faecal sample checked inste...
+Health
+
+#### Dog and Cat Vaccination Schedule — Puppies, Kittens and Adults
+
+Vaccinations protect pets from serious infectious diseases. Vaccination protocols vary and change over time. We follo...
+Health
+
+#### Diarrhoea in Dogs, Cats and Kittens — Home Care and When to Call
+
+Most diarrhoea in dogs and cats settles within a few days, but it can be a sign of serious illness.
 Back to homepage
 
 ---
@@ -8563,11 +8645,11 @@ Health
 #### Diarrhoea in Dogs, Cats and Kittens — Home Care and When to Call
 
 Most diarrhoea in dogs and cats settles within a few days, but it can be a sign of serious illness.
-Pet Health
+Health
 
-#### Food Allergies in Dogs and Cats — Symptoms, Diagnosis and Elimination Diet
+#### Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats
 
-Food allergy is one cause of itching in dogs and cats. In studies, it is found in roughly 15–20% of itchy pets — less...
+Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows th...
 Back to homepage
 
 ---

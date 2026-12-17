@@ -2611,6 +2611,78 @@ const translations = {
     en: "Book online (Akuutti ja sairas lemmikki → Sairaskäynti, muu vaiva) or call us on (06) 321 7300."
   },
 
+  // Article: cat and kitten deworming (new 2026-12, deworming hub spoke)
+  "article.catworm.title": {
+    fi: "Kissan ja kissanpennun madotus – madotusohjelma, oireet ja sisäkissat",
+    sv: "Avmaskning av katt och kattunge – schema, symtom och innekatter",
+    en: "Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats"
+  },
+  "article.catworm.intro": {
+    fi: "Kissanpennut voivat saada suolinkaisia emon maidon kautta, joten ne madotetaan 3 viikon iästä alkaen. Suositukset perustuvat eurooppalaiseen ESCCAP-ohjeistukseen, ja tiedot on tarkistettu joulukuussa 2026. Koiran madotuksesta kerromme <a href=\"/articles/koiran-ja-kissan-madotus.html\">koiran ja kissan madotusartikkelissamme</a>.",
+    sv: "Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESCCAP-riktlinjen och kontrollerades i december 2026. Om hundar kan du läsa i vår <a href=\"/sv/artiklar/avmaskning.html\">artikel om avmaskning av hund och katt</a>.",
+    en: "Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows the European ESCCAP guideline, checked in December 2026. For dogs, see our <a href=\"/en/articles/deworming.html\">dog and cat deworming article</a>."
+  },
+  "article.catworm.kitten.title": {
+    fi: "Kissanpennun madotusohjelma",
+    sv: "Avmaskningsschema för kattungar",
+    en: "Kitten Deworming Schedule"
+  },
+  "article.catworm.kitten.text": {
+    fi: "Kissanpennut madotetaan ensimmäisen kerran 3 viikon iässä ja sitten 2 viikon välein, kunnes vieroituksesta on kulunut 2 viikkoa. Ulkoilevien tai muuten tartuntavaarassa olevien pentujen madotusta jatketaan kuukausittain 6 kuukauden ikään asti. Madota emokissa pentujen ensimmäisen madotuksen yhteydessä ja pentusi vähintään 10 päivää ennen rokotusta.",
+    sv: "Kattungar avmaskas första gången vid 3 veckors ålder och sedan varannan vecka fram till 2 veckor efter avvänjningen. Kattungar som går ut eller annars löper risk att få mask avmaskas därefter varje månad tills de är 6 månader. Avmaska kattmamman vid kattungarnas första behandling, och avmaska din kattunge minst 10 dagar före vaccinationen.",
+    en: "Kittens are first dewormed at 3 weeks of age, then every 2 weeks until 2 weeks after weaning. Kittens that go outdoors or are otherwise at risk continue monthly until 6 months of age. Deworm the mother cat at the kittens’ first treatment, and deworm your kitten at least 10 days before vaccination."
+  },
+  "article.catworm.adult.title": {
+    fi: "Sisäkissat ja ulkoilevat kissat",
+    sv: "Innekatter och utekatter",
+    en: "Indoor and Outdoor Cats"
+  },
+  "article.catworm.adult.text": {
+    fi: "Sisäkissa, joka ei metsästä eikä syö raakaa lihaa, tarvitsee madotuksen 1–2 kertaa vuodessa tai ulostenäytteen yhtä usein. Ulkoileva kissa madotetaan 4–12 kertaa vuodessa – jopa kuukausittain, jos se metsästää. Kissa, jolle syötetään raakaa lihaa, kalaa tai sisäelimiä, joita ei ole ensin pakastettu viikon ajan, tarvitsee madotuksen vähintään 4 kertaa vuodessa. Kuukausittaista madotusta tai ulostenäytettä voidaan suositella, jos kodissa asuu pieniä lapsia, iäkkäitä tai vastustuskyvyltään heikentyneitä ihmisiä.",
+    sv: "En innekatt som varken jagar eller äter rått kött behöver avmaskning 1–2 gånger om året, eller ett avföringsprov lika ofta. En utekatt behöver avmaskas 4–12 gånger om året, upp till en gång i månaden om den jagar. En katt som får rått kött, rå fisk eller råa inälvor som inte först har frysts i en vecka behöver avmaskas minst 4 gånger om året. Avmaskning eller avföringsprov en gång i månaden kan rekommenderas i hem där det bor små barn, äldre personer eller någon med nedsatt immunförsvar.",
+    en: "An indoor cat that does not hunt or eat raw meat needs deworming 1–2 times a year, or a faecal sample as often. An outdoor cat needs it 4–12 times a year, up to monthly if it hunts. A cat fed raw meat, fish or offal that has not first been frozen for a week needs it at least 4 times a year. In homes with small children, elderly people or anyone with a weakened immune system, monthly deworming or faecal samples may be advised."
+  },
+  "article.catworm.signs.title": {
+    fi: "Matojen oireet kissalla",
+    sv: "Tecken på mask hos katter",
+    en: "Signs of Worms in Cats"
+  },
+  "article.catworm.signs.text": {
+    fi: "Moni matoja kantava aikuinen kissa on oireeton. Jos pennulla on paljon suolinkaisia, sen maha voi olla turvonnut ja pentu voi kasvaa huonosti, ripuloida ja oksentaa tai ulostaa spagetin näköisiä matoja. Heisimadon jaokkeet ovat riisinjyvän näköisiä, voivat liikkua ja näkyvät kissan peräaukon ympärillä tai makuualustalla.",
+    sv: "Många vuxna katter med mask har inga symtom. En kattunge med många spolmaskar kan ha uppsvälld mage, växa dåligt, ha diarré och kräkas upp spagettiliknande maskar eller ha dem i avföringen. Bandmasksegment ser ut som riskorn, kan röra sig och syns kring baken eller på kattens liggplats.",
+    en: "Many adult cats with worms show no signs. A kitten with many roundworms may have a swollen belly, grow poorly, have diarrhoea, and vomit or pass spaghetti-like worms. Tapeworm segments look like grains of rice, may move, and appear around the cat’s bottom or in the bedding."
+  },
+  "article.catworm.treat.title": {
+    fi: "Tabletti vai täpläliuos?",
+    sv: "Tablett eller spot-on?",
+    en: "Tablet or Spot-on?"
+  },
+  "article.catworm.treat.text": {
+    fi: "Kissan matolääkkeet ovat pääasiassa tabletteja tai niskan iholle tiputettavia täpläliuoksia (spot-on). Täpläliuos on usein helpompi, jos kissa kieltäytyy tableteista. Metsästävä tai raakaruokaa syövä kissa tarvitsee matolääkkeen, joka tehoaa myös heisimatoihin. Annos riippuu painosta, joten punnitse kasvava pentu joka kerta. Käytä vain kissoille tarkoitettuja matolääkkeitä ja tarkista ikäraja. Myymme sekä tabletteja että täpläliuoksia.",
+    sv: "Maskmedel för katter finns främst som tabletter eller spot-on-droppar på huden i nacken. Dropparna är ofta enklare om katten vägrar ta tabletter. Katter som jagar eller äter rå mat behöver ett maskmedel som också dödar bandmask. Dosen beror på vikten, så väg en växande kattunge varje gång. Använd bara maskmedel som är avsedda för katter och kontrollera åldersgränsen. Vi säljer både tabletter och spot-on-droppar.",
+    en: "Cat dewormers come mainly as tablets or as spot-on drops for the skin at the back of the neck, which are often easier for a cat that refuses tablets. Cats that hunt or eat raw food need a dewormer that also kills tapeworms. The dose depends on weight, so weigh a growing kitten each time. Use only dewormers made for cats and check the age limit. We sell both tablets and spot-ons."
+  },
+  "article.catworm.hygiene.title": {
+    fi: "Kissan hiekkalaatikko ja hygienia",
+    sv: "Kattlådan och hygien",
+    en: "Litter Box and Hygiene"
+  },
+  "article.catworm.hygiene.text": {
+    fi: "Siivoa kissan hiekkalaatikko päivittäin, ennen kuin suolinkaisten munista tulee tartuttavia. Suolinkaiset voivat tarttua myös ihmiseen, erityisesti pieniin lapsiin, joten pese kädet siivouksen jälkeen ja peitä lasten hiekkalaatikot.",
+    sv: "Rensa kattlådan varje dag, innan spolmaskens ägg hinner bli smittsamma. Spolmask kan också smitta människor, särskilt små barn, så tvätta händerna när du har rensat kattlådan och täck över sandlådor där barn leker.",
+    en: "Scoop the litter box daily, before roundworm eggs become infective. Roundworms can also infect people, especially small children, so wash your hands after cleaning the litter box and cover sandpits."
+  },
+  "article.catworm.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.catworm.contact.text": {
+    fi: "Varaa kissanpentusi rokotus verkossa (Rokotus, passi ja matkustus → Rokotus) tai soita numeroon (06) 321 7300. Ulostenäytteen voit tuoda vastaanottotiskillemme ilman ajanvarausta.",
+    sv: "Boka din kattunges vaccination på nätet (Vaccination, pass & resa → vaccination) eller ring oss på (06) 321 7300. Du kan lämna ett avföringsprov i vår reception utan att boka tid.",
+    en: "Book your kitten’s vaccination online (Rokotus, passi ja matkustus → Rokotus) or call (06) 321 7300. You can bring a faecal sample to our reception without an appointment."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5451,6 +5523,7 @@ function setLanguage(lang) {
     'patellaluksaatio': { sv: 'patellaluxation', en: 'patellar-luxation' },
     'koiran-kilpirauhasen-vajaatoiminta': { sv: 'hypotyreos-hund', en: 'dog-hypothyroidism' },
     'kissaflunssa': { sv: 'kattsnuva', en: 'cat-flu' },
+    'kissan-madotus': { sv: 'avmaskning-katt', en: 'cat-deworming' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

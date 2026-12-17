@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 109 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 110 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -3817,6 +3817,11 @@ Terveys
 #### Kissan, kissanpennun ja koiran ripuli – kotihoito ja milloin soittaa
 
 Koiran ja kissan ripuli menee useimmiten ohi muutamassa päivässä, mutta se voi olla merkki vakavasta sairaudesta.
+Terveys
+
+#### Kissan ja kissanpennun madotus – madotusohjelma, oireet ja sisäkissat
+
+Kissanpennut voivat saada suolinkaisia emon maidon kautta, joten ne madotetaan 3 viikon iästä alkaen. Suositukset per...
 Takaisin etusivulle
 
 ---
@@ -4457,12 +4462,18 @@ Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-12-02
+Last updated: 2026-12-17
 
 ## Artikkelit
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+17.12.2026
+
+### Kissan ja kissanpennun madotus – madotusohjelma, oireet ja sisäkissat
+
+Kissanpennut voivat saada suolinkaisia emon maidon kautta, joten ne madotetaan 3 viikon iästä alkaen. Suositukset perustuvat eurooppalaiseen ESCCAP-ohjeistukseen, ja tiedot on tarkistettu joulukuussa 2026. Koiran madotuksesta kerromme koiran ja kissan madotusartikkelissamme.
 Terveys
 2.12.2026
 
@@ -6195,6 +6206,77 @@ Ortopedia
 #### TTA-leikkaus koirilla – eturistisidesairauden hoito sääriluun kyhmyn siirrolla
 
 Eturistisiteen (cranial cruciate ligament, CCL) sairaus on yksi koirien yleisimmistä takajalan ontumisen syistä. Rist...
+Takaisin etusivulle
+
+---
+
+# Kissan madotus – kuinka usein, pennut ja matojen oireet
+
+URL: https://elainklinikkasaari.fi/articles/kissan-madotus.html
+Last updated: 2026-12-17
+
+Terveys
+17.12.2026
+
+## Kissan ja kissanpennun madotus – madotusohjelma, oireet ja sisäkissat
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Kissanpennut voivat saada suolinkaisia emon maidon kautta, joten ne madotetaan 3 viikon iästä alkaen. Suositukset perustuvat eurooppalaiseen ESCCAP-ohjeistukseen, ja tiedot on tarkistettu joulukuussa 2026. Koiran madotuksesta kerromme koiran ja kissan madotusartikkelissamme.
+
+### Kissanpennun madotusohjelma
+
+Kissanpennut madotetaan ensimmäisen kerran 3 viikon iässä ja sitten 2 viikon välein, kunnes vieroituksesta on kulunut 2 viikkoa. Ulkoilevien tai muuten tartuntavaarassa olevien pentujen madotusta jatketaan kuukausittain 6 kuukauden ikään asti. Madota emokissa pentujen ensimmäisen madotuksen yhteydessä ja pentusi vähintään 10 päivää ennen rokotusta.
+
+### Sisäkissat ja ulkoilevat kissat
+
+Sisäkissa, joka ei metsästä eikä syö raakaa lihaa, tarvitsee madotuksen 1–2 kertaa vuodessa tai ulostenäytteen yhtä usein. Ulkoileva kissa madotetaan 4–12 kertaa vuodessa – jopa kuukausittain, jos se metsästää. Kissa, jolle syötetään raakaa lihaa, kalaa tai sisäelimiä, joita ei ole ensin pakastettu viikon ajan, tarvitsee madotuksen vähintään 4 kertaa vuodessa. Kuukausittaista madotusta tai ulostenäytettä voidaan suositella, jos kodissa asuu pieniä lapsia, iäkkäitä tai vastustuskyvyltään heikentyneitä ihmisiä.
+
+### Matojen oireet kissalla
+
+Moni matoja kantava aikuinen kissa on oireeton. Jos pennulla on paljon suolinkaisia, sen maha voi olla turvonnut ja pentu voi kasvaa huonosti, ripuloida ja oksentaa tai ulostaa spagetin näköisiä matoja. Heisimadon jaokkeet ovat riisinjyvän näköisiä, voivat liikkua ja näkyvät kissan peräaukon ympärillä tai makuualustalla.
+
+### Tabletti vai täpläliuos?
+
+Kissan matolääkkeet ovat pääasiassa tabletteja tai niskan iholle tiputettavia täpläliuoksia (spot-on). Täpläliuos on usein helpompi, jos kissa kieltäytyy tableteista. Metsästävä tai raakaruokaa syövä kissa tarvitsee matolääkkeen, joka tehoaa myös heisimatoihin. Annos riippuu painosta, joten punnitse kasvava pentu joka kerta. Käytä vain kissoille tarkoitettuja matolääkkeitä ja tarkista ikäraja. Myymme sekä tabletteja että täpläliuoksia.
+
+### Kissan hiekkalaatikko ja hygienia
+
+Siivoa kissan hiekkalaatikko päivittäin, ennen kuin suolinkaisten munista tulee tartuttavia. Suolinkaiset voivat tarttua myös ihmiseen, erityisesti pieniin lapsiin, joten pese kädet siivouksen jälkeen ja peitä lasten hiekkalaatikot.
+
+### Ota yhteyttä
+
+Varaa kissanpentusi rokotus verkossa (Rokotus, passi ja matkustus → Rokotus) tai soita numeroon (06) 321 7300. Ulostenäytteen voit tuoda vastaanottotiskillemme ilman ajanvarausta.
+
+### Lähteet
+
+- ESCCAP: Worm Control in Dogs and Cats. ESCCAP Guideline 01, 7th edition, June 2025. esccap.org
+- Rapp P, Williamson E-M, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Veterinaria Scandinavica 2024;66:52. doi.org
+- Peregrine AS. Gastrointestinal Parasites of Cats. MSD Veterinary Manual, pet owner version. msdvetmanual.com
+- Cornell Feline Health Center: Gastrointestinal Parasites of Cats. vet.cornell.edu
+- International Cat Care: Worming your cat. icatcare.org
+- Western College of Veterinary Medicine, University of Saskatchewan: Learn About Parasites — Toxocara cati. wcvm.usask.ca
+- PDSA: Worms in cats. pdsa.org.uk
+- CDC: How Toxocariasis Spreads. cdc.gov/spreads
+- CDC: About Toxocariasis. cdc.gov/about
+Aiheeseen liittyvät palvelumme: Ulostenäyte · Rokotukset
+
+### Lue myös
+
+Terveys
+
+#### Koiran ja kissan madotus – kuinka usein pennut ja aikuiset madotetaan?
+
+Madotusväli riippuu siitä, kuinka suuri riski lemmikillä on saada matoja. Terveeltä ja vähäriskiseltä aikuiselta lemm...
+Terveys
+
+#### Koiran ja kissan rokotusohjelma – pennut ja aikuiset
+
+Rokotukset suojaavat lemmikkiä vakavilta tartuntataudeilta. Rokotuskäytännöt vaihtelevat ja muuttuvat ajan myötä. Nou...
+Terveys
+
+#### Kissan, kissanpennun ja koiran ripuli – kotihoito ja milloin soittaa
+
+Koiran ja kissan ripuli menee useimmiten ohi muutamassa päivässä, mutta se voi olla merkki vakavasta sairaudesta.
 Takaisin etusivulle
 
 ---
@@ -9091,11 +9173,11 @@ Terveys
 #### Kissan, kissanpennun ja koiran ripuli – kotihoito ja milloin soittaa
 
 Koiran ja kissan ripuli menee useimmiten ohi muutamassa päivässä, mutta se voi olla merkki vakavasta sairaudesta.
-Lemmikkien terveys
+Terveys
 
-#### Ruoka-allergiat koirilla ja kissoilla – oireet, diagnoosi ja eliminaatiodieetti
+#### Kissan ja kissanpennun madotus – madotusohjelma, oireet ja sisäkissat
 
-Ruoka-allergia on yksi koirien ja kissojen kutinan syistä. Tutkimuksissa sitä todetaan noin 15–20 %:lla kutiavista le...
+Kissanpennut voivat saada suolinkaisia emon maidon kautta, joten ne madotetaan 3 viikon iästä alkaen. Suositukset per...
 Takaisin etusivulle
 
 ---

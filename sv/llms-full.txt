@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 102 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 103 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -3607,6 +3607,11 @@ Hälsa
 #### Diarré hos hund, katt och kattunge – vård hemma och när du ska ringa
 
 De flesta fall av diarré hos hund och katt går över inom några dagar, men diarré kan vara ett tecken på allvarlig sju...
+Hälsa
+
+#### Avmaskning av katt och kattunge – schema, symtom och innekatter
+
+Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESC...
 Tillbaka till startsidan
 
 ---
@@ -3919,12 +3924,18 @@ Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-12-02
+Last updated: 2026-12-17
 
 ## Artiklar
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+17.12.2026
+
+### Avmaskning av katt och kattunge – schema, symtom och innekatter
+
+Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESCCAP-riktlinjen och kontrollerades i december 2026. Om hundar kan du läsa i vår artikel om avmaskning av hund och katt.
 Hälsa
 2.12.2026
 
@@ -5657,6 +5668,77 @@ Ortopedi
 #### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
 
 Sjukdom i det främre korsbandet, i vardagligt tal ofta kallad korsbandsskada, är en av de vanligaste orsakerna till b...
+Tillbaka till startsidan
+
+---
+
+# Avmaskning av katt och kattunge: hur ofta och tecken på mask
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/avmaskning-katt.html
+Last updated: 2026-12-17
+
+Hälsa
+17.12.2026
+
+## Avmaskning av katt och kattunge – schema, symtom och innekatter
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESCCAP-riktlinjen och kontrollerades i december 2026. Om hundar kan du läsa i vår artikel om avmaskning av hund och katt.
+
+### Avmaskningsschema för kattungar
+
+Kattungar avmaskas första gången vid 3 veckors ålder och sedan varannan vecka fram till 2 veckor efter avvänjningen. Kattungar som går ut eller annars löper risk att få mask avmaskas därefter varje månad tills de är 6 månader. Avmaska kattmamman vid kattungarnas första behandling, och avmaska din kattunge minst 10 dagar före vaccinationen.
+
+### Innekatter och utekatter
+
+En innekatt som varken jagar eller äter rått kött behöver avmaskning 1–2 gånger om året, eller ett avföringsprov lika ofta. En utekatt behöver avmaskas 4–12 gånger om året, upp till en gång i månaden om den jagar. En katt som får rått kött, rå fisk eller råa inälvor som inte först har frysts i en vecka behöver avmaskas minst 4 gånger om året. Avmaskning eller avföringsprov en gång i månaden kan rekommenderas i hem där det bor små barn, äldre personer eller någon med nedsatt immunförsvar.
+
+### Tecken på mask hos katter
+
+Många vuxna katter med mask har inga symtom. En kattunge med många spolmaskar kan ha uppsvälld mage, växa dåligt, ha diarré och kräkas upp spagettiliknande maskar eller ha dem i avföringen. Bandmasksegment ser ut som riskorn, kan röra sig och syns kring baken eller på kattens liggplats.
+
+### Tablett eller spot-on?
+
+Maskmedel för katter finns främst som tabletter eller spot-on-droppar på huden i nacken. Dropparna är ofta enklare om katten vägrar ta tabletter. Katter som jagar eller äter rå mat behöver ett maskmedel som också dödar bandmask. Dosen beror på vikten, så väg en växande kattunge varje gång. Använd bara maskmedel som är avsedda för katter och kontrollera åldersgränsen. Vi säljer både tabletter och spot-on-droppar.
+
+### Kattlådan och hygien
+
+Rensa kattlådan varje dag, innan spolmaskens ägg hinner bli smittsamma. Spolmask kan också smitta människor, särskilt små barn, så tvätta händerna när du har rensat kattlådan och täck över sandlådor där barn leker.
+
+### Kontakta oss
+
+Boka din kattunges vaccination på nätet (Vaccination, pass & resa → vaccination) eller ring oss på (06) 321 7300. Du kan lämna ett avföringsprov i vår reception utan att boka tid.
+
+### Källor
+
+- ESCCAP: Worm Control in Dogs and Cats. ESCCAP Guideline 01, 7th edition, June 2025. esccap.org
+- Rapp P, Williamson E-M, Uski R, et al. Low intestinal parasite prevalence in Finnish pet dogs and cats. Acta Veterinaria Scandinavica 2024;66:52. doi.org
+- Peregrine AS. Gastrointestinal Parasites of Cats. MSD Veterinary Manual, pet owner version. msdvetmanual.com
+- Cornell Feline Health Center: Gastrointestinal Parasites of Cats. vet.cornell.edu
+- International Cat Care: Worming your cat. icatcare.org
+- Western College of Veterinary Medicine, University of Saskatchewan: Learn About Parasites — Toxocara cati. wcvm.usask.ca
+- PDSA: Worms in cats. pdsa.org.uk
+- CDC: How Toxocariasis Spreads. cdc.gov/spreads
+- CDC: About Toxocariasis. cdc.gov/about
+Relaterade tjänster: Avföringsprov · Vaccinationer
+
+### Läs också
+
+Hälsa
+
+#### Avmaskning av hund och katt – hur ofta? Valpar, kattungar och vuxna djur
+
+Hur ofta ett husdjur behöver avmaskas beror på hur stor risken är att det får mask. Ett friskt vuxet djur med låg ris...
+Hälsa
+
+#### Vaccinationsprogram för hund och katt – valpar, kattungar och vuxna djur
+
+Vaccinationer skyddar husdjur mot allvarliga smittsamma sjukdomar. Vaccinationsprogrammen varierar och ändras med tid...
+Hälsa
+
+#### Diarré hos hund, katt och kattunge – vård hemma och när du ska ringa
+
+De flesta fall av diarré hos hund och katt går över inom några dagar, men diarré kan vara ett tecken på allvarlig sju...
 Tillbaka till startsidan
 
 ---
@@ -8553,11 +8635,11 @@ Hälsa
 #### Diarré hos hund, katt och kattunge – vård hemma och när du ska ringa
 
 De flesta fall av diarré hos hund och katt går över inom några dagar, men diarré kan vara ett tecken på allvarlig sju...
-Husdjurshälsa
+Hälsa
 
-#### Födoämnesallergi hos hundar och katter – symtom, diagnos och eliminationsdiet
+#### Avmaskning av katt och kattunge – schema, symtom och innekatter
 
-Födoämnesallergi är en av orsakerna till klåda hos hundar och katter. I studier har den konstaterats hos ungefär 15–2...
+Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESC...
 Tillbaka till startsidan
 
 ---
