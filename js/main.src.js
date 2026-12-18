@@ -2683,6 +2683,98 @@ const translations = {
     en: "Book your kitten’s vaccination online (Rokotus, passi ja matkustus → Rokotus) or call (06) 321 7300. You can bring a faecal sample to our reception without an appointment."
   },
 
+  // Article: heat in dogs (new 2026-12)
+  "article.heat.title": {
+    fi: "Koiran juoksut – kesto, oireet ja hoito",
+    sv: "Löp hos hund – hur länge det varar, tecken och skötsel",
+    en: "Heat in Dogs — How Long It Lasts, Signs and Care"
+  },
+  "article.heat.intro": {
+    fi: "Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahden vuoden iän välillä: pienillä roduilla aikaisemmin, suurilla ja jättiroduilla myöhemmin. Sen jälkeen useimmilla nartuilla on juoksut noin kaksi kertaa vuodessa.",
+    sv: "Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan sex månader och två år gammal: tidigare hos små raser, senare hos stora raser och jätteraser. Efter det löper de flesta ungefär två gånger om året.",
+    en: "Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two years of age: small breeds earlier, large and giant breeds later. After that, most come into heat about twice a year."
+  },
+  "article.heat.length.title": {
+    fi: "Kuinka kauan juoksut kestävät?",
+    sv: "Hur länge löper en hund?",
+    en: "How Long Does a Heat Last?"
+  },
+  "article.heat.length.text": {
+    fi: "Juoksut kestävät yleensä kahdesta kolmeen viikkoa. Ensimmäisten noin yhdeksän päivän ajan nartulla on veristä vuotoa. Urokset ovat kiinnostuneita, mutta narttu ei yleensä vielä anna niiden astua. Seuraavien noin yhdeksän päivän aikana vuoto muuttuu usein vaaleammaksi, ja narttu antaa uroksen astua. Osalla nartuista vuoto on kuitenkin veristä koko juoksun ajan.",
+    sv: "Löpet varar vanligen två till tre veckor. Under ungefär de första nio dagarna har tiken blodig flytning; hanhundar är intresserade, men hon brukar avvisa dem. Under ungefär de nio dagar som följer låter hon sig paras. Flytningen blir då ofta ljusare, men en del tikar blöder under hela löpet.",
+    en: "A heat usually lasts two to three weeks. For about the first nine days there is a bloody discharge; males are interested, but she usually refuses them. For about the next nine days the discharge often turns paler — though some bitches bleed throughout — and she will accept a male."
+  },
+  "article.heat.signs.title": {
+    fi: "Juoksun oireet",
+    sv: "Tecken på löp",
+    en: "Signs"
+  },
+  "article.heat.signs.text": {
+    fi: "Oireita ovat turvonnut häpy, verinen vuoto (joskus tuskin näkyvä), häpyn nuoleminen, tavallista tiheämpi pissaaminen, levottomuus tai takertuvuus sekä se, että uroskoirat seuraavat narttua. Kun narttu on valmis astutukseen, se voi kääntää häntänsä sivulle, jos kosketat hännäntyven seutua.",
+    sv: "Svullen vulva, blodig flytning (ibland knappt synlig), att hon slickar sig baktill, kissar oftare och är rastlös eller klängig samt att hanhundar följer efter henne. När hon är redo att paras kan hon föra svansen åt sidan om du rör vid henne nära svansroten.",
+    en: "A swollen vulva, a bloody discharge (sometimes barely visible), licking the area, peeing more often, restlessness or clinginess, and male dogs following her. When ready to mate, she may move her tail aside if you touch her near its base."
+  },
+  "article.heat.home.title": {
+    fi: "Juoksuisen nartun hoito kotona",
+    sv: "Så tar du hand om henne hemma",
+    en: "Looking After Her at Home"
+  },
+  "article.heat.home.text": {
+    fi: "Pidä narttu pihallakin koko juoksun ajan hihnassa ja erossa kaikista uroskoirista, myös omastasi. Narttu voi tulla tiineeksi juoksun alku- tai loppuvaiheessa, vielä verisen vuodon loputtuakin, joten mikään päivä ei ole turvallinen. Juoksuhousut pitävät kodin siistinä, mutta ne eivät estä astutusta.",
+    sv: "Håll henne i koppel och borta från alla hanhundar, också din egen, under hela löpet – även på gården. Hon kan bli dräktig tidigt eller sent i löpet, till och med efter att blödningen har upphört, så ingen dag är säker. Tikskydd håller hemmet rent men hindrar inte en parning.",
+    en: "Keep her on a lead and away from all male dogs, including your own, for the whole heat, even in the garden. She can become pregnant early or late in the heat, even after the bleeding has stopped, so no day is safe. Heat pants keep the house clean but do not stop a mating."
+  },
+  "article.heat.mating.title": {
+    fi: "Jos narttu on astutettu vahingossa",
+    sv: "Om hon har parats av misstag",
+    en: "If She Mated by Accident"
+  },
+  "article.heat.mating.text": {
+    fi: "Soita meille pian ja pidä narttu erossa uroksista juoksun loppuun asti. Astutus ei aina johda tiineyteen. Voimme keskeyttää tiineyden pistoksilla, jotka voidaan antaa kuuden viikon kuluessa astutuksesta. Eläinlääkäri neuvoo, kannattaako hoitoa antaa ja milloin. Tarkastuskäynnillä tehtävä ultraäänitutkimus näyttää, tehosiko hoito.",
+    sv: "Ring oss snart och håll henne borta från hanhundar under resten av löpet. En parning leder inte alltid till dräktighet. Vi kan avbryta en dräktighet med injektioner som ges upp till sex veckor efter parningen; veterinären ger dig råd om hon ska behandlas och i så fall när. En ultraljudskontroll efteråt visar om behandlingen har fungerat.",
+    en: "Call us soon, and keep her away from males for the rest of the heat. Not every mating leads to pregnancy. We can stop a pregnancy with injections given up to six weeks after the mating; the vet will advise whether and when to treat. A follow-up scan shows whether the treatment worked."
+  },
+  "article.heat.after.title": {
+    fi: "Juoksun jälkeen",
+    sv: "Efter löpet",
+    en: "After the Heat"
+  },
+  "article.heat.after.text": {
+    fi: "Noin 6–8 viikon kuluttua juoksusta monella nartulla on <a href=\"/articles/valeraskaus.html\">valeraskauden</a> oireita. Juoksua seuraavina viikkoina ja kuukausina pidä silmällä vaarallisen <a href=\"/articles/kohtutulehdus.html\">kohtutulehduksen</a> (pyometran) oireita: soita heti, jos narttu juo paljon, oksentaa, on vetämätön, ei suostu syömään tai sen häpystä tulee vuotoa. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Ungefär sex till åtta veckor efter ett löp visar många tikar tecken på <a href=\"/sv/artiklar/skendraktighet.html\">skendräktighet</a>. Under veckorna och månaderna efter ett löp ska du se upp för <a href=\"/sv/artiklar/livmoderinflammation.html\">livmoderinflammation (pyometra)</a>, en farlig infektion i livmodern: ring genast om hon dricker mycket, kräks, är slö, vägrar äta eller har flytning från vulvan. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "About six to eight weeks after a heat, many bitches show signs of a <a href=\"/en/articles/false-pregnancy.html\">false pregnancy</a>. In the weeks and months after a heat, watch for <a href=\"/en/articles/pyometra.html\">pyometra</a>, a dangerous infection of the womb: call at once if she drinks a lot, vomits, is listless, refuses food or has a discharge from the vulva. Outside opening hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.heat.vet.title": {
+    fi: "Milloin varata aika",
+    sv: "När ska du boka tid?",
+    en: "When to Book a Visit"
+  },
+  "article.heat.vet.text": {
+    fi: "Varaa aika, jos juoksut kestävät yli neljä viikkoa tai verenvuoto on hyvin runsasta, jos juoksujen väli on alle neljä kuukautta, jos nartulla ei ole ollut juoksuja kahden vuoden ikään mennessä tai jos steriloidulla nartulla on juoksun oireita.",
+    sv: "Boka tid om ett löp varar längre än fyra veckor eller blödningen är mycket kraftig, om löpen kommer med mindre än fyra månaders mellanrum, om hon ännu inte har löpt vid två års ålder eller om en steriliserad tik visar tecken på löp.",
+    en: "Book a visit if a heat lasts over four weeks or the bleeding is very heavy, if heats come less than four months apart, if she has had no heat by the age of two, or if a spayed bitch shows signs of heat."
+  },
+  "article.heat.spay.title": {
+    fi: "Sterilointi lopettaa juoksut",
+    sv: "Sterilisering gör slut på löpen",
+    en: "Spaying Ends Heats"
+  },
+  "article.heat.spay.text": {
+    fi: "<a href=\"/palvelut/sterilisaatio/\">Sterilointi</a> on ainoa pysyvä keino lopettaa juoksut, ja se ehkäisee kohtutulehdusta. Steriloimme aikuisen nartun noin kolme kuukautta edellisen juoksun päättymisestä.",
+    sv: "<a href=\"/sv/tjanster/sterilisering/\">Sterilisering</a> är det enda sättet att varaktigt stoppa löpen, och den förebygger livmoderinflammation. Vi steriliserar vuxna tikar cirka tre månader efter att ett löp har tagit slut.",
+    en: "<a href=\"/en/services/spay-and-neuter/\">Spaying</a> is the only lasting way to stop heats, and it prevents pyometra. We spay adult bitches about three months after a heat has ended."
+  },
+  "article.heat.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.heat.contact.text": {
+    fi: "Etkö ole varma? Soita meille numeroon (06) 321 7300 tai lähetä sähköpostia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.",
+    sv: "Är du osäker? Ring oss på (06) 321 7300 eller skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.",
+    en: "Unsure? Call us on (06) 321 7300 or email info@saarivet.fi. If it is urgent, call — don’t email."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5524,6 +5616,7 @@ function setLanguage(lang) {
     'koiran-kilpirauhasen-vajaatoiminta': { sv: 'hypotyreos-hund', en: 'dog-hypothyroidism' },
     'kissaflunssa': { sv: 'kattsnuva', en: 'cat-flu' },
     'kissan-madotus': { sv: 'avmaskning-katt', en: 'cat-deworming' },
+    'koiran-juoksut': { sv: 'lop-hos-hund', en: 'dog-heat-cycle' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

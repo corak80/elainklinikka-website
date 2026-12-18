@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 110 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 111 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2672,6 +2672,11 @@ Anestesia
 #### Jatkuva kipulääkeinfuusio (CRI) – tasainen kivunhallinta leikkausten aikana
 
 Kivunhallinta on yksi jokaisen leikkauksen tärkeimmistä osa-alueista. Klinikallamme kipulääkeinfuusio kuuluu rutiinis...
+Terveys
+
+#### Koiran juoksut – kesto, oireet ja hoito
+
+Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahde...
 Takaisin etusivulle
 
 ---
@@ -4462,12 +4467,18 @@ Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Artikkelit
 
 Eläinlääketieteelliset artikkelit ammattilaisilta
 Hae artikkeleista...
+Terveys
+18.12.2026
+
+### Koiran juoksut – kesto, oireet ja hoito
+
+Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahden vuoden iän välillä: pienillä roduilla aikaisemmin, suurilla ja jättiroduilla myöhemmin. Sen jälkeen useimmilla nartuilla on juoksut noin kaksi kertaa vuodessa.
 Terveys
 17.12.2026
 
@@ -6206,6 +6217,89 @@ Ortopedia
 #### TTA-leikkaus koirilla – eturistisidesairauden hoito sääriluun kyhmyn siirrolla
 
 Eturistisiteen (cranial cruciate ligament, CCL) sairaus on yksi koirien yleisimmistä takajalan ontumisen syistä. Rist...
+Takaisin etusivulle
+
+---
+
+# Koiran juoksut – kesto, oireet ja hoito
+
+URL: https://elainklinikkasaari.fi/articles/koiran-juoksut.html
+Last updated: 2026-12-18
+
+Terveys
+18.12.2026
+
+## Koiran juoksut – kesto, oireet ja hoito
+
+Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
+Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahden vuoden iän välillä: pienillä roduilla aikaisemmin, suurilla ja jättiroduilla myöhemmin. Sen jälkeen useimmilla nartuilla on juoksut noin kaksi kertaa vuodessa.
+
+### Kuinka kauan juoksut kestävät?
+
+Juoksut kestävät yleensä kahdesta kolmeen viikkoa. Ensimmäisten noin yhdeksän päivän ajan nartulla on veristä vuotoa. Urokset ovat kiinnostuneita, mutta narttu ei yleensä vielä anna niiden astua. Seuraavien noin yhdeksän päivän aikana vuoto muuttuu usein vaaleammaksi, ja narttu antaa uroksen astua. Osalla nartuista vuoto on kuitenkin veristä koko juoksun ajan.
+
+### Juoksun oireet
+
+Oireita ovat turvonnut häpy, verinen vuoto (joskus tuskin näkyvä), häpyn nuoleminen, tavallista tiheämpi pissaaminen, levottomuus tai takertuvuus sekä se, että uroskoirat seuraavat narttua. Kun narttu on valmis astutukseen, se voi kääntää häntänsä sivulle, jos kosketat hännäntyven seutua.
+
+### Juoksuisen nartun hoito kotona
+
+Pidä narttu pihallakin koko juoksun ajan hihnassa ja erossa kaikista uroskoirista, myös omastasi. Narttu voi tulla tiineeksi juoksun alku- tai loppuvaiheessa, vielä verisen vuodon loputtuakin, joten mikään päivä ei ole turvallinen. Juoksuhousut pitävät kodin siistinä, mutta ne eivät estä astutusta.
+
+### Jos narttu on astutettu vahingossa
+
+Soita meille pian ja pidä narttu erossa uroksista juoksun loppuun asti. Astutus ei aina johda tiineyteen. Voimme keskeyttää tiineyden pistoksilla, jotka voidaan antaa kuuden viikon kuluessa astutuksesta. Eläinlääkäri neuvoo, kannattaako hoitoa antaa ja milloin. Tarkastuskäynnillä tehtävä ultraäänitutkimus näyttää, tehosiko hoito.
+
+### Juoksun jälkeen
+
+Noin 6–8 viikon kuluttua juoksusta monella nartulla on valeraskauden oireita. Juoksua seuraavina viikkoina ja kuukausina pidä silmällä vaarallisen kohtutulehduksen (pyometran) oireita: soita heti, jos narttu juo paljon, oksentaa, on vetämätön, ei suostu syömään tai sen häpystä tulee vuotoa. Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.
+
+### Milloin varata aika
+
+Varaa aika, jos juoksut kestävät yli neljä viikkoa tai verenvuoto on hyvin runsasta, jos juoksujen väli on alle neljä kuukautta, jos nartulla ei ole ollut juoksuja kahden vuoden ikään mennessä tai jos steriloidulla nartulla on juoksun oireita.
+
+### Sterilointi lopettaa juoksut
+
+Sterilointi on ainoa pysyvä keino lopettaa juoksut, ja se ehkäisee kohtutulehdusta. Steriloimme aikuisen nartun noin kolme kuukautta edellisen juoksun päättymisestä.
+
+### Ota yhteyttä
+
+Etkö ole varma? Soita meille numeroon (06) 321 7300 tai lähetä sähköpostia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.
+
+### Lähteet
+
+- Davidson AP. Breeding Management of Bitches. MSD Veterinary Manual (professional version). Full review Jun 2025. msdvetmanual.com/breeding-management-of-bitches
+- Davidson AP. Management of Reproduction in Dogs. MSD Veterinary Manual (pet owner version). Full review Jun 2018, updated Jun 2026. msdvetmanual.com/management-of-reproduction-in-dogs
+- Scully CM. Reproductive Management of the Female Small Animal. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/reproductive-management-of-the-female-sm
+- Scully CM. Cystic Endometrial Hyperplasia–Pyometra Complex in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/cystic-endometrial-hyperplasia-pyometra-
+- Scully CM. Pseudopregnancy in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/pseudopregnancy-in-small-animals
+- Scully CM. Ovarian Remnant Syndrome in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/ovarian-remnant-syndrome-in-small-animal
+- Scully CM. Follicular Cysts in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/follicular-cysts-in-small-animals
+- Concannon PW, Castracane VD, Temple M, Montanez A. Endocrine control of ovarian function in dogs and other carnivores. Anim Reprod. 2009;6(1):172-193. animal-reproduction.org
+- Hori T, Tsutsui T, Amano Y, Concannon PW. Ovulation day after onset of vulval bleeding in a beagle colony. Reprod Domest Anim. 2012;47 Suppl 6:47-51. pubmed.ncbi.nlm.nih.gov/23279464
+- Root AL, Parkin TD, Hutchison P, Warnes C, Yam PS. Canine pseudopregnancy: an evaluation of prevalence and current treatment protocols in the UK. BMC Vet Res. 2018;14:170. pmc.ncbi.nlm.nih.gov/PMC5968611
+- Xavier RGC, Santana CH, de Castro YG, et al. Canine Pyometra: A Short Review of Current Advances. Animals (Basel). 2023;13(21):3310. pmc.ncbi.nlm.nih.gov/PMC10647846
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center. Pyometra. vet.cornell.edu
+- Eilts BE. Pregnancy termination in the bitch and queen. Clin Tech Small Anim Pract. 2002;17(3):116-123. pubmed.ncbi.nlm.nih.gov/12476814
+Aiheeseen liittyvät palvelumme: Sterilisaatio
+
+### Lue myös
+
+Terveys
+
+#### Koiran valeraskaus – oireet, kotihoito ja milloin soittaa
+
+Valeraskaus on yleinen steriloimattomilla nartuilla. Juoksun jälkeen hormonitasot muuttuvat samoin kuin oikeassa tiin...
+Päivystys
+
+#### Koiran kohtutulehdus (pyometra) – oireet, kuinka nopeasti se etenee, hoito ja toipuminen
+
+Kohtutulehdus eli märkäkohtu (pyometra) on hengenvaarallinen infektio, jossa steriloimattoman naaraan kohtu täyttyy m...
+Anestesia
+
+#### Anestesiaturvallisuus – tilastot, riskit ja miten minimoimme ne
+
+Anestesia on välttämätön osa kirurgiaa, hammashoitoa ja monia diagnostisia toimenpiteitä. Moni omistaja on siitä huol...
 Takaisin etusivulle
 
 ---
@@ -8316,6 +8410,11 @@ Päivystys
 #### Koiran kohtutulehdus (pyometra) – oireet, kuinka nopeasti se etenee, hoito ja toipuminen
 
 Kohtutulehdus eli märkäkohtu (pyometra) on hengenvaarallinen infektio, jossa steriloimattoman naaraan kohtu täyttyy m...
+Terveys
+
+#### Koiran juoksut – kesto, oireet ja hoito
+
+Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahde...
 Takaisin etusivulle
 
 ---
@@ -8400,16 +8499,16 @@ Terveys
 #### Koiran valeraskaus – oireet, kotihoito ja milloin soittaa
 
 Valeraskaus on yleinen steriloimattomilla nartuilla. Juoksun jälkeen hormonitasot muuttuvat samoin kuin oikeassa tiin...
+Terveys
+
+#### Koiran juoksut – kesto, oireet ja hoito
+
+Juoksut ovat jakso, jolloin narttu voi tulla tiineeksi. Ensimmäiset juoksut alkavat yleensä kuuden kuukauden ja kahde...
 Anestesia
 
 #### Anestesiaturvallisuus – tilastot, riskit ja miten minimoimme ne
 
 Anestesia on välttämätön osa kirurgiaa, hammashoitoa ja monia diagnostisia toimenpiteitä. Moni omistaja on siitä huol...
-Terveys
-
-#### Koiran ja kissan rokotusohjelma – pennut ja aikuiset
-
-Rokotukset suojaavat lemmikkiä vakavilta tartuntataudeilta. Rokotuskäytännöt vaihtelevat ja muuttuvat ajan myötä. Nou...
 Takaisin etusivulle
 
 ---

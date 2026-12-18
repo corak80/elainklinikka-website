@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 103 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 104 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2471,6 +2471,11 @@ Anesthesia
 #### Continuous Rate Infusion (CRI) — Steady Pain Management During Surgery
 
 Pain management is one of the most important parts of any surgery. At our clinic, a pain-relief infusion is a routine...
+Health
+
+#### Heat in Dogs — How Long It Lasts, Signs and Care
+
+Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two y...
 Back to homepage
 
 ---
@@ -3934,12 +3939,18 @@ Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Articles
 
 Veterinary articles from the professionals
 Search articles...
+Health
+18.12.2026
+
+### Heat in Dogs — How Long It Lasts, Signs and Care
+
+Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two years of age: small breeds earlier, large and giant breeds later. After that, most come into heat about twice a year.
 Health
 17.12.2026
 
@@ -5678,6 +5689,89 @@ Orthopedics
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
 
 Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Back to homepage
+
+---
+
+# Heat in Dogs: How Long It Lasts, Signs and Care
+
+URL: https://elainklinikkasaari.fi/en/articles/dog-heat-cycle.html
+Last updated: 2026-12-18
+
+Health
+18.12.2026
+
+## Heat in Dogs — How Long It Lasts, Signs and Care
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two years of age: small breeds earlier, large and giant breeds later. After that, most come into heat about twice a year.
+
+### How Long Does a Heat Last?
+
+A heat usually lasts two to three weeks. For about the first nine days there is a bloody discharge; males are interested, but she usually refuses them. For about the next nine days the discharge often turns paler — though some bitches bleed throughout — and she will accept a male.
+
+### Signs
+
+A swollen vulva, a bloody discharge (sometimes barely visible), licking the area, peeing more often, restlessness or clinginess, and male dogs following her. When ready to mate, she may move her tail aside if you touch her near its base.
+
+### Looking After Her at Home
+
+Keep her on a lead and away from all male dogs, including your own, for the whole heat, even in the garden. She can become pregnant early or late in the heat, even after the bleeding has stopped, so no day is safe. Heat pants keep the house clean but do not stop a mating.
+
+### If She Mated by Accident
+
+Call us soon, and keep her away from males for the rest of the heat. Not every mating leads to pregnancy. We can stop a pregnancy with injections given up to six weeks after the mating; the vet will advise whether and when to treat. A follow-up scan shows whether the treatment worked.
+
+### After the Heat
+
+About six to eight weeks after a heat, many bitches show signs of a false pregnancy. In the weeks and months after a heat, watch for pyometra, a dangerous infection of the womb: call at once if she drinks a lot, vomits, is listless, refuses food or has a discharge from the vulva. Outside opening hours, call the regional emergency vet on 0600 399 299.
+
+### When to Book a Visit
+
+Book a visit if a heat lasts over four weeks or the bleeding is very heavy, if heats come less than four months apart, if she has had no heat by the age of two, or if a spayed bitch shows signs of heat.
+
+### Spaying Ends Heats
+
+Spaying is the only lasting way to stop heats, and it prevents pyometra. We spay adult bitches about three months after a heat has ended.
+
+### Contact Us
+
+Unsure? Call us on (06) 321 7300 or email info@saarivet.fi. If it is urgent, call — don’t email.
+
+### Sources
+
+- Davidson AP. Breeding Management of Bitches. MSD Veterinary Manual (professional version). Full review Jun 2025. msdvetmanual.com/breeding-management-of-bitches
+- Davidson AP. Management of Reproduction in Dogs. MSD Veterinary Manual (pet owner version). Full review Jun 2018, updated Jun 2026. msdvetmanual.com/management-of-reproduction-in-dogs
+- Scully CM. Reproductive Management of the Female Small Animal. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/reproductive-management-of-the-female-sm
+- Scully CM. Cystic Endometrial Hyperplasia–Pyometra Complex in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/cystic-endometrial-hyperplasia-pyometra-
+- Scully CM. Pseudopregnancy in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/pseudopregnancy-in-small-animals
+- Scully CM. Ovarian Remnant Syndrome in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/ovarian-remnant-syndrome-in-small-animal
+- Scully CM. Follicular Cysts in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/follicular-cysts-in-small-animals
+- Concannon PW, Castracane VD, Temple M, Montanez A. Endocrine control of ovarian function in dogs and other carnivores. Anim Reprod. 2009;6(1):172-193. animal-reproduction.org
+- Hori T, Tsutsui T, Amano Y, Concannon PW. Ovulation day after onset of vulval bleeding in a beagle colony. Reprod Domest Anim. 2012;47 Suppl 6:47-51. pubmed.ncbi.nlm.nih.gov/23279464
+- Root AL, Parkin TD, Hutchison P, Warnes C, Yam PS. Canine pseudopregnancy: an evaluation of prevalence and current treatment protocols in the UK. BMC Vet Res. 2018;14:170. pmc.ncbi.nlm.nih.gov/PMC5968611
+- Xavier RGC, Santana CH, de Castro YG, et al. Canine Pyometra: A Short Review of Current Advances. Animals (Basel). 2023;13(21):3310. pmc.ncbi.nlm.nih.gov/PMC10647846
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center. Pyometra. vet.cornell.edu
+- Eilts BE. Pregnancy termination in the bitch and queen. Clin Tech Small Anim Pract. 2002;17(3):116-123. pubmed.ncbi.nlm.nih.gov/12476814
+Related services: Sterilization
+
+### Read also
+
+Health
+
+#### False Pregnancy in Dogs — Signs, Home Care and When to Call
+
+False pregnancy is common in unspayed bitches. After a heat, a bitch’s hormones change as they would in a real pregna...
+Emergency
+
+#### Pyometra in dogs — symptoms, how fast it progresses, treatment and recovery
+
+Pyometra is a life-threatening infection in which the uterus of an unspayed female fills with pus. It is one of the m...
+Anesthesia
+
+#### Anesthesia Safety — Statistics, Risks, and How We Minimize Them
+
+Anesthesia is an essential part of surgery, dentistry, and many diagnostic procedures. Many owners worry about it, an...
 Back to homepage
 
 ---
@@ -7788,6 +7882,11 @@ Emergency
 #### Pyometra in dogs — symptoms, how fast it progresses, treatment and recovery
 
 Pyometra is a life-threatening infection in which the uterus of an unspayed female fills with pus. It is one of the m...
+Health
+
+#### Heat in Dogs — How Long It Lasts, Signs and Care
+
+Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two y...
 Back to homepage
 
 ---
@@ -7872,16 +7971,16 @@ Health
 #### False Pregnancy in Dogs — Signs, Home Care and When to Call
 
 False pregnancy is common in unspayed bitches. After a heat, a bitch’s hormones change as they would in a real pregna...
+Health
+
+#### Heat in Dogs — How Long It Lasts, Signs and Care
+
+Heat (season) is the time when a bitch can become pregnant. The first heat usually comes between six months and two y...
 Anesthesia
 
 #### Anesthesia Safety — Statistics, Risks, and How We Minimize Them
 
 Anesthesia is an essential part of surgery, dentistry, and many diagnostic procedures. Many owners worry about it, an...
-Health
-
-#### Dog and Cat Vaccination Schedule — Puppies, Kittens and Adults
-
-Vaccinations protect pets from serious infectious diseases. Vaccination protocols vary and change over time. We follo...
 Back to homepage
 
 ---

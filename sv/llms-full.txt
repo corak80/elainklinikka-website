@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 103 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 104 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2462,6 +2462,11 @@ Anestesi
 #### Kontinuerlig smärtinfusion (CRI) – jämn smärtlindring under kirurgi
 
 Smärthantering är en av de viktigaste delarna av varje operation. På vår klinik ingår en smärtlindringsinfusion rutin...
+Hälsa
+
+#### Löp hos hund – hur länge det varar, tecken och skötsel
+
+Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan se...
 Tillbaka till startsidan
 
 ---
@@ -3924,12 +3929,18 @@ Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Artiklar
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+18.12.2026
+
+### Löp hos hund – hur länge det varar, tecken och skötsel
+
+Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan sex månader och två år gammal: tidigare hos små raser, senare hos stora raser och jätteraser. Efter det löper de flesta ungefär två gånger om året.
 Hälsa
 17.12.2026
 
@@ -5668,6 +5679,89 @@ Ortopedi
 #### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
 
 Sjukdom i det främre korsbandet, i vardagligt tal ofta kallad korsbandsskada, är en av de vanligaste orsakerna till b...
+Tillbaka till startsidan
+
+---
+
+# Löp hos hund: hur länge det varar, tecken och skötsel
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/lop-hos-hund.html
+Last updated: 2026-12-18
+
+Hälsa
+18.12.2026
+
+## Löp hos hund – hur länge det varar, tecken och skötsel
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan sex månader och två år gammal: tidigare hos små raser, senare hos stora raser och jätteraser. Efter det löper de flesta ungefär två gånger om året.
+
+### Hur länge löper en hund?
+
+Löpet varar vanligen två till tre veckor. Under ungefär de första nio dagarna har tiken blodig flytning; hanhundar är intresserade, men hon brukar avvisa dem. Under ungefär de nio dagar som följer låter hon sig paras. Flytningen blir då ofta ljusare, men en del tikar blöder under hela löpet.
+
+### Tecken på löp
+
+Svullen vulva, blodig flytning (ibland knappt synlig), att hon slickar sig baktill, kissar oftare och är rastlös eller klängig samt att hanhundar följer efter henne. När hon är redo att paras kan hon föra svansen åt sidan om du rör vid henne nära svansroten.
+
+### Så tar du hand om henne hemma
+
+Håll henne i koppel och borta från alla hanhundar, också din egen, under hela löpet – även på gården. Hon kan bli dräktig tidigt eller sent i löpet, till och med efter att blödningen har upphört, så ingen dag är säker. Tikskydd håller hemmet rent men hindrar inte en parning.
+
+### Om hon har parats av misstag
+
+Ring oss snart och håll henne borta från hanhundar under resten av löpet. En parning leder inte alltid till dräktighet. Vi kan avbryta en dräktighet med injektioner som ges upp till sex veckor efter parningen; veterinären ger dig råd om hon ska behandlas och i så fall när. En ultraljudskontroll efteråt visar om behandlingen har fungerat.
+
+### Efter löpet
+
+Ungefär sex till åtta veckor efter ett löp visar många tikar tecken på skendräktighet. Under veckorna och månaderna efter ett löp ska du se upp för livmoderinflammation (pyometra), en farlig infektion i livmodern: ring genast om hon dricker mycket, kräks, är slö, vägrar äta eller har flytning från vulvan. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.
+
+### När ska du boka tid?
+
+Boka tid om ett löp varar längre än fyra veckor eller blödningen är mycket kraftig, om löpen kommer med mindre än fyra månaders mellanrum, om hon ännu inte har löpt vid två års ålder eller om en steriliserad tik visar tecken på löp.
+
+### Sterilisering gör slut på löpen
+
+Sterilisering är det enda sättet att varaktigt stoppa löpen, och den förebygger livmoderinflammation. Vi steriliserar vuxna tikar cirka tre månader efter att ett löp har tagit slut.
+
+### Kontakta oss
+
+Är du osäker? Ring oss på (06) 321 7300 eller skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.
+
+### Källor
+
+- Davidson AP. Breeding Management of Bitches. MSD Veterinary Manual (professional version). Full review Jun 2025. msdvetmanual.com/breeding-management-of-bitches
+- Davidson AP. Management of Reproduction in Dogs. MSD Veterinary Manual (pet owner version). Full review Jun 2018, updated Jun 2026. msdvetmanual.com/management-of-reproduction-in-dogs
+- Scully CM. Reproductive Management of the Female Small Animal. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/reproductive-management-of-the-female-sm
+- Scully CM. Cystic Endometrial Hyperplasia–Pyometra Complex in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/cystic-endometrial-hyperplasia-pyometra-
+- Scully CM. Pseudopregnancy in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/pseudopregnancy-in-small-animals
+- Scully CM. Ovarian Remnant Syndrome in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/ovarian-remnant-syndrome-in-small-animal
+- Scully CM. Follicular Cysts in Small Animals. MSD Veterinary Manual. Full review Jul 2023. msdvetmanual.com/follicular-cysts-in-small-animals
+- Concannon PW, Castracane VD, Temple M, Montanez A. Endocrine control of ovarian function in dogs and other carnivores. Anim Reprod. 2009;6(1):172-193. animal-reproduction.org
+- Hori T, Tsutsui T, Amano Y, Concannon PW. Ovulation day after onset of vulval bleeding in a beagle colony. Reprod Domest Anim. 2012;47 Suppl 6:47-51. pubmed.ncbi.nlm.nih.gov/23279464
+- Root AL, Parkin TD, Hutchison P, Warnes C, Yam PS. Canine pseudopregnancy: an evaluation of prevalence and current treatment protocols in the UK. BMC Vet Res. 2018;14:170. pmc.ncbi.nlm.nih.gov/PMC5968611
+- Xavier RGC, Santana CH, de Castro YG, et al. Canine Pyometra: A Short Review of Current Advances. Animals (Basel). 2023;13(21):3310. pmc.ncbi.nlm.nih.gov/PMC10647846
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center. Pyometra. vet.cornell.edu
+- Eilts BE. Pregnancy termination in the bitch and queen. Clin Tech Small Anim Pract. 2002;17(3):116-123. pubmed.ncbi.nlm.nih.gov/12476814
+Relaterade tjänster: Sterilisering
+
+### Läs också
+
+Hälsa
+
+#### Skendräktighet hos hund – tecken, vård hemma och när du ska ringa
+
+Skendräktighet är vanlig hos osteriliserade tikar. Efter ett löp förändras tikens hormoner på samma sätt som vid en r...
+Akutvård
+
+#### Livmoderinflammation (pyometra) hos hund – symtom, förlopp, behandling och återhämtning
+
+Livmoderinflammation (pyometra) är en livshotande infektion där livmodern hos en osteriliserad hona fylls med var. De...
+Anestesi
+
+#### Anestesisäkerhet – statistik, risker och hur vi minimerar dem
+
+Anestesi är en nödvändig del av kirurgi, tandvård och många diagnostiska ingrepp. Många djurägare oroar sig inför den...
 Tillbaka till startsidan
 
 ---
@@ -7778,6 +7872,11 @@ Akutvård
 #### Livmoderinflammation (pyometra) hos hund – symtom, förlopp, behandling och återhämtning
 
 Livmoderinflammation (pyometra) är en livshotande infektion där livmodern hos en osteriliserad hona fylls med var. De...
+Hälsa
+
+#### Löp hos hund – hur länge det varar, tecken och skötsel
+
+Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan se...
 Tillbaka till startsidan
 
 ---
@@ -7862,16 +7961,16 @@ Hälsa
 #### Skendräktighet hos hund – tecken, vård hemma och när du ska ringa
 
 Skendräktighet är vanlig hos osteriliserade tikar. Efter ett löp förändras tikens hormoner på samma sätt som vid en r...
+Hälsa
+
+#### Löp hos hund – hur länge det varar, tecken och skötsel
+
+Löpet (löptiden) är den period då en tik kan bli dräktig. Tiken löper vanligen för första gången när hon är mellan se...
 Anestesi
 
 #### Anestesisäkerhet – statistik, risker och hur vi minimerar dem
 
 Anestesi är en nödvändig del av kirurgi, tandvård och många diagnostiska ingrepp. Många djurägare oroar sig inför den...
-Hälsa
-
-#### Vaccinationsprogram för hund och katt – valpar, kattungar och vuxna djur
-
-Vaccinationer skyddar husdjur mot allvarliga smittsamma sjukdomar. Vaccinationsprogrammen varierar och ändras med tid...
 Tillbaka till startsidan
 
 ---
