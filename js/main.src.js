@@ -2775,6 +2775,78 @@ const translations = {
     en: "Unsure? Call us on (06) 321 7300 or email info@saarivet.fi. If it is urgent, call — don’t email."
   },
 
+  // Article: ticks on dogs and cats (new 2026-12)
+  "article.tick.title": {
+    fi: "Punkit koiralla ja kissalla – poisto, ehkäisy ja punkkitaudit",
+    sv: "Fästingar på hund och katt – borttagning, skydd och sjukdomar",
+    en: "Ticks on Dogs and Cats — Removal, Prevention and Tick-Borne Diseases"
+  },
+  "article.tick.intro": {
+    fi: "Punkit väijyvät korkeassa heinikossa, pensaissa ja metsänreunoissa suurimmassa osassa Suomea, myös Vaasassa. Ne ovat yleensä liikkeellä keväästä myöhäissyksyyn. Tarkista koirasi tai kissasi punkkikaudella päivittäin: etsi sormin turkin alta pieniä kyhmyjä etenkin päästä, korvista, kaulasta, kainaloista, nivusista ja varpaiden välistä.",
+    sv: "Fästingar väntar i högt gräs, buskar och skogsbryn i största delen av Finland, också i Vasa, och är vanligen aktiva från våren till senhösten. Kontrollera din hund eller katt varje dag under fästingsäsongen: känn igenom pälsen efter små knölar, särskilt på huvudet, öronen och halsen, i armhålorna och ljumskarna samt mellan tårna.",
+    en: "Ticks wait in long grass, bushes and forest edges across most of Finland, including Vaasa, and are usually active from spring to late autumn. In tick season, check your dog or cat daily: feel through the coat for small bumps, especially on the head, ears, neck, armpits, groin and between the toes."
+  },
+  "article.tick.remove.title": {
+    fi: "Punkin poisto koirasta ja kissasta",
+    sv: "Så tar du bort en fästing",
+    en: "How to Remove a Tick"
+  },
+  "article.tick.remove.text": {
+    fi: "Poista punkki heti: mitä kauemmin se imee verta, sitä suurempi on tautiriski. Käytä punkkikoukkua ohjeen mukaan tai tartu punkkiin hienokärkisillä pinseteillä läheltä ihoa ja vedä hitaasti ja tasaisesti. Älä purista punkkia äläkä käytä siihen öljyä, alkoholia tai kuumuutta. Jos punkin suuosia jää ihoon, anna niiden olla: ne poistuvat yleensä itsestään.",
+    sv: "Ta bort fästingen genast: ju längre den suger blod, desto större är risken för sjukdom. Använd en fästingplockare enligt anvisningarna, eller ta tag i fästingen nära huden med en spetsig pincett och dra ut den långsamt och jämnt. Kläm inte på fästingen och använd inte olja, alkohol eller värme. Om mundelarna går av, låt dem sitta kvar: de brukar komma ut av sig själva.",
+    en: "Remove a tick at once: the longer it feeds, the higher the risk of disease. Use a tick hook as instructed, or grip the tick close to the skin with fine-tipped tweezers and pull slowly and steadily. Don’t squeeze it or use oil, alcohol or heat on it. Leave any broken-off mouthparts: they usually work their way out."
+  },
+  "article.tick.disease.title": {
+    fi: "Koiran punkkitaudit",
+    sv: "Fästingburna sjukdomar hos hund",
+    en: "Tick-Borne Diseases in Dogs"
+  },
+  "article.tick.disease.text": {
+    fi: "Suomessa koirien tärkeimmät punkkitaudit ovat anaplasmoosi ja borrelioosi (Lymen tauti), mutta moni tartunnan saanut koira ei koskaan sairastu. Anaplasmoosi oireilee yleensä 1–2 viikon kuluttua puremasta kuumeena, väsymyksenä, huonona ruokahaluna tai jäykkinä, kipeinä nivelinä. Borrelioosi voi ilmetä viikkojen tai kuukausien kuluttua jalasta toiseen siirtyvänä ontumisena, turvonneina nivelinä ja kuumeena.",
+    sv: "De viktigaste fästingburna sjukdomarna hos hundar i Finland är anaplasmos och borrelios (borrelia), men många hundar som smittas blir aldrig sjuka. Anaplasmos visar sig vanligen en till två veckor efter bettet som feber, trötthet, dålig aptit eller stela, ömma leder. Borrelios kan visa sig veckor eller månader senare: hälta som flyttar sig från ben till ben, svullna leder och feber.",
+    en: "The main tick-borne diseases of Finnish dogs are anaplasmosis and borreliosis (Lyme disease), but many infected dogs never fall ill. Anaplasmosis usually shows one to two weeks after the bite as fever, tiredness, poor appetite or stiff, painful joints. Borreliosis can appear weeks or months later as lameness that shifts from leg to leg, swollen joints and fever."
+  },
+  "article.tick.cats.title": {
+    fi: "Punkki kissassa",
+    sv: "Katter och fästingar",
+    en: "Cats and Ticks"
+  },
+  "article.tick.cats.text": {
+    fi: "Ulkoilevat kissat saavat punkkeja, mutta sairastuvat harvoin. Koirille tarkoitetut punkkilääkkeet voivat olla kissoille erittäin myrkyllisiä: älä koskaan käytä niitä kissalle. Pidä kissat erossa vastikään lääkitystä koirasta niin kauan kuin pakkausselosteessa kerrotaan. Jos kissa kuolaa, vapisee tai kouristelee tällaisen kosketuksen jälkeen, soita heti (lue lisää <a href=\"/articles/myrkytys.html\">myrkytyksestä</a>). Aukioloaikojemme ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299.",
+    sv: "Utekatter får fästingar men blir sällan sjuka. Fästingmedel för hundar kan vara mycket giftiga för katter: använd aldrig ett sådant medel på en katt. Håll katter borta från en nyss behandlad hund så länge det står i bipacksedeln. Ring genast om katten dreglar, darrar eller får kramper efter en sådan kontakt (se <a href=\"/sv/artiklar/forgiftning.html\">förgiftning</a>). Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.",
+    en: "Outdoor cats get ticks but rarely fall ill. Dog tick products can be highly poisonous to cats: never use one on a cat. Keep cats away from a newly treated dog for as long as the leaflet says. If a cat drools, trembles or has a fit after such contact, call at once (see <a href=\"/en/articles/poisoning.html\">poisoning</a>). Out of hours, call the regional emergency vet on 0600 399 299."
+  },
+  "article.tick.prevent.title": {
+    fi: "Punkkien ehkäisy",
+    sv: "Skydd mot fästingar",
+    en: "Preventing Ticks"
+  },
+  "article.tick.prevent.text": {
+    fi: "Punkkilääkkeitä on tabletteina, iholle tiputettavina valmisteina ja pantoina. Käytä jotakin niistä koko punkkikauden ajan. Monet niistä vähentävät tautiriskiä, mutta mikään ei ole 100 % tehokas, joten tarkista lemmikki edelleen päivittäin. Lyhyellä punkkilääkityskäynnillä punnitsemme lemmikkisi ja valitsemme reseptilääkkeen, joka sopii perheellesi.",
+    sv: "Fästingmedel finns som tabletter, droppreparat (spot on) och halsband; använd ett av dem under hela säsongen. Många medel minskar risken för sjukdom, men inget skyddar till 100 %, så fortsätt att kontrollera djuret varje dag. Vid ett kort besök för fästingskydd väger vi ditt djur och väljer ett receptbelagt medel som passar ditt hushåll.",
+    en: "Tick products come as tablets, spot-ons and collars; use one all season. Many cut the risk of disease, but none is 100% effective, so keep checking daily. At a short tick-prevention visit we weigh your pet and choose a prescription product to suit your household."
+  },
+  "article.tick.vet.title": {
+    fi: "Milloin varata aika",
+    sv: "När ska du boka tid?",
+    en: "When to Book a Visit"
+  },
+  "article.tick.vet.text": {
+    fi: "Varaa aika, jos lemmikkisi pureman jälkeisinä viikkoina tai kuukausina kuumeilee, on väsynyt, ontuu tai sen nivelet ovat turvoksissa tai jos puremakohta alkaa punoittaa ja aristaa. Soita samana päivänä, jos koirasi on hyvin heikko tai sillä on nenäverenvuotoa tai kalpeat ikenet. Poistamme punkit, joita et saa itse irti, ja voimme testata koirasi veren punkkitautien varalta (<a href=\"/palvelut/verikokeet/\">verikokeet</a>). Positiivinen tulos kertoo altistumisesta, ei välttämättä sairaudesta.",
+    sv: "Boka tid om ditt djur under veckorna eller månaderna efter ett bett får feber, är trött, haltar eller får svullna leder, eller om bettstället blir rött och ömt. Ring samma dag om din hund är mycket svag, har näsblod eller blekt tandkött. Vi tar bort fästingar som du inte får bort själv och kan testa din hunds blod för fästingburna sjukdomar (<a href=\"/sv/tjanster/blodprov/\">blodprov</a>). Ett positivt resultat visar att hunden har varit utsatt för smitta, inte nödvändigtvis att den är sjuk.",
+    en: "Book a visit if, in the weeks or months after a bite, your pet has a fever, is tired, limps or has swollen joints, or the bite turns red and sore. Call the same day if your dog is very weak or has nosebleeds or pale gums. We remove stubborn ticks and can test your dog’s blood for tick-borne diseases (<a href=\"/en/services/blood-tests/\">blood tests</a>); a positive result shows exposure, not necessarily illness."
+  },
+  "article.tick.contact.title": {
+    fi: "Ota yhteyttä",
+    sv: "Kontakta oss",
+    en: "Contact Us"
+  },
+  "article.tick.contact.text": {
+    fi: "Etkö ole varma? Soita meille numeroon (06) 321 7300 tai lähetä sähköpostia osoitteeseen info@saarivet.fi. Kiireellisissä asioissa soita – älä lähetä sähköpostia.",
+    sv: "Är du osäker? Ring oss på (06) 321 7300 eller skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.",
+    en: "Unsure? Call us on (06) 321 7300 or email info@saarivet.fi. If it is urgent, call — don’t email."
+  },
+
   // Article: PDA
   'article.pda.title': {
     fi: 'Avoin valtimotiehyt (PDA) koirilla – synnynnäinen sydänvika, joka voidaan yleensä parantaa',
@@ -5822,6 +5894,7 @@ function setLanguage(lang) {
     'kissaflunssa': { sv: 'kattsnuva', en: 'cat-flu' },
     'kissan-madotus': { sv: 'avmaskning-katt', en: 'cat-deworming' },
     'koiran-juoksut': { sv: 'lop-hos-hund', en: 'dog-heat-cycle' },
+    'punkit': { sv: 'fastingar', en: 'ticks' },
     'avoin-valtimotiehyt-pda': { sv: 'oppen-ductus-arteriosus-pda', en: 'patent-ductus-arteriosus-pda' },
     'hampaiden-harjaus': { sv: 'tandborstning', en: 'tooth-brushing' },
     'viljaton-ruoka': { sv: 'spannmalsfri-mat', en: 'grain-free-food' },

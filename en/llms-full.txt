@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 104 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 105 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2935,6 +2935,11 @@ Pet Health
 #### Chronic Kidney Disease in Cats — Symptoms, Stages, Treatment and Life Expectancy
 
 Chronic kidney disease (CKD), often called kidney failure, is one of the most common illnesses of older cats. Studies...
+Health
+
+#### Ticks on Dogs and Cats — Removal, Prevention and Tick-Borne Diseases
+
+Ticks wait in long grass, bushes and forest edges across most of Finland, including Vaasa, and are usually active fro...
 Back to homepage
 
 ---
@@ -3945,6 +3950,12 @@ Last updated: 2026-12-18
 
 Veterinary articles from the professionals
 Search articles...
+Health
+18.12.2026
+
+### Ticks on Dogs and Cats — Removal, Prevention and Tick-Borne Diseases
+
+Ticks wait in long grass, bushes and forest edges across most of Finland, including Vaasa, and are usually active from spring to late autumn. In tick season, check your dog or cat daily: feel through the coat for small bumps, especially on the head, ears, neck, armpits, groin and between the toes.
 Health
 18.12.2026
 
@@ -5695,6 +5706,82 @@ Orthopedics
 #### TTA Surgery in Dogs — Tibial Tuberosity Advancement for Cruciate Ligament Disease
 
 Cranial cruciate ligament (CCL) disease is one of the most common causes of hind-leg lameness in dogs. The ligament u...
+Back to homepage
+
+---
+
+# Ticks on Dogs and Cats: Removal, Prevention and Lyme Disease
+
+URL: https://elainklinikkasaari.fi/en/articles/ticks.html
+Last updated: 2026-12-18
+
+Health
+18.12.2026
+
+## Ticks on Dogs and Cats — Removal, Prevention and Tick-Borne Diseases
+
+Veterinarian Assaf Wydra, Eläinklinikka Saari
+Ticks wait in long grass, bushes and forest edges across most of Finland, including Vaasa, and are usually active from spring to late autumn. In tick season, check your dog or cat daily: feel through the coat for small bumps, especially on the head, ears, neck, armpits, groin and between the toes.
+
+### How to Remove a Tick
+
+Remove a tick at once: the longer it feeds, the higher the risk of disease. Use a tick hook as instructed, or grip the tick close to the skin with fine-tipped tweezers and pull slowly and steadily. Don’t squeeze it or use oil, alcohol or heat on it. Leave any broken-off mouthparts: they usually work their way out.
+
+### Tick-Borne Diseases in Dogs
+
+The main tick-borne diseases of Finnish dogs are anaplasmosis and borreliosis (Lyme disease), but many infected dogs never fall ill. Anaplasmosis usually shows one to two weeks after the bite as fever, tiredness, poor appetite or stiff, painful joints. Borreliosis can appear weeks or months later as lameness that shifts from leg to leg, swollen joints and fever.
+
+### Cats and Ticks
+
+Outdoor cats get ticks but rarely fall ill. Dog tick products can be highly poisonous to cats: never use one on a cat. Keep cats away from a newly treated dog for as long as the leaflet says. If a cat drools, trembles or has a fit after such contact, call at once (see poisoning). Out of hours, call the regional emergency vet on 0600 399 299.
+
+### Preventing Ticks
+
+Tick products come as tablets, spot-ons and collars; use one all season. Many cut the risk of disease, but none is 100% effective, so keep checking daily. At a short tick-prevention visit we weigh your pet and choose a prescription product to suit your household.
+
+### When to Book a Visit
+
+Book a visit if, in the weeks or months after a bite, your pet has a fever, is tired, limps or has swollen joints, or the bite turns red and sore. Call the same day if your dog is very weak or has nosebleeds or pale gums. We remove stubborn ticks and can test your dog’s blood for tick-borne diseases (blood tests); a positive result shows exposure, not necessarily illness.
+
+### Contact Us
+
+Unsure? Call us on (06) 321 7300 or email info@saarivet.fi. If it is urgent, call — don’t email.
+
+### Sources
+
+- ESCCAP. Control of Ectoparasites in Dogs and Cats. ESCCAP Guideline 03, 7th edition, January 2022. esccap.org/cgqtqpf1_0720_ESCCAP_GL3__English_v19_1p
+- ESCCAP. Control of Vector-Borne Diseases in Dogs and Cats. ESCCAP Guideline 05, 5th edition, December 2024. esccap.org/32ir16g1_0775_ESCCAP_Guideline_GL5_20241
+- Littman MP, Gerber B, Goldstein RE, Labato MA, Lappin MR, Moore GE. ACVIM consensus update on Lyme borreliosis in dogs and cats. Journal of Veterinary Internal Medicine. 2018;32(3):887–903. doi:10.1111/jvim.15085 pmc.ncbi.nlm.nih.gov/PMC5980284
+- Sormunen JJ, Vesterinen EJ, Klemola T. Ticks and tick-borne pathogens encountered by dogs and cats: a North European perspective. Transboundary and Emerging Diseases. 2025;2025:5574554. doi:10.1155/tbed/5574554 pmc.ncbi.nlm.nih.gov/PMC12158588
+- Pérez Vera C, Kapiainen S, Junnikkala S, Aaltonen K, Spillmann T, Vapalahti O. Survey of selected tick-borne diseases in dogs in Finland. Parasites & Vectors. 2014;7:285. doi:10.1186/1756-3305-7-285 pmc.ncbi.nlm.nih.gov/PMC4074585
+- Laaksonen M, Sajanti E, Sormunen JJ, et al. Crowdsourcing-based nationwide tick collection reveals the distribution of Ixodes ricinus and I. persulcatus and associated pathogens in Finland. Emerging Microbes & Infections. 2017;6(5):e31. doi:10.1038/emi.2017.17 pmc.ncbi.nlm.nih.gov/PMC5584484
+- Spickler AR. Ixodes ricinus (factsheet). Center for Food Security and Public Health, Iowa State University. 2022. cfsph.iastate.edu
+- MSD Veterinary Manual, Professional Version. Lyme Borreliosis in Animals. msdvetmanual.com/lyme-borreliosis-in-animals
+- MSD Veterinary Manual, Pet Owner Version. Lyme Disease (Lyme Borreliosis) in Dogs. msdvetmanual.com/lyme-disease-lyme-borreliosis-in-dogs
+- MSD Veterinary Manual, Pet Owner Version. Insecticide Poisoning. msdvetmanual.com/insecticide-poisoning
+- Centers for Disease Control and Prevention (CDC). What to Do After a Tick Bite. cdc.gov
+- Yle. Punkkeja on havaittu lähes tuplamäärä koko viime vuoteen verrattuna – asiantuntija suosittelee rokotetta riskialueilla. 16.7.2025. yle.fi/74-20172600
+- Yle Etelä-Pohjanmaa. Punkkien levittämiin tauteihin liittyy paljon turhia pelkoja, sanoo tutkija – kevään ensimmäiset punkkihavainnot on jo tehty. 18.3.2023. yle.fi/74-20022381
+- Yle Akuutti. Uskaltaako luonnossa enää liikkua puutiaisten takia? Kokenut punkkitutkija kertoo, mitä virheitä hän itse varoo metsäretkellä viimeiseen asti. 17.3.2021. yle.fi/20-309300
+Related services: Blood Tests
+
+### Read also
+
+Emergency
+
+#### Poisoning in Dogs and Cats: Symptoms, First Aid and When to Act Straight Away
+
+Poisoning is a common reason for emergency visits to the vet. Dogs and cats are often poisoned by something harmless...
+Health
+
+#### Dog and Cat Deworming — How Often for Puppies, Kittens and Adults
+
+How often a pet needs deworming depends on its risk. A healthy, low-risk adult can have a faecal sample checked inste...
+Health
+
+#### Dog Limping — When to See a Vet, Common Causes and Cost
+
+Limping is a sign, not a diagnosis: something in the paw, leg, joint or spine hurts or is not working properly. Call...
 Back to homepage
 
 ---
@@ -8755,6 +8842,11 @@ Health
 #### Cat and Kitten Deworming — Schedule, Signs of Worms and Indoor Cats
 
 Kittens can get roundworms from their mother’s milk, so they are dewormed from 3 weeks of age. This advice follows th...
+Health
+
+#### Ticks on Dogs and Cats — Removal, Prevention and Tick-Borne Diseases
+
+Ticks wait in long grass, bushes and forest edges across most of Finland, including Vaasa, and are usually active fro...
 Back to homepage
 
 ---

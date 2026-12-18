@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 104 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 105 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -2926,6 +2926,11 @@ Husdjurshälsa
 #### Kronisk njursvikt hos katt – symtom, stadier, behandling och livslängd
 
 Kronisk njursjukdom (CKD), i vardagligt tal njursvikt, är en av de vanligaste sjukdomarna hos äldre katter. Studier t...
+Hälsa
+
+#### Fästingar på hund och katt – borttagning, skydd och sjukdomar
+
+Fästingar väntar i högt gräs, buskar och skogsbryn i största delen av Finland, också i Vasa, och är vanligen aktiva f...
 Tillbaka till startsidan
 
 ---
@@ -3935,6 +3940,12 @@ Last updated: 2026-12-18
 
 Veterinärmedicinska artiklar från proffsen
 Sök i artiklar...
+Hälsa
+18.12.2026
+
+### Fästingar på hund och katt – borttagning, skydd och sjukdomar
+
+Fästingar väntar i högt gräs, buskar och skogsbryn i största delen av Finland, också i Vasa, och är vanligen aktiva från våren till senhösten. Kontrollera din hund eller katt varje dag under fästingsäsongen: känn igenom pälsen efter små knölar, särskilt på huvudet, öronen och halsen, i armhålorna och ljumskarna samt mellan tårna.
 Hälsa
 18.12.2026
 
@@ -5685,6 +5696,82 @@ Ortopedi
 #### TTA-operation hos hund – framflyttning av skenbensknölen vid korsbandssjukdom
 
 Sjukdom i det främre korsbandet, i vardagligt tal ofta kallad korsbandsskada, är en av de vanligaste orsakerna till b...
+Tillbaka till startsidan
+
+---
+
+# Fästingar på hund och katt: borttagning, skydd och borrelia
+
+URL: https://elainklinikkasaari.fi/sv/artiklar/fastingar.html
+Last updated: 2026-12-18
+
+Hälsa
+18.12.2026
+
+## Fästingar på hund och katt – borttagning, skydd och sjukdomar
+
+Veterinär Assaf Wydra, Eläinklinikka Saari
+Fästingar väntar i högt gräs, buskar och skogsbryn i största delen av Finland, också i Vasa, och är vanligen aktiva från våren till senhösten. Kontrollera din hund eller katt varje dag under fästingsäsongen: känn igenom pälsen efter små knölar, särskilt på huvudet, öronen och halsen, i armhålorna och ljumskarna samt mellan tårna.
+
+### Så tar du bort en fästing
+
+Ta bort fästingen genast: ju längre den suger blod, desto större är risken för sjukdom. Använd en fästingplockare enligt anvisningarna, eller ta tag i fästingen nära huden med en spetsig pincett och dra ut den långsamt och jämnt. Kläm inte på fästingen och använd inte olja, alkohol eller värme. Om mundelarna går av, låt dem sitta kvar: de brukar komma ut av sig själva.
+
+### Fästingburna sjukdomar hos hund
+
+De viktigaste fästingburna sjukdomarna hos hundar i Finland är anaplasmos och borrelios (borrelia), men många hundar som smittas blir aldrig sjuka. Anaplasmos visar sig vanligen en till två veckor efter bettet som feber, trötthet, dålig aptit eller stela, ömma leder. Borrelios kan visa sig veckor eller månader senare: hälta som flyttar sig från ben till ben, svullna leder och feber.
+
+### Katter och fästingar
+
+Utekatter får fästingar men blir sällan sjuka. Fästingmedel för hundar kan vara mycket giftiga för katter: använd aldrig ett sådant medel på en katt. Håll katter borta från en nyss behandlad hund så länge det står i bipacksedeln. Ring genast om katten dreglar, darrar eller får kramper efter en sådan kontakt (se förgiftning). Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299.
+
+### Skydd mot fästingar
+
+Fästingmedel finns som tabletter, droppreparat (spot on) och halsband; använd ett av dem under hela säsongen. Många medel minskar risken för sjukdom, men inget skyddar till 100 %, så fortsätt att kontrollera djuret varje dag. Vid ett kort besök för fästingskydd väger vi ditt djur och väljer ett receptbelagt medel som passar ditt hushåll.
+
+### När ska du boka tid?
+
+Boka tid om ditt djur under veckorna eller månaderna efter ett bett får feber, är trött, haltar eller får svullna leder, eller om bettstället blir rött och ömt. Ring samma dag om din hund är mycket svag, har näsblod eller blekt tandkött. Vi tar bort fästingar som du inte får bort själv och kan testa din hunds blod för fästingburna sjukdomar (blodprov). Ett positivt resultat visar att hunden har varit utsatt för smitta, inte nödvändigtvis att den är sjuk.
+
+### Kontakta oss
+
+Är du osäker? Ring oss på (06) 321 7300 eller skicka e-post till info@saarivet.fi. Om det är bråttom ska du ringa – inte skicka e-post.
+
+### Källor
+
+- ESCCAP. Control of Ectoparasites in Dogs and Cats. ESCCAP Guideline 03, 7th edition, January 2022. esccap.org/cgqtqpf1_0720_ESCCAP_GL3__English_v19_1p
+- ESCCAP. Control of Vector-Borne Diseases in Dogs and Cats. ESCCAP Guideline 05, 5th edition, December 2024. esccap.org/32ir16g1_0775_ESCCAP_Guideline_GL5_20241
+- Littman MP, Gerber B, Goldstein RE, Labato MA, Lappin MR, Moore GE. ACVIM consensus update on Lyme borreliosis in dogs and cats. Journal of Veterinary Internal Medicine. 2018;32(3):887–903. doi:10.1111/jvim.15085 pmc.ncbi.nlm.nih.gov/PMC5980284
+- Sormunen JJ, Vesterinen EJ, Klemola T. Ticks and tick-borne pathogens encountered by dogs and cats: a North European perspective. Transboundary and Emerging Diseases. 2025;2025:5574554. doi:10.1155/tbed/5574554 pmc.ncbi.nlm.nih.gov/PMC12158588
+- Pérez Vera C, Kapiainen S, Junnikkala S, Aaltonen K, Spillmann T, Vapalahti O. Survey of selected tick-borne diseases in dogs in Finland. Parasites & Vectors. 2014;7:285. doi:10.1186/1756-3305-7-285 pmc.ncbi.nlm.nih.gov/PMC4074585
+- Laaksonen M, Sajanti E, Sormunen JJ, et al. Crowdsourcing-based nationwide tick collection reveals the distribution of Ixodes ricinus and I. persulcatus and associated pathogens in Finland. Emerging Microbes & Infections. 2017;6(5):e31. doi:10.1038/emi.2017.17 pmc.ncbi.nlm.nih.gov/PMC5584484
+- Spickler AR. Ixodes ricinus (factsheet). Center for Food Security and Public Health, Iowa State University. 2022. cfsph.iastate.edu
+- MSD Veterinary Manual, Professional Version. Lyme Borreliosis in Animals. msdvetmanual.com/lyme-borreliosis-in-animals
+- MSD Veterinary Manual, Pet Owner Version. Lyme Disease (Lyme Borreliosis) in Dogs. msdvetmanual.com/lyme-disease-lyme-borreliosis-in-dogs
+- MSD Veterinary Manual, Pet Owner Version. Insecticide Poisoning. msdvetmanual.com/insecticide-poisoning
+- Centers for Disease Control and Prevention (CDC). What to Do After a Tick Bite. cdc.gov
+- Yle. Punkkeja on havaittu lähes tuplamäärä koko viime vuoteen verrattuna – asiantuntija suosittelee rokotetta riskialueilla. 16.7.2025. yle.fi/74-20172600
+- Yle Etelä-Pohjanmaa. Punkkien levittämiin tauteihin liittyy paljon turhia pelkoja, sanoo tutkija – kevään ensimmäiset punkkihavainnot on jo tehty. 18.3.2023. yle.fi/74-20022381
+- Yle Akuutti. Uskaltaako luonnossa enää liikkua puutiaisten takia? Kokenut punkkitutkija kertoo, mitä virheitä hän itse varoo metsäretkellä viimeiseen asti. 17.3.2021. yle.fi/20-309300
+Relaterade tjänster: Blodprov
+
+### Läs också
+
+Akutvård
+
+#### Förgiftning hos hund och katt – symtom, första hjälpen och när du bör agera genast
+
+Förgiftningar är en vanlig orsak till akuta veterinärbesök. Ofta blir hunden eller katten förgiftad av något som är o...
+Hälsa
+
+#### Avmaskning av hund och katt – hur ofta? Valpar, kattungar och vuxna djur
+
+Hur ofta ett husdjur behöver avmaskas beror på hur stor risken är att det får mask. Ett friskt vuxet djur med låg ris...
+Hälsa
+
+#### Hunden haltar – när till veterinären, vanliga orsaker och pris
+
+Hälta är ett symtom, inte en diagnos: något i tassen, benet, en led eller ryggraden gör ont eller fungerar inte som d...
 Tillbaka till startsidan
 
 ---
@@ -8745,6 +8832,11 @@ Hälsa
 #### Avmaskning av katt och kattunge – schema, symtom och innekatter
 
 Kattungar kan få spolmask via mammans mjölk och avmaskas därför från 3 veckors ålder. Råden följer den europeiska ESC...
+Hälsa
+
+#### Fästingar på hund och katt – borttagning, skydd och sjukdomar
+
+Fästingar väntar i högt gräs, buskar och skogsbryn i största delen av Finland, också i Vasa, och är vanligen aktiva f...
 Tillbaka till startsidan
 
 ---

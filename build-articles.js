@@ -1113,6 +1113,41 @@ const articles = [
     }
   },
   {
+    slug: 'punkit',
+    slugSv: 'fastingar',
+    slugEn: 'ticks',
+    titleKey: 'article.tick.title',
+    tagKey: 'articles.filter.health',
+    category: 'health',
+    date: '18.12.2026',
+    publishDate: '2026-12-18',
+    sections: ['intro', 'remove.title', 'remove.text', 'disease.title', 'disease.text', 'cats.title', 'cats.text', 'prevent.title', 'prevent.text', 'vet.title', 'vet.text', 'contact.title', 'contact.text'],
+    prefix: 'article.tick',
+    htmlSections: ['cats.text', 'vet.text'],
+    sources: [
+      { text: 'ESCCAP. Control of Ectoparasites in Dogs and Cats. ESCCAP Guideline 03, 7th edition, January 2022.', url: 'https://www.esccap.org/uploads/docs/cgqtqpf1_0720_ESCCAP_GL3__English_v19_1p.pdf', label: 'esccap.org' },
+      { text: 'ESCCAP. Control of Vector-Borne Diseases in Dogs and Cats. ESCCAP Guideline 05, 5th edition, December 2024.', url: 'https://www.esccap.org/uploads/docs/32ir16g1_0775_ESCCAP_Guideline_GL5_20241203_1p.pdf', label: 'esccap.org' },
+      { text: 'Littman MP, Gerber B, Goldstein RE, Labato MA, Lappin MR, Moore GE. ACVIM consensus update on Lyme borreliosis in dogs and cats. Journal of Veterinary Internal Medicine. 2018;32(3):887–903. doi:10.1111/jvim.15085', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5980284/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Sormunen JJ, Vesterinen EJ, Klemola T. Ticks and tick-borne pathogens encountered by dogs and cats: a North European perspective. Transboundary and Emerging Diseases. 2025;2025:5574554. doi:10.1155/tbed/5574554', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12158588/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Pérez Vera C, Kapiainen S, Junnikkala S, Aaltonen K, Spillmann T, Vapalahti O. Survey of selected tick-borne diseases in dogs in Finland. Parasites & Vectors. 2014;7:285. doi:10.1186/1756-3305-7-285', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4074585/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Laaksonen M, Sajanti E, Sormunen JJ, et al. Crowdsourcing-based nationwide tick collection reveals the distribution of Ixodes ricinus and I. persulcatus and associated pathogens in Finland. Emerging Microbes & Infections. 2017;6(5):e31. doi:10.1038/emi.2017.17', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5584484/', label: 'pmc.ncbi.nlm.nih.gov' },
+      { text: 'Spickler AR. Ixodes ricinus (factsheet). Center for Food Security and Public Health, Iowa State University. 2022.', url: 'https://www.cfsph.iastate.edu/Factsheets/pdfs/ixodes_ricinus.pdf', label: 'cfsph.iastate.edu' },
+      { text: 'MSD Veterinary Manual, Professional Version. Lyme Borreliosis in Animals.', url: 'https://www.msdvetmanual.com/infectious-diseases/lyme-borreliosis/lyme-borreliosis-in-animals', label: 'msdvetmanual.com' },
+      { text: 'MSD Veterinary Manual, Pet Owner Version. Lyme Disease (Lyme Borreliosis) in Dogs.', url: 'https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/lyme-disease-lyme-borreliosis-in-dogs', label: 'msdvetmanual.com' },
+      { text: 'MSD Veterinary Manual, Pet Owner Version. Insecticide Poisoning.', url: 'https://www.msdvetmanual.com/special-pet-topics/poisoning/insecticide-poisoning', label: 'msdvetmanual.com' },
+      { text: 'Centers for Disease Control and Prevention (CDC). What to Do After a Tick Bite.', url: 'https://www.cdc.gov/ticks/after-a-tick-bite/index.html', label: 'cdc.gov' },
+      { text: 'Yle. Punkkeja on havaittu lähes tuplamäärä koko viime vuoteen verrattuna – asiantuntija suosittelee rokotetta riskialueilla. 16.7.2025.', url: 'https://yle.fi/a/74-20172600', label: 'yle.fi' },
+      { text: 'Yle Etelä-Pohjanmaa. Punkkien levittämiin tauteihin liittyy paljon turhia pelkoja, sanoo tutkija – kevään ensimmäiset punkkihavainnot on jo tehty. 18.3.2023.', url: 'https://yle.fi/a/74-20022381', label: 'yle.fi' },
+      { text: 'Yle Akuutti. Uskaltaako luonnossa enää liikkua puutiaisten takia? Kokenut punkkitutkija kertoo, mitä virheitä hän itse varoo metsäretkellä viimeiseen asti. 17.3.2021.', url: 'https://yle.fi/a/20-309300', label: 'yle.fi' }
+    ],
+    metaDesc: {
+      fi: "Punkin poisto koirasta ja kissasta, borrelioosin ja anaplasmoosin oireet koiralla, punkkien ehkäisy ja miksi koiran punkkilääke voi myrkyttää kissan.",
+      sv: "Så tar du bort en fästing från hund och katt, tecken på borrelia och anaplasmos hos hund, fästingskydd och varför hundens fästingmedel kan förgifta katter.",
+      en: "How to remove a tick from your dog or cat, signs of Lyme disease and anaplasmosis in dogs, tick prevention and why dog tick products can poison cats."
+    },
+    seoTitle: { fi: "Punkki koirassa ja kissassa – poisto, ehkäisy ja borrelioosi", sv: "Fästingar på hund och katt: borttagning, skydd och borrelia", en: "Ticks on Dogs and Cats: Removal, Prevention and Lyme Disease" }
+  },
+  {
     slug: 'koiran-juoksut',
     slugSv: 'lop-hos-hund',
     slugEn: 'dog-heat-cycle',
@@ -2615,6 +2650,7 @@ const relatedArticles = {
   'kissaflunssa': ['rokotukset', 'kissan-astma', 'kissan-allergia'],
   'kissan-madotus': ['koiran-ja-kissan-madotus', 'rokotukset', 'ripuli'],
   'koiran-juoksut': ['valeraskaus', 'kohtutulehdus', 'anestesiaturvallisuus'],
+  'punkit': ['myrkytys', 'koiran-ja-kissan-madotus', 'koira-ontuu'],
   'avoin-valtimotiehyt-pda': ['koiran-sydanvika', 'koira-yskii', 'anestesiaturvallisuus'],
   'koira-yskii': ['koiran-sydanvika', 'avoin-valtimotiehyt-pda', 'rokotukset'],
   'koiran-tassut-talvella': ['koira-ontuu', 'myrkytys', 'koiran-ja-kissan-turkinhoito'],
@@ -2643,7 +2679,7 @@ const relatedArticles = {
   'gastroskopia': ['koiran-narastys', 'ripuli', 'ibd-lymfooma'],
   'hammasresorptio': ['puhkeamattomat-hampaat', 'hampaiden-harjaus', 'periovive'],
   'rokotukset': ['kissaflunssa', 'kuume', 'kissaystävällinen-klinikka'],
-  'koiran-ja-kissan-madotus': ['rokotukset', 'ripuli', 'kissan-madotus'],
+  'koiran-ja-kissan-madotus': ['rokotukset', 'ripuli', 'kissan-madotus', 'punkit'],
   'ibd-lymfooma': ['gastroskopia', 'ruoka-allergiat', 'anestesiaturvallisuus'],
   'hypotermia': ['anestesiaturvallisuus', 'kipulääkeinfuusio', 'avoin-valtimotiehyt-pda'],
   'anestesiaturvallisuus': ['kipulääkeinfuusio', 'hypotermia', 'klinikkaeläinhoitaja'],
@@ -2675,6 +2711,7 @@ const articleToServices = {
   'kissaflunssa': ['silmataudit', 'rokotukset', 'paivahoito'],
   'kissan-madotus': ['ulostenayte', 'rokotukset'],
   'koiran-juoksut': ['sterilisaatio'],
+  'punkit': ['verikokeet'],
   'avoin-valtimotiehyt-pda': ['sydantutkimukset', 'kirurgia'],
   'koira-yskii': ['sydantutkimukset', 'rontgen', 'tahystykset'],
   'koiran-tassut-talvella': ['ihotaudit', 'paivystys'],
@@ -5179,7 +5216,7 @@ const servicePages = [
       back: '\u2190 Back to homepage',
       relatedTitle: 'Related articles',
     },
-    relatedArticles: ['kilpirauhasen-liikatoiminta', 'koiran-kilpirauhasen-vajaatoiminta', 'munuaisten-vajaatoiminta', 'kissan-munuaisten-vajaatoiminta'],
+    relatedArticles: ['kilpirauhasen-liikatoiminta', 'koiran-kilpirauhasen-vajaatoiminta', 'munuaisten-vajaatoiminta', 'kissan-munuaisten-vajaatoiminta', 'punkit'],
     schemaService: 'Veterinary Blood Testing'
   },
   {
