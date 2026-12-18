@@ -5030,10 +5030,10 @@ Back to homepage
 
 ---
 
-# Dog Ate Chocolate – How Much Is Dangerous and What to Do
+# Dog Ate Chocolate? Calculator: How Much Is Dangerous
 
 URL: https://elainklinikkasaari.fi/en/articles/dog-ate-chocolate.html
-Last updated: 2026-11-20
+Last updated: 2026-12-18
 
 Emergency
 20.11.2026
@@ -5043,13 +5043,18 @@ Emergency
 Veterinarian Assaf Wydra, Eläinklinikka Saari
 Chocolate is one of the most common causes of poisoning in dogs, especially at Christmas and Easter. Whether it is dangerous depends on the type of chocolate, how much your dog ate and what it weighs. If you are not sure, call your vet: chocolate poisoning is easiest to treat before any signs appear.
 
+### Chocolate calculator: how dangerous is what your dog ate?
+
+Enter your dog’s weight, the type of chocolate and how much it ate. The result is a rough estimate and does not replace a vet’s advice. If your cat ate chocolate, call us.
+The estimate uses published figures for theobromine and caffeine content (see Sources). Chocolates differ, and so do dogs. Nothing you enter is saved.
+
 ### Why is chocolate poisonous to dogs?
 
 Chocolate contains theobromine and caffeine. Dogs break down theobromine much more slowly than people do, so it stays in the body for a long time and, together with caffeine, overstimulates the heart and nervous system. The darker the chocolate, the more of these substances it contains: cocoa powder has the most, dark chocolate several times more than milk chocolate, and white chocolate almost none. Chocolate is poisonous to cats too, but they rarely eat it.
 
 ### How much chocolate is dangerous?
 
-As a rough guide, mild signs can start from these amounts: for a 5 kg dog, about 9 g of 70% dark chocolate or 40 g of milk chocolate; for a 10 kg dog, 18 g or 85 g; for a 20 kg dog, 35 g or 170 g; and for a 30 kg dog, 55 g or 260 g. Twice these amounts can cause heart problems, and three times can cause seizures: a 100 g bar of 70% dark chocolate can make even a 40 kg dog ill and can cause heart problems in a 20 kg dog. Pure cocoa powder is stronger still: a tablespoon of it can make a small dog ill. Chocolate cake, biscuits and filled chocolates can be dangerous too, and may also contain raisins, macadamia nuts or xylitol. Online calculators give only an estimate, so call your vet even for a smaller amount.
+As a rough guide, mild signs can start from these amounts: for a 5 kg dog, about 9 g of 70% dark chocolate or 40 g of milk chocolate; for a 10 kg dog, 18 g or 85 g; for a 20 kg dog, 35 g or 170 g; and for a 30 kg dog, 55 g or 260 g. Twice these amounts can cause heart problems, and three times can cause seizures: a 100 g bar of 70% dark chocolate can make even a 40 kg dog ill and can cause heart problems in a 20 kg dog. Pure cocoa powder is stronger still: a tablespoon of it can make a small dog ill. Chocolate cake, biscuits and filled chocolates can be dangerous too, and may also contain raisins, macadamia nuts or xylitol. Online calculators, including the one on this page, give only an estimate, so if you are unsure, call your vet even for a smaller amount.
 
 ### Signs of chocolate poisoning
 
@@ -5067,7 +5072,8 @@ If it is not too late, the vet makes your dog vomit and may give something that 
 
 - Merck Veterinary Manual: Chocolate Toxicosis in Animals. merckvetmanual.com
 - ASPCA Animal Poison Control Center: People Foods to Avoid Feeding Your Pets. aspca.org/people-foods-avoid-feeding-your-pets
-- ASPCA (2025): The Top 10 Toxins of 2025. aspca.org/top-10-toxins-2025
+- ASPCA (2026): The Top 10 Toxins of 2025. aspca.org/top-10-toxins-2025
+- Stern L. (2026): Understanding Chocolate Toxicosis in Dogs and Cats. Today’s Veterinary Practice, November/December 2026:76–81. todaysveterinarypractice.com
 - Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com
 - Noble P.M. ym. (2017): Heightened risk of canine chocolate exposure at Christmas and Easter. Veterinary Record 181(25):684. pubmed.ncbi.nlm.nih.gov/29263290
 - Lelo A. ym. (1986): Comparative pharmacokinetics of caffeine and its primary demethylated metabolites paraxanthine, theobromine and theophylline in man. British Journal of Clinical Pharmacology 22(2):177–182. pubmed.ncbi.nlm.nih.gov/3756065

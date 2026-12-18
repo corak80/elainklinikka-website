@@ -10,6 +10,8 @@
 
 const fs = require('fs');
 const path = require('path');
+// Interactive blocks inside generated articles (article.widget). See widgets/*.js.
+const WIDGETS = { chocCalc: require('./widgets/choc-calc.js') };
 
 const ROOT = __dirname;
 const ARTICLES_DIR = path.join(ROOT, 'articles');
@@ -827,21 +829,24 @@ const articles = [
     sections: ['intro', 'why.title', 'why.text', 'amounts.title', 'amounts.text', 'signs.title', 'signs.text', 'todo.title', 'todo.text', 'treatment.title', 'treatment.text'],
     htmlSections: ['treatment.text'],
     prefix: 'article.dogchoc',
+    // Chocolate calculator after the intro (widgets/choc-calc.*, docs/superpowers/specs/2026-12-18-chocolate-calculator-design.md)
+    widget: { name: 'chocCalc', after: 'intro' },
     sources: [
       { text: 'Merck Veterinary Manual: Chocolate Toxicosis in Animals.', url: 'https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals', label: 'merckvetmanual.com' },
       { text: 'ASPCA Animal Poison Control Center: People Foods to Avoid Feeding Your Pets.', url: 'https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets', label: 'aspca.org' },
-      { text: 'ASPCA (2025): The Top 10 Toxins of 2025.', url: 'https://www.aspca.org/news/top-10-toxins-2025', label: 'aspca.org' },
+      { text: 'ASPCA (2026): The Top 10 Toxins of 2025.', url: 'https://www.aspca.org/news/top-10-toxins-2025', label: 'aspca.org' },
+      { text: 'Stern L. (2026): Understanding Chocolate Toxicosis in Dogs and Cats. Today’s Veterinary Practice, November/December 2026:76–81.', url: 'https://todaysveterinarypractice.com/toxicology/understanding-chocolate-toxicosis-in-dogs-and-cats/', label: 'todaysveterinarypractice.com' },
       { text: 'Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions.', url: 'https://www.petpoisonhelpline.com/pet-safety-tips/five-pet-poisoning-first-aid-misconceptions/', label: 'petpoisonhelpline.com' },
       { text: 'Noble P.M. ym. (2017): Heightened risk of canine chocolate exposure at Christmas and Easter. Veterinary Record 181(25):684.', url: 'https://pubmed.ncbi.nlm.nih.gov/29263290/', label: 'pubmed.ncbi.nlm.nih.gov' },
       { text: 'Lelo A. ym. (1986): Comparative pharmacokinetics of caffeine and its primary demethylated metabolites paraxanthine, theobromine and theophylline in man. British Journal of Clinical Pharmacology 22(2):177–182.', url: 'https://pubmed.ncbi.nlm.nih.gov/3756065/', label: 'pubmed.ncbi.nlm.nih.gov' },
       { text: 'Weingart C., Hartmann A., Kohn B. (2021): Chocolate ingestion in dogs: 156 events (2015–2019). Journal of Small Animal Practice 62(11):979–983.', url: 'https://pubmed.ncbi.nlm.nih.gov/33788297/', label: 'pubmed.ncbi.nlm.nih.gov' }
     ],
     metaDesc: {
-      fi: "Koira söi suklaata? Katso, kuinka paljon tummaa suklaata tai maitosuklaata voi olla vaarallista koiran painon mukaan, mitkä ovat oireet ja mitä tehdä heti.",
-      sv: "Hund åt choklad? Se hur mycket mörk choklad och mjölkchoklad som kan göra hundar i olika storlekar sjuka, vilka symtomen är och vad du ska göra.",
-      en: "Dog ate chocolate? See how much dark or milk chocolate is dangerous for your dog’s weight, the signs of poisoning and what to do straight away."
+      fi: "Koira söi suklaata? Kerro koiran paino, suklaan laji ja määrä: saat karkean arvion suklaamyrkytyksen riskistä, seurattavat oireet ja ohjeet, mitä tehdä nyt.",
+      sv: "Hund åt choklad? Fyll i hundens vikt, chokladsort och mängd. Du får en grov uppskattning av risken, vilka symtom du ska hålla koll på och vad du ska göra nu.",
+      en: "Dog ate chocolate? Enter your dog’s weight, the chocolate type and the amount for a rough risk estimate, the signs to watch for and what to do now."
     },
-    seoTitle: { fi: "Koira söi suklaata – paljonko on vaarallista ja mitä tehdä", sv: "Hund åt choklad – hur mycket är farligt och vad ska du göra?", en: "Dog Ate Chocolate – How Much Is Dangerous and What to Do" }
+    seoTitle: { fi: "Koira söi suklaata? Suklaalaskuri: paljonko on vaarallista", sv: "Hund åt choklad? Kalkylator – hur mycket är farligt?", en: "Dog Ate Chocolate? Calculator: How Much Is Dangerous" }
   },
   {
     slug: 'ksylitolimyrkytys',
@@ -2961,6 +2966,12 @@ function generateArticleBody(article, translations, specialContent, lang) {
       figureRendered = true;
     }
 
+    if (article.widget && article.widget.after === suffix) {
+      const w = WIDGETS[article.widget.name];
+      html += w.render(t, lang);
+      html += `          <script>${minifyJs(w.CLIENT_JS)}</script>\n`;
+    }
+
     // Insert special hedgehog content after nest.text
     if (article.slug === 'siili' && suffix === 'nest.text') {
       const sc = specialContent.hedgehog;
@@ -3328,7 +3339,7 @@ function generateArticlePage(article, translations, specialContent, lang) {
 
   <link rel="preload" as="image" href="${assetPrefix}images/logo.png">
 ${heroFig ? `  <link rel="preload" as="image" href="${heroFig.src}">\n` : ''}  <link rel="stylesheet" href="${assetPrefix}css/style.css${CSS_Q}">
-  <link rel="icon" type="image/png" href="${assetPrefix}images/favicon-icon.png">
+${article.widget ? `  <style>${WIDGETS[article.widget.name].CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').trim()}</style>\n` : ''}  <link rel="icon" type="image/png" href="${assetPrefix}images/favicon-icon.png">
 </head>
 <body class="article-page">
   <a href="#main-content" class="skip-link">${skipTexts[lang]}</a>

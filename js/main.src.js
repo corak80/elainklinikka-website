@@ -3939,9 +3939,9 @@ const translations = {
     en: "How much chocolate is dangerous?"
   },
   "article.dogchoc.amounts.text": {
-    fi: "Karkeasti arvioiden lieviä oireita voi ilmaantua seuraavista määristä alkaen: 5-kiloisella koiralla noin 9 g 70-prosenttista tummaa suklaata tai 40 g maitosuklaata, 10-kiloisella 18 g tai 85 g, 20-kiloisella 35 g tai 170 g ja 30-kiloisella 55 g tai 260 g. Kaksinkertaiset määrät voivat aiheuttaa sydänongelmia ja kolminkertaiset kouristuksia: 100 gramman levy 70-prosenttista tummaa suklaata voi sairastuttaa jopa 40-kiloisen koiran ja aiheuttaa 20-kiloiselle koiralle sydänongelmia. Puhdas kaakaojauhe eli leivontakaakao on vielä vahvempaa: ruokalusikallinen sitä voi sairastuttaa pienen koiran. Myös suklaakakku, suklaakeksit ja konvehdit voivat olla vaarallisia, ja niissä voi lisäksi olla rusinoita, makadamiapähkinöitä tai ksylitolia. Verkosta löytyvät laskurit antavat vain arvion, joten soita eläinlääkärille, vaikka määrä olisi pienempi.",
-    sv: "Som en grov riktlinje kan lindriga symtom börja vid de här mängderna: för en hund på 5 kg ungefär 9 g mörk choklad med 70 % kakao eller 40 g mjölkchoklad; för en hund på 10 kg 18 g eller 85 g; för en hund på 20 kg 35 g eller 170 g och för en hund på 30 kg 55 g eller 260 g. Dubbelt så stora mängder kan ge hjärtbesvär och tre gånger så stora mängder kramper: en mörk chokladkaka på 100 g med 70 % kakao kan göra till och med en hund på 40 kg sjuk och ge hjärtbesvär hos en hund på 20 kg. Rent kakaopulver är ännu starkare: en matsked av det kan göra en liten hund sjuk. Också chokladtårta, chokladkex och fylld chokladkonfekt kan vara farliga, och de kan dessutom innehålla russin, macadamianötter eller xylitol. Kalkylatorer på nätet ger bara en uppskattning, så ring veterinären även om det gäller en mindre mängd.",
-    en: "As a rough guide, mild signs can start from these amounts: for a 5 kg dog, about 9 g of 70% dark chocolate or 40 g of milk chocolate; for a 10 kg dog, 18 g or 85 g; for a 20 kg dog, 35 g or 170 g; and for a 30 kg dog, 55 g or 260 g. Twice these amounts can cause heart problems, and three times can cause seizures: a 100 g bar of 70% dark chocolate can make even a 40 kg dog ill and can cause heart problems in a 20 kg dog. Pure cocoa powder is stronger still: a tablespoon of it can make a small dog ill. Chocolate cake, biscuits and filled chocolates can be dangerous too, and may also contain raisins, macadamia nuts or xylitol. Online calculators give only an estimate, so call your vet even for a smaller amount."
+    fi: "Karkeasti arvioiden lieviä oireita voi ilmaantua seuraavista määristä alkaen: 5-kiloisella koiralla noin 9 g 70-prosenttista tummaa suklaata tai 40 g maitosuklaata, 10-kiloisella 18 g tai 85 g, 20-kiloisella 35 g tai 170 g ja 30-kiloisella 55 g tai 260 g. Kaksinkertaiset määrät voivat aiheuttaa sydänongelmia ja kolminkertaiset kouristuksia: 100 gramman levy 70-prosenttista tummaa suklaata voi sairastuttaa jopa 40-kiloisen koiran ja aiheuttaa 20-kiloiselle koiralle sydänongelmia. Puhdas kaakaojauhe eli leivontakaakao on vielä vahvempaa: ruokalusikallinen sitä voi sairastuttaa pienen koiran. Myös suklaakakku, suklaakeksit ja konvehdit voivat olla vaarallisia, ja niissä voi lisäksi olla rusinoita, makadamiapähkinöitä tai ksylitolia. Verkosta löytyvät laskurit – myös tällä sivulla oleva – antavat vain arvion, joten jos olet epävarma, soita eläinlääkärille, vaikka määrä olisi pienempi.",
+    sv: "Som en grov riktlinje kan lindriga symtom börja vid de här mängderna: för en hund på 5 kg ungefär 9 g mörk choklad med 70 % kakao eller 40 g mjölkchoklad; för en hund på 10 kg 18 g eller 85 g; för en hund på 20 kg 35 g eller 170 g och för en hund på 30 kg 55 g eller 260 g. Dubbelt så stora mängder kan ge hjärtbesvär och tre gånger så stora mängder kramper: en mörk chokladkaka på 100 g med 70 % kakao kan göra till och med en hund på 40 kg sjuk och ge hjärtbesvär hos en hund på 20 kg. Rent kakaopulver är ännu starkare: en matsked av det kan göra en liten hund sjuk. Också chokladtårta, chokladkex och fylld chokladkonfekt kan vara farliga, och de kan dessutom innehålla russin, macadamianötter eller xylitol. Kalkylatorer på nätet – också den på den här sidan – ger bara en uppskattning, så ring veterinären om du är osäker, även om det gäller en mindre mängd.",
+    en: "As a rough guide, mild signs can start from these amounts: for a 5 kg dog, about 9 g of 70% dark chocolate or 40 g of milk chocolate; for a 10 kg dog, 18 g or 85 g; for a 20 kg dog, 35 g or 170 g; and for a 30 kg dog, 55 g or 260 g. Twice these amounts can cause heart problems, and three times can cause seizures: a 100 g bar of 70% dark chocolate can make even a 40 kg dog ill and can cause heart problems in a 20 kg dog. Pure cocoa powder is stronger still: a tablespoon of it can make a small dog ill. Chocolate cake, biscuits and filled chocolates can be dangerous too, and may also contain raisins, macadamia nuts or xylitol. Online calculators, including the one on this page, give only an estimate, so if you are unsure, call your vet even for a smaller amount."
   },
   "article.dogchoc.signs.title": {
     fi: "Suklaamyrkytyksen oireet",
@@ -3972,6 +3972,211 @@ const translations = {
     fi: "Jos ei ole liian myöhäistä, eläinlääkäri oksennuttaa koiran ja voi antaa ainetta, joka sitoo myrkkyä suolistossa. Oireileva koira voi tarvita suonensisäistä nestehoitoa sekä sydäntä ja hermostoa rauhoittavaa hoitoa. Osa koirista joutuu jäämään sairaalahoitoon, kunnes oireet laantuvat. Kun hoito aloitetaan varhain, useimmat koirat toipuvat täysin. Muista myrkyistä ja ensiavusta voit lukea lisää <a href=\"/articles/myrkytys.html\">myrkytysartikkelistamme</a>.",
     sv: "Om det inte är för sent framkallar veterinären kräkning och kan ge något som binder giftet i tarmen. En hund som har symtom kan behöva dropp och vård som lugnar hjärtat och nervsystemet, och en del hundar behöver läggas in tills symtomen har gått över. Med tidig behandling återhämtar sig de flesta hundar helt. Läs mer om andra gifter och om första hjälpen i vår <a href=\"/sv/artiklar/forgiftning.html\">artikel om förgiftningar</a>.",
     en: "If it is not too late, the vet makes your dog vomit and may give something that binds the poison in the gut. A dog with signs may need a drip and care to calm its heart and nervous system, and some need to stay in hospital until the signs settle. With early treatment, most dogs recover fully. Read more about other poisons and first aid in our <a href=\"/en/articles/poisoning.html\">poisoning article</a>."
+  },
+  "article.dogchoc.calc.title": {
+    fi: "Suklaalaskuri: kuinka vaarallista koirasi syömä suklaa on?",
+    sv: "Chokladkalkylator: hur farligt är det som hunden har ätit?",
+    en: "Chocolate calculator: how dangerous is what your dog ate?"
+  },
+  "article.dogchoc.calc.lead": {
+    fi: "Kerro koiran paino, millaista suklaata se söi ja kuinka paljon. Tulos on karkea arvio eikä korvaa eläinlääkärin neuvoa. Jos kissasi söi suklaata, soita meille.",
+    sv: "Fyll i hundens vikt, vilken sorts choklad det var och hur mycket hunden åt. Resultatet är en grov uppskattning och ersätter inte en veterinärs råd. Om din katt har ätit choklad, ring oss.",
+    en: "Enter your dog’s weight, the type of chocolate and how much it ate. The result is a rough estimate and does not replace a vet’s advice. If your cat ate chocolate, call us."
+  },
+  "article.dogchoc.calc.weight.label": {
+    fi: "Koiran paino",
+    sv: "Hundens vikt",
+    en: "Your dog’s weight"
+  },
+  "article.dogchoc.calc.type.label": {
+    fi: "Suklaan laji",
+    sv: "Chokladsort",
+    en: "Type of chocolate"
+  },
+  "article.dogchoc.calc.type.milk": {
+    fi: "Maitosuklaa",
+    sv: "Mjölk­choklad",
+    en: "Milk chocolate"
+  },
+  "article.dogchoc.calc.type.dark": {
+    fi: "Tumma suklaa",
+    sv: "Mörk choklad",
+    en: "Dark chocolate"
+  },
+  "article.dogchoc.calc.type.cocoa": {
+    fi: "Kaakaojauhe",
+    sv: "Kakao­pulver",
+    en: "Cocoa powder"
+  },
+  "article.dogchoc.calc.type.white": {
+    fi: "Valkosuklaa",
+    sv: "Vit choklad",
+    en: "White chocolate"
+  },
+  "article.dogchoc.calc.type.unsure": {
+    fi: "En tiedä, millaista",
+    sv: "Vet inte vilken sort",
+    en: "Not sure what kind"
+  },
+  "article.dogchoc.calc.type.hint.home": {
+    fi: "Kotileivonnaiset: valitse reseptin suklaa tai kaakao ja kirjoita, paljonko sitä oli koiran syömässä osassa. Jos reseptissä oli molempia, valitse Kaakaojauhe ja laske määrät yhteen.",
+    sv: "Hembakat: välj chokladen eller kakaon i receptet och fyll i hur mycket av den som fanns i det hunden åt. Om receptet innehöll båda, välj Kakaopulver och räkna ihop de två mängderna.",
+    en: "Home baking: choose the chocolate or cocoa in the recipe and enter how much of it was in the part your dog ate. If the recipe had both, choose Cocoa powder and add the two amounts together."
+  },
+  "article.dogchoc.calc.type.hint.shop": {
+    fi: "Kaupasta ostettu kakku tai keksit, suklaakuorrutetut kahvipavut tai makeutettu kaakaojuomajauhe: soita meille.",
+    sv: "Köpta tårtor eller kex, chokladöverdragna kaffebönor eller sötat kakaodryckspulver: ring oss.",
+    en: "Shop-bought cake or biscuits, chocolate-covered coffee beans or sweetened cocoa drink powder: call us."
+  },
+  "article.dogchoc.calc.type.hint.darkmilk": {
+    fi: "”Dark milk” -suklaa (tumma maitosuklaa): valitse Tumma suklaa.",
+    sv: "”Mörk mjölkchoklad” (”dark milk”): välj Mörk choklad.",
+    en: "“Dark milk” chocolate: choose Dark chocolate."
+  },
+  "article.dogchoc.calc.type.hint.unsure": {
+    fi: "”En tiedä, millaista” lasketaan 100-prosenttiseksi suklaaksi; kaakaojauhe on vielä vahvempaa.",
+    sv: "”Vet inte vilken sort” räknas som choklad med 100 % kakao; kakaopulver är starkare.",
+    en: "“Not sure what kind” counts as 100% chocolate; cocoa powder is stronger."
+  },
+  "article.dogchoc.calc.pct.label": {
+    fi: "Kaakaopitoisuus kääreen mukaan",
+    sv: "Kakaohalt enligt förpackningen",
+    en: "Cocoa content on the wrapper"
+  },
+  "article.dogchoc.calc.pct.hint": {
+    fi: "Makeuttamattomassa leivontasuklaassa on 100 % kaakaota; muissa suklaissa kaakaoprosentti on yleensä merkitty kääreeseen. Jos et tiedä sitä, jätä kenttä tyhjäksi: laskuri olettaa silloin, että kaakaota on 100 %.",
+    sv: "Osötad bakchoklad har 100 % kakao; på annan choklad står kakaohalten oftast på förpackningen. Om du inte vet den, lämna fältet tomt: kalkylatorn räknar då med 100 %.",
+    en: "Unsweetened baking chocolate is 100%; other chocolate usually shows the cocoa percentage on the wrapper. If you do not know it, leave this empty: the calculator then assumes 100%."
+  },
+  "article.dogchoc.calc.amount.label": {
+    fi: "Syöty määrä",
+    sv: "Mängd som hunden åt",
+    en: "Amount eaten"
+  },
+  "article.dogchoc.calc.amount.hint": {
+    fi: "Katso grammamäärä kääreestä. Jos et ole varma, kirjoita suurin mahdollinen määrä.",
+    sv: "Titta på förpackningen. Om du är osäker, fyll i den största mängd det kan ha varit.",
+    en: "Check the wrapper. If you are not sure, enter the most it could have been."
+  },
+  "article.dogchoc.calc.scale.title": {
+    fi: "Tämä suklaa voi aiheuttaa {w}-kiloiselle koiralle",
+    sv: "För en hund som väger {w} kg kan den här chokladen ge",
+    en: "For a dog weighing {w} kg, this chocolate can cause"
+  },
+  "article.dogchoc.calc.scale.mild": {
+    fi: "lieviä oireita noin {a} grammasta alkaen",
+    sv: "lindriga symtom från ungefär {a} g",
+    en: "mild signs from about {a} g"
+  },
+  "article.dogchoc.calc.scale.heart": {
+    fi: "sydänongelmia noin {b} grammasta alkaen",
+    sv: "hjärtbesvär från ungefär {b} g",
+    en: "heart problems from about {b} g"
+  },
+  "article.dogchoc.calc.scale.seizure": {
+    fi: "kouristuksia noin {c} grammasta alkaen",
+    sv: "kramper från ungefär {c} g",
+    en: "seizures from about {c} g"
+  },
+  "article.dogchoc.calc.r0.lead": {
+    fi: "Määrä jää todennäköisesti alle sen, mikä aiheuttaa suklaamyrkytyksen.",
+    sv: "Troligen under den mängd som orsakar chokladförgiftning.",
+    en: "Probably below the amount that causes chocolate poisoning."
+  },
+  "article.dogchoc.calc.r0.text": {
+    fi: "Soita meille, jos olet epävarma. Soita myös, jos koirallasi on sydänsairaus, diabetes tai muu vakava sairaus tai jos sillä on aiemmin ollut haimatulehdus. Soita heti, jos siinä, mitä koira söi, oli myös rusinoita, makadamiapähkinöitä tai ksylitolia. Muuten tarkkaile koiraa seuraavan vuorokauden ajan ja soita, jos se oksentaa, ripuloi, on levoton, läähättää tai vapisee.",
+    sv: "Ring oss om du är osäker, om hunden har en hjärtsjukdom, diabetes eller någon annan allvarlig sjukdom, eller om den har haft bukspottkörtelinflammation. Ring genast om det hunden åt också innehöll russin, macadamianötter eller xylitol. Håll annars koll på hunden det närmaste dygnet och ring om den kräks, har diarré, är rastlös, flämtar eller darrar.",
+    en: "Call us if you are unsure, or if your dog has heart disease, diabetes or another serious illness, or has had pancreatitis. Call straight away if what your dog ate also contained raisins, macadamia nuts or xylitol. Otherwise watch your dog for the next 24 hours and call if it vomits, has diarrhoea, is restless, pants or trembles."
+  },
+  "article.dogchoc.calc.rc.lead": {
+    fi: "Määrä on lähellä sitä, mikä voi aiheuttaa oireita: soita meille, niin tarkistamme tilanteen.",
+    sv: "Nära den mängd som kan ge symtom: ring oss och fråga.",
+    en: "Close to the amount that can cause signs: call us to check."
+  },
+  "article.dogchoc.calc.rc.text": {
+    fi: "Suklaat eroavat toisistaan, joten koiran todellisuudessa saama annos voi olla tätä arviota suurempi. Soita heti, jos siinä, mitä koira söi, oli myös rusinoita, makadamiapähkinöitä tai ksylitolia. Tarkkaile koiraa seuraavan vuorokauden ajan ja soita, jos se oksentaa, ripuloi, on levoton, läähättää tai vapisee.",
+    sv: "Choklad varierar, så den verkliga dosen kan vara högre än den här uppskattningen. Ring genast om det hunden åt också innehöll russin, macadamianötter eller xylitol. Håll koll på hunden det närmaste dygnet och ring om den kräks, har diarré, är rastlös, flämtar eller darrar.",
+    en: "Chocolates differ, so the real dose can be higher than this estimate. Call straight away if what your dog ate also contained raisins, macadamia nuts or xylitol. Watch your dog for the next 24 hours and call if it vomits, has diarrhoea, is restless, pants or trembles."
+  },
+  "article.dogchoc.calc.r1.lead": {
+    fi: "Soita eläinlääkärille nyt.",
+    sv: "Ring en veterinär nu.",
+    en: "Call a vet now."
+  },
+  "article.dogchoc.calc.r1.text": {
+    fi: "Tämä määrä voi aiheuttaa oksentelua, ripulia, janoisuutta ja levottomuutta. Oireet alkavat yleensä 6–12 tunnin kuluessa, joten soita, vaikka koira näyttäisi voivan hyvin: eläinlääkäri kertoo, pitääkö koiran tulla vastaanotolle. Älä yritä oksennuttaa koiraa itse.",
+    sv: "Den här mängden kan ge kräkningar, diarré, ökad törst och rastlöshet. Symtomen börjar oftast inom 6–12 timmar, så ring även om hunden verkar må bra: veterinären säger om hunden ska komma till mottagningen. Försök inte själv att få hunden att kräkas.",
+    en: "This amount can cause vomiting, diarrhoea, thirst and restlessness. Signs usually start within 6–12 hours, so call even if your dog seems well: the vet will tell you whether your dog should come in. Do not try to make it vomit yourself."
+  },
+  "article.dogchoc.calc.r2.lead": {
+    fi: "Soita eläinlääkärille nyt.",
+    sv: "Ring en veterinär nu.",
+    en: "Call a vet now."
+  },
+  "article.dogchoc.calc.r2.text": {
+    fi: "Tämä määrä voi kiihdyttää koiran sykettä ja tehdä siitä hyvin levottoman. Koira tarvitsee eläinlääkärin hoitoa heti, vaikka se näyttäisi voivan hyvin. Älä yritä oksennuttaa koiraa itse.",
+    sv: "Den här mängden kan ge kraftigt förhöjd puls och göra hunden mycket rastlös. Hunden behöver genast vård hos en veterinär, även om den verkar må bra. Försök inte själv att få hunden att kräkas.",
+    en: "This amount can make the heart race and make your dog very restless. Your dog needs a vet’s care straight away, even if it seems well. Do not try to make it vomit yourself."
+  },
+  "article.dogchoc.calc.r3.lead": {
+    fi: "Soita eläinlääkärille nyt.",
+    sv: "Ring en veterinär nu.",
+    en: "Call a vet now."
+  },
+  "article.dogchoc.calc.r3.text": {
+    fi: "Tämä määrä voi aiheuttaa vapinaa ja kouristuksia ja olla hengenvaarallinen. Koira tarvitsee eläinlääkärin hoitoa heti, vaikka se näyttäisi voivan hyvin. Älä yritä oksennuttaa koiraa itse.",
+    sv: "Den här mängden kan ge darrningar och kramper och kan vara livshotande. Hunden behöver genast vård hos en veterinär, även om den verkar må bra. Försök inte själv att få hunden att kräkas.",
+    en: "This amount can cause trembling and seizures and can be life-threatening. Your dog needs a vet’s care straight away, even if it seems well. Do not try to make it vomit yourself."
+  },
+  "article.dogchoc.calc.rw.lead": {
+    fi: "Valkosuklaa aiheuttaa harvoin suklaamyrkytyksen.",
+    sv: "Vit choklad ger sällan chokladförgiftning.",
+    en: "White chocolate rarely causes chocolate poisoning."
+  },
+  "article.dogchoc.calc.rw.text": {
+    fi: "Jos valkosuklaan seassa oli maitosuklaata tai tummaa suklaata, valitse sen sijaan Maitosuklaa tai Tumma suklaa. Valkosuklaassa ei ole juuri lainkaan teobromiinia, mutta se on rasvaista ja makeaa: iso määrä voi aiheuttaa koiralle vatsavaivoja, ja joillakin koirilla rasva voi laukaista haimatulehduksen. Soita heti, jos siinä, mitä koira söi, oli myös rusinoita, makadamiapähkinöitä tai ksylitolia tai jos koirallasi on aiemmin ollut haimatulehdus. Muuten soita, jos koira oksentaa toistuvasti, ei suostu syömään tai vaikuttaa kivuliaalta.",
+    sv: "Om den var blandad med mjölkchoklad eller mörk choklad, välj den sorten i stället. Vit choklad innehåller nästan inget teobromin, men den är fet och söt: en stor mängd kan ge hunden magbesvär, och hos en del hundar kan fettet orsaka bukspottkörtelinflammation. Ring genast om det hunden åt också innehöll russin, macadamianötter eller xylitol, eller om hunden har haft bukspottkörtelinflammation. Ring annars om den kräks gång på gång, vägrar äta eller verkar ha ont.",
+    en: "If it was mixed with milk or dark chocolate, choose that type instead. White chocolate has almost no theobromine, but it is fatty and sweet: a large amount can upset your dog’s stomach, and in some dogs the fat can cause pancreatitis. Call straight away if what your dog ate also contained raisins, macadamia nuts or xylitol, or if your dog has had pancreatitis. Otherwise call if it vomits repeatedly, will not eat or seems in pain."
+  },
+  "article.dogchoc.calc.call.clinic": {
+    fi: "Soita (06) 321 7300",
+    sv: "Ring (06) 321 7300",
+    en: "Call (06) 321 7300"
+  },
+  "article.dogchoc.calc.call.clinic.note": {
+    fi: "ma–pe 7:45–17",
+    sv: "mån–fre 7:45–17",
+    en: "Mon–Fri 7:45–17"
+  },
+  "article.dogchoc.calc.call.oncall": {
+    fi: "Päivystys 0600 399 299",
+    sv: "Jour 0600 399 299",
+    en: "Out of hours 0600 399 299"
+  },
+  "article.dogchoc.calc.call.oncall.note": {
+    fi: "alueen päivystävä eläinlääkäri aukioloaikojen ulkopuolella",
+    sv: "utanför öppettiderna: regionens jourveterinär",
+    en: "regional on-call vet"
+  },
+  "article.dogchoc.calc.note": {
+    fi: "Arvio perustuu julkaistuihin tietoihin suklaan teobromiini- ja kofeiinipitoisuuksista (ks. Lähteet). Suklaat eroavat toisistaan, samoin koirat. Antamiasi tietoja ei tallenneta.",
+    sv: "Uppskattningen bygger på publicerade uppgifter om teobromin- och koffeinhalter (se Källor). Choklad varierar, och det gör hundar också. Inget av det du fyller i sparas.",
+    en: "The estimate uses published figures for theobromine and caffeine content (see Sources). Chocolates differ, and so do dogs. Nothing you enter is saved."
+  },
+  "article.dogchoc.calc.err.weight": {
+    fi: "Kirjoita paino väliltä 0,5–90 kg.",
+    sv: "Fyll i en vikt mellan 0,5 och 90 kg.",
+    en: "Enter a weight between 0.5 and 90 kg."
+  },
+  "article.dogchoc.calc.err.pct": {
+    fi: "Kirjoita prosentti väliltä 30–100 tai jätä kenttä tyhjäksi.",
+    sv: "Fyll i ett procenttal mellan 30 och 100 eller lämna fältet tomt.",
+    en: "Enter a percentage between 30 and 100, or leave it empty."
+  },
+  "article.dogchoc.calc.err.amount": {
+    fi: "Kirjoita määrä grammoina.",
+    sv: "Fyll i mängden i gram.",
+    en: "Enter the amount in grams."
   },
   // Article: Xylitol Poisoning in Dogs – How Much Xylitol Is Dangerous? (new 2026-11, poisoning hub spoke)
   'article.xylitol.tag': { fi: 'Päivystys', sv: 'Akutvård', en: 'Emergency' },
