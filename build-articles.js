@@ -824,7 +824,7 @@ const articles = [
     titleKey: 'article.dogchoc.title',
     tagKey: 'article.dogchoc.tag',
     category: 'emergency',
-    date: '20.11.2026',
+    date: '18.12.2026',
     publishDate: '2026-11-20',
     sections: ['intro', 'why.title', 'why.text', 'amounts.title', 'amounts.text', 'signs.title', 'signs.text', 'todo.title', 'todo.text', 'treatment.title', 'treatment.text'],
     htmlSections: ['treatment.text'],
