@@ -6333,11 +6333,12 @@ function generateServicePage(service, translations, lang) {
   const backTexts = { fi: '\u2190 Takaisin etusivulle', sv: '\u2190 Tillbaka till startsidan', en: '\u2190 Back to homepage' };
   const backText = (lang !== 'fi' && langData) ? langData.back : backTexts[lang] || backTexts.fi;
 
-  // City-targeted landing-page link (per language)
+  // Clinic link under each service page. Points to the HOMEPAGE since 22-12-2026 (was the city landing
+  // pages): one page per language carries "Eläinlääkäri Vaasassa", not two competing ones.
   const landingLinks = {
-    fi: { url: '/elainlaakari-vaasa/', anchor: 'El\u00e4inl\u00e4\u00e4k\u00e4ri Vaasassa \u2014 tutustu klinikkaamme' },
-    sv: { url: '/sv/veterinar-vasa/', anchor: 'Veterin\u00e4r i Vasa \u2014 l\u00e4s mer om kliniken' },
-    en: { url: '/en/veterinarian-vaasa/', anchor: 'Veterinarian in Vaasa \u2014 about our clinic' },
+    fi: { url: '/', anchor: 'El\u00e4inl\u00e4\u00e4k\u00e4ri Vaasassa \u2014 tutustu klinikkaamme' },
+    sv: { url: '/sv/', anchor: 'Veterin\u00e4r i Vasa \u2014 l\u00e4s mer om kliniken' },
+    en: { url: '/en/', anchor: 'Veterinarian in Vaasa \u2014 about our clinic' },
   };
   const landing = landingLinks[lang] || landingLinks.fi;
   // Päivystys link on every service page (keyword anchor → consolidates ranking on /palvelut/paivystys/ instead of the homepage)
