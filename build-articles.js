@@ -2862,6 +2862,15 @@ function generateRelatedArticlesHtml(currentSlug, translations, lang) {
 // ──────────────────────────────────────────────
 // 2c. FAQ schema generator — extracts Q&A pairs from article sections
 // ──────────────────────────────────────────────
+// Only a heading that is a question goes into FAQPage: it ends in "?" or opens with a question word
+// ("Milloin eläinlääkäriin", "When to See the Vet"). Plain headings ("Oireet", "Contact Us") were
+// marked up as questions until 22-12-2026 (767 of 1,173), which misdescribes the page.
+const FAQ_QUESTION_WORDS = /^(milloin|miksi|mitä|mikä|mitkä|miten|kuinka|paljonko|voiko|onko|tarvitseeko|pitääkö|kannattaako|saako|mistä|kenelle|missä|när|varför|vad|vilka|vilken|hur|kan|ska|bör|är|behöver|måste|får|vem|var|when|why|what|which|how|can|should|is|are|does|do|will|who|where)(?=\s|$)/iu;
+function isFaqQuestion(heading) {
+  const h = heading.trim();
+  return h.endsWith('?') || FAQ_QUESTION_WORDS.test(h);
+}
+
 function generateFaqSchema(article, translations, lang) {
   lang = lang || 'fi';
   const t = (key) => translations[key]?.[lang] || translations[key]?.fi || '';
@@ -2874,7 +2883,7 @@ function generateFaqSchema(article, translations, lang) {
       if (nextSuffix.endsWith('.text')) {
         const question = t(`${article.prefix}.${suffix}`);
         const answer = t(`${article.prefix}.${nextSuffix}`);
-        if (question && answer) {
+        if (question && answer && isFaqQuestion(question)) {
           // Use full answer text — Google allows long FAQ answers (up to ~10k chars)
           // and truncation creates invalid structured data + hurts AI Overview citation.
           faqPairs.push({ question, answer });
