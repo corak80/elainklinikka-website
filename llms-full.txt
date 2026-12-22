@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 112 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 111 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -1532,91 +1532,6 @@ Yhteistyökumppani
 #### Villieläinhoitola – kuntoutus ja vapauttaminen
 
 Kumppanimme, joka huolehtii villieläinpotilaista klinikan jälkeen – kuntouttaa, ruokkii ja vapauttaa takaisin luontoon. Seuraa heidän työtään Facebookissa.
-
----
-
-# Eläinlääkäri Vaasa – Eläinklinikka Saari, ark. 7:45–17
-
-URL: https://elainklinikkasaari.fi/elainlaakari-vaasa/
-Last updated: 2026-10-21
-
-## Eläinlääkäri Vaasassa – Eläinklinikka Saari
-
-Etsitkö eläinlääkäriä Vaasasta? Eläinklinikka Saari on toiminut Vetokannaksen kaupunginosassa vuodesta 1989 – kolmen sukupolven aikana kymmenettuhannet vaasalaiset lemmikit ovat saaneet hoitoa täällä. Olemme yksityinen, riippumaton pieneläinklinikka: emme kuulu mihinkään ketjuun, ja jokaisesta hoitopäätöksestä vastaa eläinlääkärisi henkilökohtaisesti. Tiimissämme on 6 eläinlääkäriä ja 8 eläintenhoitajaa, ja palvelemme suomeksi, ruotsiksi ja englanniksi.
-
-### Eläinlääkärimme
-
-Tässä tiimimme – kaikki kokeneita eläinlääkäreitä, jotka kehittävät osaamistaan jatkuvasti täydennyskoulutuksilla.
-Pamela Kvarngård – Klinikan johtaja, eläinlääkäri vuodesta 2013. Erikoisosaaminen: ortopedia, pehmytkudoskirurgia ja hammashoito. Jatkokoulutusta AOVET- ja ESAVS-ohjelmissa (ortopedinen kirurgia) sekä Accesia Academyssa (hammashoito). Palvelukielet: ruotsi, suomi, englanti.
-Leena Sandström – Eläinlääkäri vuodesta 1997, lähes koko ura pieneläinlääketieteessä. Erikoisosaaminen: sydänsairaudet, sisätaudit sekä sydän- ja vatsaontelon ultraäänitutkimukset. ESAVS Certificate in Cardiology. Suomen Kennelliiton valtuuttama virallinen sydäntutkija (auskultaatio, ultraääni, EKG). Ultraäänikoulutusta Fennovetissa ja ESAVS-ohjelmassa. Palvelukielet: ruotsi, suomi, englanti.
-Assaf Wydra – Eläinlääkäri vuodesta 2011. Erikoisosaaminen: hammashoito, tähystystutkimukset, luonnonvaraisten eläinten hoito ja kliinisen työn teknologiset innovaatiot. Jatkokoulutusta hammashoidossa (Accesia Academy) sekä endoskopiassa. Tekee aktiivisesti pro bono ‑työtä villieläinten parissa. Palvelukielet: englanti, suomi, heprea.
-Nina Haglund – Eläinlääkäri vuodesta 2016/2017, Saaren tiimissä vuodesta 2020. Erikoisosaaminen: kirurgia, hammashoito ja dermatologia. Aiempi farmaseutin tutkinto antaa vahvan pohjan farmakologialle ja lääkehoidoille. Jatkokoulutusta hammashoidossa (Accesia Academy) ja pehmytkudoskirurgiassa (ESAVS). Palvelukielet: ruotsi, suomi, englanti.
-Merja Autio – Eläinlääkäri vuodesta 2024, Saaren tiimissä huhtikuusta 2025. Valmistunut kesällä 2025 Eesti Maaülikoolista Tartosta. Erikoisosaaminen: pehmytkudoskirurgia ja eksoottisten eläinten hoito. Palvelukielet: suomi, englanti.
-
-### Mitä hoidamme
-
-Hoidamme koiria, kissoja ja pieneläimiä – sekä eksoottisia lajeja ja villieläimiä. Yleisimmät palvelumme:
-- Yleistutkimukset ja vuositarkastukset – perustarkastus, rokotukset, mato- ja loiskuurit. Lue lisää rokotuksista.
-- Hammashoito – hammaskiven poisto, hampaiden poisto, hammasresorption hoito digitaalisella röntgenillä. Hammashoito.
-- Kirurgia – sterilisaatiot, kastraatiot, pehmytkudoskirurgia, ortopediset toimenpiteet (TTA-leikkaus, lateral suture). Kirurgiset palvelut.
-- Sydäntutkimukset – sydämen ultraääni (ekokardiografia), EKG, verenpaineen mittaus. Suomen Kennelliiton viralliset sydäntutkimukset. Sydäntutkimukset.
-- Ultraääni ja röntgen – vatsaontelon ja virtsateiden tutkimukset, tiineystutkimukset, digitaalinen röntgen. Ultraäänitutkimukset.
-- Sisätaudit – diabetes, kilpirauhasen liikatoiminta, munuaisten vajaatoiminta, IBD ja muut krooniset sairaudet. Sisätautien hoito.
-- Tähystykset – gastroskopia, video-otoskopia. Endoskopia.
-- Silmäsairaudet, ihotaudit, akupunktio, kuntoutus – kaikki palveluvalikoimassa.
-Olemme myös International Cat Caren akkreditoima Cat Friendly Clinic (Silver-taso) – kissaystävälliset tilat ja käsittelytavat ovat osa jokaista vastaanottoamme.
-🐈 Kissan eläinlääkäri Vaasassa – lue lisää kissojen hoidostamme
-
-### Sijainti – eläinlääkäri lähellä Vaasan keskustaa
-
-Klinikkamme osoite on Gerbyntie 18, 65230 Vaasa, Vetokannaksen kaupunginosassa Gerbyntien ja Pohjolankadun risteyksessä, jota kutsutaan pukinkulmaksi – noin 5 minuutin ajomatkan päässä Vaasan keskustasta. Asiakkaitamme tulee ympäri Vaasanseutua:
-- Vaasan keskusta ja Palosaari – 5–10 minuuttia
-- Vetokannas ja Gerby – alle 5 minuuttia, naapurikaupunginosat
-- Sundom, Vähäkyrö, Lillkyro – 15–20 minuuttia
-- Mustasaari (Korsholm), Vöyri (Vörå), Maalahti (Malax) – palvelemme myös ruotsinkielistä Pohjanmaata
-- Kristiinankaupunki, Närpiö, Kaskinen, Teuva – noin tunnin ajomatka, oma sivu etelästä tuleville
-Klinikalla on maksuton parkkipaikka suoraan oven edessä, jossa on tilaa useille autoille.
-Bussilla: lähimmät bussipysäkit ovat Gerbyntiellä aivan klinikan kohdalla, alle 100 metrin päässä. Vaasan paikallisliikenteen linja 1 kulkee reitin varrella. Tarkista aikataulut osoitteesta vaasa.fi/joukkoliikenne.
-📍 Avaa kartta Google Mapsissa
-
-### Aukioloajat
-
-Maanantai–perjantai 7:45–17:00. Lauantaisin, sunnuntaisin ja arkipyhinä klinikka on suljettu.
-Emme tarjoa erillistä päivystyspalvelua aukioloaikojen ulkopuolella. Aukioloaikoina pyrimme aina sovittamaan kiireelliset tapaukset päivän ohjelmaan – soita silloin suoraan (06) 321 7300, niin arvioidaan tilanne yhdessä. Aukioloaikojen ulkopuolisissa hätätilanteissa ota yhteys johonkin Vaasan alueen päivystäviin eläinlääkäripalveluihin.
-
-### Maksuvälineet ja vakuutukset
-
-Hyväksymme yleisimmät maksukortit. Emme ota vastaan käteistä. Suorakorvaus käytössä LähiTapiolan, Agrian, Pohjolan ja Furron kanssa – eli vakuutusyhtiön osuus voidaan veloittaa suoraan klinikalla, et maksa koko summaa itse ja hae korvausta jälkikäteen.
-
-### Usein kysyttyjä kysymyksiä
-
-#### Onko teillä päivystystä Vaasassa?
-
-Emme tarjoa erillistä päivystyspalvelua aukioloaikojen ulkopuolella. Aukioloaikoina (ma–pe 7:45–17:00) pyrimme aina sovittamaan kiireelliset tapaukset mukaan – soita silloin suoraan (06) 321 7300. Aukioloaikojen ulkopuolella hätätilanteissa: soita Pohjoisen päivystysalueen numeroon 0600 399 299. Tarkemmat ohjeet: päivystävä eläinlääkäri Vaasassa.
-
-#### Tarvitseeko ajanvarauksen?
-
-Kyllä, ajanvaraus on suositeltavaa, jotta ehdimme tehdä tutkimuksen rauhassa. Voit varata ajan puhelimitse (06) 321 7300 tai verkossa. Tiistaisin klo 15.30–16.00 järjestämme drop-in-rokotukset ilman ajanvarausta. Ne ovat 10 % edullisempia kuin varatulla ajalla.
-
-#### Otatteko vastaan ruotsinkielisiä asiakkaita?
-
-Kyllä. Pamela Kvarngård, Leena Sandström ja Nina Haglund palvelevat ruotsiksi, ja koko henkilökuntamme on tottunut työskentelemään kaksikielisellä alueella.
-
-#### Hoidatteko myös villieläimiä?
-
-Otamme vastaan loukkaantuneita villieläimiä. Erityisesti siilien rehabilitaatio on yksi painopisteistämme – sitä vetää Assaf Wydra yhteistyössä Siilisaari ry:n kanssa. Soita ensin: (06) 321 7300.
-
-#### Mitä lemmikkejä hoidatte?
-
-Hoidamme koiria, kissoja, jyrsijöitä, kaneja ja muita pieneläimiä. Otamme vastaan myös eksoottisia eläimiä – Merja Autiolla on erityinen kiinnostus eksoottisten lajien hoitoon. Soita ensin (06) 321 7300, niin sovitaan eläimen lajille sopiva vastaanottoaika.
-
-### Varaa aika
-
-Soita meille tai varaa aika verkossa.
-Soita (06) 321 7300
-Varaa verkossa
-📍 Gerbyntie 18, 65230 Vaasa · 🕐 Ma–pe 7:45–17:00
-← Takaisin etusivulle
 
 ---
 

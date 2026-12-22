@@ -8379,13 +8379,9 @@ ${mediaHreflang}  </url>
     <priority>0.7</priority>
 ${mediaHreflang}  </url>
 `;
-  xml += `  <url>
-    <loc>${BASE_URL}/elainlaakari-vaasa/</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-${landingHreflang}  </url>
-`;
+  // /elainlaakari-vaasa/ is NOT listed: it is noindex since 23-12-2026 (it competed with the homepage
+  // for "eläinlääkäri vaasa"; it stays live as the Google Ads landing page). Re-list it only together
+  // with removing the noindex tag in elainlaakari-vaasa/index.html.
   xml += `  <url>
     <loc>${BASE_URL}/sv/veterinar-vasa/</loc>
     <lastmod>${today}</lastmod>
