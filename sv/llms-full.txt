@@ -467,7 +467,7 @@ Besöksavgiften och sederingen ingår i priserna. Kremering debiteras separat. L
 Avbokning mindre än 24 timmar före besöket debiteras 30–100 €. Du kan avboka genom att ringa (06) 321 7300 eller per e-post till info@saarivet.fi.
 Vi förbehåller oss rätten att ändra priserna.
 Du kan även betala med faktura eller på avbetalning – kontakta oss för mer info! Obs! Kredit kostar pengar.
-Direktersättning: LokalTapiola, Agria, Pohjola
+Direktersättning: LokalTapiola, Agria, Pohjola, Furro
 
 ### Boka tid
 
@@ -694,7 +694,7 @@ Onlinebokning: Boka tid dygnet runt i vårt onlinebokningssystem på my.provet.c
 
 ### Vad du ska ta med till besöket
 
-Ta med djurets eventuella tidigare vårduppgifter eller epikriser, aktuell medicinering samt vaccinationskort till mottagningen. Om djuret har en försäkring, ta med försäkringsintyget – vi erbjuder direktersättning med LokalTapiola, Agria och Pohjola. Katter bör tas med i transportbur och hundar i koppel.
+Ta med djurets eventuella tidigare vårduppgifter eller epikriser, aktuell medicinering samt vaccinationskort till mottagningen. Om djuret har en försäkring, ta med försäkringsintyget – vi erbjuder direktersättning med LokalTapiola, Agria, Pohjola och Furro. Katter bör tas med i transportbur och hundar i koppel.
 
 ### Nödsituationer
 
@@ -1073,7 +1073,7 @@ Ta med djurets eventuella tidigare vårduppgifter, aktuell medicinering och vacc
 
 #### Djurförsäkring
 
-Om ditt djur är försäkrat, ta med försäkringsintyget – vi erbjuder direktersättning med LokalTapiola, Agria och Pohjola.
+Om ditt djur är försäkrat, ta med försäkringsintyget – vi erbjuder direktersättning med LokalTapiola, Agria, Pohjola och Furro.
 
 #### Hitta hit
 
@@ -1382,7 +1382,7 @@ Vi erbjuder ingen separat jourtjänst utanför öppettiderna. Under öppettidern
 
 ### Betalning och försäkring
 
-Vi tar emot de vanligaste betalkorten. Vi tar inte emot kontanter. Direktersättning används med LokalTapiola, Agria och Pohjola – det innebär att försäkringsbolagets andel kan debiteras direkt vid kliniken, du behöver inte betala hela summan själv och söka ersättning i efterhand.
+Vi tar emot de vanligaste betalkorten. Vi tar inte emot kontanter. Direktersättning används med LokalTapiola, Agria, Pohjola och Furro – det innebär att försäkringsbolagets andel kan debiteras direkt vid kliniken, du behöver inte betala hela summan själv och söka ersättning i efterhand.
 
 ### Vanliga frågor
 
@@ -1464,7 +1464,7 @@ Tandstensborttagning, katt 263 €
 Tandröntgen i samband med tandvård 59–99 €
 Seniorundersökning / med blodtrycksmätning 299 € / 309 €
 Hjärtultraljud 376–476 €
-Priserna är totalpriser. I priserna för sterilisering och kastrering ingår anestesi, själva operationen, läkemedel och smärtstillande medicin att ta med hem. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder. Hela prislistan
+Priserna är totalpriser. I priserna för sterilisering och kastrering ingår anestesi, själva operationen, läkemedel och smärtstillande medicin att ta med hem. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder. Hela prislistan
 
 ### När ska katten till veterinären?
 
@@ -1539,7 +1539,7 @@ Borttagning av mjölktänder, 1–2 tänder 453 €
 Borttagning av mjölktänder, 3–4 tänder 533 €
 Besök med utdragning av permanenta tänder, katt (typiskt pris) Hela besöket inkl. narkos – vanligen också tandstensborttagning och tandröntgen cirka 700 €
 Besök med utdragning av permanenta tänder, hund (typiskt pris) Hela besöket inkl. narkos – vanligen också tandstensborttagning och tandröntgen cirka 880 €
-Priset för tandstensborttagning inkluderar narkos, tandrengöring med ultraljud, munundersökning och tandkarta. Utdragning av permanenta tänder har inget fast pris. Hela besöket med tandutdragning brukar kosta cirka 700 € för katt och cirka 880 € för hund. I priset ingår alltid narkos och vanligen också tandstensborttagning och tandröntgen. Slutpriset beror på hur många tänder som dras ut och hur svåra utdragningarna är. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder.
+Priset för tandstensborttagning inkluderar narkos, tandrengöring med ultraljud, munundersökning och tandkarta. Utdragning av permanenta tänder har inget fast pris. Hela besöket med tandutdragning brukar kosta cirka 700 € för katt och cirka 880 € för hund. I priset ingår alltid narkos och vanligen också tandstensborttagning och tandröntgen. Slutpriset beror på hur många tänder som dras ut och hur svåra utdragningarna är. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder.
 
 #### Varför vi inte kan ge ett exakt pris på förhand
 
@@ -1652,7 +1652,7 @@ Vi utför Finska Kennelklubbens officiella hjärtultraljudsundersökningar för 
 
 ### Pris för hjärtultraljud på hund
 
-Priset för hjärtultraljud på Djurklinik Saari: hjärtultraljud vid misstanke om sjukdom eller för uppföljning 376–476 €, officiellt hjärtultraljud för hund 403 € (under 40 kg) eller 453 € (över 40 kg), officiell hjärtauskultation 80 € eller 37 € i samband med annat besök. Hjärtultraljud på katt prissätts som på hund (376–476 €). Aktuella priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder.
+Priset för hjärtultraljud på Djurklinik Saari: hjärtultraljud vid misstanke om sjukdom eller för uppföljning 376–476 €, officiellt hjärtultraljud för hund 403 € (under 40 kg) eller 453 € (över 40 kg), officiell hjärtauskultation 80 € eller 37 € i samband med annat besök. Hjärtultraljud på katt prissätts som på hund (376–476 €). Aktuella priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder.
 
 ### När behöver hunden ett hjärtultraljud?
 
@@ -1894,7 +1894,7 @@ Hund DHPPI + rabies 85 €
 Kennelhosta PI 75 €
 Kennelhosta KC 77 €
 Hund leptospiravaccin 77 €
-Priserna är totalpriser. Se alla priser i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder.
+Priserna är totalpriser. Se alla priser i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder.
 
 ### Vaccination av hund och valp
 
@@ -2400,7 +2400,7 @@ Sterilisering av tik 5–20 kg 503–603 €
 Sterilisering av tik 20–40 kg 603–703 €
 Sterilisering av tik över 40 kg 703–753 €
 Sterilisering av honkanin 363 €
-Priset inkluderar anestesi, operationen, läkemedel, smärtstillande för hemmet, skyddsdräkt eller krage samt vid behov borttagning av stygn. Hundens pris bestäms av vikten. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder.
+Priset inkluderar anestesi, operationen, läkemedel, smärtstillande för hemmet, skyddsdräkt eller krage samt vid behov borttagning av stygn. Hundens pris bestäms av vikten. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder.
 
 ### Varför steriliseras en tik eller honkatt?
 
@@ -3144,7 +3144,7 @@ Kastrering av hanhund över 40 kg 553 €
 Kastrering av hankanin 253 €
 Kryptorkidoperation hund 473–623 €
 Kryptorkidoperation katt 208–268 €
-Priset inkluderar anestesi, operationen, läkemedel och smärtstillande för hemmet. Hundens pris bestäms av vikten. Pris för kemisk kastrering (deslorelinimplantat) får du genom att ringa (06) 321 7300. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias och Pohjolas kunder.
+Priset inkluderar anestesi, operationen, läkemedel och smärtstillande för hemmet. Hundens pris bestäms av vikten. Pris för kemisk kastrering (deslorelinimplantat) får du genom att ringa (06) 321 7300. Alla priser finns i vår prislista. Direktersättning från djurförsäkringen fungerar för LokalTapiolas, Agrias, Pohjolas och Furros kunder.
 
 ### Varför kastreras hund, katt eller kanin?
 
@@ -3710,7 +3710,7 @@ Kvällar, nätter och veckoslut: ring regionens veterinärjour på 0600 399 299.
 Veterinärbesök under 15 min 74,45 €
 Veterinärbesök under 30 min 104,80 €
 Veterinärbesök under 45 min 135,20 €
-Under öppettiderna (vardagar 7:45–17) kostar ett akutbesök lika mycket som ett vanligt besök. Det tillkommer ingen extra avgift. Ring oss först på (06) 321 7300. Vår personal bedömer situationen och säger när du ska komma med djuret. Undersökningar, behandlingar och läkemedel debiteras enligt vår ordinarie prislista, och du får en kostnadsuppskattning innan några åtgärder görs. Vi har direktersättning för kunder hos LokalTapiola, Agria och Pohjola. En extra avgift kan tillkomma bara om vi måste hålla kliniken öppen efter stängningstid för ditt djurs skull. Utanför öppettiderna har regionens jourveterinär (0600 399 299) egna priser.
+Under öppettiderna (vardagar 7:45–17) kostar ett akutbesök lika mycket som ett vanligt besök. Det tillkommer ingen extra avgift. Ring oss först på (06) 321 7300. Vår personal bedömer situationen och säger när du ska komma med djuret. Undersökningar, behandlingar och läkemedel debiteras enligt vår ordinarie prislista, och du får en kostnadsuppskattning innan några åtgärder görs. Vi har direktersättning för kunder hos LokalTapiola, Agria, Pohjola och Furro. En extra avgift kan tillkomma bara om vi måste hålla kliniken öppen efter stängningstid för ditt djurs skull. Utanför öppettiderna har regionens jourveterinär (0600 399 299) egna priser.
 
 ### När är det en nödsituation?
 
@@ -3862,7 +3862,7 @@ Vi ger också gärna en andra bedömning av en diagnos eller en vårdplan som du
 - Berätta varifrån du kommer när du bokar tid. Då planerar vi besöket så att undersökning, eventuell bilddiagnostik och laboratoriesvar ryms på samma dag.
 - Ta med det du har. Tidigare journaler, provsvar eller röntgenbilder från din egen veterinär sparar tid, och du slipper ta om prov i onödan. Din veterinär kan också skicka dem direkt till oss.
 - Gratis parkering vid dörren – med plats för flera bilar.
-- Direktersättning med LokalTapiola, Agria och Pohjola – du betalar bara din egen andel hos oss.
+- Direktersättning med LokalTapiola, Agria, Pohjola och Furro – du betalar bara din egen andel hos oss.
 - Körtider:
 Närpes
 ca 1 h · 82 km
@@ -4331,7 +4331,7 @@ De flesta studier rapporterar komplikationer hos ungefär 1 av 10 till 1 av 3 hu
 
 ### Vad kostar en TTA-operation?
 
-På vår klinik kostar en TTA-operation 1 703 € för hundar under 20 kg och 1 803 € för hundar över 20 kg. Priset inkluderar anestesi, operationen, läkemedel och förbrukningsmaterial samt borttagning av stygn. Kontrollbesök, till exempel röntgenkontrollen efter 6–8 veckor, debiteras separat. Slutpriset kan bli högre om ytterligare undersökningar eller behandling behövs. Som jämförelse kostar en operation med lateral sutur 1 203 € för hundar. Vi har direktersättning för kunder hos LokalTapiola, Agria och Pohjola. Aktuella priser hittar du i vår prislista.
+På vår klinik kostar en TTA-operation 1 703 € för hundar under 20 kg och 1 803 € för hundar över 20 kg. Priset inkluderar anestesi, operationen, läkemedel och förbrukningsmaterial samt borttagning av stygn. Kontrollbesök, till exempel röntgenkontrollen efter 6–8 veckor, debiteras separat. Slutpriset kan bli högre om ytterligare undersökningar eller behandling behövs. Som jämförelse kostar en operation med lateral sutur 1 203 € för hundar. Vi har direktersättning för kunder hos LokalTapiola, Agria, Pohjola och Furro. Aktuella priser hittar du i vår prislista.
 
 ### När bör du kontakta oss?
 
@@ -4487,7 +4487,7 @@ Bild tagen med video-otoskop av hörselgången hos en hund med yttre öroninflam
 
 ### Vad kostar det att behandla öroninflammation hos hund?
 
-Ett besök för öroninflammation på Djurklinik Saari: öronundersökning inklusive provtagning och mikroskopi 99,79 € + besöksavgift 38 €, alltså sammanlagt 137,79 €. Örondroppar och eventuella andra mediciner som hunden får med sig hem tillkommer. Ett kontrollbesök inklusive nytt prov och mikroskopi kostar 77,88 € + besöksavgift 38 €, alltså sammanlagt 115,88 €. En öronspolning i narkos med video-otoskopi kostar 449–489 € (narkos och smärtlindring ingår, men mikroskopi av öronproverna tillkommer). Våra övriga priser hittar du i prislistan. Vi har direktersättning för kunder hos LokalTapiola, Agria och Pohjola. En öroninflammation som behandlas i tid blir i regel mycket billigare än en kronisk.
+Ett besök för öroninflammation på Djurklinik Saari: öronundersökning inklusive provtagning och mikroskopi 99,79 € + besöksavgift 38 €, alltså sammanlagt 137,79 €. Örondroppar och eventuella andra mediciner som hunden får med sig hem tillkommer. Ett kontrollbesök inklusive nytt prov och mikroskopi kostar 77,88 € + besöksavgift 38 €, alltså sammanlagt 115,88 €. En öronspolning i narkos med video-otoskopi kostar 449–489 € (narkos och smärtlindring ingår, men mikroskopi av öronproverna tillkommer). Våra övriga priser hittar du i prislistan. Vi har direktersättning för kunder hos LokalTapiola, Agria, Pohjola och Furro. En öroninflammation som behandlas i tid blir i regel mycket billigare än en kronisk.
 
 ### Varför kommer hundens öroninflammation tillbaka gång på gång?
 
@@ -4775,7 +4775,7 @@ På Djurklinik Saari kostar en hältundersökning 163 €. Om djup sedering beh�
 - Lårbenshuvudresektion 1 203 € för hundar
 - Frakturkirurgi 1 203–2 003 €
 - Tåamputation 593 €
-Slutpriset beror på fynden och den behandling som behövs. Vi har direktersättning för kunder hos LokalTapiola, Agria och Pohjola. Alla aktuella priser hittar du i vår prislista.
+Slutpriset beror på fynden och den behandling som behövs. Vi har direktersättning för kunder hos LokalTapiola, Agria, Pohjola och Furro. Alla aktuella priser hittar du i vår prislista.
 
 ### Hur bokar jag en hältundersökning i Vasa?
 
@@ -8014,7 +8014,7 @@ Livmodern från en hund med pyometra, bortopererad: livmoderhornen är kraftigt 
 
 ### Vad kostar det att operera livmoderinflammation hos hund?
 
-En pyometraoperation prissätts från fall till fall, eftersom själva ingreppet, dropp och antibiotika, narkostiden och en eventuell vårdtid på kliniken beror på hundens storlek och på hur sjuk hon är när hon kommer in. Du får en kostnadsuppskattning före operationen. Som jämförelse kostar en planerad sterilisering av en frisk tik 483–753 € beroende på vikt. En akut pyometraoperation kostar mer än så – och ju tidigare hunden kommer in, desto mindre intensivvård behöver hon. Direktersättning finns för kunder hos LokalTapiola, Agria och Pohjola.
+En pyometraoperation prissätts från fall till fall, eftersom själva ingreppet, dropp och antibiotika, narkostiden och en eventuell vårdtid på kliniken beror på hundens storlek och på hur sjuk hon är när hon kommer in. Du får en kostnadsuppskattning före operationen. Som jämförelse kostar en planerad sterilisering av en frisk tik 483–753 € beroende på vikt. En akut pyometraoperation kostar mer än så – och ju tidigare hunden kommer in, desto mindre intensivvård behöver hon. Direktersättning finns för kunder hos LokalTapiola, Agria, Pohjola och Furro.
 
 ### Hur lång är återhämtningen efter en operation för livmoderinflammation?
 

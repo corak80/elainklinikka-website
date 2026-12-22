@@ -20,7 +20,7 @@ Independent and family-owned since 1989 (not part of a chain; the vet who examin
 
 ## Operating Context
 
-Open Mon–Fri 7:45–17:00; no own out-of-hours emergency service (regional on-call numbers are given instead). Drop-in vaccinations Tuesdays 15:30–16:00. Insurance direct billing with LähiTapiola (SV: LokalTapiola), Agria and Pohjola. Free parking at the door; bus stops on Gerbyntie. Prices are published on /hinnasto/ and kept in `pricing.md`. Service pages exist in FI (`/palvelut/...`), SV (`/sv/tjanster/...`) and EN (`/en/services/...`); health articles in all three languages.
+Open Mon–Fri 7:45–17:00; no own out-of-hours emergency service (regional on-call numbers are given instead). Drop-in vaccinations Tuesdays 15:30–16:00. Insurance direct billing with LähiTapiola (SV: LokalTapiola), Agria, Pohjola and Furro. Free parking at the door; bus stops on Gerbyntie. Prices are published on /hinnasto/ and kept in `pricing.md`. Service pages exist in FI (`/palvelut/...`), SV (`/sv/tjanster/...`) and EN (`/en/services/...`); health articles in all three languages.
 
 ## Capabilities and Constraints
 

@@ -96,7 +96,7 @@ We are also happy to give a second opinion on a diagnosis or a treatment plan yo
 - **Tell us where you are coming from when you book.** We will plan the visit so that the examination, any imaging and the lab results fit into the same day.
 - **Bring what you have.** Previous records, lab results or X-rays from your own vet save time and repeat tests. Your vet can also send them to us directly.
 - **Free parking at the door**, with room for several cars.
-- **Insurance direct billing** with LähiTapiola, Agria and Pohjola – you pay only your own share at the clinic.
+- **Insurance direct billing** with LähiTapiola, Agria, Pohjola and Furro – you pay only your own share at the clinic.
 - **Drive times:** Närpes about 1 h (82 km) · Kaskö about 1 h 05 (94 km) · Kristinestad about 1 h 15 (101 km) · Teuva about 1 h 10 · Karijoki about 1 h 25 · Isojoki about 1 h 45.   (FI page: order Kristiinankaupunki, Kaskinen, Närpiö, Teuva, Karijoki, Isojoki. SV page: Närpes, Kaskö, Kristinestad, Östermark, Bötom, Storå.)
 
 ## Working together with your own vet

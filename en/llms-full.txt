@@ -467,7 +467,7 @@ Prices include the visit fee and sedation; cremation is charged separately. Read
 Cancellations less than 24 hours before the appointment are charged €30–100. You can cancel by phone on (06) 321 7300 or by email to info@saarivet.fi.
 We reserve the right to change prices.
 You can also pay by invoice or in installments — contact us for more info! Note: borrowing money costs money.
-Direct insurance billing: LähiTapiola, Agria, Pohjola
+Direct insurance billing: LähiTapiola, Agria, Pohjola, Furro
 
 ### Book Now
 
@@ -694,7 +694,7 @@ Online booking: Book an appointment around the clock in our online booking syste
 
 ### What to bring to your appointment
 
-Please bring any previous medical records or discharge summaries, current medication and your pet's vaccination card to the appointment. If your pet is insured, bring the insurance certificate — we offer direct billing with LähiTapiola, Agria and Pohjola. Cats should be brought in a carrier and dogs on a lead.
+Please bring any previous medical records or discharge summaries, current medication and your pet's vaccination card to the appointment. If your pet is insured, bring the insurance certificate — we offer direct billing with LähiTapiola, Agria, Pohjola and Furro. Cats should be brought in a carrier and dogs on a lead.
 
 ### Emergencies
 
@@ -1073,7 +1073,7 @@ Bring any earlier medical records, your pet’s current medicines and its vaccin
 
 #### Pet insurance
 
-If your pet is insured, bring the insurance certificate: we bill LähiTapiola, Agria and Pohjola directly.
+If your pet is insured, bring the insurance certificate: we bill LähiTapiola, Agria, Pohjola and Furro directly.
 
 #### Getting here
 
@@ -1388,7 +1388,7 @@ We do not operate an after-hours emergency service. During opening hours we alwa
 
 ### Payment and insurance
 
-We accept the major debit/credit cards. We don't accept cash. Direct insurance billing is available with LähiTapiola, Agria and Pohjola — meaning the insurer's share is settled directly at the clinic, so you don't need to pay the full amount up front and claim it back afterwards.
+We accept the major debit/credit cards. We don't accept cash. Direct insurance billing is available with LähiTapiola, Agria, Pohjola and Furro — meaning the insurer's share is settled directly at the clinic, so you don't need to pay the full amount up front and claim it back afterwards.
 
 ### Frequently asked questions
 
@@ -1474,7 +1474,7 @@ Teeth cleaning, cat €263
 Dental X-rays with dental treatment €59–99
 Senior check-up / with blood pressure €299 / €309
 Heart ultrasound €376–476
-Prices are totals. The spay and castration prices include anaesthesia, the surgery, medicines and take-home pain relief. Direct insurance billing with LähiTapiola, Agria and Pohjola. Full price list
+Prices are totals. The spay and castration prices include anaesthesia, the surgery, medicines and take-home pain relief. Direct insurance billing with LähiTapiola, Agria, Pohjola and Furro. Full price list
 
 ### When should you bring your cat in?
 
@@ -1549,7 +1549,7 @@ Deciduous tooth removal, 1–2 teeth €453
 Deciduous tooth removal, 3–4 teeth €533
 Permanent tooth extraction visit, cat (typical) Whole visit incl. anaesthesia – usually also teeth cleaning and dental X-rays about €700
 Permanent tooth extraction visit, dog (typical) Whole visit incl. anaesthesia – usually also teeth cleaning and dental X-rays about €880
-The teeth-cleaning price includes general anaesthesia, ultrasonic scaling, an oral examination and a dental chart. Permanent tooth extractions have no fixed price. A whole visit with extractions typically costs about €700 for a cat and about €880 for a dog. Anaesthesia is always included; teeth cleaning and dental X-rays are usually included too. The final price depends on how many teeth come out and how difficult they are to remove. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+The teeth-cleaning price includes general anaesthesia, ultrasonic scaling, an oral examination and a dental chart. Permanent tooth extractions have no fixed price. A whole visit with extractions typically costs about €700 for a cat and about €880 for a dog. Anaesthesia is always included; teeth cleaning and dental X-rays are usually included too. The final price depends on how many teeth come out and how difficult they are to remove. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 #### Why we can't give an exact price in advance
 
@@ -1662,7 +1662,7 @@ We perform the Finnish Kennel Club's official cardiac ultrasound examinations fo
 
 ### Dog heart ultrasound price
 
-Heart ultrasound prices at Saari Animal Clinic: cardiac ultrasound for suspected disease or follow-up 376–476 €, official cardiac ultrasound for a dog 403 € (under 40 kg) or 453 € (over 40 kg), official cardiac auscultation 80 € or 37 € during another visit. A cat heart ultrasound is priced the same as a dog's (376–476 €). Current prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+Heart ultrasound prices at Saari Animal Clinic: cardiac ultrasound for suspected disease or follow-up 376–476 €, official cardiac ultrasound for a dog 403 € (under 40 kg) or 453 € (over 40 kg), official cardiac auscultation 80 € or 37 € during another visit. A cat heart ultrasound is priced the same as a dog's (376–476 €). Current prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 ### When does a dog need a heart ultrasound?
 
@@ -1904,7 +1904,7 @@ Dog DHPPI + rabies €85
 Kennel cough PI €75
 Kennel cough KC €77
 Dog leptospirosis vaccine €77
-Prices are total amounts. See all prices in our price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+Prices are total amounts. See all prices in our price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 ### Dog vaccinations
 
@@ -2409,7 +2409,7 @@ Dog spay 5–20 kg €503–603
 Dog spay 20–40 kg €603–703
 Dog spay over 40 kg €703–753
 Rabbit spay €363
-The price includes anaesthesia, the surgery, medicines, take-home pain relief, a recovery suit or cone, and suture removal when needed. The dog price depends on weight. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+The price includes anaesthesia, the surgery, medicines, take-home pain relief, a recovery suit or cone, and suture removal when needed. The dog price depends on weight. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 ### Why spay a female dog or cat?
 
@@ -3153,7 +3153,7 @@ Dog castration over 40 kg €553
 Rabbit castration €253
 Cryptorchid surgery, dog €473–623
 Cryptorchid surgery, cat €208–268
-The price includes anaesthesia, the surgery, medicines and take-home pain relief. The dog price depends on weight. For the price of chemical castration (deslorelin implant), please call (06) 321 7300. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+The price includes anaesthesia, the surgery, medicines and take-home pain relief. The dog price depends on weight. For the price of chemical castration (deslorelin implant), please call (06) 321 7300. All prices are in our price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 ### Why castrate a dog, cat or rabbit?
 
@@ -3720,7 +3720,7 @@ Evenings, nights and weekends: call the regional on-call vet on 0600 399 299.
 Consultation under 15 min €74.45
 Consultation under 30 min €104.80
 Consultation under 45 min €135.20
-During our opening hours (Mon–Fri 7:45–17), an urgent visit costs the same as a normal visit. There is no surcharge. Call us first on (06) 321 7300: our staff assess the situation and tell you when to bring your pet in. Examinations, treatments and medicines follow our normal price list, and you get a price estimate before any procedure. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers. An extra charge may apply only if we have to keep the clinic open after closing time for your pet. Outside opening hours, the regional on-call vet (0600 399 299) has its own prices.
+During our opening hours (Mon–Fri 7:45–17), an urgent visit costs the same as a normal visit. There is no surcharge. Call us first on (06) 321 7300: our staff assess the situation and tell you when to bring your pet in. Examinations, treatments and medicines follow our normal price list, and you get a price estimate before any procedure. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers. An extra charge may apply only if we have to keep the clinic open after closing time for your pet. Outside opening hours, the regional on-call vet (0600 399 299) has its own prices.
 
 ### When is it an emergency?
 
@@ -3872,7 +3872,7 @@ We are also happy to give a second opinion on a diagnosis or a treatment plan yo
 - Tell us where you are coming from when you book. We will plan the visit so that the examination, any imaging and the lab results fit into the same day.
 - Bring what you have. Previous records, lab results or X-rays from your own vet save time and repeat tests. Your vet can also send them to us directly.
 - Free parking at the door, with room for several cars.
-- Insurance direct billing with LähiTapiola, Agria and Pohjola – you pay only your own share at the clinic.
+- Insurance direct billing with LähiTapiola, Agria, Pohjola and Furro – you pay only your own share at the clinic.
 - Drive times:
 Kristinestad
 about 1 h 15 min · 101 km
@@ -4341,7 +4341,7 @@ Most studies report complications in about 1 in 10 to 1 in 3 dogs. Roughly 1 in 
 
 ### What Does TTA Surgery Cost?
 
-At our clinic, TTA surgery costs €1,703 for dogs under 20 kg and €1,803 for dogs over 20 kg. The price includes anesthesia, the surgery, medication and supplies, and stitch removal. Follow-up visits, such as the X-ray at 6–8 weeks, are charged separately. The final cost may be higher if additional examinations or treatment are needed. For comparison, lateral suture surgery costs €1,203 for dogs. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers. See our price list for current prices.
+At our clinic, TTA surgery costs €1,703 for dogs under 20 kg and €1,803 for dogs over 20 kg. The price includes anesthesia, the surgery, medication and supplies, and stitch removal. Follow-up visits, such as the X-ray at 6–8 weeks, are charged separately. The final cost may be higher if additional examinations or treatment are needed. For comparison, lateral suture surgery costs €1,203 for dogs. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers. See our price list for current prices.
 
 ### When Should You Contact Us?
 
@@ -4497,7 +4497,7 @@ Video-otoscope image of a dog’s ear canal with otitis externa: the canal is pa
 
 ### How much does treating a dog ear infection cost?
 
-An ear-infection visit at Saari Animal Clinic: ear examination including sampling and microscopy €99.79 + visit fee €38, i.e. €137.79 in total. Ear drops and any other medicines sent home are extra. A re-check including a new sample and microscopy costs €77.88 + visit fee €38, i.e. €115.88 in total. A video-otoscopic ear flush under general anaesthesia costs €449–489 (anaesthesia and pain relief included; microscopy of the ear samples is extra). You will find our other prices in the price list. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers. An ear infection treated early is usually much cheaper than a chronic one.
+An ear-infection visit at Saari Animal Clinic: ear examination including sampling and microscopy €99.79 + visit fee €38, i.e. €137.79 in total. Ear drops and any other medicines sent home are extra. A re-check including a new sample and microscopy costs €77.88 + visit fee €38, i.e. €115.88 in total. A video-otoscopic ear flush under general anaesthesia costs €449–489 (anaesthesia and pain relief included; microscopy of the ear samples is extra). You will find our other prices in the price list. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers. An ear infection treated early is usually much cheaper than a chronic one.
 
 ### Why does a dog’s ear infection keep coming back?
 
@@ -4785,7 +4785,7 @@ At Saari Animal Clinic, a lameness examination costs €163. Deep sedation for t
 - Femoral head ostectomy €1,203 for dogs
 - Fracture surgery €1,203–2,003
 - Toe amputation €593
-The final cost depends on the findings and the treatment needed. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers. You will find all current prices in our price list.
+The final cost depends on the findings and the treatment needed. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers. You will find all current prices in our price list.
 
 ### How do I book a lameness examination in Vaasa?
 
@@ -8024,7 +8024,7 @@ The uterus of a dog with pyometra, removed at surgery: the uterine horns are mar
 
 ### How much does pyometra surgery cost?
 
-Pyometra surgery is priced case by case, because the operation, the fluids and antibiotics, the anaesthesia time and any hospitalisation depend on the size of the dog and on how ill she is when she arrives. You will receive a cost estimate before surgery. For comparison, a planned spay of a healthy bitch costs 483–753 € depending on her weight. An emergency pyometra operation costs more than that — and the earlier the dog is brought in, the less intensive care she needs. Direct insurance billing is available for LähiTapiola, Agria and Pohjola customers.
+Pyometra surgery is priced case by case, because the operation, the fluids and antibiotics, the anaesthesia time and any hospitalisation depend on the size of the dog and on how ill she is when she arrives. You will receive a cost estimate before surgery. For comparison, a planned spay of a healthy bitch costs 483–753 € depending on her weight. An emergency pyometra operation costs more than that — and the earlier the dog is brought in, the less intensive care she needs. Direct insurance billing is available for LähiTapiola, Agria, Pohjola and Furro customers.
 
 ### How long is recovery after pyometra surgery?
 

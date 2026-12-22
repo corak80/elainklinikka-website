@@ -467,7 +467,7 @@ Hinnat sisältävät käyntimaksun ja rauhoituksen. Tuhkaus laskutetaan erikseen
 Alle 24 tuntia ennen vastaanottoaikaa peruutetuista ajoista veloitamme 30–100 €. Voit perua ajan soittamalla numeroon (06) 321 7300 tai sähköpostitse osoitteeseen info@saarivet.fi.
 Pidätämme oikeuden hinnanmuutoksiin.
 Voit maksaa myös laskulla tai osamaksulla – ota yhteyttä, niin kerromme lisää! Huomio! Luoton ottaminen maksaa.
-Suorakorvaus: LähiTapiola, Agria, Pohjola
+Suorakorvaus: LähiTapiola, Agria, Pohjola, Furro
 
 ### Varaa aika
 
@@ -668,7 +668,7 @@ Verkkoajanvaraus: Varaa aika ympäri vuorokauden verkkoajanvarausjärjestelmäss
 
 ### Mitä ottaa mukaan vastaanotolle
 
-Ota vastaanotolle mukaan lemmikin mahdolliset aiemmat hoitotiedot tai epikriisit, voimassa oleva lääkitys sekä rokotuskortti. Jos lemmikillä on vakuutus, ota mukaan vakuutustodistus – teemme suorakorvauksen LähiTapiolan, Agrian ja Pohjolan vakuutuksille. Kissapotilaat tulisi tuoda kuljetuskopassa ja koirat talutushihnassa.
+Ota vastaanotolle mukaan lemmikin mahdolliset aiemmat hoitotiedot tai epikriisit, voimassa oleva lääkitys sekä rokotuskortti. Jos lemmikillä on vakuutus, ota mukaan vakuutustodistus – teemme suorakorvauksen LähiTapiolan, Agrian, Pohjolan ja Furron vakuutuksille. Kissapotilaat tulisi tuoda kuljetuskopassa ja koirat talutushihnassa.
 
 ### Hätätilanteet
 
@@ -1283,7 +1283,7 @@ Ota mukaan lemmikkisi mahdolliset aiemmat hoitotiedot, voimassa oleva lääkitys
 
 #### Lemmikkivakuutus
 
-Jos lemmikkisi on vakuutettu, ota mukaan vakuutustodistus: teemme suorakorvauksen LähiTapiolan, Agrian ja Pohjolan vakuutuksille.
+Jos lemmikkisi on vakuutettu, ota mukaan vakuutustodistus: teemme suorakorvauksen LähiTapiolan, Agrian, Pohjolan ja Furron vakuutuksille.
 
 #### Näin löydät meille
 
@@ -1586,7 +1586,7 @@ Emme tarjoa erillistä päivystyspalvelua aukioloaikojen ulkopuolella. Aukioloai
 
 ### Maksuvälineet ja vakuutukset
 
-Hyväksymme yleisimmät maksukortit. Emme ota vastaan käteistä. Suorakorvaus käytössä LähiTapiolan, Agrian ja Pohjolan kanssa – eli vakuutusyhtiön osuus voidaan veloittaa suoraan klinikalla, et maksa koko summaa itse ja hae korvausta jälkikäteen.
+Hyväksymme yleisimmät maksukortit. Emme ota vastaan käteistä. Suorakorvaus käytössä LähiTapiolan, Agrian, Pohjolan ja Furron kanssa – eli vakuutusyhtiön osuus voidaan veloittaa suoraan klinikalla, et maksa koko summaa itse ja hae korvausta jälkikäteen.
 
 ### Usein kysyttyjä kysymyksiä
 
@@ -1668,7 +1668,7 @@ Hammaskiven poisto, kissa 263 €
 Hammasröntgen hammashoidon yhteydessä 59–99 €
 Senioritutkimus / verenpaineen mittauksen kanssa 299 € / 309 €
 Sydämen ultraäänitutkimus 376–476 €
-Hinnat ovat kokonaishintoja. Sterilisaation ja kastraation hintaan sisältyvät anestesia, leikkaus, lääkkeet ja kotiin annettava kipulääkitys. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille. Koko hinnasto
+Hinnat ovat kokonaishintoja. Sterilisaation ja kastraation hintaan sisältyvät anestesia, leikkaus, lääkkeet ja kotiin annettava kipulääkitys. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille. Koko hinnasto
 
 ### Milloin kissa kannattaa tuoda eläinlääkäriin?
 
@@ -1743,7 +1743,7 @@ Maitohampaan poisto, 1–2 hammasta 453 €
 Maitohampaan poisto, 3–4 hammasta 533 €
 Pysyvien hampaiden poistokäynti, kissa (tyypillinen hinta) Koko käynti nukutuksineen – yleensä myös hammaskiven poisto ja hammasröntgen noin 700 €
 Pysyvien hampaiden poistokäynti, koira (tyypillinen hinta) Koko käynti nukutuksineen – yleensä myös hammaskiven poisto ja hammasröntgen noin 880 €
-Hammaskiven poiston hinta sisältää yleisanestesian, hammaskiven poiston ultraäänilaitteella, suun tutkimuksen ja hammaskartan. Pysyvien hampaiden poistoille ei ole kiinteää hintaa. Koko hampaanpoistokäynti maksaa tyypillisesti kissalla noin 700 € ja koiralla noin 880 €. Yleisanestesia sisältyy hintaan aina, ja yleensä mukana ovat myös hammaskiven poisto ja hammasröntgenkuvat. Lopullinen hinta riippuu siitä, kuinka monta hammasta poistetaan ja kuinka vaikeita poistot ovat. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Hammaskiven poiston hinta sisältää yleisanestesian, hammaskiven poiston ultraäänilaitteella, suun tutkimuksen ja hammaskartan. Pysyvien hampaiden poistoille ei ole kiinteää hintaa. Koko hampaanpoistokäynti maksaa tyypillisesti kissalla noin 700 € ja koiralla noin 880 €. Yleisanestesia sisältyy hintaan aina, ja yleensä mukana ovat myös hammaskiven poisto ja hammasröntgenkuvat. Lopullinen hinta riippuu siitä, kuinka monta hammasta poistetaan ja kuinka vaikeita poistot ovat. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 #### Miksi emme voi antaa tarkkaa hintaa etukäteen
 
@@ -1856,7 +1856,7 @@ Teemme Suomen Kennelliiton virallisia sydänultraäänitutkimuksia jalostuskoiri
 
 ### Koiran sydänultran hinta
 
-Sydänultran hinta Eläinklinikka Saarella: sydämen ultraäänitutkimus sairauden epäilyn tai seurannan vuoksi 376–476 €, koiran virallinen sydämen ultraäänitutkimus 403 € (alle 40 kg) tai 453 € (yli 40 kg), virallinen sydänauskultaatio 80 € tai 37 € muun käynnin yhteydessä. Kissan sydänultra hinnoitellaan samoin kuin koiran (376–476 €). Ajantasaiset hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Sydänultran hinta Eläinklinikka Saarella: sydämen ultraäänitutkimus sairauden epäilyn tai seurannan vuoksi 376–476 €, koiran virallinen sydämen ultraäänitutkimus 403 € (alle 40 kg) tai 453 € (yli 40 kg), virallinen sydänauskultaatio 80 € tai 37 € muun käynnin yhteydessä. Kissan sydänultra hinnoitellaan samoin kuin koiran (376–476 €). Ajantasaiset hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 ### Milloin koira tarvitsee sydänultran?
 
@@ -2098,7 +2098,7 @@ Koiran 4-rokotus + rabies 85 €
 Kennelyskärokotus PI 75 €
 Kennelyskärokotus KC 77 €
 Koiran leptospirarokotus 77 €
-Hinnat ovat kokonaishintoja. Katso kaikki hinnat hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Hinnat ovat kokonaishintoja. Katso kaikki hinnat hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 ### Koiran rokotukset
 
@@ -2610,7 +2610,7 @@ Narttukoiran sterilointi 5–20 kg 503–603 €
 Narttukoiran sterilointi 20–40 kg 603–703 €
 Narttukoiran sterilointi yli 40 kg 703–753 €
 Naaraskanin sterilointi 363 €
-Hinta sisältää anestesian, leikkauksen, lääkkeet, kotiin annettavan kipulääkityksen, haalarin tai kaulurin sekä tarvittaessa ompeleiden poiston. Koiran hinta määräytyy painon mukaan. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Hinta sisältää anestesian, leikkauksen, lääkkeet, kotiin annettavan kipulääkityksen, haalarin tai kaulurin sekä tarvittaessa ompeleiden poiston. Koiran hinta määräytyy painon mukaan. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 ### Miksi narttukoira tai naaraskissa steriloidaan?
 
@@ -3354,7 +3354,7 @@ Uroskoiran kastraatio yli 40 kg 553 €
 Uroskanin kastraatio 253 €
 Koiran piilokivesleikkaus 473–623 €
 Kissan piilokivesleikkaus 208–268 €
-Hinta sisältää anestesian, leikkauksen, lääkkeet ja kotiin annettavan kipulääkityksen. Koiran hinta määräytyy painon mukaan. Kemiallisen kastraation (deslorelin-implantti) hinnan saat soittamalla (06) 321 7300. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Hinta sisältää anestesian, leikkauksen, lääkkeet ja kotiin annettavan kipulääkityksen. Koiran hinta määräytyy painon mukaan. Kemiallisen kastraation (deslorelin-implantti) hinnan saat soittamalla (06) 321 7300. Kaikki hinnat löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 ### Miksi koira, kissa tai kani kastroidaan?
 
@@ -3920,7 +3920,7 @@ Iltaisin, öisin ja viikonloppuisin soita alueen päivystävälle eläinlääkä
 Vastaanotto alle 15 min 74,45 €
 Vastaanotto alle 30 min 104,80 €
 Vastaanotto alle 45 min 135,20 €
-Aukioloaikanamme (arkisin 7:45–17) kiireellinen käynti maksaa saman verran kuin tavallinen käynti, eikä lisämaksua peritä. Soita ensin numeroon (06) 321 7300, niin henkilökuntamme arvioi tilanteen ja kertoo, milloin voit tuoda lemmikkisi. Tutkimukset, hoidot ja lääkkeet veloitetaan tavallisen hinnastomme mukaan, ja saat hinta-arvion ennen toimenpiteitä. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille. Lisämaksu voi tulla kyseeseen vain, jos joudumme lemmikkisi hoidon vuoksi pitämään klinikan auki sulkemisajan jälkeen. Aukioloajan ulkopuolella alueen päivystävällä eläinlääkärillä (0600 399 299) on omat hintansa.
+Aukioloaikanamme (arkisin 7:45–17) kiireellinen käynti maksaa saman verran kuin tavallinen käynti, eikä lisämaksua peritä. Soita ensin numeroon (06) 321 7300, niin henkilökuntamme arvioi tilanteen ja kertoo, milloin voit tuoda lemmikkisi. Tutkimukset, hoidot ja lääkkeet veloitetaan tavallisen hinnastomme mukaan, ja saat hinta-arvion ennen toimenpiteitä. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille. Lisämaksu voi tulla kyseeseen vain, jos joudumme lemmikkisi hoidon vuoksi pitämään klinikan auki sulkemisajan jälkeen. Aukioloajan ulkopuolella alueen päivystävällä eläinlääkärillä (0600 399 299) on omat hintansa.
 
 ### Milloin on hätätilanne?
 
@@ -4271,7 +4271,7 @@ Annamme mielellämme myös toisen mielipiteen diagnoosista tai hoitosuunnitelmas
 - Kerro ajanvarauksessa, mistä olet tulossa. Suunnittelemme käynnin niin, että tutkimus, tarvittavat kuvaukset ja laboratoriotulokset mahtuvat samaan päivään.
 - Ota mukaan, mitä sinulla jo on. Oman eläinlääkärisi aiemmat potilastiedot, laboratoriotulokset ja röntgenkuvat säästävät aikaa, eikä samoja tutkimuksia tarvitse tehdä uudestaan. Eläinlääkärisi voi myös lähettää ne suoraan meille.
 - Maksuton pysäköinti oven edessä – tilaa on useammalle autolle.
-- Vakuutuksen suorakorvaus LähiTapiolan, Agrian ja Pohjolan kanssa – maksat klinikalla vain oman osuutesi.
+- Vakuutuksen suorakorvaus LähiTapiolan, Agrian, Pohjolan ja Furron kanssa – maksat klinikalla vain oman osuutesi.
 - Ajoajat:
 Kristiinankaupunki
 noin 1 h 15 min · 101 km
@@ -4406,7 +4406,7 @@ Annamme mielellämme myös toisen mielipiteen diagnoosista tai hoitosuunnitelmas
 - Kerro ajanvarauksessa, mistä olet tulossa. Suunnittelemme käynnin niin, että tutkimus, tarvittavat kuvaukset ja laboratoriotulokset mahtuvat samaan päivään.
 - Ota mukaan, mitä sinulla jo on. Oman eläinlääkärisi aiemmat potilastiedot, laboratoriotulokset ja röntgenkuvat säästävät aikaa, eikä samoja tutkimuksia tarvitse tehdä uudestaan. Eläinlääkärisi voi myös lähettää ne suoraan meille.
 - Maksuton pysäköinti oven edessä – tilaa on useammalle autolle.
-- Vakuutuksen suorakorvaus LähiTapiolan, Agrian ja Pohjolan kanssa – maksat klinikalla vain oman osuutesi.
+- Vakuutuksen suorakorvaus LähiTapiolan, Agrian, Pohjolan ja Furron kanssa – maksat klinikalla vain oman osuutesi.
 - Ajoajat:
 Jurva
 noin 45 min · 59 km
@@ -4869,7 +4869,7 @@ Useimpien tutkimusten mukaan komplikaatioita esiintyy noin kymmenesosalla–kolm
 
 ### Paljonko TTA-leikkaus maksaa?
 
-TTA-leikkaus maksaa klinikallamme alle 20 kg:n koiralle 1 703 € ja yli 20 kg:n koiralle 1 803 €. Hinta sisältää anestesian, leikkauksen, lääkkeet ja tarvikkeet sekä tikkien poiston. Kontrollikäynnit, kuten röntgenkontrolli 6–8 viikon kohdalla, laskutetaan erikseen. Lopullinen hinta voi nousta, jos tarvitaan lisätutkimuksia tai -hoitoa. Vertailun vuoksi lateral suture -leikkaus maksaa koiralle 1 203 €. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille. Ajantasaiset hinnat löydät hinnastostamme.
+TTA-leikkaus maksaa klinikallamme alle 20 kg:n koiralle 1 703 € ja yli 20 kg:n koiralle 1 803 €. Hinta sisältää anestesian, leikkauksen, lääkkeet ja tarvikkeet sekä tikkien poiston. Kontrollikäynnit, kuten röntgenkontrolli 6–8 viikon kohdalla, laskutetaan erikseen. Lopullinen hinta voi nousta, jos tarvitaan lisätutkimuksia tai -hoitoa. Vertailun vuoksi lateral suture -leikkaus maksaa koiralle 1 203 €. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille. Ajantasaiset hinnat löydät hinnastostamme.
 
 ### Milloin kannattaa ottaa yhteyttä?
 
@@ -5025,7 +5025,7 @@ Video-otoskoopilla otettu kuva koiran korvakäytävästä ulkokorvan tulehdukses
 
 ### Paljonko koiran korvatulehduksen hoito maksaa?
 
-Korvatulehduskäynti Eläinklinikka Saarella: korvatutkimus, joka sisältää näytteenoton ja mikroskopoinnin, 99,79 € + käyntimaksu 38 € = yhteensä 137,79 €. Korvatipat ja muut mahdolliset kotiin annettavat lääkkeet veloitetaan erikseen. Jälkitarkastus, joka sisältää uuden näytteen ja mikroskopoinnin, maksaa 77,88 € + käyntimaksu 38 € = yhteensä 115,88 €. Video-otoskooppinen korvahuuhtelu nukutuksessa maksaa 449–489 € (nukutus ja kipulääkitys sisältyvät hintaan, korvanäytteiden mikroskopointi ei). Muut hintamme löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille. Ajoissa hoidettu korvatulehdus tulee yleensä paljon edullisemmaksi kuin kroonistunut.
+Korvatulehduskäynti Eläinklinikka Saarella: korvatutkimus, joka sisältää näytteenoton ja mikroskopoinnin, 99,79 € + käyntimaksu 38 € = yhteensä 137,79 €. Korvatipat ja muut mahdolliset kotiin annettavat lääkkeet veloitetaan erikseen. Jälkitarkastus, joka sisältää uuden näytteen ja mikroskopoinnin, maksaa 77,88 € + käyntimaksu 38 € = yhteensä 115,88 €. Video-otoskooppinen korvahuuhtelu nukutuksessa maksaa 449–489 € (nukutus ja kipulääkitys sisältyvät hintaan, korvanäytteiden mikroskopointi ei). Muut hintamme löydät hinnastostamme. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille. Ajoissa hoidettu korvatulehdus tulee yleensä paljon edullisemmaksi kuin kroonistunut.
 
 ### Miksi koiran korvatulehdus uusiutuu jatkuvasti?
 
@@ -5313,7 +5313,7 @@ Eläinklinikka Saarella ontumatutkimus maksaa 163 €. Ristisidetestiin mahdolli
 - Reisiluunpään poisto koira 1 203 €
 - Murtumaleikkaukset 1 203–2 003 €
 - Varvasamputaatio 593 €
-Lopullinen hinta riippuu löydöksistä ja tarvittavasta hoidosta. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille. Kaikki ajantasaiset hinnat löydät hinnastostamme.
+Lopullinen hinta riippuu löydöksistä ja tarvittavasta hoidosta. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille. Kaikki ajantasaiset hinnat löydät hinnastostamme.
 
 ### Miten varaan ajan ontumatutkimukseen Vaasassa?
 
@@ -8552,7 +8552,7 @@ Pyometraa sairastaneen koiran leikkauksessa poistettu kohtu: kohdun sarvet ovat 
 
 ### Paljonko koiran kohtutulehdusleikkaus maksaa?
 
-Kohtutulehdusleikkaus hinnoitellaan tapauskohtaisesti, koska leikkaus, nesteytys ja antibiootit, anestesian kesto ja mahdollinen sairaalahoito riippuvat koiran koosta ja siitä, kuinka sairas se on hoitoon tullessaan. Saat kustannusarvion ennen leikkausta. Vertailun vuoksi: terveen nartun suunniteltu sterilointi maksaa painosta riippuen 483–753 €. Päivystyksenä tehtävä kohtutulehdusleikkaus maksaa tätä enemmän, ja mitä aikaisemmin koira tuodaan hoitoon, sitä vähemmän tehohoitoa se tarvitsee. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian ja Pohjolan asiakkaille.
+Kohtutulehdusleikkaus hinnoitellaan tapauskohtaisesti, koska leikkaus, nesteytys ja antibiootit, anestesian kesto ja mahdollinen sairaalahoito riippuvat koiran koosta ja siitä, kuinka sairas se on hoitoon tullessaan. Saat kustannusarvion ennen leikkausta. Vertailun vuoksi: terveen nartun suunniteltu sterilointi maksaa painosta riippuen 483–753 €. Päivystyksenä tehtävä kohtutulehdusleikkaus maksaa tätä enemmän, ja mitä aikaisemmin koira tuodaan hoitoon, sitä vähemmän tehohoitoa se tarvitsee. Lemmikkivakuutuksen suorakorvaus onnistuu LähiTapiolan, Agrian, Pohjolan ja Furron asiakkaille.
 
 ### Kuinka kauan toipuminen kohtutulehdusleikkauksesta kestää?
 
