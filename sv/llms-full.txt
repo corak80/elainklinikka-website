@@ -488,6 +488,7 @@ Djurklinik Saari erbjuder ett brett urval av smådjursveterinära tjänster i Va
 
 ### Undersökningar och kontroller
 
+- Veterinärjour – dagliga akuttider vardagar 7:45–17; kvällar och helger: regionens veterinärjour, tfn 0600 399 299.
 - Valpundersökning – valpundersökning, mikrochip, vaccinationsprogram och avmaskning.
 - Seniorundersökning – seniorundersökning 299 € – besök, blodprov och omfattande IDEXX-panel till ett pris.
 - Officiella undersökningar – officiella höft-, armbågs-, knä- och hjärtundersökningar godkända av Finska Kennelklubben.
@@ -3689,7 +3690,7 @@ Tillbaka till startsidan
 
 ---
 
-# Veterinärjour Vasa – vardagar har vi akuttider | Djurklinik Saari
+# Veterinärjour Vasa – vardagar har vi akuttider
 
 URL: https://elainklinikkasaari.fi/sv/tjanster/jour/
 Last updated: 2026-12-18

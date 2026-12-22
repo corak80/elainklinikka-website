@@ -488,6 +488,7 @@ Eläinklinikka Saari tarjoaa kattavan valikoiman pieneläinlääketieteen palvel
 
 ### Tutkimukset ja tarkastukset
 
+- Päivystys – päivittäin varatut akuuttiajat arkisin 7:45–17; yöt ja viikonloput: alueen päivystysnumero 0600 399 299.
 - Pentutarkastus – pentutarkastus, mikrosiru, rokotusohjelma ja madotus.
 - Senioritarkastus – senioritutkimus 299 € – käynti, verinäyte ja kattava IDEXX-paneeli yhdellä hinnalla.
 - Viralliset tutkimukset – viralliset lonkka-, kyynär-, polvi- ja sydäntutkimukset Kennelliiton hyväksyminä.
@@ -4000,7 +4001,7 @@ Takaisin etusivulle
 
 ---
 
-# Apua pienituloisten perheiden lemmikeille · Eläinklinikka Saari
+# Vähävaraisten lemmikkiapu ry · Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/lemmikkiapu/
 Last updated: 2026-12-03
