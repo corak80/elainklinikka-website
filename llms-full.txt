@@ -301,6 +301,15 @@ Ma–Pe
 7:45–17:00
 La–Su
 Suljettu
+
+#### Joulu ja vuodenvaihde
+
+24.–25.12.
+Suljettu
+1.1. ja 6.1.
+Suljettu
+Muut arkipäivät
+7:45–17:00
 Varaa aika verkossa
 
 #### Sijainti – eläinlääkäri lähellä Vaasan keskustaa
@@ -669,7 +678,7 @@ Takaisin etusivulle
 # Yhteystiedot | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/yhteystiedot/
-Last updated: 2026-09-20
+Last updated: 2026-12-23
 
 ## Yhteystiedot
 
@@ -695,6 +704,7 @@ Puhelimeen vastataan arkisin aukioloaikojen puitteissa. Kiireettömissä asioiss
 
 Ma–Pe: 7:45–17:00
 La–Su: Suljettu
+Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina arkipäivinä palvelemme normaalisti klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa klinikan ollessa suljettuna, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
 Vastaanotto toimii ajanvarauksella. Suosittelemme varaamaan ajan etukäteen, jotta voimme varata riittävästi aikaa lemmikkisi hoitoon. Päivystystilanteissa soita numeroon (06) 321 7300, niin opastamme sinut oikean päivystävän klinikan puoleen.
 
 ### Ajanvaraus
@@ -3854,7 +3864,7 @@ Takaisin etusivulle
 # Päivystävä eläinlääkäri Vaasa | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/palvelut/paivystys/
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 
 Takaisin etusivulle
 
@@ -3862,6 +3872,7 @@ Takaisin etusivulle
 
 ### Päivittäiset akuuttiajat arkisin 7:45–17
 
+Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina arkipäivinä palvelemme normaalisti klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa klinikan ollessa suljettuna, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
 Varaamme joka arkipäivälle akuuttiaikoja kiireellisiä tapauksia varten. Soita numeroon (06) 321 7300 – vaikka päivän kalenteri näyttäisi täydeltä, akuuttiaikoja voi silti olla saatavilla. Puhelimessa arvioimme tilanteen, annamme ensiapuohjeita matkan ajaksi ja valmistaudumme vastaanottoon.
 Akuutti tilanne?
 Soita ensin numeroon (06) 321 7300. Aukioloaikana (arkisin 7:45–17) kiireellinen käynti maksaa saman verran kuin tavallinen käynti, eikä lisämaksua peritä.

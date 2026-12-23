@@ -301,6 +301,15 @@ Mån–Fre
 7:45–17:00
 Lör–Sön
 Stängt
+
+#### Jul och nyår
+
+24–25.12
+Stängt
+1.1 och 6.1
+Stängt
+Övriga vardagar
+7:45–17:00
 Boka tid online
 
 #### Plats – veterinär nära Vasa centrum
@@ -721,6 +730,7 @@ Vi svarar i telefonen vardagar under öppettiderna. I icke-brådskande ärenden 
 
 Mån–Fre: 7.45–17.00
 Lör–Sön: Stängt
+Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar har vi öppet som vanligt, kl. 7.45–17.00. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
 Mottagningen sker enligt tidsbokning. Vi rekommenderar att du bokar tid i förväg så att vi kan reservera tillräckligt med tid för vården av ditt djur. I brådskande fall, ring (06) 321 7300, så hänvisar vi dig till rätt jourklinik.
 
 ### Tidsbokning
@@ -3729,7 +3739,7 @@ Tillbaka till startsidan
 # Veterinärjour Vasa – vardagar har vi akuttider
 
 URL: https://elainklinikkasaari.fi/sv/tjanster/jour/
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 
 Tillbaka till startsidan
 
@@ -3737,6 +3747,7 @@ Tillbaka till startsidan
 
 ### Dagliga akuttider – vardagar 7:45–17
 
+Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar har vi öppet som vanligt, kl. 7:45–17. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
 Vi reserverar akuttider varje vardag för brådskande fall. Ring (06) 321 7300 – även om dagens kalender ser full ut kan en akuttid ändå finnas tillgänglig. Per telefon bedömer vi situationen, ger råd om första hjälpen för resan och förbereder mottagningen.
 Akut situation?
 Ring oss först på (06) 321 7300. Under öppettiderna (vardagar 7:45–17) kostar ett akutbesök lika mycket som ett vanligt besök, utan någon extra avgift.

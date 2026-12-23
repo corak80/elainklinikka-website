@@ -765,6 +765,11 @@ const translations = {
   'contact.hours.weekdays.time': { fi: '7:45–17:00', sv: '7:45–17:00', en: '7:45 AM–5:00 PM' },
   'contact.hours.weekends': { fi: 'La–Su', sv: 'Lör–Sön', en: 'Sat–Sun' },
   'contact.hours.weekends.time': { fi: 'Suljettu', sv: 'Stängt', en: 'Closed' },
+  // Christmas/New Year 2026-27: remove after 06-01-2027
+  'contact.hours.holiday': { fi: 'Joulu ja vuodenvaihde', sv: 'Jul och nyår', en: 'Christmas and New Year' },
+  'contact.hours.holiday.xmas': { fi: '24.–25.12.', sv: '24–25.12', en: '24–25 Dec' },
+  'contact.hours.holiday.newyear': { fi: '1.1. ja 6.1.', sv: '1.1 och 6.1', en: '1 and 6 Jan' },
+  'contact.hours.holiday.other': { fi: 'Muut arkipäivät', sv: 'Övriga vardagar', en: 'Other weekdays' },
   'contact.book': { fi: 'Varaa aika verkossa', sv: 'Boka tid online', en: 'Book Online' },
   // "How to find us" block under the contact grid (23-12-2026). Same wording as the location section of the
   // city landing pages (/elainlaakari-vaasa/, /sv/veterinar-vasa/, /en/veterinarian-vaasa/): keep the two in step.

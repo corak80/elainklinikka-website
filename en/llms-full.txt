@@ -301,6 +301,15 @@ Mon–Fri
 7:45 AM–5:00 PM
 Sat–Sun
 Closed
+
+#### Christmas and New Year
+
+24–25 Dec
+Closed
+1 and 6 Jan
+Closed
+Other weekdays
+7:45 AM–5:00 PM
 Book Online
 
 #### Location — a vet near central Vaasa
@@ -721,6 +730,7 @@ We answer the phone on weekdays during opening hours. For non-urgent matters you
 
 Mon–Fri: 7:45–17:00
 Sat–Sun: Closed
+Christmas and New Year: we are closed on 24–25 December, 1 January and 6 January. On other weekdays we are open as usual, 7:45–17:00. If your pet needs urgent care while we are closed, call the regional on-call vet on 0600 399 299.
 The clinic operates by appointment. We recommend booking in advance so we can reserve enough time for your pet's care. In urgent situations, call (06) 321 7300 and we'll direct you to the right on-call clinic.
 
 ### Booking an appointment
@@ -3739,7 +3749,7 @@ Back to homepage
 # Emergency Veterinarian Vaasa | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/services/emergency/
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 
 Back to homepage
 
@@ -3747,6 +3757,7 @@ Back to homepage
 
 ### Daily acute slots — weekdays 7:45–17
 
+Christmas and New Year: we are closed on 24–25 December, 1 January and 6 January. On other weekdays we are open as usual, 7:45–17. If your pet needs urgent care while we are closed, call the regional on-call vet on 0600 399 299.
 We reserve daily acute appointment slots every weekday for urgent cases. Call (06) 321 7300 — even when the regular schedule looks full, an acute slot may still be available. We assess the situation by phone, give first-aid guidance for the journey, and prepare the clinic for your arrival.
 Urgent case?
 Call us first on (06) 321 7300. During opening hours (Mon–Fri 7:45–17), an urgent visit costs the same as a normal visit: no surcharge.
