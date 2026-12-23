@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 105 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 106 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -709,6 +709,53 @@ Du har rätt att få se dina uppgifter, att få felaktiga uppgifter rättade, at
 ### Företagsuppgifter
 
 Eläinklinikka Saari Oy, FO-nummer 0708667-9, momsnummer FI07086679, Gerbyntie 18, 65230 Vasa. Våra veterinärer är legitimerade i Finland (yrkesbeteckning eläinlääkäri / veterinär) och står under tillsyn av Livsmedelsverket (Ruokavirasto). Yrkesregler: lagen om utövning av veterinäryrket (29/2000) och Finlands Veterinärförbunds etiska regler.
+Tillbaka till startsidan
+
+---
+
+# Om kliniken | Djurklinik Saari
+
+URL: https://elainklinikkasaari.fi/sv/om-oss/
+Last updated: 2026-12-23
+
+## Om kliniken
+
+### Vi har tagit hand om husdjur i Vasa sedan 1989
+
+Djurklinik Saari är Vasas enda familjeägda smådjursklinik. Vi hör inte till någon kedja.
+Vi är ett team på 14 personer: sex veterinärer och åtta djurskötare. Vi behandlar hundar, katter, kaniner, gnagare och andra små däggdjur, men också exotiska djur och skadade vilda djur. Du får service på finska, svenska och engelska.
+
+### Så arbetar vi
+
+Alla djur är olika, och vi planerar vården tillsammans med dig. Vi vill att besöket ska vara så lugnt som möjligt, både för ditt djur och för dig.
+Du behöver ingen remiss från en annan veterinär. Varje vardag håller vi några tider lediga för brådskande fall. Om du behöver hjälp när vi har stängt, läs våra jouranvisningar.
+
+### Det här gör vi
+
+Vanliga besök. Hälsokontroller, vaccinationer, sterilisering, kastrering och hudproblem.
+Undersökningar. Digital röntgen och ultraljud av buken. Vi gör också endoskopi (undersökning med en tunn kamera) av magsäck, näsa, luftvägar, urinblåsa och öron. Vi har ett eget laboratorium, och de flesta provsvaren är klara redan under besöket.
+Kirurgi. Mjukdelskirurgi och operationer i skelett och leder (ortopedi), till exempel vid korsbandsskador i knät, vid benbrott eller när knäskålen hoppar ur läge. Vid de flesta operationer använder vi inhalationsanestesi. Under hela anestesin övervakar vi ditt djurs hjärta, blodtryck, syremättnad och temperatur.
+Hjärta. Hjärtultraljud, EKG och långtids-EKG i 24 timmar med en Holter-apparat som ditt djur har på sig hemma. Veterinär Leena Sandström är godkänd av Finska Kennelklubben för officiella hjärtundersökningar av avelshundar.
+Tänder. Tandstensborttagning, tandröntgen och tandutdragningar, också svåra.
+Se alla våra tjänster och priser.
+
+### En kattvänlig klinik
+
+Vi är en kattvänlig klinik (Cat Friendly Clinic) på silvernivå, ackrediterad av International Cat Care. År 2020 blev vi Österbottens första Cat Friendly Clinic. Katterna har ett eget väntrum och ett eget undersökningsrum, avskilda från hundarna. Läs om hur vi tar hand om katter.
+
+### Vårt team
+
+Tillsammans har våra veterinärer vidareutbildning inom bland annat ortopedi, kardiologi, tandvård och akupunktur. Våra skötare tar hand om ditt djur före, under och efter ett ingrepp. Bekanta dig med hela personalen.
+
+### Här finns vi
+
+Du hittar oss på Gerbyvägen 18, 65230 Vasa. Kliniken ligger i stadsdelen Dragnäsbäck, vid korsningen som i folkmun kallas Bockska hörnet. Du kan parkera gratis framför kliniken, och de närmaste busshållplatserna ligger mindre än 100 meter bort. Vi har öppet måndag–fredag kl. 7.45–17.00. Kontaktuppgifter och karta.
+
+### Boka tid
+
+Ring oss eller boka tid online.
+Ring (06) 321 7300
+Boka online
 Tillbaka till startsidan
 
 ---

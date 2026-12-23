@@ -197,13 +197,16 @@
     var t = pickLang();
     var foot = document.querySelector('footer, .footer') || null;
     if (!foot || foot.querySelector('.sc-settings-link')) return;
+    addCss(); // the banner adds it too, but a visitor who has already answered never gets the banner
     var priv = foot.querySelector('a[href*="tietosuoja"], a[href*="dataskydd"], a[href*="/privacy"]');
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'sc-settings-link'; btn.textContent = t.settings;
     btn.addEventListener('click', showBanner);
     if (priv && priv.parentNode) {
-      priv.parentNode.insertBefore(btn, priv.nextSibling);
-      priv.parentNode.insertBefore(document.createTextNode(' · '), btn);
+      // One wrapper: the footer row is a flex box, which would spread link, dot and button apart.
+      var wrap = document.createElement('span');
+      priv.parentNode.insertBefore(wrap, priv);
+      wrap.appendChild(priv); wrap.appendChild(document.createTextNode(' · ')); wrap.appendChild(btn);
     } else {
       var p = document.createElement('p'); p.style.textAlign = 'center'; p.appendChild(btn); foot.appendChild(p);
     }

@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 105 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 106 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -709,6 +709,53 @@ You have the right to see your data, to have wrong data corrected, to have data 
 ### Company information
 
 Eläinklinikka Saari Oy, business ID 0708667-9, VAT FI07086679, Gerbyntie 18, 65230 Vaasa. Our veterinarians are licensed in Finland (professional title eläinlääkäri / veterinär) and supervised by the Finnish Food Authority (Ruokavirasto). Professional rules: the Veterinary Practice Act (29/2000) and the Finnish Veterinary Association's code of ethics.
+Back to homepage
+
+---
+
+# About the Clinic | Saari Animal Clinic
+
+URL: https://elainklinikkasaari.fi/en/about/
+Last updated: 2026-12-23
+
+## About the clinic
+
+### Looking after pets in Vaasa since 1989
+
+Saari Animal Clinic is the only family-owned small animal clinic in Vaasa. We are not part of a chain.
+We are a team of 14: six veterinarians and eight nurses. We treat dogs, cats, rabbits, rodents and other small mammals, as well as exotic animals and injured wild animals. You can talk to us in Finnish, Swedish or English.
+
+### How we work
+
+Every pet is different, and we plan the treatment together with you. We want the visit to be as calm as possible, for your pet and for you.
+You do not need a referral from another vet. We keep some appointment times open for urgent cases every weekday. When we are closed, see our emergency instructions.
+
+### What we do
+
+Everyday care. Health checks, vaccinations, neutering and skin problems.
+Examinations. Digital X-ray and abdominal ultrasound. We also do endoscopy (an examination with a thin camera) of the stomach, nose, airways, bladder and ears. We have our own laboratory, and most results are ready during your visit.
+Surgery. Soft-tissue surgery, and surgery on bones and joints (orthopaedics), such as cruciate ligament repair in the knee, fracture repair and surgery for a dislocating kneecap. For most operations we use inhalation anaesthesia. We monitor your pet's heart, blood pressure, oxygen and temperature throughout the anaesthesia.
+Heart. Heart ultrasound, ECG and 24-hour heart monitoring with a Holter recorder, which your pet wears at home. Veterinarian Leena Sandström is approved by the Finnish Kennel Club to do official heart examinations of breeding dogs.
+Teeth. Cleaning, dental X-rays and extractions, including difficult ones.
+See all our services and prices.
+
+### A Cat Friendly Clinic
+
+International Cat Care has accredited us as a Cat Friendly Clinic at Silver level. In 2020 we were the first clinic in Ostrobothnia to become one. Cats have their own waiting area and examination room, away from dogs. Read how we care for cats.
+
+### Our team
+
+Between them, our veterinarians have further training in areas such as orthopaedics, cardiology, dentistry and acupuncture. Our nurses look after your pet before, during and after a procedure. Meet the whole team.
+
+### Where to find us
+
+We are at Gerbyntie 18, 65230 Vaasa, in the Dragnäsbäck district, at the junction known locally as Pukinkulma. You can park for free in front of the clinic, and the nearest bus stops are less than 100 metres away. We are open Monday to Friday 7:45–17:00. Contact details and map.
+
+### Book an appointment
+
+Call us or book online.
+Call (06) 321 7300
+Book online
 Back to homepage
 
 ---

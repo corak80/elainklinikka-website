@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 // Interactive blocks inside generated articles (article.widget). See widgets/*.js.
+const ABOUT_CONTENT = require('./about-content.js');
 const WIDGETS = { chocCalc: require('./widgets/choc-calc.js') };
 
 const ROOT = __dirname;
@@ -21,6 +22,8 @@ const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const BASE_URL = 'https://elainklinikkasaari.fi';
 // Footer "Services" quick link targets the services hub, so every page links to it (the EN hub fell out of Google's index while only the hubs linked to each other).
 const SERVICES_HUB_URL = { fi: '/palvelut/', sv: '/sv/tjanster/', en: '/en/services/' };
+const ABOUT_URLS = { fi: '/meista/', sv: '/sv/om-oss/', en: '/en/about/' };
+const BRAND_NAMES = { fi: 'Eläinklinikka Saari', sv: 'Djurklinik Saari', en: 'Saari Animal Clinic' };
 const CONTACT_URLS = { fi: '/yhteystiedot/', sv: '/sv/kontakt/', en: '/en/contact/' };
 const MEDIA_URLS = { fi: '/media/', sv: '/sv/media/', en: '/en/media/' };
 const PRICES_URLS = { fi: '/hinnasto/', sv: '/sv/prislista/', en: '/en/pricelist/' };
@@ -3278,7 +3281,7 @@ function generateArticlePage(article, translations, specialContent, lang) {
   <title>${escapeHtml(pageTitle)}</title>
 
   <!-- Google Analytics: Consent Mode v2 (denied by default, enabled on accept) -->
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -3456,7 +3459,7 @@ ${relatedHtml}
           <a href="${homeUrl}#team" data-i18n="nav.team">${escapeHtml(fnav.team)}</a>
           <a href="${pricesUrl}" data-i18n="nav.prices">${escapeHtml(fnav.prices)}</a>
           <a href="${homeUrl}#wildlife" data-i18n="nav.wildlife">${escapeHtml(fnav.wildlife)}</a>
-          <a href="/meista/">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
+          <a href="${ABOUT_URLS[lang] || ABOUT_URLS.fi}">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
           <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
           <a href="${ARTICLES_FOOTER_URLS[lang] || ARTICLES_FOOTER_URLS.fi}">${escapeHtml(footerArticles[lang] || footerArticles.fi)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
@@ -3641,7 +3644,7 @@ function generateArticleIndex(translations, lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -3765,7 +3768,7 @@ ${cardsHtml}
           <a href="${homeUrl}#cat-friendly">Cat Friendly</a>
           <a href="${PRICES_URLS[lang] || PRICES_URLS.fi}">${escapeHtml(i18n.footerPrices)}</a>
           <a href="${homeUrl}#wildlife">Wildlife</a>
-          <a href="/meista/">${escapeHtml(i18n.footerAboutPage)}</a>
+          <a href="${ABOUT_URLS[lang] || ABOUT_URLS.fi}">${escapeHtml(i18n.footerAboutPage)}</a>
           <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(i18n.footerContact)}</a>
           <a href="${indexPath}">${escapeHtml(i18n.footerArticles)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
@@ -6495,7 +6498,7 @@ function generateServicePage(service, translations, lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -6698,7 +6701,7 @@ ${service.slug !== 'paivystys' ? `      <p class="service-clinic-link"><a href="
           <a href="${lang === 'fi' ? '/henkilokunta/' : `${homeUrl}#team`}">${escapeHtml(nav.team)}</a>
           <a href="${pricesUrl}">${escapeHtml(nav.prices)}</a>
           <a href="${homeUrl}#wildlife">${escapeHtml(nav.wildlife)}</a>
-          <a href="/meista/">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
+          <a href="${ABOUT_URLS[lang] || ABOUT_URLS.fi}">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
           <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
           <a href="${ARTICLES_FOOTER_URLS[lang] || ARTICLES_FOOTER_URLS.fi}">${escapeHtml(footerArticles[lang] || footerArticles.fi)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
@@ -6752,7 +6755,7 @@ function generatePrivacyPage() {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>Tietosuojaseloste | Eläinklinikka Saari</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -6875,7 +6878,7 @@ function generatePrivacyPage() {
           <a href="../#cat-friendly">Cat Friendly</a>
           <a href="/hinnasto/">Hinnasto</a>
           <a href="../#wildlife">Wildlife</a>
-          <a href="/meista/">Meistä</a>
+          <a href="${ABOUT_URLS.fi}">Meistä</a>
           <a href="/yhteystiedot/">Yhteystiedot</a>
           <a href="/artikkelit/">Artikkelit</a>
           <a href="/arvostelut/">Arvostelut</a>
@@ -7122,7 +7125,7 @@ function generateReviewsPage(lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7492,7 +7495,7 @@ function generateBookingPage(lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7618,20 +7621,43 @@ ${renderCookieBanner(lang)}
 }
 
 // ──────────────────────────────────────────────
-// 9a. Generate About page (/meista/)
+// 9a. Generate About page (/meista/ /sv/om-oss/ /en/about/; text in about-content.js)
 // ──────────────────────────────────────────────
-function generateAboutPage() {
-  const today = new Date().toISOString().split('T')[0];
+function renderAboutBody(md) {
+  const inline = (t) => escapeHtml(t)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
+    .replace(/&#39;/g, "'");
+  return md.trim().split(/\n\s*\n/).map((block) => (block.startsWith('## ')
+    ? `\n          <h2>${inline(block.slice(3))}</h2>`
+    : `          <p>${inline(block)}</p>`)).join('\n').replace(/^\n/, '');
+}
+
+function generateAboutPage(lang) {
+  const c = ABOUT_CONTENT[lang];
+  const brand = BRAND_NAMES[lang];
+  const nav = NAV_LABELS[lang];
+  const homeUrl = lang === 'fi' ? '/' : `/${lang}/`;
+  const assetPrefix = lang === 'fi' ? '../' : '../../';
+  const canonicalUrl = BASE_URL + ABOUT_URLS[lang];
+  const t = {
+    fi: { skip: 'Siirry sisältöön', back: 'Takaisin etusivulle', quick: 'Pikalinkit', contact: 'Yhteystiedot', follow: 'Seuraa meitä', about: 'Meistä', media: 'Saari mediassa', mediaUrl: '/media/', bid: 'Y-tunnus', rights: 'Kaikki oikeudet pidätetään.', locale: 'fi_FI',
+      foot: 'Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella, pukinkulmassa.' },
+    sv: { skip: 'Hoppa till innehåll', back: 'Tillbaka till startsidan', quick: 'Snabblänkar', contact: 'Kontaktuppgifter', follow: 'Följ oss', about: 'Om oss', media: 'Saari i media', mediaUrl: '/sv/media/', bid: 'FO-nummer', rights: 'Alla rättigheter förbehållna.', locale: 'sv_FI',
+      foot: 'Finsk privatägd smådjursklinik i Dragnäsbäck, Vasa, vid Bockska hörnet.' },
+    en: { skip: 'Skip to content', back: 'Back to homepage', quick: 'Quick links', contact: 'Contact', follow: 'Follow us', about: 'About Us', media: 'Saari in the news', mediaUrl: '/en/media/', bid: 'Business ID', rights: 'All rights reserved.', locale: 'en_GB',
+      foot: 'Finnish privately owned small animal clinic in Dragnäsbäck, Vaasa.' },
+  }[lang];
   return `<!DOCTYPE html>
-<html lang="fi">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index,follow">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
-  <title>Tietoa klinikasta | Eläinklinikka Saari</title>
+  <title>${escapeHtml(c.title)}</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7662,19 +7688,21 @@ function generateAboutPage() {
   }
   </script>
 
-  <meta name="description" content="Eläinklinikka Saari — yksityinen pieneläinklinikka Vaasan Vetokannaksella. Diagnostiikka, kirurgia, sydäntutkimukset, ISFM-kissaystävällinen klinikka.">
+  <meta name="description" content="${escapeAttr(c.desc)}">
   <meta name="page-topic" content="About us">
-  <link rel="canonical" href="${BASE_URL}/meista/">
-  <link rel="alternate" hreflang="fi" href="${BASE_URL}/meista/">
-  <link rel="alternate" hreflang="x-default" href="${BASE_URL}/meista/">
+  <link rel="canonical" href="${canonicalUrl}">
+  <link rel="alternate" hreflang="fi" href="${BASE_URL}${ABOUT_URLS.fi}">
+  <link rel="alternate" hreflang="sv" href="${BASE_URL}${ABOUT_URLS.sv}">
+  <link rel="alternate" hreflang="en" href="${BASE_URL}${ABOUT_URLS.en}">
+  <link rel="alternate" hreflang="x-default" href="${BASE_URL}${ABOUT_URLS.fi}">
 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="${BASE_URL}/meista/">
-  <meta property="og:title" content="Tietoa klinikasta | Eläinklinikka Saari">
-  <meta property="og:description" content="Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella. Laaja diagnostiikka, moderni kirurgia, ISFM-kissaystävällinen klinikka.">
+  <meta property="og:url" content="${canonicalUrl}">
+  <meta property="og:title" content="${escapeAttr(c.title)}">
+  <meta property="og:description" content="${escapeAttr(c.desc)}">
   <meta property="og:image" content="${BASE_URL}/images/clinic-about.jpg">
-  <meta property="og:locale" content="fi_FI">
-  <meta property="og:site_name" content="Eläinklinikka Saari">
+  <meta property="og:locale" content="${t.locale}">
+  <meta property="og:site_name" content="${brand}">
 
   <script type="application/ld+json">
   [{
@@ -7682,7 +7710,7 @@ function generateAboutPage() {
     "@type": ["VeterinaryCare", "LocalBusiness"],
     "@id": "${BASE_URL}/#clinic",
     "name": "Eläinklinikka Saari",
-    "description": "Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella",
+    "description": ${JSON.stringify(c.desc)},
     "url": "${BASE_URL}",
     "telephone": "+358-6-321-7300",
     "email": "info@saarivet.fi",
@@ -7702,32 +7730,25 @@ function generateAboutPage() {
       }
     ]
   },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Etusivu", "item": "${BASE_URL}/" },
-      { "@type": "ListItem", "position": 2, "name": "Tietoa klinikasta", "item": "${BASE_URL}/meista/" }
-    ]
-  }]
+  ${JSON.stringify(breadcrumbLd(lang, c.h1, canonicalUrl))}]
   </script>
 
-  <link rel="preload" as="image" href="../images/logo.png">
-  <link rel="stylesheet" href="../css/style.css${CSS_Q}">
-  <link rel="icon" type="image/png" href="../images/favicon-icon.png">
+  <link rel="preload" as="image" href="${assetPrefix}images/logo.png">
+  <link rel="stylesheet" href="${assetPrefix}css/style.css${CSS_Q}">
+  <link rel="icon" type="image/png" href="${assetPrefix}images/favicon-icon.png">
 </head>
 <body class="article-page">
-  <a href="#main-content" class="skip-link">Siirry sisältöön</a>
+  <a href="#main-content" class="skip-link">${t.skip}</a>
 
   <header class="header">
     <div class="container">
-      <a href="../" class="logo">
-        <div class="logo-icon"><img src="../images/logo.png" alt="Eläinklinikka Saari" width="240" height="240"></div>
+      <a href="${homeUrl}" class="logo">
+        <div class="logo-icon"><img src="${assetPrefix}images/logo.png" alt="${brand}" width="240" height="240"></div>
       </a>
-      <a href="../#cat-friendly" class="header-credential" aria-label="Silver accredited Cat Friendly Clinic 2026">
-        <img src="../images/cat-friendly-badge-header.webp" alt="Silver accredited Cat Friendly Clinic 2026" width="240" height="128">
+      <a href="${homeUrl}#cat-friendly" class="header-credential" aria-label="Silver accredited Cat Friendly Clinic 2026">
+        <img src="${assetPrefix}images/cat-friendly-badge-header.webp" alt="Silver accredited Cat Friendly Clinic 2026" width="240" height="128">
       </a>
- ${renderHeaderNav({ lang: 'fi', homeUrl: '../', articlesUrl: getArticlesUrl('fi'), fiUrl: BASE_URL + '/meista/', svUrl: BASE_URL + '/sv/#about', enUrl: BASE_URL + '/en/#about' })}
+${renderHeaderNav({ lang, homeUrl, articlesUrl: getArticlesUrl(lang), fiUrl: BASE_URL + ABOUT_URLS.fi, svUrl: BASE_URL + ABOUT_URLS.sv, enUrl: BASE_URL + ABOUT_URLS.en })}
     </div>
   </header>
 
@@ -7735,50 +7756,22 @@ function generateAboutPage() {
   <section class="section articles-section">
     <div class="container">
       <article class="article-card">
-        <h1>Tietoa klinikasta</h1>
+        <h1>${escapeHtml(c.h1)}</h1>
         <div class="article-content">
-          <h2>Eläinklinikka Saari — yksityinen pieneläinklinikka Vaasassa</h2>
-          <p>Eläinklinikka Saari on suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella, pukinkulmassa. Klinikka on perustettu vuonna 1989, ja olemme palvelleet vaasalaisia lemmikkien omistajia yli 35 vuoden ajan. Meille tyytyväinen asiakas ja potilaan terveys ovat pääasia. Tavoitteenamme on lämmin ja luotettava suhde asiakkaan ja potilaan kanssa.</p>
-          <p>Ammattitaitoinen hoitotiimimme koostuu 14 ammattilaisesta — kokeneista eläinlääkäreistä ja eläintenhoitajista — jotka tarjoavat asiantuntevaa palvelua aina eläimenne parhaaksi. Klinikkamme on ISFM-sertifioitu kissaystävällinen klinikka (International Society of Feline Medicine), mikä tarkoittaa erityistä huomiota kissapotilaiden hyvinvointiin ja stressin vähentämiseen vastaanottotilanteissa.</p>
-
-          <h2>Erikoisalat ja osaaminen</h2>
-          <p>Klinikalla on laaja erikoisosaaminen useilla eläinlääketieteen osa-alueilla. Erikoisalueitamme ovat hammashoito, kardiologia (sydäntutkimukset), ortopedinen ja pehmytkudoskirurgia, ihotaudit (dermatologia) sekä tähystystutkimukset (endoskopia). Eläinlääkäreillemme on vuosikymmenten kokemus ja jatkokoulutusta näillä erikoisaloilla, minkä ansiosta pystymme tarjoamaan korkeatasoista hoitoa ilman lähetettä erikoisklinikkaan.</p>
-
-          <h2>Moderni laitteisto</h2>
-          <p>Investoimme jatkuvasti nykyaikaiseen teknologiaan, jotta diagnostiikka ja hoito ovat mahdollisimman tarkkoja ja turvallisia. Käytössämme on digitaalinen röntgen, hammasröntgen, ultraäänilaitteisto (vatsa- ja sydänultraääni), EKG, Holter-monitori sekä monipuolinen tähystysvälineistö gastroskopiasta bronkoskopiaan ja video-otoskopiaan. Oma laboratorio tuottaa tulokset nopeasti vastaanoton aikana, mikä mahdollistaa nopean hoidon aloittamisen.</p>
-
-          <h2>Palvelumme</h2>
-          <p>Tarjoamme monipuoliset eläinlääkäripalvelut:</p>
-          <p><strong>Laaja diagnostiikka</strong> — Digitaalinen röntgen, hammasröntgen, ultraääni (vatsa ja sydän), tähystystutkimukset (gastroskopia, video-otoskopia, rhinoskopia, kystoskopia, bronkoskopia) sekä oma laboratorio nopeilla tuloksilla.</p>
-          <p><strong>Moderni kirurgia</strong> — Pehmytkudoskirurgia, ortopedia (TTA, lateral suture, murtumaleikkaukset), inhalaatioanestesia kahdella ventilaattorilla ja jatkuvalla monitoroinnilla.</p>
-          <p><strong>Sydäntutkimukset</strong> — Sydämen ultraääni, EKG, Holter-tutkimus. Viralliset sydäntutkimukset jalostuskoirille Kennelliiton hyväksymänä tutkijana.</p>
-          <p><strong>Hammashoito</strong> — Hammaskiven poisto, hammasröntgen, hampaiden poistot, PerioVive-hyaluronihappogeelihoito.</p>
-
-          <h2>Hoitofilosofia</h2>
-          <p>Uskomme myötätuntoiseen ja yksilölliseen hoitoon. Jokainen potilas kohdataan yksilönä, ja hoitosuunnitelma laaditaan yhdessä omistajan kanssa. Haluamme, että käynti kliniikalla on mahdollisimman stressitön sekä lemmikille että omistajalle. Kissapotilaiden erityistarpeet huomioidaan ISFM-sertifioinnin mukaisesti erillisillä odotustiloilla ja rauhallisilla hoitokäytännöillä.</p>
-
-          <h2>Henkilökunta</h2>
-          <p>Klinikkamme tiimi koostuu kokeneista eläinlääkäreistä ja eläintenhoitajista. Eläinlääkäreillemme on vuosikymmenten kokemus pieneläinlääketieteestä ja jatkokoulutus mm. ortopediassa, kardiologiassa, akupunktiossa ja hammashoidossa. Hoitajamme ovat ammattitaitoisia ja huolehtivat potilaista lämpimästi ennen, aikana ja jälkeen toimenpiteiden.</p>
-
-          <div class="cat-friendly-badge" style="margin-top:1.5rem;">
-            🐱 <span>ISFM-sertifioitu kissaystävällinen klinikka</span>
-          </div>
-
-          <h2>Sijainti</h2>
-          <p>Gerbyntie 18, 65230 Vaasa (Vetokannas, pukinkulmassa). Ilmainen pysäköinti klinikan edessä. Klinikka sijaitsee keskeisellä paikalla ja on helposti saavutettavissa sekä autolla että julkisilla liikennevälineillä.</p>
+${renderAboutBody(c.body)}
         </div>
       </article>
 
       <div class="service-cta-box">
-        <h2>Varaa aika</h2>
-        <p>Soita meille tai varaa aika verkosta.</p>
+        <h2>${escapeHtml(c.cta.title)}</h2>
+        <p>${escapeHtml(c.cta.text)}</p>
         <div class="service-cta-buttons">
-          <a href="tel:+35863217300" class="btn btn-primary" onclick="gtag_report_conversion();">Soita (06) 321 7300</a>
-          <a href="https://my.provet.com/elainklinikka-saari" rel="noopener" class="btn btn-outline">Varaa verkossa</a>
+          <a href="tel:+35863217300" class="btn btn-primary" onclick="gtag_report_conversion();">${escapeHtml(c.cta.call)}</a>
+          <a href="https://my.provet.com/elainklinikka-saari" rel="noopener" class="btn btn-outline">${escapeHtml(c.cta.book)}</a>
         </div>
       </div>
 
-      <div class="page-back-wrapper"><a href="../" class="page-back-link">Takaisin etusivulle</a></div>
+      <div class="page-back-wrapper"><a href="${homeUrl}" class="page-back-link">${t.back}</a></div>
     </div>
   </section>
   </main>
@@ -7787,31 +7780,31 @@ function generateAboutPage() {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <p>Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella, pukinkulmassa.</p>
+          <p>${t.foot}</p>
         </div>
         <div class="footer-col">
-          <strong class="footer-heading">Pikalinkit</strong>
-          <a href="../#about">Klinikka</a>
-          <a href="/palvelut/">Palvelut</a>
-          <a href="/henkilokunta/">Henkilökunta</a>
-          <a href="../#cat-friendly">Cat Friendly</a>
-          <a href="/hinnasto/">Hinnasto</a>
-          <a href="../#wildlife">Wildlife</a>
-          <a href="/meista/">Meistä</a>
-          <a href="/yhteystiedot/">Yhteystiedot</a>
-          <a href="/artikkelit/">Artikkelit</a>
-          <a href="/arvostelut/">Arvostelut</a>
-          <a href="/media/">Saari mediassa</a>
-          <a href="https://kauppa.elainklinikkasaari.fi/">Verkkokauppa</a>
+          <strong class="footer-heading">${t.quick}</strong>
+          <a href="${homeUrl}#about">${escapeHtml(nav.about)}</a>
+          <a href="${SERVICES_HUB_URL[lang]}">${escapeHtml(nav.services)}</a>
+          <a href="${lang === 'fi' ? '/henkilokunta/' : `${homeUrl}#team`}">${escapeHtml(nav.team)}</a>
+          <a href="${homeUrl}#cat-friendly">${escapeHtml(nav.catfriendly)}</a>
+          <a href="${PRICES_URLS[lang]}">${escapeHtml(nav.prices)}</a>
+          <a href="${homeUrl}#wildlife">${escapeHtml(nav.wildlife)}</a>
+          <a href="${ABOUT_URLS[lang]}">${t.about}</a>
+          <a href="${CONTACT_URLS[lang]}">${escapeHtml(nav.contact)}</a>
+          <a href="${ARTICLES_FOOTER_URLS[lang]}">${escapeHtml(nav.articles)}</a>
+          <a href="${REVIEWS_URLS[lang]}">${escapeHtml(REVIEWS_LABELS[lang])}</a>
+          <a href="${t.mediaUrl}">${t.media}</a>
+          <a href="${SHOP_URLS[lang]}">${escapeHtml(SHOP_LABELS[lang])}</a>
         </div>
         <div class="footer-col">
-          <strong class="footer-heading">Yhteystiedot</strong>
+          <strong class="footer-heading">${t.contact}</strong>
           <a href="tel:+35863217300" onclick="gtag_report_conversion();">(06) 321 7300</a>
           <a href="mailto:info@saarivet.fi">info@saarivet.fi</a>
           <a href="https://www.google.com/maps/place/El%C3%A4inklinikka+Saari+Oy/@63.1171801,21.6166625,460m/data=!3m1!1e3!4m15!1m8!3m7!1s0x467d61ab7b16cb15:0xb6114b98ae600fcb!2sGerbyntie+18,+65230+Vaasa!3b1!8m2!3d63.1171801!4d21.6192374!16s%2Fg%2F11w7r24yg_!3m5!1s0x467d61ab6b941cdd:0x6e79ec0774047719!8m2!3d63.1166737!4d21.618318!16s%2Fg%2F1tdl05nr">Gerbyntie 18, Vaasa</a>
         </div>
         <div class="footer-col">
-          <strong class="footer-heading">Seuraa meitä</strong>
+          <strong class="footer-heading">${t.follow}</strong>
           <div class="footer-social">
             <a href="https://www.facebook.com/SaariKlinikka" target="_blank" rel="noopener" aria-label="Facebook">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.5-3h-3v-2c0-.9.3-1.5 1.6-1.5H16.7V4.1C16.4 4.1 15.4 4 14.3 4c-2.3 0-3.8 1.4-3.8 3.9v2.6h-2.5v3h2.5V21h3z"/></svg>
@@ -7826,14 +7819,14 @@ function generateAboutPage() {
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Eläinklinikka Saari Oy &middot; Y-tunnus: 0708667-9 &middot; Kaikki oikeudet pidätetään.</span>
-        <a href="/tietosuoja/">${escapeHtml(PRIVACY_LABEL.fi)}</a>
+        <span>&copy; 2026 Eläinklinikka Saari Oy &middot; ${t.bid}: 0708667-9 &middot; ${t.rights}</span>
+        <a href="${PRIVACY_HREF[lang]}">${escapeHtml(PRIVACY_LABEL[lang])}</a>
       </div>
     </div>
   </footer>
 
-  <script src="../js/main.js${ASSET_Q}" defer></script>
-${renderCookieBanner('fi')}
+  <script src="${assetPrefix}js/main.js${ASSET_Q}" defer></script>
+${renderCookieBanner(lang)}
 </body>
 </html>`;
 }
@@ -7852,7 +7845,7 @@ function generateContactPage() {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>Yhteystiedot | Eläinklinikka Saari</title>
 
-  <script src="/js/consent.js?v=20261223a"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -8050,7 +8043,7 @@ function generateContactPage() {
           <a href="../#cat-friendly">Cat Friendly</a>
           <a href="/hinnasto/">Hinnasto</a>
           <a href="../#wildlife">Wildlife</a>
-          <a href="/meista/">Meistä</a>
+          <a href="${ABOUT_URLS.fi}">Meistä</a>
           <a href="/yhteystiedot/">Yhteystiedot</a>
           <a href="/artikkelit/">Artikkelit</a>
           <a href="/arvostelut/">Arvostelut</a>
@@ -8194,15 +8187,17 @@ ${Object.entries(PRIVACY_HREF).map(([l, q]) => `    <xhtml:link rel="alternate" 
 `;
   }
 
-  xml += `  <url>
-    <loc>${BASE_URL}/meista/</loc>
+  for (const l of ['fi', 'sv', 'en']) {
+    xml += `  <url>
+    <loc>${BASE_URL}${ABOUT_URLS[l]}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fi" href="${BASE_URL}/meista/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/meista/"/>
+${Object.entries(ABOUT_URLS).map(([h, q]) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${BASE_URL}${q}"/>`).join('\n')}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${ABOUT_URLS.fi}"/>
   </url>
 `;
+  }
 
   // Contact pages (FI/SV/EN, hreflang-linked). SV/EN are hand-authored at
   // sv/kontakt/ and en/contact/ — the build does not render them, but it must
@@ -8926,15 +8921,14 @@ function main() {
     console.log(`  Generated ${target.label}`);
   }
 
-  // Generate about page
-  console.log('\nBuilding about page...');
-  const aboutDir = path.join(ROOT, 'meista');
-  if (!fs.existsSync(aboutDir)) {
-    fs.mkdirSync(aboutDir, { recursive: true });
+  // Generate about pages (FI, SV, EN)
+  console.log('\nBuilding about pages...');
+  for (const lang of ['fi', 'sv', 'en']) {
+    const aboutDir = path.join(ROOT, ...ABOUT_URLS[lang].split('/').filter(Boolean));
+    if (!fs.existsSync(aboutDir)) fs.mkdirSync(aboutDir, { recursive: true });
+    writeGenerated(path.join(aboutDir, 'index.html'), fiSvDashes(generateAboutPage(lang), lang));
+    console.log(`  Generated ${ABOUT_URLS[lang]}`);
   }
-  const aboutPage = fiSvDashes(generateAboutPage(), 'fi');
-  writeGenerated(path.join(aboutDir, 'index.html'), aboutPage);
-  console.log('  Generated meista/index.html');
 
   // Generate contact page
   console.log('Building contact page...');

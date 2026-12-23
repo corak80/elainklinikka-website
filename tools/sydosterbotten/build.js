@@ -68,7 +68,7 @@ const PAGES = {
     shop: ['https://kauppa.elainklinikkasaari.fi/?lang=sv', 'Webbutik'], book: 'Boka tid',
     footerBrand: 'Privatägd smådjursklinik i Dragnäsbäck, Vasa.',
     footerLinks: [['/sv/#about', 'Kliniken'], ['/sv/tjanster/', 'Tjänster'], ['/sv/#team', 'Personal'], ['/sv/#cat-friendly', 'Cat Friendly'],
-                  ['/sv/prislista/', 'Prislista'], ['/sv/#wildlife', 'Wildlife'], ['/meista/', 'Om oss'], ['/sv/kontakt/', 'Kontakt'],
+                  ['/sv/prislista/', 'Prislista'], ['/sv/#wildlife', 'Wildlife'], ['/sv/om-oss/', 'Om oss'], ['/sv/kontakt/', 'Kontakt'],
                   ['/sv/artiklar/', 'Artiklar'], ['/sv/omdomen/', 'Omdömen'], ['https://kauppa.elainklinikkasaari.fi/?lang=sv', 'Webbutik']],
     footerHeads: ['Snabblänkar', 'Kontakt', 'Följ oss'], footerBottom: 'FO-nummer: 0708667-9 &middot; Alla rättigheter förbehållna.',
     privacy: 'Integritetspolicy', mapsLabel: 'Gerbyntie 18, Vasa', badgeAlt: 'Silver accredited Cat Friendly Clinic 2026',
@@ -83,7 +83,7 @@ const PAGES = {
     shop: ['https://kauppa.elainklinikkasaari.fi/', 'Online shop'], book: 'Book Now',
     footerBrand: 'Finnish privately owned small animal clinic in Dragnäsbäck, Vaasa.',
     footerLinks: [['/en/#about', 'Clinic'], ['/en/services/', 'Services'], ['/en/#team', 'Staff'], ['/en/#cat-friendly', 'Cat Friendly'],
-                  ['/en/pricelist/', 'Prices'], ['/en/#wildlife', 'Wildlife'], ['/meista/', 'About Us'], ['/en/contact/', 'Contact'],
+                  ['/en/pricelist/', 'Prices'], ['/en/#wildlife', 'Wildlife'], ['/en/about/', 'About Us'], ['/en/contact/', 'Contact'],
                   ['/en/articles/', 'Articles'], ['/en/reviews/', 'Reviews'], ['https://kauppa.elainklinikkasaari.fi/', 'Online shop']],
     footerHeads: ['Quick links', 'Contact', 'Follow us'], footerBottom: 'Business ID: 0708667-9 &middot; All rights reserved.',
     privacy: 'Privacy Policy', mapsLabel: 'Gerbyntie 18, Vaasa', badgeAlt: 'Silver accredited Cat Friendly Clinic 2026',
@@ -145,7 +145,7 @@ function render(cfg, d, ui) {
   <meta http-equiv="Content-Security-Policy" content="${CSP}">
   <title>${esc(d.title)}</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223b"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
