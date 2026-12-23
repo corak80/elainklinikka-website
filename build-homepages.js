@@ -204,6 +204,7 @@ const ARTICLE_SLUG_MAP = {
   'lateral-suture': { sv: 'lateral-suture', en: 'lateral-suture' },
   'koiran-ja-kissan-madotus': { sv: 'avmaskning', en: 'deworming' },
   'siilinpoikanen': { sv: 'igelkottsunge', en: 'found-a-baby-hedgehog' },
+  'myrkytys': { sv: 'forgiftning', en: 'poisoning' },
 };
 
 function rewriteArticleUrls(html, lang) {
@@ -274,18 +275,6 @@ function rewriteFaqJsonLd(html, lang) {
   return html.replace(
     /  <!-- FAQ-SCHEMA-START -->[\s\S]*?  <!-- FAQ-SCHEMA-END -->/,
     () => buildFaqJsonLd(lang)
-  );
-}
-
-// Notice-banner link → localized vaccination page (the <a> has no data-href-* attrs).
-const NOTICE_HREF = { sv: '/sv/tjanster/vaccinationer/', en: '/en/services/vaccinations/' };
-
-function rewriteNoticeBannerHref(html, lang) {
-  const target = NOTICE_HREF[lang];
-  if (!target) return html;
-  return html.replace(
-    /(<a href=")\/palvelut\/rokotukset\/("><span>💉)/,
-    `$1${target}$2`
   );
 }
 
@@ -456,7 +445,6 @@ for (const lang of ['sv', 'en']) {
   html = applyDataHrefs(html, lang);
   html = applyDataTexts(html, lang);
   html = rewriteArticleUrls(html, lang);
-  html = rewriteNoticeBannerHref(html, lang);
   html = rewriteLangToggle(html, lang);
   html = rewriteHead(html, lang);
   html = rewriteJsonLd(html, lang);

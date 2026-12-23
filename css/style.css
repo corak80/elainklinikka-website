@@ -3090,7 +3090,7 @@ a.article-tag:focus-visible {
   }
 
   .team-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.5rem;
   }
 
@@ -3835,4 +3835,13 @@ a.article-tag:focus-visible {
 }
 @media (prefers-reduced-motion: reduce) {
   .town-chip, .drive-list, .oncall-line { transition: none; }
+}
+
+/* Source lists: long web addresses wrap instead of making the page wider than a phone screen */
+.article-sources a { overflow-wrap: anywhere; }
+
+/* Small phones (360px): long words on the staff cards ("klinikdjurskötare") break instead of widening the page */
+@media (max-width: 380px) {
+  .team-card h3,
+  .team-card p { overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 13 4 4; }
 }

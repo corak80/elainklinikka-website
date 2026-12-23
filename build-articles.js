@@ -21,6 +21,8 @@ const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const BASE_URL = 'https://elainklinikkasaari.fi';
 // Footer "Services" quick link targets the services hub, so every page links to it (the EN hub fell out of Google's index while only the hubs linked to each other).
 const SERVICES_HUB_URL = { fi: '/palvelut/', sv: '/sv/tjanster/', en: '/en/services/' };
+const CONTACT_URLS = { fi: '/yhteystiedot/', sv: '/sv/kontakt/', en: '/en/contact/' };
+const MEDIA_URLS = { fi: '/media/', sv: '/sv/media/', en: '/en/media/' };
 const PRICES_URLS = { fi: '/hinnasto/', sv: '/sv/prislista/', en: '/en/pricelist/' };
 const SHOP_URLS = { fi: 'https://kauppa.elainklinikkasaari.fi/', sv: 'https://kauppa.elainklinikkasaari.fi/?lang=sv', en: 'https://kauppa.elainklinikkasaari.fi/' };
 const SHOP_LABELS = { fi: 'Verkkokauppa', sv: 'Webbutik', en: 'Online shop' };
@@ -3247,7 +3249,7 @@ function generateArticlePage(article, translations, specialContent, lang) {
   const footerDesc = {
     fi: 'Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella, pukinkulmassa.',
     sv: 'Finsk privatägd smådjursklinik i Dragnäsbäck, Vasa, vid Bockska hörnet.',
-    en: 'Finnish privately owned small animal clinic in Dragsnäsbäck, Vaasa.'
+    en: 'Finnish privately owned small animal clinic in Dragnäsbäck, Vaasa.'
   };
   const footerQuicklinks = { fi: 'Pikalinkit', sv: 'Snabblänkar', en: 'Quick links' };
   const footerContact = { fi: 'Yhteystiedot', sv: 'Kontaktuppgifter', en: 'Contact' };
@@ -3276,7 +3278,7 @@ function generateArticlePage(article, translations, specialContent, lang) {
   <title>${escapeHtml(pageTitle)}</title>
 
   <!-- Google Analytics: Consent Mode v2 (denied by default, enabled on accept) -->
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -3455,7 +3457,7 @@ ${relatedHtml}
           <a href="${pricesUrl}" data-i18n="nav.prices">${escapeHtml(fnav.prices)}</a>
           <a href="${homeUrl}#wildlife" data-i18n="nav.wildlife">${escapeHtml(fnav.wildlife)}</a>
           <a href="/meista/">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
-          <a href="/yhteystiedot/">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
+          <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
           <a href="${ARTICLES_FOOTER_URLS[lang] || ARTICLES_FOOTER_URLS.fi}">${escapeHtml(footerArticles[lang] || footerArticles.fi)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
           <a href="${mediaUrl[lang] || mediaUrl.fi}">${escapeHtml(footerMedia[lang] || footerMedia.fi)}</a>
@@ -3639,7 +3641,7 @@ function generateArticleIndex(translations, lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -3764,10 +3766,10 @@ ${cardsHtml}
           <a href="${PRICES_URLS[lang] || PRICES_URLS.fi}">${escapeHtml(i18n.footerPrices)}</a>
           <a href="${homeUrl}#wildlife">Wildlife</a>
           <a href="/meista/">${escapeHtml(i18n.footerAboutPage)}</a>
-          <a href="/yhteystiedot/">${escapeHtml(i18n.footerContact)}</a>
+          <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(i18n.footerContact)}</a>
           <a href="${indexPath}">${escapeHtml(i18n.footerArticles)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
-          <a href="/media/">${escapeHtml(i18n.footerMedia)}</a>
+          <a href="${MEDIA_URLS[lang] || MEDIA_URLS.fi}">${escapeHtml(i18n.footerMedia)}</a>
           <a href="${SHOP_URLS[lang] || SHOP_URLS.fi}">${escapeHtml(SHOP_LABELS[lang] || SHOP_LABELS.fi)}</a>
         </div>
         <div class="footer-col">
@@ -6395,7 +6397,7 @@ function generateServicePage(service, translations, lang) {
   const footerDesc = {
     fi: 'Suomalainen yksityinen pieneläinklinikka Vaasan Vetokannaksella, pukinkulmassa.',
     sv: 'Finsk privatägd smådjursklinik i Dragnäsbäck, Vasa, vid Bockska hörnet.',
-    en: 'Finnish privately owned small animal clinic in Dragsnäsbäck, Vaasa.'
+    en: 'Finnish privately owned small animal clinic in Dragnäsbäck, Vaasa.'
   };
   const footerQuicklinks = { fi: 'Pikalinkit', sv: 'Snabblänkar', en: 'Quick links' };
   const footerContact = { fi: 'Yhteystiedot', sv: 'Kontaktuppgifter', en: 'Contact' };
@@ -6493,7 +6495,7 @@ function generateServicePage(service, translations, lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -6697,7 +6699,7 @@ ${service.slug !== 'paivystys' ? `      <p class="service-clinic-link"><a href="
           <a href="${pricesUrl}">${escapeHtml(nav.prices)}</a>
           <a href="${homeUrl}#wildlife">${escapeHtml(nav.wildlife)}</a>
           <a href="/meista/">${escapeHtml(footerAbout[lang] || footerAbout.fi)}</a>
-          <a href="/yhteystiedot/">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
+          <a href="${CONTACT_URLS[lang] || CONTACT_URLS.fi}">${escapeHtml(footerContactPage[lang] || footerContactPage.fi)}</a>
           <a href="${ARTICLES_FOOTER_URLS[lang] || ARTICLES_FOOTER_URLS.fi}">${escapeHtml(footerArticles[lang] || footerArticles.fi)}</a>
           <a href="${REVIEWS_URLS[lang] || REVIEWS_URLS.fi}">${escapeHtml(REVIEWS_LABELS[lang] || REVIEWS_LABELS.fi)}</a>
           <a href="${mediaUrl[lang] || mediaUrl.fi}">${escapeHtml(footerMedia[lang] || footerMedia.fi)}</a>
@@ -6750,7 +6752,7 @@ function generatePrivacyPage() {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>Tietosuojaseloste | Eläinklinikka Saari</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7120,7 +7122,7 @@ function generateReviewsPage(lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7490,7 +7492,7 @@ function generateBookingPage(lang) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>${escapeHtml(i18n.pageTitle)}</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7629,7 +7631,7 @@ function generateAboutPage() {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>Tietoa klinikasta | Eläinklinikka Saari</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -7850,7 +7852,7 @@ function generateContactPage() {
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://*.facebook.net  https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.google.com https://www.google.fi https://googleads.g.doubleclick.net https://www.googletagmanager.com https://www.facebook.com https://*.facebook.com; font-src 'self'; connect-src 'self' https://pagead2.googlesyndication.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://*.analytics.google.com https://www.facebook.com https://*.facebook.com https://*.facebook.net https://*.clarity.ms; frame-src https://www.google.com https://td.doubleclick.net https://news.google.com">
   <title>Yhteystiedot | Eläinklinikka Saari</title>
 
-  <script src="/js/consent.js?v=20261109b"></script>
+  <script src="/js/consent.js?v=20261223a"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}

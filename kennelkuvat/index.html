@@ -36,13 +36,14 @@ a{color:var(--glow)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
 
 /* ── header ── */
-header.site{padding:26px 0 0}
+header.site{padding:26px 20px 0}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.85rem}
 .topbar a{color:var(--ink-dim);text-decoration:none;letter-spacing:.04em}
 .topbar a:hover{color:var(--glow)}
 .topbar .right{display:flex;align-items:center;gap:16px}
 .topbar .clinic{font-family:var(--mono);font-size:.78rem;color:var(--ink-faint)}
-.langtoggle{display:inline-flex;border:1px solid var(--line2);border-radius:999px;overflow:hidden;font-family:var(--mono);font-size:.72rem}
+@media(max-width:520px){.topbar .clinic{display:none}}
+.langtoggle{display:inline-flex;flex:none;border:1px solid var(--line2);border-radius:999px;overflow:hidden;font-family:var(--mono);font-size:.72rem}
 .langtoggle button{background:none;border:0;color:var(--ink-faint);padding:5px 11px;cursor:pointer;letter-spacing:.1em;font:inherit;transition:background .15s,color .15s}
 .langtoggle button.on{background:var(--glow);color:#04222e}
 .langtoggle button:not(.on):hover{color:var(--glow)}

@@ -241,6 +241,16 @@
     }
   }
 
+  function relabel() {
+    var t = pickLang();
+    fillBanner();
+    document.querySelectorAll('.sc-settings-link').forEach(function (b) { b.textContent = t.settings; });
+    document.querySelectorAll('.sc-map').forEach(function (ph) {
+      ph.querySelector('span').textContent = t.mapText;
+      ph.querySelector('button').textContent = t.mapButton;
+    });
+  }
+
   // ── Start ────────────────────────────────────────────────────────────────
   if (granted()) { grantGoogle(); loadTagsSoon(); }
 
@@ -248,17 +258,10 @@
     if (granted()) showMaps(); else placeholderMaps();
     addSettingsLinks();
     if (read() !== 'accepted' && read() !== 'declined') showBanner();
-    // The homepage switches language in place.
-    var orig = window.setLanguage;
-    if (typeof orig === 'function' && !orig.__sc) {
-      var wrapped = function (l) {
-        orig.apply(this, arguments);
-        fillBanner(l);
-        var t = pickLang(l), s = document.querySelectorAll('.sc-settings-link');
-        for (var i = 0; i < s.length; i++) s[i].textContent = t.settings;
-      };
-      wrapped.__sc = true;
-      window.setLanguage = wrapped;
+    // The homepage switches language in place: main.js sets <html lang>, and these texts follow it. (Wrapping
+    // window.setLanguage missed the FI/SV/EN buttons, which call main.js's own copy of the function.)
+    if (window.MutationObserver) {
+      new MutationObserver(relabel).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
