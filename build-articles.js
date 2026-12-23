@@ -8735,6 +8735,63 @@ function escapeAttr(str) {
 }
 
 // ──────────────────────────────────────────────
+// Homepage: the newest-articles strip
+// ──────────────────────────────────────────────
+// index.html is hand-written, except for one block: the newest articles, between the two
+// latest-articles markers. It is rewritten here, so a new article shows up on the homepage by itself.
+// Order = the article list page (publishDate, newest first), so the strip is that page's first cards.
+// Every item carries its own title and link for all three languages (data-text-* / data-href-*):
+// build-homepages.js picks the language for /sv/ and /en/, and the in-page language switch
+// (setLanguage in js/main.src.js) does the same in the browser. The strip therefore never depends on
+// what js/main.js contains, and a new article needs no new script version.
+const LATEST_COUNT = 3;
+const LATEST_START = '<!-- latest-articles:start';
+const LATEST_END = '<!-- latest-articles:end -->';
+const HOMEPAGE_FILES = ['index.html', path.join('sv', 'index.html'), path.join('en', 'index.html')];
+
+function generateLatestArticlesHtml(translations) {
+  const t = (key, lang) => (translations[key] && (translations[key][lang] || translations[key].fi)) || '';
+  const base = { fi: '/articles/', sv: '/sv/artiklar/', en: '/en/articles/' };
+  const newest = [...articles]
+    .sort((a, b) => (b.publishDate || '').localeCompare(a.publishDate || ''))
+    .slice(0, LATEST_COUNT);
+  let items = '';
+  for (const article of newest) {
+    const title = {}, href = {};
+    for (const lang of ['fi', 'sv', 'en']) {
+      const m = article.manual && (article.manual[lang] || article.manual.fi);
+      // A no-break space before the dash, so a title never wraps with the dash at the start of a line.
+      title[lang] = escapeHtml(m ? m.title : t(article.titleKey, lang)).replace(/ ([–—]) /g, '&nbsp;$1 ');
+      href[lang] = `${base[lang]}${articleSlug(article, lang)}.html`;
+      if (!title[lang]) throw new Error(`newest-articles strip: no ${lang} title for ${article.slug}`);
+    }
+    const [y, mo, d] = article.publishDate.split('-');
+    items += `        <li>
+          <a class="latest-item" href="${href.fi}" data-href-fi="${href.fi}" data-href-sv="${href.sv}" data-href-en="${href.en}">
+            <time datetime="${article.publishDate}">${Number(d)}.${Number(mo)}.${y}</time>
+            <h3 data-text-fi="${title.fi}" data-text-sv="${title.sv}" data-text-en="${title.en}">${title.fi}</h3>
+          </a>
+        </li>\n`;
+  }
+  return `<ul class="latest-list">\n${items}      </ul>`;
+}
+
+// Returns true when the block changed. The three homepages are then marked as written, so the sitemap
+// moves their <lastmod> to today (sv/ and en/ are rewritten right after this build by build-homepages.js).
+function updateHomepageLatestArticles(translations) {
+  const html = fs.readFileSync(INDEX_PATH, 'utf-8');
+  const start = html.indexOf(LATEST_START);
+  const end = html.indexOf(LATEST_END);
+  if (start < 0 || end < start) throw new Error('index.html: latest-articles markers not found');
+  const afterStart = html.indexOf('-->', start) + '-->'.length;
+  const updated = html.slice(0, afterStart) + '\n      ' + generateLatestArticlesHtml(translations) + '\n      ' + html.slice(end);
+  if (updated === html) return false;
+  fs.writeFileSync(INDEX_PATH, updated, 'utf-8');
+  for (const f of HOMEPAGE_FILES) writtenFiles.add(path.resolve(ROOT, f));
+  return true;
+}
+
+// ──────────────────────────────────────────────
 // Main
 // ──────────────────────────────────────────────
 function main() {
@@ -8902,6 +8959,12 @@ function main() {
     writeGenerated(path.join(t.dir, 'index.html'), html);
     console.log(`  Generated ${t.label}`);
   }
+
+  // Homepage: newest-articles strip (before the sitemap, which dates the homepages when it changed)
+  console.log('\nUpdating the newest-articles strip on the homepage...');
+  console.log(updateHomepageLatestArticles(translations)
+    ? '  index.html updated: run node build-homepages.js for /sv/ and /en/'
+    : '  unchanged');
 
   // Generate sitemap
   console.log('\nGenerating sitemap.xml...');

@@ -396,6 +396,17 @@ main .section{padding-bottom:calc(6rem + 26px)}
 @media (min-width:769px){#services .services-grid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}}
 @media (min-width:1001px){#services .service-filters{grid-template-columns:repeat(6,1fr);max-width:1160px}}
 @media (min-width:701px) and (max-width:1000px){#services .service-filters{grid-template-columns:repeat(3,1fr)}}
+/* Newest articles: the three newest articles as plain links, list written by build-articles.js (23-12-2026) */
+#latest-articles .latest-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--spacing-lg)}
+#latest-articles .latest-item{display:block;height:100%;padding-top:var(--spacing-sm);border-top:1px solid var(--color-border);color:var(--color-text);text-decoration:none;transition:border-color var(--transition)}
+#latest-articles .latest-item time{display:block;margin-bottom:var(--spacing-xs);font-size:var(--font-size-sm);color:var(--color-text-muted);font-variant-numeric:tabular-nums}
+#latest-articles .latest-item h3{margin:0;font-size:var(--font-size-lg);font-weight:600;line-height:1.4;text-wrap:pretty;transition:color var(--transition)}
+#latest-articles .latest-item:hover,#latest-articles .latest-item:focus-visible{border-top-color:var(--color-primary)}
+#latest-articles .latest-item:hover h3,#latest-articles .latest-item:focus-visible h3{color:var(--color-primary-text);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+#latest-articles .latest-all{margin:var(--spacing-xl) 0 0;text-align:center}
+@media (min-width:769px){#latest-articles .section-header{margin-bottom:var(--spacing-xl)}}
+@media (min-width:769px) and (max-width:900px){#latest-articles .latest-list{gap:var(--spacing-md)}#latest-articles .latest-item h3{font-size:var(--font-size-base)}}
+@media (max-width:768px){#latest-articles .latest-list{grid-template-columns:1fr;gap:0}#latest-articles .latest-item{padding:var(--spacing-sm) 0}#latest-articles li:last-child .latest-item{border-bottom:1px solid var(--color-border)}#latest-articles .latest-all{margin-top:var(--spacing-lg)}}
 /* "How to find us" under the contact grid (23-12-2026) */
 .contact-find{margin-top:var(--spacing-2xl);padding-top:var(--spacing-xl);border-top:1px solid var(--color-border);font-variant-numeric:tabular-nums}
 .contact-find h3{font-size:var(--font-size-2xl);margin-bottom:var(--spacing-md);text-wrap:balance}
@@ -1065,6 +1076,38 @@ main .section{padding-bottom:calc(6rem + 26px)}
     </div>
   </section>
 
+  <!-- ===== Newest articles ===== -->
+  <section id="latest-articles" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="articles.latest.title">Uusimmat artikkelit</h2>
+      </div>
+      <!-- latest-articles:start (written by build-articles.js: the newest articles, do not edit by hand) -->
+      <ul class="latest-list">
+        <li>
+          <a class="latest-item" href="/articles/punkit.html" data-href-fi="/articles/punkit.html" data-href-sv="/sv/artiklar/fastingar.html" data-href-en="/en/articles/ticks.html">
+            <time datetime="2026-12-18">18.12.2026</time>
+            <h3 data-text-fi="Punkit koiralla ja kissalla&nbsp;– poisto, ehkäisy ja punkkitaudit" data-text-sv="Fästingar på hund och katt&nbsp;– borttagning, skydd och sjukdomar" data-text-en="Ticks on Dogs and Cats&nbsp;— Removal, Prevention and Tick-Borne Diseases">Punkit koiralla ja kissalla&nbsp;– poisto, ehkäisy ja punkkitaudit</h3>
+          </a>
+        </li>
+        <li>
+          <a class="latest-item" href="/articles/koiran-juoksut.html" data-href-fi="/articles/koiran-juoksut.html" data-href-sv="/sv/artiklar/lop-hos-hund.html" data-href-en="/en/articles/dog-heat-cycle.html">
+            <time datetime="2026-12-18">18.12.2026</time>
+            <h3 data-text-fi="Koiran juoksut&nbsp;– kesto, oireet ja hoito" data-text-sv="Löp hos hund&nbsp;– hur länge det varar, tecken och skötsel" data-text-en="Heat in Dogs&nbsp;— How Long It Lasts, Signs and Care">Koiran juoksut&nbsp;– kesto, oireet ja hoito</h3>
+          </a>
+        </li>
+        <li>
+          <a class="latest-item" href="/articles/kissan-madotus.html" data-href-fi="/articles/kissan-madotus.html" data-href-sv="/sv/artiklar/avmaskning-katt.html" data-href-en="/en/articles/cat-deworming.html">
+            <time datetime="2026-12-17">17.12.2026</time>
+            <h3 data-text-fi="Kissan ja kissanpennun madotus&nbsp;– madotusohjelma, oireet ja sisäkissat" data-text-sv="Avmaskning av katt och kattunge&nbsp;– schema, symtom och innekatter" data-text-en="Cat and Kitten Deworming&nbsp;— Schedule, Signs of Worms and Indoor Cats">Kissan ja kissanpennun madotus&nbsp;– madotusohjelma, oireet ja sisäkissat</h3>
+          </a>
+        </li>
+      </ul>
+      <!-- latest-articles:end -->
+      <p class="latest-all"><a href="/artikkelit/" data-href-fi="/artikkelit/" data-href-sv="/sv/artiklar/" data-href-en="/en/articles/" class="btn btn-outline" data-i18n="articles.latest.all">Kaikki artikkelit</a></p>
+    </div>
+  </section>
+
 
 
   </main>
@@ -1119,7 +1162,7 @@ main .section{padding-bottom:calc(6rem + 26px)}
     </div>
   </footer>
 
-  <script src="/js/main.js?v=20261223a" defer></script>
+  <script src="/js/main.js?v=20261223b" defer></script>
   <script src="/js/snow.js?v=20261121a" defer></script>
   <script src="/js/xmas-papercut.js?v=20261205a" defer></script>
   <script src="/js/xmas-forest.js?v=20261205a" defer></script>

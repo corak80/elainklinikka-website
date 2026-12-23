@@ -161,6 +161,16 @@ function applyDataHrefs(html, lang) {
 }
 
 // FI article slug → SV/EN slug map (kept in sync with main.src.js articleSlugMap).
+// Elements that carry their own text for each language (blocks written by build-articles.js, such as the
+// newest-articles strip): <h3 data-text-fi="…" data-text-sv="…" data-text-en="…">Finnish text</h3>.
+// The attribute values are already HTML-escaped, so they go in as they are.
+function applyDataTexts(html, lang) {
+  return html.replace(
+    /(<(\w+)[^>]*?\sdata-text-fi="[^"]*"\s+data-text-sv="([^"]*)"\s+data-text-en="([^"]*)"[^>]*>)([^\n]*?)(<\/\2>)/g,
+    (m, open, tag, sv, en, old, close) => open + (lang === 'sv' ? sv : en) + close
+  );
+}
+
 // Used to rewrite article hrefs on SV/EN homepages so they point to translated articles
 // instead of the FI default. Without this, Googlebot indexing /sv/ or /en/ sees 25 FI links.
 const ARTICLE_SLUG_MAP = {
@@ -441,6 +451,7 @@ for (const lang of ['sv', 'en']) {
   html = applyDataI18n(html, lang);
   html = applyDataI18nPlaceholder(html, lang);
   html = applyDataHrefs(html, lang);
+  html = applyDataTexts(html, lang);
   html = rewriteArticleUrls(html, lang);
   html = rewriteNoticeBannerHref(html, lang);
   html = rewriteLangToggle(html, lang);

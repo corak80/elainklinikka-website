@@ -882,6 +882,8 @@ const translations = {
     en: 'Professional articles about pet health'
   },
   'articles.back': { fi: '← Takaisin etusivulle', sv: '← Tillbaka till startsidan', en: '← Back to homepage' },
+  'articles.latest.title': { fi: 'Uusimmat artikkelit', sv: 'Senaste artiklarna', en: 'Latest articles' },
+  'articles.latest.all': { fi: 'Kaikki artikkelit', sv: 'Alla artiklar', en: 'All articles' },
   'articles.filter.all': { fi: 'Kaikki', sv: 'Alla', en: 'All' },
   'articles.filter.health': { fi: 'Terveys', sv: 'Hälsa', en: 'Health' },
   'articles.filter.surgery': { fi: 'Kirurgia', sv: 'Kirurgi', en: 'Surgery' },
@@ -5912,6 +5914,13 @@ function setLanguage(lang) {
   document.querySelectorAll('[data-href-fi]').forEach(el => {
     const href = el.getAttribute('data-href-' + lang);
     if (href) el.setAttribute('href', href);
+  });
+
+  // Elements that carry their own text for each language (blocks written by a build script, such as the
+  // newest-articles strip on the homepage): the text is in data-text-fi / -sv / -en, not in the table above.
+  document.querySelectorAll('[data-text-fi]').forEach(el => {
+    const text = el.getAttribute('data-text-' + lang);
+    if (text) el.textContent = text;
   });
 
   // Rewrite article links to language-specific paths so clicking an article preserves language
