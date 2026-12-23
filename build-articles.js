@@ -2807,6 +2807,23 @@ function fiSvDashes(html, lang) {
   return lang === 'en' ? html : html.replace(/—/g, '–');
 }
 
+// The clinic line: "Eläinlääkäri Vaasassa – tutustu klinikkaamme →". Points to the language's
+// HOMEPAGE since 22-12-2026 (was the city landing pages): one page per language carries
+// "Eläinlääkäri Vaasassa", not two competing ones. Under every service page, and since
+// 23-12-2026 under every article too (articles linked home only through the logo and the
+// back link). Same wording in both places: change it here only.
+const CLINIC_LINKS = {
+  fi: { url: '/', anchor: 'El\u00e4inl\u00e4\u00e4k\u00e4ri Vaasassa \u2014 tutustu klinikkaamme' },
+  sv: { url: '/sv/', anchor: 'Veterin\u00e4r i Vasa \u2014 l\u00e4s mer om kliniken' },
+  en: { url: '/en/', anchor: 'Veterinarian in Vaasa \u2014 about our clinic' },
+};
+// Article pages are not run through fiSvDashes as a whole (see above), so the dash is set here.
+// &nbsp; keeps the arrow with the last word (on a phone the Swedish line left it alone on a row).
+function articleClinicLinkHtml(lang) {
+  const link = CLINIC_LINKS[lang] || CLINIC_LINKS.fi;
+  return `      <p class="service-clinic-link"><a href="${link.url}">${escapeHtml(fiSvDashes(link.anchor, lang))}&nbsp;→</a></p>\n`;
+}
+
 function generateRelatedServicesHtml(articleSlugFi, lang) {
   lang = lang || 'fi';
   const services = articleToServices[articleSlugFi];
@@ -3416,7 +3433,7 @@ ${article.date ? `          <time datetime="${isoDate(article.date)}">${article.
         <div class="article-byline">${lang === 'en' ? 'Veterinarian' : lang === 'sv' ? 'Veterinär' : 'Eläinlääkäri'} ${['articles.tag.orthopedics', 'articles.tag.anesthesia', 'article.anesthesia.tag', 'article.hypothermia.tag'].includes(article.tagKey) ? 'Pamela Kvarngård' : 'Assaf Wydra'}, Eläinklinikka Saari</div>
         <div class="article-content">
 ${articleBody}        </div>${relatedServicesHtml}
-      </article>
+${articleClinicLinkHtml(lang)}      </article>
 ${relatedHtml}
       <div class="page-back-wrapper"><a href="${homeUrl}" class="page-back-link">${(backTexts[lang] || '').replace(/^← /, '').replace(/^← /, '')}</a></div>
     </div>
@@ -6333,14 +6350,8 @@ function generateServicePage(service, translations, lang) {
   const backTexts = { fi: '\u2190 Takaisin etusivulle', sv: '\u2190 Tillbaka till startsidan', en: '\u2190 Back to homepage' };
   const backText = (lang !== 'fi' && langData) ? langData.back : backTexts[lang] || backTexts.fi;
 
-  // Clinic link under each service page. Points to the HOMEPAGE since 22-12-2026 (was the city landing
-  // pages): one page per language carries "Eläinlääkäri Vaasassa", not two competing ones.
-  const landingLinks = {
-    fi: { url: '/', anchor: 'El\u00e4inl\u00e4\u00e4k\u00e4ri Vaasassa \u2014 tutustu klinikkaamme' },
-    sv: { url: '/sv/', anchor: 'Veterin\u00e4r i Vasa \u2014 l\u00e4s mer om kliniken' },
-    en: { url: '/en/', anchor: 'Veterinarian in Vaasa \u2014 about our clinic' },
-  };
-  const landing = landingLinks[lang] || landingLinks.fi;
+  // Clinic link under each service page: see CLINIC_LINKS (also under every article).
+  const landing = CLINIC_LINKS[lang] || CLINIC_LINKS.fi;
   // Päivystys link on every service page (keyword anchor → consolidates ranking on /palvelut/paivystys/ instead of the homepage)
   const emergencyLinks = {
     fi: { url: '/palvelut/paivystys/', anchor: 'Kiireellinen tapaus? P\u00e4ivyst\u00e4v\u00e4 el\u00e4inl\u00e4\u00e4k\u00e4ri Vaasassa' },
