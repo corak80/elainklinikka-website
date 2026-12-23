@@ -28,7 +28,7 @@ if (!process.argv.includes('--force')) {
 const ROOT = path.resolve(__dirname, '..', '..');
 const HOST = 'https://elainklinikkasaari.fi';
 const CSS_VERSION = '20261006a';
-const JS_VERSION = '20260928b';
+const JS_VERSION = '20261223c';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Drive data (verified 06-10-2026: Närpes 82 km/1 h 02, Kaskö 94 km/1 h 05, Kristinestad 101 km/1 h 16,
