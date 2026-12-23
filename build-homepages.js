@@ -238,7 +238,10 @@ const FAQ_HOME_KEYS = [
   ['faq.home.q2', 'faq.home.a2'],
   ['faq.home.q3', 'faq.home.a3'],
   ['faq.home.q4', 'faq.home.a4'],
+  ['faq.home.q7', 'faq.home.a7'],
+  ['faq.home.q8', 'faq.home.a8'],
   ['faq.home.q5', 'faq.home.a5'],
+  ['faq.home.q9', 'faq.home.a9'],
   ['faq.home.q6', 'faq.home.a6'],
 ];
 

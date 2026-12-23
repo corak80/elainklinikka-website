@@ -1026,7 +1026,7 @@ main .section{padding-bottom:calc(6rem + 26px)}
               <span class="time" data-i18n="contact.hours.weekends.time">Suljettu</span>
             </div>
             <div class="hours-row">
-              <span class="day" data-i18n="contact.hours.holiday.other">Muut arkipäivät</span>
+              <span class="day" data-i18n="contact.hours.holiday.other">Muut päivät (ma–pe)</span>
               <span class="time" data-i18n="contact.hours.weekdays.time">7:45–17:00</span>
             </div>
           </div>
@@ -1070,7 +1070,10 @@ main .section{padding-bottom:calc(6rem + 26px)}
       { "@type": "Question", "name": "Mitkä ovat Eläinklinikka Saaren aukioloajat?", "acceptedAnswer": { "@type": "Answer", "text": "Klinikka on avoinna maanantaista perjantaihin klo 7:45–17. Viikonloppuisin klinikka on suljettu. Varaamme päivittäin akuuttiaikoja kiireellisiä tapauksia varten." } },
       { "@type": "Question", "name": "Onko teillä päivystystä iltaisin ja viikonloppuisin?", "acceptedAnswer": { "@type": "Answer", "text": "Iltaisin ja viikonloppuisin ota yhteyttä Pohjoisen päivystysalueen numeroon 0600 399 299. Arkisin klo 7:45–17 meillä on päivittäin akuuttiaikoja." } },
       { "@type": "Question", "name": "Mitä eläimiä hoidatte?", "acceptedAnswer": { "@type": "Answer", "text": "Hoidamme koiria, kissoja sekä muita pieneläimiä, kuten kaneja ja jyrsijöitä. Olemme virallisesti Cat Friendly -sertifioitu klinikka." } },
+      { "@type": "Question", "name": "Mitä jatkotutkimuksia klinikalla voidaan tehdä?", "acceptedAnswer": { "@type": "Answer", "text": "Teemme omalla klinikallamme jatkotutkimuksia, myös laajempia tutkimuksia: sydämen ultraäänitutkimus ja EKG, vatsan ultraäänitutkimus, digitaalinen röntgen ja hammasröntgen sekä mahalaukun, nenäontelon, hengitysteiden, virtsarakon ja korvien tähystys. Useimmat laboratoriotutkimukset tehdään omassa laboratoriossamme, ja tulokset saadaan yleensä käynnin aikana. Teemme myös 24 tunnin Holter-tutkimuksia, joissa lemmikkisi kantaa tallenninta kotona. Sydämen ultraäänitutkimukset tekee eläinlääkäri Leena Sandström. Hän on Suomen Kennelliiton hyväksymä sydänultraäänitutkija ja saa tehdä virallisia sydämen ultraäänitutkimuksia." } },
+      { "@type": "Question", "name": "Teettekö vaativampia leikkauksia, kuten ristisideleikkauksia?", "acceptedAnswer": { "@type": "Answer", "text": "Kyllä. Teemme ortopedisia leikkauksia: ristisideleikkauksia, murtumaleikkauksia ja polvilumpion sijoiltaanmenon (patellaluksaation) leikkauksia. Ristisideleikkaus tehdään joko TTA- tai lateral suture -menetelmällä, ja menetelmä valitaan jokaiselle potilaalle erikseen. Teemme myös pehmytkudoskirurgiaan kuuluvia leikkauksia, kuten kasvainten poistoja ja keisarinleikkauksia. Nielty vierasesine saadaan usein pois mahalaukusta tähystimellä, vatsaa avaamatta." } },
       { "@type": "Question", "name": "Miten varaan ajan eläinlääkärille?", "acceptedAnswer": { "@type": "Answer", "text": "Voit varata ajan verkossa tai soittamalla numeroon (06) 321 7300. Lähetettä ei tarvita." } },
+      { "@type": "Question", "name": "Voiko toinen eläinlääkäri lähettää potilaan teille?", "acceptedAnswer": { "@type": "Answer", "text": "Kyllä. Otamme vastaan muiden eläinlääkärien lähettämiä potilaita, esimerkiksi sydämen ultraäänitutkimukseen, ortopediseen leikkaukseen, tähystykseen tai hammashoitoon. Lähettävä eläinlääkäri voi toimittaa lähetteen ja aiemmat tutkimustulokset osoitteeseen info@saarivet.fi. Lemmikin omistaja voi varata ajan myös suoraan, eikä lähetettä tarvita." } },
       { "@type": "Question", "name": "Millä kielillä palvelette?", "acceptedAnswer": { "@type": "Answer", "text": "Palvelemme sujuvasti suomeksi, ruotsiksi ja englanniksi." } }
     ]
   }
@@ -1099,8 +1102,20 @@ main .section{padding-bottom:calc(6rem + 26px)}
           <p data-i18n="faq.home.a4" style="margin:0;">Hoidamme koiria, kissoja sekä muita pieneläimiä, kuten kaneja ja jyrsijöitä. Olemme virallisesti Cat Friendly -sertifioitu klinikka.</p>
         </div>
         <div class="faq-item" style="padding:var(--spacing-md) 0;border-bottom:1px solid var(--color-border,#e6e6e6);">
+          <h3 data-i18n="faq.home.q7" style="margin:0 0 .5rem;font-size:1.15rem;">Mitä jatkotutkimuksia klinikalla voidaan tehdä?</h3>
+          <p data-i18n="faq.home.a7" style="margin:0;">Teemme omalla klinikallamme jatkotutkimuksia, myös laajempia tutkimuksia: sydämen ultraäänitutkimus ja EKG, vatsan ultraäänitutkimus, digitaalinen röntgen ja hammasröntgen sekä mahalaukun, nenäontelon, hengitysteiden, virtsarakon ja korvien tähystys. Useimmat laboratoriotutkimukset tehdään omassa laboratoriossamme, ja tulokset saadaan yleensä käynnin aikana. Teemme myös 24 tunnin Holter-tutkimuksia, joissa lemmikkisi kantaa tallenninta kotona. Sydämen ultraäänitutkimukset tekee eläinlääkäri Leena Sandström. Hän on Suomen Kennelliiton hyväksymä sydänultraäänitutkija ja saa tehdä virallisia sydämen ultraäänitutkimuksia.</p>
+        </div>
+        <div class="faq-item" style="padding:var(--spacing-md) 0;border-bottom:1px solid var(--color-border,#e6e6e6);">
+          <h3 data-i18n="faq.home.q8" style="margin:0 0 .5rem;font-size:1.15rem;">Teettekö vaativampia leikkauksia, kuten ristisideleikkauksia?</h3>
+          <p data-i18n="faq.home.a8" style="margin:0;">Kyllä. Teemme ortopedisia leikkauksia: ristisideleikkauksia, murtumaleikkauksia ja polvilumpion sijoiltaanmenon (patellaluksaation) leikkauksia. Ristisideleikkaus tehdään joko TTA- tai lateral suture -menetelmällä, ja menetelmä valitaan jokaiselle potilaalle erikseen. Teemme myös pehmytkudoskirurgiaan kuuluvia leikkauksia, kuten kasvainten poistoja ja keisarinleikkauksia. Nielty vierasesine saadaan usein pois mahalaukusta tähystimellä, vatsaa avaamatta.</p>
+        </div>
+        <div class="faq-item" style="padding:var(--spacing-md) 0;border-bottom:1px solid var(--color-border,#e6e6e6);">
           <h3 data-i18n="faq.home.q5" style="margin:0 0 .5rem;font-size:1.15rem;">Miten varaan ajan eläinlääkärille?</h3>
           <p data-i18n="faq.home.a5" style="margin:0;">Voit varata ajan verkossa tai soittamalla numeroon (06) 321 7300. Lähetettä ei tarvita.</p>
+        </div>
+        <div class="faq-item" style="padding:var(--spacing-md) 0;border-bottom:1px solid var(--color-border,#e6e6e6);">
+          <h3 data-i18n="faq.home.q9" style="margin:0 0 .5rem;font-size:1.15rem;">Voiko toinen eläinlääkäri lähettää potilaan teille?</h3>
+          <p data-i18n="faq.home.a9" style="margin:0;">Kyllä. Otamme vastaan muiden eläinlääkärien lähettämiä potilaita, esimerkiksi sydämen ultraäänitutkimukseen, ortopediseen leikkaukseen, tähystykseen tai hammashoitoon. Lähettävä eläinlääkäri voi toimittaa lähetteen ja aiemmat tutkimustulokset osoitteeseen info@saarivet.fi. Lemmikin omistaja voi varata ajan myös suoraan, eikä lähetettä tarvita.</p>
         </div>
         <div class="faq-item" style="padding:var(--spacing-md) 0;">
           <h3 data-i18n="faq.home.q6" style="margin:0 0 .5rem;font-size:1.15rem;">Millä kielillä palvelette?</h3>

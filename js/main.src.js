@@ -769,7 +769,7 @@ const translations = {
   'contact.hours.holiday': { fi: 'Joulu ja vuodenvaihde', sv: 'Jul och nyår', en: 'Christmas and New Year' },
   'contact.hours.holiday.xmas': { fi: '24.–25.12.', sv: '24–25.12', en: '24–25 Dec' },
   'contact.hours.holiday.newyear': { fi: '1.1. ja 6.1.', sv: '1.1 och 6.1', en: '1 and 6 Jan' },
-  'contact.hours.holiday.other': { fi: 'Muut arkipäivät', sv: 'Övriga vardagar', en: 'Other weekdays' },
+  'contact.hours.holiday.other': { fi: 'Muut päivät (ma–pe)', sv: 'Övriga dagar mån–fre', en: 'Other weekdays' },
   'contact.book': { fi: 'Varaa aika verkossa', sv: 'Boka tid online', en: 'Book Online' },
   // "How to find us" block under the contact grid (23-12-2026). Same wording as the location section of the
   // city landing pages (/elainlaakari-vaasa/, /sv/veterinar-vasa/, /en/veterinarian-vaasa/): keep the two in step.
@@ -5837,6 +5837,36 @@ const translations = {
     fi: 'Palvelemme sujuvasti suomeksi, ruotsiksi ja englanniksi.',
     sv: 'Vi betjänar på finska, svenska och engelska.',
     en: 'We serve in Finnish, Swedish and English.'
+  },
+  'faq.home.q7': {
+    fi: 'Mitä jatkotutkimuksia klinikalla voidaan tehdä?',
+    sv: 'Vilka fortsatta undersökningar kan ni göra på kliniken?',
+    en: 'What further examinations can you do at the clinic?'
+  },
+  'faq.home.a7': {
+    fi: 'Teemme omalla klinikallamme jatkotutkimuksia, myös laajempia tutkimuksia: sydämen ultraäänitutkimus ja EKG, vatsan ultraäänitutkimus, digitaalinen röntgen ja hammasröntgen sekä mahalaukun, nenäontelon, hengitysteiden, virtsarakon ja korvien tähystys. Useimmat laboratoriotutkimukset tehdään omassa laboratoriossamme, ja tulokset saadaan yleensä käynnin aikana. Teemme myös 24 tunnin Holter-tutkimuksia, joissa lemmikkisi kantaa tallenninta kotona. Sydämen ultraäänitutkimukset tekee eläinlääkäri Leena Sandström. Hän on Suomen Kennelliiton hyväksymä sydänultraäänitutkija ja saa tehdä virallisia sydämen ultraäänitutkimuksia.',
+    sv: 'På vår egen klinik gör vi fortsatta undersökningar, även mer avancerade undersökningar: hjärtultraljud och EKG, bukultraljud, digital röntgen och tandröntgen samt endoskopi av magsäck, näsa, luftvägar, urinblåsa och öron. De flesta laboratorieprov analyseras här, och svaren är oftast klara under besöket. Vi gör också 24 timmars Holter-undersökningar, och ditt djur har då inspelningsapparaten på sig hemma. Hjärtultraljuden görs av veterinär Leena Sandström, som är godkänd av Finska Kennelklubben för officiella hjärtultraljudsundersökningar.',
+    en: 'At our own clinic we do further examinations, including more advanced examinations: heart ultrasound and ECG; abdominal ultrasound; digital X-ray and dental X-ray; and endoscopy of the stomach, nose, airways, bladder and ears. Most laboratory tests are done here, with results usually during the visit. We also do 24-hour Holter recordings; your pet wears the recorder at home. Heart ultrasounds are done by veterinarian Leena Sandström, who is approved by the Finnish Kennel Club for official heart ultrasound examinations.'
+  },
+  'faq.home.q8': {
+    fi: 'Teettekö vaativampia leikkauksia, kuten ristisideleikkauksia?',
+    sv: 'Gör ni mer krävande operationer, till exempel korsbandsoperationer?',
+    en: 'Do you do more complex operations, such as cruciate ligament surgery?'
+  },
+  'faq.home.a8': {
+    fi: 'Kyllä. Teemme ortopedisia leikkauksia: ristisideleikkauksia, murtumaleikkauksia ja polvilumpion sijoiltaanmenon (patellaluksaation) leikkauksia. Ristisideleikkaus tehdään joko TTA- tai lateral suture -menetelmällä, ja menetelmä valitaan jokaiselle potilaalle erikseen. Teemme myös pehmytkudoskirurgiaan kuuluvia leikkauksia, kuten kasvainten poistoja ja keisarinleikkauksia. Nielty vierasesine saadaan usein pois mahalaukusta tähystimellä, vatsaa avaamatta.',
+    sv: 'Ja. Vi utför ortopedisk kirurgi: korsbandsoperationer, frakturoperationer och operationer vid knäskålsluxation (patellaluxation). Korsbandsoperationen görs med TTA eller lateral sutur, och metoden väljs för varje patient. Vi utför också mjukdelskirurgi, till exempel tumörborttagning och kejsarsnitt. Ett främmande föremål som djuret har svalt kan ofta tas ut ur magsäcken med endoskop, utan att buken behöver öppnas.',
+    en: 'Yes. We do orthopaedic surgery: cruciate ligament repair with the TTA or the lateral suture method, chosen for each patient; fracture surgery; and surgery for a dislocating kneecap (patellar luxation). We also do soft-tissue surgery, such as tumour removals and caesarean sections. A swallowed object can often be taken out of the stomach with an endoscope, without opening the abdomen.'
+  },
+  'faq.home.q9': {
+    fi: 'Voiko toinen eläinlääkäri lähettää potilaan teille?',
+    sv: 'Kan en annan veterinär remittera en patient till er?',
+    en: 'Can another vet refer a patient to you?'
+  },
+  'faq.home.a9': {
+    fi: 'Kyllä. Otamme vastaan muiden eläinlääkärien lähettämiä potilaita, esimerkiksi sydämen ultraäänitutkimukseen, ortopediseen leikkaukseen, tähystykseen tai hammashoitoon. Lähettävä eläinlääkäri voi toimittaa lähetteen ja aiemmat tutkimustulokset osoitteeseen info@saarivet.fi. Lemmikin omistaja voi varata ajan myös suoraan, eikä lähetettä tarvita.',
+    sv: 'Ja. Vi tar emot patienter på remiss från andra veterinärer, till exempel för hjärtultraljud, ortopedisk kirurgi, endoskopi eller tandbehandling. Den remitterande veterinären kan skicka remissen och tidigare undersökningsresultat till info@saarivet.fi. Djurägare kan också boka tid direkt. Någon remiss behövs inte.',
+    en: 'Yes. We take patients referred by other vets, for example for heart ultrasound, orthopaedic surgery, endoscopy or dental treatment. The referring vet can send the referral and earlier results to info@saarivet.fi. Pet owners can also book directly; no referral is needed.'
   }
 
 };

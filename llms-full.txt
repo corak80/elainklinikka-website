@@ -1,6 +1,6 @@
 # Eläinklinikka Saari — full site text (Finnish)
 
-> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
+> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
 > The text of all 111 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
@@ -308,7 +308,7 @@ Suljettu
 Suljettu
 1.1. ja 6.1.
 Suljettu
-Muut arkipäivät
+Muut päivät (ma–pe)
 7:45–17:00
 Varaa aika verkossa
 
@@ -341,9 +341,21 @@ Iltaisin ja viikonloppuisin ota yhteyttä Pohjoisen päivystysalueen numeroon 06
 
 Hoidamme koiria, kissoja sekä muita pieneläimiä, kuten kaneja ja jyrsijöitä. Olemme virallisesti Cat Friendly -sertifioitu klinikka.
 
+#### Mitä jatkotutkimuksia klinikalla voidaan tehdä?
+
+Teemme omalla klinikallamme jatkotutkimuksia, myös laajempia tutkimuksia: sydämen ultraäänitutkimus ja EKG, vatsan ultraäänitutkimus, digitaalinen röntgen ja hammasröntgen sekä mahalaukun, nenäontelon, hengitysteiden, virtsarakon ja korvien tähystys. Useimmat laboratoriotutkimukset tehdään omassa laboratoriossamme, ja tulokset saadaan yleensä käynnin aikana. Teemme myös 24 tunnin Holter-tutkimuksia, joissa lemmikkisi kantaa tallenninta kotona. Sydämen ultraäänitutkimukset tekee eläinlääkäri Leena Sandström. Hän on Suomen Kennelliiton hyväksymä sydänultraäänitutkija ja saa tehdä virallisia sydämen ultraäänitutkimuksia.
+
+#### Teettekö vaativampia leikkauksia, kuten ristisideleikkauksia?
+
+Kyllä. Teemme ortopedisia leikkauksia: ristisideleikkauksia, murtumaleikkauksia ja polvilumpion sijoiltaanmenon (patellaluksaation) leikkauksia. Ristisideleikkaus tehdään joko TTA- tai lateral suture -menetelmällä, ja menetelmä valitaan jokaiselle potilaalle erikseen. Teemme myös pehmytkudoskirurgiaan kuuluvia leikkauksia, kuten kasvainten poistoja ja keisarinleikkauksia. Nielty vierasesine saadaan usein pois mahalaukusta tähystimellä, vatsaa avaamatta.
+
 #### Miten varaan ajan eläinlääkärille?
 
 Voit varata ajan verkossa tai soittamalla numeroon (06) 321 7300. Lähetettä ei tarvita.
+
+#### Voiko toinen eläinlääkäri lähettää potilaan teille?
+
+Kyllä. Otamme vastaan muiden eläinlääkärien lähettämiä potilaita, esimerkiksi sydämen ultraäänitutkimukseen, ortopediseen leikkaukseen, tähystykseen tai hammashoitoon. Lähettävä eläinlääkäri voi toimittaa lähetteen ja aiemmat tutkimustulokset osoitteeseen info@saarivet.fi. Lemmikin omistaja voi varata ajan myös suoraan, eikä lähetettä tarvita.
 
 #### Millä kielillä palvelette?
 
@@ -704,7 +716,7 @@ Puhelimeen vastataan arkisin aukioloaikojen puitteissa. Kiireettömissä asioiss
 
 Ma–Pe: 7:45–17:00
 La–Su: Suljettu
-Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina arkipäivinä palvelemme normaalisti klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa klinikan ollessa suljettuna, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
+Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina päivinä olemme avoinna tavalliseen tapaan ma–pe klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa silloin, kun klinikka on suljettu, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
 Vastaanotto toimii ajanvarauksella. Suosittelemme varaamaan ajan etukäteen, jotta voimme varata riittävästi aikaa lemmikkisi hoitoon. Päivystystilanteissa soita numeroon (06) 321 7300, niin opastamme sinut oikean päivystävän klinikan puoleen.
 
 ### Ajanvaraus
@@ -3872,7 +3884,7 @@ Takaisin etusivulle
 
 ### Päivittäiset akuuttiajat arkisin 7:45–17
 
-Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina arkipäivinä palvelemme normaalisti klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa klinikan ollessa suljettuna, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
+Joulu ja vuodenvaihde: klinikka on suljettu 24.–25.12., 1.1. ja 6.1. Muina päivinä olemme avoinna tavalliseen tapaan ma–pe klo 7:45–17. Jos lemmikkisi tarvitsee kiireellistä hoitoa silloin, kun klinikka on suljettu, soita alueen päivystävälle eläinlääkärille numeroon 0600 399 299.
 Varaamme joka arkipäivälle akuuttiaikoja kiireellisiä tapauksia varten. Soita numeroon (06) 321 7300 – vaikka päivän kalenteri näyttäisi täydeltä, akuuttiaikoja voi silti olla saatavilla. Puhelimessa arvioimme tilanteen, annamme ensiapuohjeita matkan ajaksi ja valmistaudumme vastaanottoon.
 Akuutti tilanne?
 Soita ensin numeroon (06) 321 7300. Aukioloaikana (arkisin 7:45–17) kiireellinen käynti maksaa saman verran kuin tavallinen käynti, eikä lisämaksua peritä.

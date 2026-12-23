@@ -1,6 +1,6 @@
 # Eläinklinikka Saari — full site text (English)
 
-> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
+> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
 > The text of all 105 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
@@ -341,9 +341,21 @@ In the evenings and at weekends, call the Northern emergency-area number 0600 39
 
 We treat dogs, cats and other small pets such as rabbits and rodents. We are an officially Cat Friendly certified clinic.
 
+#### What further examinations can you do at the clinic?
+
+At our own clinic we do further examinations, including more advanced examinations: heart ultrasound and ECG; abdominal ultrasound; digital X-ray and dental X-ray; and endoscopy of the stomach, nose, airways, bladder and ears. Most laboratory tests are done here, with results usually during the visit. We also do 24-hour Holter recordings; your pet wears the recorder at home. Heart ultrasounds are done by veterinarian Leena Sandström, who is approved by the Finnish Kennel Club for official heart ultrasound examinations.
+
+#### Do you do more complex operations, such as cruciate ligament surgery?
+
+Yes. We do orthopaedic surgery: cruciate ligament repair with the TTA or the lateral suture method, chosen for each patient; fracture surgery; and surgery for a dislocating kneecap (patellar luxation). We also do soft-tissue surgery, such as tumour removals and caesarean sections. A swallowed object can often be taken out of the stomach with an endoscope, without opening the abdomen.
+
 #### How do I book an appointment with the vet?
 
 You can book online or by calling (06) 321 7300. No referral is needed.
+
+#### Can another vet refer a patient to you?
+
+Yes. We take patients referred by other vets, for example for heart ultrasound, orthopaedic surgery, endoscopy or dental treatment. The referring vet can send the referral and earlier results to info@saarivet.fi. Pet owners can also book directly; no referral is needed.
 
 #### What languages do you serve in?
 

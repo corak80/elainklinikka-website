@@ -1,6 +1,6 @@
 # Eläinklinikka Saari — full site text (Swedish)
 
-> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
+> Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
 > The text of all 105 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
@@ -308,7 +308,7 @@ Stängt
 Stängt
 1.1 och 6.1
 Stängt
-Övriga vardagar
+Övriga dagar mån–fre
 7:45–17:00
 Boka tid online
 
@@ -341,9 +341,21 @@ På kvällar och veckoslut ringer du Norra jourområdet på 0600 399 299. Vardag
 
 Vi behandlar hundar, katter och smådjur som kaniner och gnagare. Vi är en officiellt Cat Friendly-certifierad klinik.
 
+#### Vilka fortsatta undersökningar kan ni göra på kliniken?
+
+På vår egen klinik gör vi fortsatta undersökningar, även mer avancerade undersökningar: hjärtultraljud och EKG, bukultraljud, digital röntgen och tandröntgen samt endoskopi av magsäck, näsa, luftvägar, urinblåsa och öron. De flesta laboratorieprov analyseras här, och svaren är oftast klara under besöket. Vi gör också 24 timmars Holter-undersökningar, och ditt djur har då inspelningsapparaten på sig hemma. Hjärtultraljuden görs av veterinär Leena Sandström, som är godkänd av Finska Kennelklubben för officiella hjärtultraljudsundersökningar.
+
+#### Gör ni mer krävande operationer, till exempel korsbandsoperationer?
+
+Ja. Vi utför ortopedisk kirurgi: korsbandsoperationer, frakturoperationer och operationer vid knäskålsluxation (patellaluxation). Korsbandsoperationen görs med TTA eller lateral sutur, och metoden väljs för varje patient. Vi utför också mjukdelskirurgi, till exempel tumörborttagning och kejsarsnitt. Ett främmande föremål som djuret har svalt kan ofta tas ut ur magsäcken med endoskop, utan att buken behöver öppnas.
+
 #### Hur bokar jag tid hos veterinären?
 
 Du kan boka tid via vår webbtidsbokning eller genom att ringa oss på (06) 321 7300. Ingen remiss behövs.
+
+#### Kan en annan veterinär remittera en patient till er?
+
+Ja. Vi tar emot patienter på remiss från andra veterinärer, till exempel för hjärtultraljud, ortopedisk kirurgi, endoskopi eller tandbehandling. Den remitterande veterinären kan skicka remissen och tidigare undersökningsresultat till info@saarivet.fi. Djurägare kan också boka tid direkt. Någon remiss behövs inte.
 
 #### På vilka språk betjänar ni?
 
@@ -730,7 +742,7 @@ Vi svarar i telefonen vardagar under öppettiderna. I icke-brådskande ärenden 
 
 Mån–Fre: 7.45–17.00
 Lör–Sön: Stängt
-Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar har vi öppet som vanligt, kl. 7.45–17.00. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
+Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar (mån–fre) har vi öppet som vanligt, kl. 7.45–17.00. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
 Mottagningen sker enligt tidsbokning. Vi rekommenderar att du bokar tid i förväg så att vi kan reservera tillräckligt med tid för vården av ditt djur. I brådskande fall, ring (06) 321 7300, så hänvisar vi dig till rätt jourklinik.
 
 ### Tidsbokning
@@ -3747,7 +3759,7 @@ Tillbaka till startsidan
 
 ### Dagliga akuttider – vardagar 7:45–17
 
-Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar har vi öppet som vanligt, kl. 7:45–17. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
+Jul och nyår: vi har stängt 24–25.12, 1.1 och 6.1. Övriga vardagar (mån–fre) har vi öppet som vanligt, kl. 7:45–17. Om ditt djur behöver akut vård när vi har stängt, ring regionens veterinärjour, tfn 0600 399 299.
 Vi reserverar akuttider varje vardag för brådskande fall. Ring (06) 321 7300 – även om dagens kalender ser full ut kan en akuttid ändå finnas tillgänglig. Per telefon bedömer vi situationen, ger råd om första hjälpen för resan och förbereder mottagningen.
 Akut situation?
 Ring oss först på (06) 321 7300. Under öppettiderna (vardagar 7:45–17) kostar ett akutbesök lika mycket som ett vanligt besök, utan någon extra avgift.
