@@ -201,6 +201,7 @@ const translations = {
   },
 
   // Service category tabs
+  'service.cat.all': { fi: 'Kaikki', sv: 'Alla', en: 'All' },
   'service.cat.checkups': { fi: 'Terveys ja ennaltaehkäisy', sv: 'Hälsa och förebyggande', en: 'Health & Prevention' },
   'service.cat.diagnostics': { fi: 'Diagnostiikka ja kuvantaminen', sv: 'Diagnostik och bilddiagnostik', en: 'Diagnostics & Imaging' },
   'service.cat.surgery': { fi: 'Kirurgia ja anestesia', sv: 'Kirurgi och anestesi', en: 'Surgery & Anesthesia' },
@@ -6399,8 +6400,10 @@ function initPrintButtons() {
 }
 
 // ===== Services category tabs =====
-// null = nothing selected yet: no cards shown until a category is tapped.
-let currentServiceFilter = null;
+// 'all' = every service shown, with its description. That is how the page is written and how wide
+// screens start (since 23-12-2026). Phones start with the first category open instead: the full list
+// adds about seven screens of scrolling there, and the other categories are one tap away.
+let currentServiceFilter = 'all';
 
 function applyServiceFilter(animate) {
   const cards = document.querySelectorAll('#services .service-card[data-scat]');
@@ -6412,9 +6415,12 @@ function applyServiceFilter(animate) {
     btn.classList.toggle('active', on);
     btn.setAttribute('aria-selected', on ? 'true' : 'false');
   });
+  const showAll = currentServiceFilter === 'all';
+  // The category headings belong to the "all" view; one category alone is named by its active tile.
+  document.querySelectorAll('#services .services-group-title').forEach(title => { title.hidden = !showAll; });
   // Pass 1: set visibility and clear any prior animation.
   cards.forEach(card => {
-    card.classList.toggle('filter-hidden', card.dataset.scat !== currentServiceFilter);
+    card.classList.toggle('filter-hidden', !showAll && card.dataset.scat !== currentServiceFilter);
     card.classList.remove('sf-enter');
     card.style.animationDelay = '';
   });
@@ -6424,8 +6430,8 @@ function applyServiceFilter(animate) {
     void cards[0].offsetWidth; // force reflow so the animation restarts
     let i = 0;
     cards.forEach(card => {
-      if (card.dataset.scat === currentServiceFilter) {
-        card.style.animationDelay = (i * 40) + 'ms';
+      if (showAll || card.dataset.scat === currentServiceFilter) {
+        card.style.animationDelay = (Math.min(i, 8) * 40) + 'ms';
         card.classList.add('sf-enter');
         i++;
       }
@@ -6458,6 +6464,10 @@ function initServiceFilters() {
       }
     });
   });
+  if (window.matchMedia('(max-width: 700px)').matches) {
+    const first = Array.from(buttons).find(btn => btn.dataset.scatFilter !== 'all');
+    if (first) currentServiceFilter = first.dataset.scatFilter;
+  }
   applyServiceFilter(false);
 }
 
