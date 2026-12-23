@@ -388,6 +388,19 @@ a.hero-badge{text-decoration:none}
 main .section{padding-bottom:calc(6rem + 26px)}
 @media(max-width:768px){main .section{padding-bottom:calc(3rem + 34px)}}
 @media(max-width:480px){main .section{padding-bottom:calc(2rem + 44px)}}
+/* "How to find us" under the contact grid (23-12-2026) */
+.contact-find{margin-top:var(--spacing-2xl);padding-top:var(--spacing-xl);border-top:1px solid var(--color-border);font-variant-numeric:tabular-nums}
+.contact-find h3{font-size:var(--font-size-2xl);margin-bottom:var(--spacing-md);text-wrap:balance}
+.contact-find-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--spacing-2xl)}
+.contact-find p,.contact-find li{font-size:var(--font-size-base);line-height:1.65;color:var(--color-text-light)}
+.contact-find p{margin:0 0 var(--spacing-md)}
+.contact-find strong{color:var(--color-text);font-weight:600}
+.contact-find ul{margin:0;padding:0}
+.contact-find li{padding:.5rem 0;border-bottom:1px solid var(--color-border)}
+.contact-find li:last-child{border-bottom:none}
+.contact-find a{text-decoration:underline;text-underline-offset:2px}
+.contact-find .drive-time{white-space:nowrap}
+@media (max-width:768px){.contact-find-cols{grid-template-columns:1fr;gap:var(--spacing-md)}}
 </style>
   <!-- Note: no VideoObject schema for the decorative hero background clip (aria-hidden, muted, looped).
        It is not a "watch page" video; indexing it triggered GSC "Video isn't on a watch page". -->
@@ -959,6 +972,25 @@ main .section{padding-bottom:calc(6rem + 26px)}
         </div>
         <div class="contact-map">
           <iframe data-consent-src="https://www.google.com/maps?q=Eläinklinikka+Saari+Oy,+Gerbyntie+18,+65230+Vaasa,+Finland&ll=63.11718,21.6208&z=17&t=k&output=embed" title="Eläinklinikka Saari sijainti kartalla" width="100%" height="400" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="contact-find">
+        <h3 data-i18n="contact.find.title">Location — a vet near central Vaasa</h3>
+        <div class="contact-find-cols">
+          <div>
+            <p data-i18n="contact.find.intro" data-i18n-html>Our address is <strong>Gerbyntie 18, 65230 Vaasa</strong>, in the Dragnäsbäck district at the Gerbyntie/Pohjolankatu junction known locally as <strong>Pukinkulma</strong> — about <span class="drive-time">5 minutes'</span> drive from central Vaasa. Our clients come from across the Vaasa region:</p>
+            <ul role="list">
+              <li data-i18n="contact.find.area1" data-i18n-html><strong>Central Vaasa and Palosaari</strong> — <span class="drive-time">5–10 minutes</span></li>
+              <li data-i18n="contact.find.area2" data-i18n-html><strong>Dragnäsbäck and Gerby</strong> — <span class="drive-time">under 5 minutes</span>, neighbouring districts</li>
+              <li data-i18n="contact.find.area3" data-i18n-html><strong>Sundom, Vähäkyrö, Lillkyro</strong> — <span class="drive-time">15–20 minutes</span></li>
+              <li data-i18n="contact.find.area4" data-i18n-html><strong>Mustasaari (Korsholm), Vöyri (Vörå), Maalahti (Malax)</strong> — we serve the Swedish-speaking Ostrobothnian region as well</li>
+              <li data-i18n="contact.find.area5" data-i18n-html><strong>Kristinestad, Närpes, Kaskö, Teuva</strong> — about an hour's drive; <a href="/en/veterinarian-kristinestad-narpes/">our page for visitors from the south</a></li>
+            </ul>
+          </div>
+          <div>
+            <p data-i18n="contact.find.parking" data-i18n-html>There's <strong>free parking</strong> directly in front of the clinic, with space for several cars.</p>
+            <p data-i18n="contact.find.bus" data-i18n-html><strong>By bus:</strong> the nearest stops are on Gerbyntie right outside the clinic, less than <span class="drive-time">100 m</span> away. Vaasa local route <strong>line 1</strong> runs along the way. Check timetables at <a href="https://www.vaasa.fi/asu-ja-ela/liikenne-ja-kadut/joukkoliikenne/" target="_blank" rel="noopener">vaasa.fi/joukkoliikenne</a>.</p>
+          </div>
         </div>
       </div>
     </div>

@@ -765,6 +765,53 @@ const translations = {
   'contact.hours.weekends': { fi: 'La–Su', sv: 'Lör–Sön', en: 'Sat–Sun' },
   'contact.hours.weekends.time': { fi: 'Suljettu', sv: 'Stängt', en: 'Closed' },
   'contact.book': { fi: 'Varaa aika verkossa', sv: 'Boka tid online', en: 'Book Online' },
+  // "How to find us" block under the contact grid (23-12-2026). Same wording as the location section of the
+  // city landing pages (/elainlaakari-vaasa/, /sv/veterinar-vasa/, /en/veterinarian-vaasa/): keep the two in step.
+  'contact.find.title': {
+    fi: 'Sijainti – eläinlääkäri lähellä Vaasan keskustaa',
+    sv: 'Plats – veterinär nära Vasa centrum',
+    en: 'Location — a vet near central Vaasa'
+  },
+  'contact.find.intro': {
+    fi: 'Klinikkamme osoite on <strong>Gerbyntie 18, 65230 Vaasa</strong>, Vetokannaksen kaupunginosassa Gerbyntien ja Pohjolankadun risteyksessä, jota kutsutaan <strong>pukinkulmaksi</strong> – noin <span class="drive-time">5 minuutin</span> ajomatkan päässä Vaasan keskustasta. Asiakkaitamme tulee ympäri Vaasanseutua:',
+    sv: 'Vår adress är <strong>Gerbyntie 18, 65230 Vasa</strong>, i Dragnäsbäck-stadsdelen vid korsningen Gerbyntie/Pohjolagatan som lokalt kallas <strong>Bockska hörnet</strong> – cirka <span class="drive-time">5 minuters</span> bilväg från Vasa centrum. Våra kunder kommer från hela Vasa-regionen:',
+    en: 'Our address is <strong>Gerbyntie 18, 65230 Vaasa</strong>, in the Dragnäsbäck district at the Gerbyntie/Pohjolankatu junction known locally as <strong>Pukinkulma</strong> — about <span class="drive-time">5 minutes\'</span> drive from central Vaasa. Our clients come from across the Vaasa region:'
+  },
+  'contact.find.area1': {
+    fi: '<strong>Vaasan keskusta ja Palosaari</strong> – <span class="drive-time">5–10 minuuttia</span>',
+    sv: '<strong>Vasa centrum och Brändö</strong> – <span class="drive-time">5–10 minuter</span>',
+    en: '<strong>Central Vaasa and Palosaari</strong> — <span class="drive-time">5–10 minutes</span>'
+  },
+  'contact.find.area2': {
+    fi: '<strong>Vetokannas ja Gerby</strong> – <span class="drive-time">alle 5 minuuttia</span>, naapurikaupunginosat',
+    sv: '<strong>Dragnäsbäck och Gerby</strong> – <span class="drive-time">under 5 minuter</span>, grannstadsdelar',
+    en: '<strong>Dragnäsbäck and Gerby</strong> — <span class="drive-time">under 5 minutes</span>, neighbouring districts'
+  },
+  'contact.find.area3': {
+    fi: '<strong>Sundom, Vähäkyrö, Lillkyro</strong> – <span class="drive-time">15–20 minuuttia</span>',
+    sv: '<strong>Sundom, Lillkyro, Storkyro</strong> – <span class="drive-time">15–20 minuter</span>',
+    en: '<strong>Sundom, Vähäkyrö, Lillkyro</strong> — <span class="drive-time">15–20 minutes</span>'
+  },
+  'contact.find.area4': {
+    fi: '<strong>Mustasaari (Korsholm), Vöyri (Vörå), Maalahti (Malax)</strong> – palvelemme myös ruotsinkielistä Pohjanmaata',
+    sv: '<strong>Korsholm, Vörå, Malax</strong> – vi betjänar även den svenskspråkiga Österbotten',
+    en: '<strong>Mustasaari (Korsholm), Vöyri (Vörå), Maalahti (Malax)</strong> — we serve the Swedish-speaking Ostrobothnian region as well'
+  },
+  'contact.find.area5': {
+    fi: '<strong>Kristiinankaupunki, Närpiö, Kaskinen, Teuva</strong> – noin tunnin ajomatka, <a href="/elainlaakari-kristiinankaupunki/">oma sivu etelästä tuleville</a>',
+    sv: '<strong>Närpes, Kristinestad, Kaskö</strong> – ca en timmes bilresa, <a href="/sv/veterinar-narpes-kristinestad/">egen sida för dig i Sydösterbotten</a>',
+    en: '<strong>Kristinestad, Närpes, Kaskö, Teuva</strong> — about an hour\'s drive; <a href="/en/veterinarian-kristinestad-narpes/">our page for visitors from the south</a>'
+  },
+  'contact.find.parking': {
+    fi: 'Klinikalla on <strong>maksuton parkkipaikka</strong> suoraan oven edessä, jossa on tilaa useille autoille.',
+    sv: 'Det finns <strong>gratis parkering</strong> direkt utanför kliniken, med plats för flera bilar.',
+    en: 'There\'s <strong>free parking</strong> directly in front of the clinic, with space for several cars.'
+  },
+  'contact.find.bus': {
+    fi: '<strong>Bussilla:</strong> lähimmät bussipysäkit ovat Gerbyntiellä aivan klinikan kohdalla, alle <span class="drive-time">100 metrin</span> päässä. Vaasan paikallisliikenteen <strong>linja 1</strong> kulkee reitin varrella. Tarkista aikataulut osoitteesta <a href="https://www.vaasa.fi/asu-ja-ela/liikenne-ja-kadut/joukkoliikenne/" target="_blank" rel="noopener">vaasa.fi/joukkoliikenne</a>.',
+    sv: '<strong>Med buss:</strong> de närmaste hållplatserna finns på Gerbyvägen alldeles intill kliniken, under <span class="drive-time">100 m</span> bort. Vasa lokaltrafiks <strong>linje 1</strong> kör längs vägen. Kontrollera tidtabeller på <a href="https://www.vaasa.fi/asu-ja-ela/liikenne-ja-kadut/joukkoliikenne/" target="_blank" rel="noopener">vaasa.fi/joukkoliikenne</a>.',
+    en: '<strong>By bus:</strong> the nearest stops are on Gerbyntie right outside the clinic, less than <span class="drive-time">100 m</span> away. Vaasa local route <strong>line 1</strong> runs along the way. Check timetables at <a href="https://www.vaasa.fi/asu-ja-ela/liikenne-ja-kadut/joukkoliikenne/" target="_blank" rel="noopener">vaasa.fi/joukkoliikenne</a>.'
+  },
 
   // Footer
   'footer.description': {

@@ -388,6 +388,19 @@ a.hero-badge{text-decoration:none}
 main .section{padding-bottom:calc(6rem + 26px)}
 @media(max-width:768px){main .section{padding-bottom:calc(3rem + 34px)}}
 @media(max-width:480px){main .section{padding-bottom:calc(2rem + 44px)}}
+/* "How to find us" under the contact grid (23-12-2026) */
+.contact-find{margin-top:var(--spacing-2xl);padding-top:var(--spacing-xl);border-top:1px solid var(--color-border);font-variant-numeric:tabular-nums}
+.contact-find h3{font-size:var(--font-size-2xl);margin-bottom:var(--spacing-md);text-wrap:balance}
+.contact-find-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--spacing-2xl)}
+.contact-find p,.contact-find li{font-size:var(--font-size-base);line-height:1.65;color:var(--color-text-light)}
+.contact-find p{margin:0 0 var(--spacing-md)}
+.contact-find strong{color:var(--color-text);font-weight:600}
+.contact-find ul{margin:0;padding:0}
+.contact-find li{padding:.5rem 0;border-bottom:1px solid var(--color-border)}
+.contact-find li:last-child{border-bottom:none}
+.contact-find a{text-decoration:underline;text-underline-offset:2px}
+.contact-find .drive-time{white-space:nowrap}
+@media (max-width:768px){.contact-find-cols{grid-template-columns:1fr;gap:var(--spacing-md)}}
 </style>
   <!-- Note: no VideoObject schema for the decorative hero background clip (aria-hidden, muted, looped).
        It is not a "watch page" video; indexing it triggered GSC "Video isn't on a watch page". -->
@@ -959,6 +972,25 @@ main .section{padding-bottom:calc(6rem + 26px)}
         </div>
         <div class="contact-map">
           <iframe data-consent-src="https://www.google.com/maps?q=Eläinklinikka+Saari+Oy,+Gerbyntie+18,+65230+Vaasa,+Finland&ll=63.11718,21.6208&z=17&t=k&output=embed" title="Eläinklinikka Saari sijainti kartalla" width="100%" height="400" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="contact-find">
+        <h3 data-i18n="contact.find.title">Plats – veterinär nära Vasa centrum</h3>
+        <div class="contact-find-cols">
+          <div>
+            <p data-i18n="contact.find.intro" data-i18n-html>Vår adress är <strong>Gerbyntie 18, 65230 Vasa</strong>, i Dragnäsbäck-stadsdelen vid korsningen Gerbyntie/Pohjolagatan som lokalt kallas <strong>Bockska hörnet</strong> – cirka <span class="drive-time">5 minuters</span> bilväg från Vasa centrum. Våra kunder kommer från hela Vasa-regionen:</p>
+            <ul role="list">
+              <li data-i18n="contact.find.area1" data-i18n-html><strong>Vasa centrum och Brändö</strong> – <span class="drive-time">5–10 minuter</span></li>
+              <li data-i18n="contact.find.area2" data-i18n-html><strong>Dragnäsbäck och Gerby</strong> – <span class="drive-time">under 5 minuter</span>, grannstadsdelar</li>
+              <li data-i18n="contact.find.area3" data-i18n-html><strong>Sundom, Lillkyro, Storkyro</strong> – <span class="drive-time">15–20 minuter</span></li>
+              <li data-i18n="contact.find.area4" data-i18n-html><strong>Korsholm, Vörå, Malax</strong> – vi betjänar även den svenskspråkiga Österbotten</li>
+              <li data-i18n="contact.find.area5" data-i18n-html><strong>Närpes, Kristinestad, Kaskö</strong> – ca en timmes bilresa, <a href="/sv/veterinar-narpes-kristinestad/">egen sida för dig i Sydösterbotten</a></li>
+            </ul>
+          </div>
+          <div>
+            <p data-i18n="contact.find.parking" data-i18n-html>Det finns <strong>gratis parkering</strong> direkt utanför kliniken, med plats för flera bilar.</p>
+            <p data-i18n="contact.find.bus" data-i18n-html><strong>Med buss:</strong> de närmaste hållplatserna finns på Gerbyvägen alldeles intill kliniken, under <span class="drive-time">100 m</span> bort. Vasa lokaltrafiks <strong>linje 1</strong> kör längs vägen. Kontrollera tidtabeller på <a href="https://www.vaasa.fi/asu-ja-ela/liikenne-ja-kadut/joukkoliikenne/" target="_blank" rel="noopener">vaasa.fi/joukkoliikenne</a>.</p>
+          </div>
         </div>
       </div>
     </div>
