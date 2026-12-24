@@ -5961,7 +5961,7 @@ const servicePages = [
     slug: 'kynsien-leikkaus',
     slugSv: 'kloklippning',
     slugEn: 'nail-trims',
-    title: "Koiran ja kissan kynsien leikkaus | Eläinklinikka Saari",
+    title: "Koiran ja kissan kynsien leikkaus Vaasassa",
     h1: "Koiran ja kissan kynsien leikkaus",
     metaDesc: "Koiran ja kissan kynsien leikkaus Vaasassa alkaen 20 €, aika verkossa. Näin tunnistat liian pitkät kynnet, leikkaat ne kotona ja toimit, jos kynsi vuotaa.",
     sections: [
@@ -6030,7 +6030,7 @@ const servicePages = [
     slug: 'anaalirauhaset',
     slugSv: 'analsackar',
     slugEn: 'anal-glands',
-    title: "Koiran ja kissan anaalirauhaset | Eläinklinikka Saari",
+    title: "Koiran ja kissan anaalirauhaset – tyhjennys Vaasassa",
     h1: "Koiran ja kissan anaalirauhasvaivat",
     metaDesc: "Koiran ja kissan anaalirauhaset: oireet, kuten takapuolen laahaus, milloin soittaa eläinlääkärille ja tyhjennys hoitajalla Vaasassa 21,97 €, aika verkossa.",
     sections: [
@@ -6060,7 +6060,7 @@ const servicePages = [
       relatedTitle: "Relaterade artiklar",
     },
     en: {
-      title: "Anal Gland Problems in Dogs and Cats | Saari Animal Clinic",
+      title: "Dog & Cat Anal Gland Problems in Vaasa | Saari Animal Clinic",
       h1: "Anal gland problems in dogs and cats",
       metaDesc: "Anal gland problems in dogs and cats: signs such as scooting, when to call the vet, and emptying by a nurse in Vaasa for €21.97, bookable online.",
       sections: [
@@ -6117,7 +6117,7 @@ const servicePages = [
       relatedTitle: "Relaterade artiklar",
     },
     en: {
-      title: "Stool Sample Test for Dogs and Cats | Saari Animal Clinic",
+      title: "Dog and Cat Stool Sample Test in Vaasa | Saari Animal Clinic",
       h1: "Stool sample test for dogs and cats",
       metaDesc: "Stool sample test for dogs and cats in Vaasa: when it helps, how to collect a three-day sample, results in about a week, and example prices.",
       sections: [
