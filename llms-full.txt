@@ -560,7 +560,7 @@ Eläinklinikka Saari tarjoaa kattavan valikoiman pieneläinlääketieteen palvel
 
 - Hammashoito – hammaskiven poisto, hammasröntgen ja hampaiden poistot. Kaikki toimenpiteet yleisanestesiassa.
 
-### Sisätaudit ja erikoisalat
+### Sisätaudit ja muut sairaudet
 
 - Sisätaudit – diabetes, Cushing, haimatulehdus ja anemia – diagnostiikka ja hoito.
 - Päivähoito – tiputus, lääkkeet suoneen ja seuranta aamusta iltaan.

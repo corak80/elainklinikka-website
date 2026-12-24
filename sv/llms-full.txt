@@ -560,7 +560,7 @@ Djurklinik Saari erbjuder ett brett urval av smådjursveterinära tjänster i Va
 
 - Tandvård – tandstensborttagning, dentalröntgen och tandextraktioner. Alla ingrepp under generell anestesi.
 
-### Internmedicin och specialområden
+### Internmedicin och övrig vård
 
 - Internmedicin – diabetes, Cushings, pankreatit och anemi – diagnostik och behandling.
 - Dagvård – dropp, läkemedel i en ven och övervakning hela dagen.

@@ -11,7 +11,7 @@
 - [Prices](https://elainklinikkasaari.fi/hinnasto/): Price list for common services.
 - [Prices, machine-readable](https://elainklinikkasaari.fi/pricing.md): Full price list in plain Markdown (EUR, VAT incl.) for AI agents and assistants.
 - [Full site text](https://elainklinikkasaari.fi/llms-full.txt): Every page of the site as plain text in one file, home and prices first, articles last (Finnish; Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt).
-- [Staff & veterinarians](https://elainklinikkasaari.fi/henkilokunta/): Vets and nurses, their credentials and specialities.
+- [Staff & veterinarians](https://elainklinikkasaari.fi/henkilokunta/): Vets and nurses, their credentials and areas of expertise.
 - [About the clinic](https://elainklinikkasaari.fi/meista/): History since 1989, values, family ownership.
 - [Reviews](https://elainklinikkasaari.fi/arvostelut/): Customer reviews and ratings.
 - [Emergency care (päivystys)](https://elainklinikkasaari.fi/palvelut/paivystys/): After-hours emergency guidance for the Vaasa / Ostrobothnia region.
