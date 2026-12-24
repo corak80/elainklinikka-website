@@ -811,7 +811,7 @@ const articles = [
       { text: 'American Kennel Club: How to Clean and Care for Your Dog’s Paws (updated 18.3.2026).', url: 'https://www.akc.org/expert-advice/health/clean-dog-paws/', label: 'akc.org' },
       { text: 'Väylävirasto: Antiskid treatment (road salting and sanding).', url: 'https://vayla.fi/en/maintenance/road-network/antiskid-treatment', label: 'vayla.fi' },
       { text: 'Helsingin kaupunki: Winter street maintenance.', url: 'https://hel.fi/en/urban-environment-and-traffic/general-maintenance/street-maintenance/winter-street-maintenance', label: 'hel.fi' },
-      { text: 'Vaasan kaupunki: Gritting of walking and cycling paths (11.2.2026).', url: 'https://www.vaasa.fi/en/news/what-are-your-views-on-the-gritting-of-walking-and-cycling-paths-complete-the-survey/', label: 'vaasa.fi' },
+      { text: 'Vaasan kaupunki: Gritting of walking and cycling paths (11.2.2026).', url: 'https://web.archive.org/web/20260307083216/https://www.vaasa.fi/en/news/what-are-your-views-on-the-gritting-of-walking-and-cycling-paths-complete-the-survey/', label: 'vaasa.fi' },
       { text: 'Helsingin pelastuslaitos: Unpredictable ice conditions at sea (4.3.2026).', url: 'https://www.hel.fi/en/news/unpredictable-ice-conditions-at-sea-rescue-department-warns-of-dangers', label: 'hel.fi' },
       { text: 'Hätäkeskuslaitos: Eläin hädässä – milloin soitat 112?', url: 'https://112.fi/elain-hadassa', label: '112.fi' }
     ],
