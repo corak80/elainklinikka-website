@@ -3873,7 +3873,7 @@ Takaisin etusivulle
 # Päivystävä eläinlääkäri Vaasa | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/palvelut/paivystys/
-Last updated: 2026-12-23
+Last updated: 2026-12-25
 
 Takaisin etusivulle
 
@@ -3930,6 +3930,11 @@ Evidensia Seinäjoen Eläinsairaala · Ravitie 8 B, Seinäjoki · noin 1 t 15 mi
 24/7 sairaalahoitoa (yöpyminen sairaalassa)
 Eläinklinikka Syke (Evidensia) · Itäkeskuksenkaari 8, Pori · noin 2 tuntia, ~195 km
 Eläinsairaala Veter (Evidensia) · Peltokatu 16, Tampere · noin 3 tuntia (seuraava 24/7-vaihtoehto Porin jälkeen). Soita aina ensin vahvistaaksesi, että teidät otetaan vastaan.
+
+### Laihialta eläinlääkäriin Vaasaan – myös tavalliset käynnit
+
+Asutko Laihialla? Voit tuoda lemmikkisi meille myös tavalliselle ajanvarauskäynnille, esimerkiksi rokotukseen, hammashoitoon, leikkaukseen, röntgeniin tai ultraääneen. Meillä käy lemmikkejä Laihialta lähes joka viikko. Klinikkamme on Vaasassa, osoitteessa Gerbyntie 18. Laihian keskustasta on meille noin 28 kilometriä, autolla noin puoli tuntia. Pysäköinti on maksutonta, ja parkkipaikka on aivan oven edessä.
+Varaa aika verkossa tai soita numeroon (06) 321 7300 arkisin 7:45–17. Jos asia on kiireellinen, soita aina ensin. Aukioloajan ulkopuolella soita alueen päivystysnumeroon 0600 399 299. Myös Laihia kuuluu tähän päivystysalueeseen.
 
 ### Yleisimmät hätätilanteet – lue lisää
 
