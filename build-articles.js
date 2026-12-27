@@ -8566,6 +8566,13 @@ ${townLandingHreflang}  </url>
   </url>
 `;
 
+  // Breed health guide (/rodut/, /sv/raser/, /en/breeds/): ~/breeds/website/to_site.py writes these
+  // entries, so they are carried over from the current sitemap.xml unchanged.
+  const current = fs.existsSync(SITEMAP_PATH) ? fs.readFileSync(SITEMAP_PATH, 'utf8') : '';
+  xml += (current.match(/  <url>\n    <loc>[^<]*<\/loc>[\s\S]*?<\/url>\n/g) || [])
+    .filter((u) => Object.values(BREEDS_URLS).some((p) => u.includes(`<loc>${BASE_URL}${p}`)))
+    .join('');
+
   xml += `</urlset>
 `;
   // Sitemap URLs must be percent-encoded (a few FI slugs contain ä).
@@ -8696,6 +8703,8 @@ function linkifyPhones(html) {
 
 // Footer quicklink targets shared by every page footer.
 const ARTICLES_FOOTER_URLS = { fi: '/artikkelit/', sv: '/sv/artiklar/', en: '/en/articles/' };
+// Breed health guide (pages built by ~/breeds/website/to_site.py, not by this script).
+const BREEDS_URLS = { fi: '/rodut/', sv: '/sv/raser/', en: '/en/breeds/' };
 const REVIEWS_URLS = { fi: '/arvostelut/', sv: '/sv/omdomen/', en: '/en/reviews/' };
 const REVIEWS_LABELS = { fi: 'Arvostelut', sv: 'Omdömen', en: 'Reviews' };
 
@@ -8709,9 +8718,9 @@ function getArticlesUrl(lang) {
 
 // Canonical nav labels used in every page's header (single source of truth).
 const NAV_LABELS = {
-  fi: { about: 'Klinikka', services: 'Palvelut', team: 'Henkilökunta', catfriendly: 'Cat Friendly', prices: 'Hinnasto', wildlife: 'Wildlife', contact: 'Yhteystiedot', articles: 'Artikkelit', book: 'Varaa aika' },
-  sv: { about: 'Kliniken', services: 'Tjänster', team: 'Personal', catfriendly: 'Cat Friendly', prices: 'Prislista', wildlife: 'Wildlife', contact: 'Kontakt', articles: 'Artiklar', book: 'Boka tid' },
-  en: { about: 'Clinic', services: 'Services', team: 'Staff', catfriendly: 'Cat Friendly', prices: 'Prices', wildlife: 'Wildlife', contact: 'Contact', articles: 'Articles', book: 'Book Now' }
+  fi: { about: 'Klinikka', services: 'Palvelut', team: 'Henkilökunta', catfriendly: 'Cat Friendly', prices: 'Hinnasto', wildlife: 'Wildlife', contact: 'Yhteystiedot', articles: 'Artikkelit', breeds: 'Rodut', book: 'Varaa aika' },
+  sv: { about: 'Kliniken', services: 'Tjänster', team: 'Personal', catfriendly: 'Cat Friendly', prices: 'Prislista', wildlife: 'Wildlife', contact: 'Kontakt', articles: 'Artiklar', breeds: 'Raser', book: 'Boka tid' },
+  en: { about: 'Clinic', services: 'Services', team: 'Staff', catfriendly: 'Cat Friendly', prices: 'Prices', wildlife: 'Wildlife', contact: 'Contact', articles: 'Articles', breeds: 'Breeds', book: 'Book Now' }
 };
 
 // Full nav matching index.html — used on every non-homepage page so the header is identical everywhere.
@@ -8729,6 +8738,7 @@ function renderHeaderNav({ lang, homeUrl, articlesUrl, fiUrl, svUrl, enUrl }) {
           <a href="${homeUrl}#wildlife">${escapeHtml(nav.wildlife)}</a>
           <a href="${homeUrl}#contact">${escapeHtml(nav.contact)}</a>
           <a href="${articlesUrl}">${escapeHtml(nav.articles)}</a>
+          <a href="${BREEDS_URLS[lang] || BREEDS_URLS.fi}">${escapeHtml(nav.breeds)}</a>
           <a href="${SHOP_URLS[lang] || SHOP_URLS.fi}" class="nav-shop">${SHOP_CART_SVG}<span>${escapeHtml(SHOP_LABELS[lang] || SHOP_LABELS.fi)}</span></a>
           <a href="${bookingUrl}" rel="noopener" class="btn btn-cta mobile-cta" onclick="fbq('track','Schedule');">${escapeHtml(nav.book)}</a>
         </div>

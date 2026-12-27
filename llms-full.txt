@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 111 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 123 Finnish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -4443,6 +4443,1888 @@ Soita (06) 321 7300
 Varaa aika verkossa
 Gerbyntie 18, 65230 Vaasa · ma–pe 7.45–17.00
 ← Takaisin etusivulle
+
+---
+
+# Koira- ja kissarotujen terveysopas: mikä rotu?
+
+URL: https://elainklinikkasaari.fi/rodut/
+Last updated: 2026-12-27
+
+## Mikä rotu?
+
+Koirat ja kissat, joiden ulkonäkö tuo mukanaan terveysongelmia. Katso, mitä vaivoja rodulla on, mitä kysyä kasvattajalta ja miten pidät huolta omasta lemmikistäsi.
+
+### Koirat
+
+- Basset hound Surulliset silmät, pitkät korvat, lyhyet jalat. Kaikkiin kolmeen liittyy terveysriskejä.
+- Cavalier kingcharlesinspanieli Kallo on aivoille liian pieni, ja sydän heikkenee liian varhain.
+- Englanninbulldoggi Ulkonäön hinta näkyy koko kehossa: nivelissä, synnytyksissä, hengityksessä ja ihossa.
+- Mopsi Niin lyhyet kasvot, että hengittäminen on vaikeaa ja silmät vahingoittuvat helposti.
+- Mäyräkoira Moni elää pitkään, mutta selän välilevyt rappeutuvat varhain.
+- Ranskanbulldoggi Selkäsairaus voi alkaa jo nelivuotiaana, ja litteät kasvot ahtauttavat hengitystiet.
+- Welsh corgi Yksi geeni vanhentaa välilevyt varhain. Cardiganit kärsivät siitä pahemmin kuin pembroket.
+
+### Kissat
+
+- Munchkin Lyhyet jalat johtuvat luiden kasvuhäiriöstä.
+- Persialainen ja exotic Litteät kasvot ahtauttavat nenän, mutkistavat kyynelkanavat ja vievät hampailta tilan.
+- Scottish fold Sama geeni, joka taittaa korvan, vaurioittaa myös rustoa ja luuta.
+- Sfinx Paljas iho vaatii hoitoa koko elämän, ja sydän on syytä tutkia.
+Kuvien tekijät
+Basset hound: patchattack (CC BY-SA 2.0); Cavalier kingcharlesinspanieli: Filip B (CC BY-SA 3.0); Englanninbulldoggi: Almonroth (CC BY-SA 3.0); Mopsi: Nicklas Iversen (CC BY-SA 4.0); Munchkin: Tasy Hong (CC0); Mäyräkoira: Jens Dohrn (CC BY-SA 4.0); Persialainen ja exotic: 冰 孙 / iscuen (CC BY-SA 2.0); Ranskanbulldoggi: David Merinas Ariza (CC BY 3.0); Scottish fold: Peter Perepelkin (CC BY-SA 3.0); Sfinx: Dmitry Makeev (CC BY-SA 4.0); Welsh corgi: FatFairfax (CC BY-SA 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+
+---
+
+# Basset hound: tunne terveysongelmat ennen kuin valitset
+
+URL: https://elainklinikkasaari.fi/rodut/basset-hound.html
+Last updated: 2026-12-27
+
+## Basset hound: tunne terveysongelmat ennen kuin valitset
+
+### Vastauksemme: ole varovainen
+
+Basset houndin surulliset silmät, pitkät korvat ja lyhyet jalat vievät monen sydämen. Kaikkiin kolmeen liittyy terveysriskejä. Kehotamme varovaisuuteen koko rodun kohdalla ja sanomme selvästi ei koirille, joiden korvat laahaavat maata, silmäluomet roikkuvat punaisina tai maha on lähellä maata.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Näet, millaiset sen korvat, silmäluomet, iho ja selkä ovat aikuisena. Suomen Basset Hound -⁠yhdistys etsii basseteille uusia koteja.
+
+#### Tai valitse toisenlainen rakenne
+
+Beaglella on pidemmät jalat ja vähemmän löysää nahkaa, mutta se tarvitsee pitkiä lenkkejä, ja sekin saa korvatulehduksia. Toinen hyvä vaihtoehto on normaalirakenteinen sekarotuinen.
+
+#### Haluatko silti bassetin pennun?
+
+Silloin vanhemmat ovat tärkeämpiä kuin pentu. Käytä alla olevaa listaa ja varaudu kuulemaan ”ei tänä vuonna”: Suomessa syntyi vuonna 2025 kolme pentuetta.
+Basset hound. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto rekisteröi bassetin pennut ilman mitään terveystutkimuksia. Vaaditaan vain tämä.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Rotuyhdistysten omat säännöt
+
+Koiralla voi teettää pentuja ilman näitäkin, mutta rotuyhdistysten jalostusohjelman mukaan ne on oltava molemmilla vanhemmilla.
+- Molempien vanhempien silmätodistukset Myös kammiokulman tutkimus, joka kertoo glaukooman riskistä.
+- Ei silmäluomileikkauksia kummallakaan vanhemmalla Koirat, jotka ovat tarvinneet leikkauksen, jätetään pois jalostuksesta.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin mikään sääntö Suomessa.
+- Silmäluomet, jotka myötäilevät silmää Punaista ei näy kummallakaan vanhemmalla.
+- Viralliset röntgenkuvat lonkista, kyynärnivelistä ja selästä Rotuyhdistykset suosittelevat niitä, mutta eivät vaadi.
+- DNA-tulokset Laforan taudista ja avokulmaglaukoomasta Laforan tauti on yksi epilepsian muodoista. Kahta koiraa, jotka kantavat samaa tautigeeniä, ei pitäisi koskaan parittaa keskenään.
+- Molemmat vanhemmat seisomassa ja liikkumassa ulkona Rinnan alla on selvästi ilmaa, iho on kuiva ja korvat päättyvät lähelle kuonon kärkeä.
+- Suvun välilevytyrät, mahalaukun kiertymät ja kuoliniät Kysy suoraan.
+Tarkistettu 0/8 Katso tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta, ennen kuin maksat mitään. Jätä pentu ostamatta, jos sitä myydään ”erityisen pitkillä korvilla” tai ”valioluokan rypyillä”.
+
+#### Muissa maissa
+
+Emme löytäneet yhtään maata, jossa basset olisi kielletty.
+Itävalta Virallinen opas
+Virallisen oppaan mukaan glaukoomatarkastus ja kammiokulman tutkimus ovat pakollisia, ja jalostukseen saa käyttää vain koiria, joiden tulos on puhdas. Opas on viranomaisten apuna, mutta se ei itse ole laki.
+Sveitsi Laki
+Jos koiran silmäluomet kääntyvät aina sisään- tai ulospäin tai sen ihopoimut ovat jatkuvasti tulehtuneet, se on arvioitava ennen jalostusta. Pahimpia tapauksia ei saa käyttää jalostukseen. Laki ei mainitse yhtään rotua nimeltä.
+Alankomaat Viranomaisen lausunto
+Vuonna 2026 elintarviketurvallisuusviranomaisen riskinarviointitoimisto otti bassetin esiin sen käyrien etujalkojen, silmäluomien ja löysän nahan takia. Laki kieltää haitallisen jalostuksen yleisellä tasolla.
+Britannia Kennelklubi
+Näyttelytuomareita on ohjeistettu tarkkailemaan seitsemää näkyvää ongelmaa, muun muassa silmäluomia, korvia ja ihoa. Rotunsa voittaneen bassetin on läpäistävä eläinlääkärin tarkastus.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Moni basset elää hyvää elämää, ja suuren osan vaivoista voi huomata ajoissa.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- maha turpoaa, tai koira yrittää oksentaa, mutta mitään ei tule
+- silmä on punainen, kipeä tai samea, tai näkö katoaa äkillisesti
+- koira horjuu, laahaa takajalkojaan tai saa äkillisen, kovan selkä- tai niskakivun
+- koira saa kouristuskohtauksen tai lyyhistyy
+- narttu ponnistelee synnyttäessään, mutta pentua ei tule
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- korvat haisevat, kutisevat tai ovat kipeät
+- iho on rasvainen tai haisee
+- silmäluomi roikkuu aiempaa enemmän, tai silmä vuotaa jatkuvasti
+- portaat tai lenkit sujuvat hitaammin kuin ennen
+- pentu ontuu
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Joka päivä
+Tarkista ihopoimut ja pidä ne kuivina. Ulkoiluta koiraasi yhteensä vähintään tunti.
+Joka viikko
+Katso korvien sisään ja nuuhkaise niitä.
+Aina
+Pidä koirasi hoikkana. Se on hyödyllisintä, mitä voit tehdä: ylipaino pahentaa rodun muita vaivoja.
+Kun nostat
+Tue sekä rintaa että takapäätä. Auton luona ramppi auttaa.
+
+### Rodun ongelmat kohta kohdalta
+
+Tämän bassetin korvat koskettavat maata.
+Silmät Silmäluomet roikkuvat auki
+53/58 bassetista löytyi suomalaisessa silmätarkastuksessa silmäluomien vika
+Suomalaisissa silmätarkastuksissa on tutkittu 58 bassetia, jotka ovat syntyneet vuonna 2018 tai sen jälkeen. Niistä 53:lla silmän luomirako oli liian suuri tai silmäluomet kääntyivät ulospäin. Moni koira elää asian kanssa: rotuyhdistyksen kyselyssä kaksi omistajaa kolmesta ei ilmoittanut mitään silmä- tai luomivaivaa.
+Glaukooma on paljon harvinaisempi ja paljon vakavampi. Silmän sisäinen paine nousee, mikä sattuu ja voi sokeuttaa.
+Punainen, kipeä tai samea silmä on näytettävä eläinlääkärille heti, myös yöllä.
+Korvat Korvat tulehtuvat
+Tämän bassetin korvat koskettavat maata.
+17/59 bassetista sai korvatulehduksen vuoden aikana, Britannia
+Brittiläisillä klinikoilla 17 bassetia 59:stä sai korvatulehduksen yhden vuoden aikana. Osuus oli suurempi kuin millään muulla rodulla. Ryhmä on pieni, joten todellinen luku on epävarma, eikä kukaan ole laskenut sitä Suomessa.
+Riippuva korva lisää riskiä, mutta se ei selitä kaikkea. Myös huonokuntoinen iho vaikuttaa.
+Nuuhkaise korvia joka viikko. Muuttunut haju on usein ensimmäinen merkki.
+Iho Poimuihin pesiytyy vaivoja
+Noin 2/100 bassetista saa vuosittain ihopoimutulehduksen diagnoosin, Britannia
+Britanniassa ihopoimutulehdus todetaan vuosittain noin 2 bassetilla 100:sta. Osuus on kaikkien rotujen neljänneksi suurin.
+Terveidenkin bassetien iholla on enemmän hiivaa kuin sekarotuisten koirien iholla, eikä kukaan tiedä miksi. Rasvaista tai kutiavaa ihoa voidaan hoitaa lääkepesuilla.
+Tarkista poimut joka päivä ja pidä ne kuivina.
+Selkä Välilevyt pettävät
+15/153 Suomessa kirjatusta bassetin kuolemasta johtui selkäsairaudesta
+Suomessa kirjatuista 153 bassetin kuolemasta 15 johtui selkäsairaudesta. Beagleilla vastaava luku oli 8 kuolemaa 984:stä.
+Yhdellä lyhyiden jalkojen taustalla olevista geeneistä on yhteys myös välilevytyrään, ja 32 testatusta bassetista 29 kantoi tätä geeniä.
+Jos takajalat horjuvat tai laahaavat tai jos selkä kipeytyy äkillisesti ja kovasti, älä jää odottamaan.
+Jalat Lyhyet jalat ovat kasvuhäiriö
+3½ kuukauden iässä voi näkyä ensimmäisiä merkkejä siitä, että etujalka kasvaa virheellisesti
+Lyhyet jalat eivät ole pelkkä tyyliseikka. Ne johtuvat kasvavan ruston häiriöstä, ja se on jokaisella bassetilla, myös rakenteeltaan maltillisemmalla. Ulospäin kääntyvät etutassut ovat tyypillisiä.
+Tanskalaisessa tutkimuksessa ensimmäiset merkit etujalan virheellisestä kasvusta näkyivät 3½ kuukauden iässä.
+Tutkituta ontuva pentu tai käyristynyt etujalka pian, älä vasta ”sitten kun se on kasvanut”.
+Mahalaukku Mahalaukku voi kiertyä
+18/270 koirasta oli saanut mahalaukun kiertymän suomalaisen rotuyhdistyksen kyselyssä
+Suomalaisen rotuyhdistyksen kyselyssä 18 koiraa 270:stä oli saanut mahalaukun kiertymän. Se on yleisin suurilla koirilla, joilla on syvä rintakehä, ja se voi tappaa muutamassa tunnissa.
+Maha turpoaa ja koira yrittää oksentaa, mutta mitään ei tule: lähde heti eläinlääkäriin.
+Keskimääräinen kuolinikä, Suomi
+9 vuotta 9 kuukautta
+153 koiraa, jotka syntyivät 2000–2009. Brittiläisissä tutkimuksissa luku on 11–12½ vuotta.
+Uudet bassetit Suomessa 2025
+30
+24 pentua kolmesta pentueesta ja kuusi tuontikoiraa.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Ei yhtään
+Rotuyhdistykset edellyttävät kyllä kahta silmätodistusta ennen astutusta.
+Luonne
+Rauhallinen ja lempeä
+Näin sanovat suomalaiset omistajat. Rotuyhdistys lisää: itsepäinen.
+
+### Rotumääritelmä vaati tätä
+
+1908, koirien terveyttä käsittelevästä kirjasta.
+Lontoo, 2009.
+Näyttelykoirat arvostellaan kirjallisen rotumääritelmän mukaan. Vuoteen 2010 asti kansainvälisessä määritelmässä punaisen alaluomen piti näkyä.
+Yhdysvaltalaisessa määritelmässä, joka on vuodelta 1964, sen pitää näkyä yhä. Siinä halutaan myös ”äärimmäisen pitkät” korvat.
+Lause poistettiin. Silmäluomet roikkuvat yhä.
+Mitä tuomarit etsivät | Vuoteen 2010 asti | Nykyään
+Alaluomi | Luomen punaista näkyy, ”ei kuitenkaan liikaa” | Lause on poistettu
+Korvat | ”Reilusti” kuonon kärjen yli | ”Vain hieman” sen yli
+Iho | Löysä | ”Ilman mitään liioittelua”
+Rinnan alla | Ei mainintaa | Riittävästi tilaa liikkua vapaasti
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse yhtään rotua nimeltä.
+Rotuyhdistykset
+Ne vaativat ennen astutusta silmätarkastuksen ja kammiokulman tutkimuksen. Pennut voi silti rekisteröidä ilman niitä.
+Vasta luonnos
+Uuden jalostusasetuksen luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen. Se ei mainitse yhtään rotua nimeltä, mutta se kieltäisi käyttämästä jalostukseen koiria, joiden silmäluomia on jouduttu leikkaamaan.
+Lähteet ja kuvien tekijät
+- Kennelliitto, KoiraNet: basset houndien silmätarkastukset, kuolemat ja rekisteröinnit
+- Basset houndin jalostuksen tavoiteohjelma 2025–2029 ja omistajakysely
+- Brittiläisten koirien korvatulehdukset, 2021
+- Brittiläisten koirien ihopoimutulehdukset, 2022
+- Lyhyiden jalkojen geenit ja välilevysairaus, 2019
+- Brittiläisten koirarotujen elinikä, 2024
+- Kansainvälinen rotumääritelmä nro 163
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Asetus (EU) 2026/1818
+- Itävalta: virallinen opas
+- Sveitsi: laki
+- Alankomaat: viranomaisen lausunto
+- Britannia: kennelklubi
+Kuvat: Galanza (CC BY-SA 4.0), thecoolspringpack (CC BY 2.0), Pedro Simões (CC BY 2.0), Cristian Bortes (CC BY 2.0), David Hadley (CC BY-SA 3.0), AngieMile (CC BY-SA 3.0), Jelly Dude (CC BY 2.0), Lilly M (CC BY-SA 2.5), Jiří Zelenka / Pohled 111 (CC BY-SA 4.0), F. T. Barton, 1908 (public domain). Pikkukuvat muista roduista: Cavalier kingcharlesinspanieli, Filip B (CC BY-SA 3.0), Mäyräkoira, Jens Dohrn (CC BY-SA 4.0), Englanninbulldoggi, Almonroth (CC BY-SA 3.0), Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Cavalier kingcharlesinspanieli Mäyräkoira Englanninbulldoggi Ranskanbulldoggi
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Cavalier kingcharlesinspanieli: tunne terveysongelmat ensin
+
+URL: https://elainklinikkasaari.fi/rodut/cavalier-kingcharlesinspanieli.html
+Last updated: 2026-12-27
+
+## Cavalier kingcharlesinspanieli: tunne terveysongelmat ensin
+
+### Vastauksemme: emme suosittele rotua
+
+Cavalierissa ihastutaan suloiseen, nukkemaiseen päähän. Käytännössä jokaisella cavalierilla kallon takaosa on aivoille liian pieni, ja sydän heikkenee usein varhain. Vanhempien tutkiminen voi pienentää riskiä. Lisää tilaa aivoille se ei anna.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Se voi olla myös cavalier, jos rakastat rotua. Tarkistuta sen sydän heti alkuun ja opettele tunnistamaan hermokivun merkit.
+
+#### Tai valitse normaalin muotoinen pää
+
+Sellainen on papillonilla ja tiibetinterrierillä, ja brittiläisessä aineistossa ne elivät tyypillisesti pidempään kuin cavalierit. Niillä on omat perinnölliset sairautensa, joten kysy, mitä vanhemmilta on tutkittu. Myös ”cavapoolla” voi olla osa cavalierin riskeistä.
+
+#### Haluatko silti cavalierin pennun?
+
+Katso silloin, millaisia vanhempien tulokset ovat, älä pelkästään sitä, että tutkimukset on tehty. Hyvät tulokset pienentävät riskiä, mutta eivät poista sitä.
+Cavalier kingcharlesinspanieli. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä. Liitto vaatii tutkimukset, ei hyviä tuloksia.
+- Molempien vanhempien sydäntutkimus Astutushetkellä alle vuoden vanha. Jos koiralla on sivuääni, tarvitaan myös ultraäänitutkimus.
+- Molempien vanhempien magneettikuvaus Siinä etsitään selkäytimestä nesteen täyttämiä onteloita (syringomyelia), ja koira kuvataan aikaisintaan kaksivuotiaana.
+- Silmätutkimus ja polvitutkimus Nämäkin molemmilta vanhemmilta.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Molemmat vanhemmat vähintään kolmevuotiaita astutushetkellä Selkäydinsairaus ja varhainen sydänsairaus tulevat usein näkyviin vasta sen iän jälkeen.
+- Yli kolmevuotiaana tehty magneettikuvaus, jonka tulos on hyvä Paras aste on SM0. Hyväksy SM1 vain, jos toinen vanhempi on SM0.
+- Sydän ilman sivuääntä Sydämen ultraäänitutkimus kertoo vielä enemmän.
+- Isovanhemmat, joiden sydän on todettu terveeksi vähintään viisivuotiaana Myös Suomen rotujärjestö suosittelee tätä.
+- DNA-tulokset: episodic falling ja kuivasilmäisyys, johon liittyy kihara turkki Nämä ovat kaksi rodun perinnöllistä sairautta. Kummassakin testissä ainakin toisen vanhemman tuloksen pitäisi olla puhdas. Testit ovat Suomessa vapaaehtoisia, joten kysy niistä.
+- Samat tulokset ulkomaiselta vanhemmalta Suomessa sellaisella koiralla voi teettää pentueen tai kaksi ilman tutkimuksia.
+Tarkistettu 0/10 Katso tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta, ennen kuin maksat mitään. ”Pentue täyttää Kennelliiton säännöt” ei tarkoita, että molempien vanhempien kuvat olivat puhtaat.
+
+#### Muissa maissa
+
+Tiukimmat säännöt löysimme Norjasta ja Tanskasta.
+Norja Korkein oikeus
+Vuonna 2023 oikeus päätti äänin kolme vastaan kaksi, että puhdasrotuisten cavalierien jalostaminen nykyisellään on laitonta. Cavalierin saa yhä omistaa, tuoda maahan ja myydä, eikä kielto koske risteytyksiä muiden rotujen kanssa.
+Tanska Laki
+Heinäkuusta 2025 lähtien jokaiselta cavalierilta on vaadittu magneettikuvaus ja sydämen ultraäänitutkimus ennen ensimmäistä astutusta. Huonot tulokset sulkevat koiran pois jalostuksesta.
+Alankomaat Kennelklubi
+Pennut saavat rekisterikirjan vain, jos molemmat vanhemmat on magneettikuvattu ja niiden sydän on tutkittu vuosittain. Sivuääni ennen viiden vuoden ikää sulkee koiran yleensä pois jalostuksesta.
+Ruotsi Kennelklubi
+Molemmilla vanhemmilla on oltava alle vuoden vanha puhdas sydäntodistus, ja tutkimus tehdään aikaisintaan kolmevuotiaana. Magneettikuvausta ei vaadita.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Monilla cavaliereilla selkäydinsairaus ei koskaan oireile, ja jos se oireilee, apua on. Sydäntä kannattaa seurata alusta asti.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- hengittää levossa nopeasti tai vaivalloisesti
+- pyörtyy tai lyyhistyy
+- jalat pettävät äkillisesti alta
+- vinkuu kivusta taukoamatta
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- raapii ilmaa kaulansa vierellä koskematta ihoon
+- vinkaisee, kun sen nostaa syliin tai kun se vaihtaa asentoa
+- ei pidä siitä, että sen päätä, kaulaa tai lapoja kosketaan
+- välttelee portaita tai hyppäämistä
+- väsyy helposti tai laihtuu
+- ravistelee päätään tai näyttää kuulevan huonommin
+- jäykistyy ja kaatuu kesken leikin, mutta pysyy hereillä
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Kerran vuodessa
+Vie koirasi sydämen kuunteluun, vaikka se vaikuttaisi terveeltä.
+Kun koirasi nukkuu
+Laske, montako kertaa se hengittää minuutissa. Alle 30 on normaalia. Jos luku nousee nousemistaan, se voi olla varhainen merkki sydämen vajaatoiminnasta, joten soita eläinlääkärille.
+Joka viikko
+Haista koirasi hengitystä ja katso, miten se pureskelee. Suomalaisessa omistajakyselyssä noin 30 cavalierilta 100:sta oli poistettu hampaita.
+Ennen verikoetta
+Kerro, että koirasi on cavalier. Monella verihiutaleita eli verenvuodon tyrehdyttäviä soluja on syntymästä asti tavallista vähemmän, mutta ne ovat suuria. Se ei ole sairaus, mutta voi näyttää sellaiselta.
+
+### Rodun ongelmat kohta kohdalta
+
+Aivot Kallossa on liian vähän tilaa
+Noin 56/100 koirasta sai Suomessa 3–5-vuotiaana virallisen kuvaustuloksen, jossa selkäytimessä näkyi nesteen täyttämiä onteloita
+Kun kallon takaosa on liian pieni, aivojen ja selkäytimen ympärillä oleva neste ei pääse virtaamaan vapaasti. Iän myötä monen koiran selkäytimeen tulee nesteen täyttämiä onteloita. Tätä kutsutaan syringomyeliaksi.
+Useimmilla koirilla ontelot eivät koskaan aiheuta oireita. Suomen luku on koirista, jotka kuvattiin jalostusta varten tai oireiden takia, joten se ei ole koko rodun keskiarvo.
+Hyvä kuvaustulos nuorena ei ole lupaus. Tulos voi huonontua myöhemmin.
+Kipu Hermokipua ei voi parantaa
+19/123 kuusivuotiaasta cavalierista kärsi syringomyelian oireista tanskalaisessa tutkimuksessa
+Kaikki omistajat eivät vastanneet tanskalaiseen kyselyyn, joten tutkijat ilmoittavat osuuden vaihteluvälinä: noin 8–15 koiraa 100:sta.
+Kipu johtuu vaurioituneista hermoista, eivätkä tavalliset kipulääkkeet aina riitä. Muista lääkkeistä on apua monelle koiralle, ja niitä tarvitaan yleensä koko loppuelämän ajan. Leikkauskin voi auttaa, mutta vaivat palaavat usein.
+Kaikki kipeät koirat eivät vingu. Kivun merkki voi olla sekin, että koira liikkuu vähemmän, välttelee portaita tai nukkuu huonosti.
+Sydän Sydänläppä kuluu varhain
+Noin 26/100 Suomessa ilmoitetusta cavalierin kuolemasta johtui sydänsairaudesta
+Yksi sydämen läpistä paksunee ja alkaa vuotaa. Eläinlääkäri kuulee sen sivuäänenä, ja Suomessa sivuääni todetaan noin seitsemän vuoden iässä. Sairaus on perinnöllinen, eikä se johdu pään muodosta.
+Tutkimuksessa, jossa oli mukana useita rotuja, oikeassa vaiheessa aloitettu lääkitys lykkäsi sydämen vajaatoimintaa noin 15 kuukaudella. Tutkimuksen maksoi lääkkeen valmistaja.
+Jos koirallasi on sivuääni, pyydä sydämen ultraäänitutkimusta. Se näyttää, milloin lääkitystä tarvitaan.
+Korvat Limaa tärykalvon takana
+32–38 %:lla hollantilaisista yli kolmevuotiaista jalostuskoirista näkyi kuvauksessa limaa välikorvassa
+Tätä kutsutaan usein liimakorvaksi. Se voi aiheuttaa kuuroutta, tasapainovaikeuksia ja kipua, ja se on helppo sekoittaa syringomyeliaan. Cavaliereilla se on yhdistetty tavallista paksumpaan pehmeään kitalakeen ja ahtaampaan hengitystiehen nenän takana.
+Eläinlääkäri voi huuhdella korvan nukutuksessa. Yleensä huuhtelu on tehtävä useammin kuin kerran.
+Eikö koirasi enää kuule sinua? Syynä voi olla muutakin kuin ikä, joten vie korvat tutkittaviksi.
+Silmät Ylimääräiset ripset ja kuivat silmät
+393 suomalaisella vuosina 2013–2022 syntyneellä cavalierilla todettiin ylimääräisiä ripsiä
+Ylimääräiset ripset voivat hangata silmää. Vain noin kolmasosalta suomalaisista cavaliereista on tutkittu silmät, joten kukaan ei tiedä todellista osuutta.
+Suomalaisessa omistajakyselyssä noin 6 omistajaa 100:sta kertoi, että koiran silmät ovat kuivat. Vaikea muoto, johon kuuluu karhea, kihara turkki, on koiralla syntymästä asti.
+Varaa aika, jos silmä punoittaa, vuotaa tai vaikuttaa kipeältä.
+Keskimääräinen kuolinikä, Suomi
+9 vuotta 10 kuukautta
+Omistajien ilmoittamat kuolemat vuosilta 2013–2023. Brittiläisissä tutkimuksissa luku on noin 10½–12 vuotta.
+Uudet cavalierit Suomessa 2025
+261
+Vuonna 2021 niitä oli 512. Määrä on pudonnut noin puoleen, kun kaikkien rotujen yhteismäärä on laskenut 29 %.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Sydän, pään kuvaus, silmät ja polvet
+Molemmat vanhemmat on tutkittava, joitakin ulkomaisia koiria lukuun ottamatta. Pään magneettikuvaus tuli mukaan vuonna 2025.
+Oma rotunsa
+Vuodesta 1945
+Kaikki alkoi 1920-luvulla, kun vanhan, pidempikuonoisen tyypin kääpiöspanieleista luvattiin palkintoja.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse yhtään rotua nimeltä.
+Kennelliitto
+Magneettikuvaukselle ja sydäntutkimukselle ei ole hyväksymisrajaa, joten jalostukseen voi yhä käyttää koiria, joilla on onteloita tai sivuääni.
+Vasta luonnos
+Uusi asetus kieltäisi käyttämästä jalostukseen koiria, joilla on oireileva syringomyelia, sekä alle kahdeksanvuotiaita koiria, joilla on sydämen rappeumasairaus, esimerkiksi kulunut läppä. Eläinlääkärien olisi ilmoitettava molemmista. Luonnos ei mainitse yhtään rotua nimeltä. Sitä voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Cavalierin jalostuksen tavoiteohjelma 2025–2029 ja omistajakysely
+- Kennelliitto, KoiraNet: rekisteröinnit roduittain
+- Kennelliitto: ennen jalostusta vaadittavat terveystutkimukset
+- Syringomyelian oireet tanskalaisilla cavaliereilla, 2015
+- 1 020 hollantilaisen cavalierin magneettikuvat, 2017
+- Hoitosuositus koiran sydänläppäsairauteen, 2019
+- Tutkimus koirien varhaisesta sydänlääkityksestä, 2016
+- Brittiläisten koirarotujen elinikä, 2024
+- Norjan korkein oikeus, tuomio HR-2023-1901-A
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Tanska: laki
+- Alankomaat: kennelklubi
+- Ruotsi: kennelklubi
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Chad Davis (CC BY-SA 2.0), Sheba_Also, 2, 3 (CC BY-SA 2.0), Austin Kirk (CC0), Austin Kirk (CC BY 2.0), Aaron vad (CC BY-SA 4.0), Chad Davis (CC BY 2.0). Pikkukuvat muista roduista: Mäyräkoira, Jens Dohrn (CC BY-SA 4.0), Englanninbulldoggi, Almonroth (CC BY-SA 3.0), Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0), Mopsi, Nicklas Iversen (CC BY-SA 4.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Mäyräkoira Englanninbulldoggi Ranskanbulldoggi Mopsi
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Mäyräkoira: tunne terveysongelmat ennen kuin valitset
+
+URL: https://elainklinikkasaari.fi/rodut/mayrakoira.html
+Last updated: 2026-12-27
+
+## Mäyräkoira: tunne terveysongelmat ennen kuin valitset
+
+### Vastauksemme: emme suosittele rotua
+
+Mäyräkoirassa ihastutaan lyhyisiin jalkoihin ja pitkään runkoon, ja moni mäyräkoira elää pitkän elämän. Syy vastaukseemme on selkä. Jalkoja lyhentää kaksi geeniä, ja toinen niistä saa myös selän välilevyt rappeutumaan varhain.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Se ei lisää uusien pentueiden kysyntää. Jos koira on mäyräkoira, kysy, onko sen selkä ollut joskus kipeä.
+
+#### Tai valitse normaalipituiset jalat
+
+Borderterrieri on pieni ja elää tyypillisesti suunnilleen yhtä pitkään. Välilevygeeniä ei löytynyt niiltä harvoilta borderterriereiltä, jotka testattiin. Rodulla on tavallista suurempi riski saada hormonisairaus nimeltä Cushingin oireyhtymä.
+
+#### Haluatko silti mäyräkoiran pennun?
+
+Silloin vanhempien selkäkuvaukset ovat tärkeintä. Ne kertovat, millä koirilla riski on suurempi. Kukaan ei ole vielä osoittanut, että kuvaaminen olisi tehnyt sairaudesta harvinaisemman.
+Mäyräkoira. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä. Selkäkuvauksen tulokselle ei ole rajaa.
+- Molempien vanhempien selkäkuvaus Tehty vähintään kaksivuotiaana.
+- Molempien vanhempien silmätutkimus Jotkin perinnölliset silmäsairaudet sulkevat koiran pois jalostuksesta.
+- Polvitutkimus kahdelta pienemmältä koolta Aste 1 on huonoin sallittu tulos.
+- Ei kahden laikullisen koiran yhdistelmää Laikullisen koiran turkki on marmorikuvioinen. Kahden laikullisen vanhemman pennut voivat syntyä kuuroina.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Molemmilla vanhemmilla selkäkuvauksen tulos IDD0 tai IDD1 Se tarkoittaa enintään kahta kalkkeutunutta (kovettunutta) välilevyä. Kysy myös tarkkaa lukumäärää.
+- Sama kuvaus ulkomaiselta vanhemmalta Suomessa sellaisella koiralla voi teettää pentueen tai kaksi ilman kuvausta.
+- Suvun selkäkivut, selkäleikkaukset ja varhaiset kuolemat Kysy vanhemmista, isovanhemmista ja pentuesisaruksista.
+- Vähintään kolmevuotiaat vanhemmat Varhaiset selkävaivat ovat silloin ehtineet tulla esiin. Ruotsin rotujärjestö suosittelee tätä.
+- Välilevygeenin (CDDY) DNA-tulos, jos sellainen on Yksi normaali geenikopio on hyvä merkki: pohjoismaisessa tutkimuksessa sellaisilla koirilla näkyi selkäkuvissa vähemmän kalkkeutuneita välilevyjä. Selkäkuvaus on silti tärkeä.
+- Muunnokseen sopivat DNA-testit Esimerkiksi karkeakarvaisilta kääpiömäyräkoirilta testi Laforan taudista, joka on yksi epilepsian muodoista.
+Tarkistettu 0/11 Katso tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta, ennen kuin maksat mitään. Rotujärjestön ”Pluslista” on hyvä alku, mutta sekin hyväksyy vanhempia, joilla on jopa seitsemän kalkkeutunutta välilevyä.
+
+#### Muissa maissa
+
+Tanska on ainoa löytämämme maa, jossa on oma laki mäyräkoirien jalostuksesta.
+Tanska Laki
+Heinäkuusta 2025 lähtien jokaiselta mäyräkoiralta on vaadittu selkäkuvaus 2–4 vuoden iässä ennen ensimmäistä astutusta. Koiraa, jolla on vähintään viisi kalkkeutunutta välilevyä, saa käyttää jalostukseen vain kerran ja vain sellaisen kumppanin kanssa, jonka riski on pieni.
+Saksa Rotujärjestö
+Jokaiselta mäyräkoiralta vaaditaan ennen jalostusta välilevygeenin testi ja selkäkuvaus. Kuvauksen tulos ei vielä vaikuta hyväksymiseen.
+Itävalta Virallinen opas
+Opas suosittelee selkäkuvausta ja välilevygeenin testiä, mutta ei vaadi niitä. Kahta laikullista koiraa ei saa parittaa keskenään.
+Ruotsi Kennelklubi
+Virallinen selkäkuvaus on vapaaehtoinen.
+Britannia Kennelklubi
+Selkäkuvaus on vapaaehtoinen, ja vain harva koira osallistuu. Kahden laikullisen vanhemman pentuja ei ole rekisteröity vuodesta 2010 lähtien.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Moni mäyräkoira elää pitkään ilman selkävaivoja. Jos oman koirasi selkä kipeytyy, apua on.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- horjuu, laahaa tassujaan tai on heikko takajaloistaan
+- ei pysty seisomaan tai kävelemään
+- ei pysty virtsaamaan
+- selkä on köyryssä, niska on jäykkä tai koira vinkaisee, kun sen nostaa: eläinlääkäriin vielä samana päivänä
+- saa kouristuskohtauksen
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- epäröi ennen kuin hyppää sohvalle
+- ei lähde portaisiin tai liikkeelle yhtä mielellään kuin ennen
+- on sairastanut selkävaivoja ennenkin ja vaikuttaa taas jäykältä
+- ikenet ovat kipeät tai hampaat heiluvat
+- näyttää näkevän huonommin kuin ennen
+- on lihonut
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Joka päivä
+Pidä koirasi liikkeessä. Omistajakyselyssä yli tunnin päivässä liikkuvilla koirilla oli vähemmän välilevysairautta. Se ei ole todiste, sillä sairaita koiria on ehkä vain ulkoilutettu vähemmän.
+Aina
+Pidä koirasi hoikkana. Brittiläisessä tutkimuksessa, jossa oli mukana monia rotuja, ylipaino lisäsi välilevytyrän riskiä.
+Portaat ja hypyt
+Terveeltä koiralta ei tarvitse kieltää portaita. Vältä isoja hyppyjä alas, esimerkiksi autosta. Nosta koira tai käytä ramppia.
+Jos selkä on kipeä
+Laita koira häkkiin ja pidä se paikallaan, kunnes eläinlääkäri on nähnyt sen. Jatka lepoa, vaikka kipulääke saisi sen voimaan paremmin.
+
+### Rodun ongelmat kohta kohdalta
+
+Selkä Välilevytyrä iskee keski-iässä
+7 vuotta 10 kuukautta oli keskimääräinen kuolinikä suomalaisilla mäyräkoirilla, joiden kuolinsyyksi ilmoitettiin selkäsairaus
+Vanhuuteen kuolleet koirat olivat lähes 14-vuotiaita. Välilevyt ovat selkänikamien välissä olevia iskunvaimentimia. Mäyräkoirilla ne kovettuvat varhain, ja kovettunut välilevy voi revetä ja painaa selkäydintä.
+Useimmat mäyräkoirat eivät koskaan saa välilevytyrää. Tanskalaisten mäyräkoirien satunnaisotoksessa se oli todettu 18 koiralla 100:sta. Yleensä se iskee 4–7 vuoden iässä.
+Selkäkipuinen koira kuuluu aina eläinlääkäriin vielä samana päivänä.
+Jalat Kun takajalat pettävät
+Noin 69/100 mäyräkoirasta, jolla todettiin välilevytyrä, ei pystynyt kävelemään, kun eläinlääkäri näki sen ensimmäisen kerran
+Luku on kyselystä, johon vastasivat enimmäkseen brittiläiset omistajat. Lievät tapaukset jäävät usein huomaamatta, joten todellinen osuus on luultavasti pienempi. Oireet kehittyvät usein vuorokaudessa.
+Osa koirista toipuu levolla ja kipulääkityksellä. Leikkauksen jälkeen yli 90 koiraa 100:sta kävelee taas, jos takajaloissa oli vielä tunto. Jos tuntoa ei ollut, luku on noin 50–60 koiraa 100:sta.
+Heikot tai halvaantuneet takajalat ovat hätätapaus. Mene vielä samana päivänä klinikalle, jossa selkä voidaan kuvata ja leikata.
+Rakenne Kaksi geeniä lyhyiden jalkojen takana
+Noin 23/100 Suomessa selkäkuvatusta mäyräkoirasta löytyi vähintään viisi kalkkeutunutta välilevyä
+Jalat ovat lyhyet kahden geenin takia. Se, joka lyhentää jalkoja vähemmän, vahingoittaa myös välilevyjä, ja useimmilla mäyräkoirilla on sitä kaksi kopiota. Mäyräkoirilla pidemmän selän ei ole osoitettu lisäävän riskiä.
+Suomalaisessa tutkimuksessa välilevysairaus oli ollut 4 koiralla niistä 44:stä, joilla ei ollut yhtään kalkkeutunutta välilevyä. Kun niitä oli vähintään viisi, sairaus oli ollut 26 koiralla 39:stä eli noin kahdella kolmesta.
+Röntgenkuva näyttää vain riskin. Osa koirista, joilla on monta kalkkeutunutta välilevyä, ei sairastu koskaan.
+Silmät Perinnöllinen näön menetys
+Osa mäyräkoirista perii sairauden, joka tuhoaa hitaasti verkkokalvon eli silmän valoa aistivan osan. Karkeakarvaisilla normaalikokoisilla mäyräkoirilla yhden muodon ensimmäiset oireet tulevat kymmenen kuukauden ja kolmen vuoden iän välillä. Noin kuuden vuoden iässä verkkokalvo on tuhoutunut.
+Pitkäkarvaisilla kääpiömäyräkoirilla on toinen muoto. Sen DNA-testi ei kerro varmasti, mitkä koirat sokeutuvat.
+Koirat, joilla on jokin näistä silmäsairauksista, jäävät Suomessa pois rekisteröidystä jalostuksesta. Pyydä nähdä vanhempien silmätodistukset.
+Aivot Epilepsiaa joillakin muunnoksilla
+Noin 5/100 pitkäkarvaisesta mäyräkoirasta sairastaa epilepsiaa suomalaisen omistajakyselyn mukaan
+Muut tutkimukset eivät ole vahvistaneet tätä lukua.
+Karkeakarvaiset kääpiömäyräkoirat voivat periä Laforan taudin, joka on vaikea epilepsian muoto. DNA-testaus alkoi pääasiassa Britanniassa, ja sen jälkeen riskikoirien osuus testatuista on laskenut noin 10 koirasta 3 koiraan 100:sta. Suomen rotujärjestön mukaan tautia ei ole löytynyt testatuilta suomalaisilta koirilta.
+Jos koirasi saa kouristuskohtauksen, katso kellonaika, suojaa koira kolhuilta ja soita eläinlääkärille.
+Keskimääräinen kuolinikä, Suomi
+10 vuotta 7 kuukautta
+7 460 koiraa, jotka syntyivät 1990–2019. Brittiläisessä aineistossa mäyräkoirat elävät tyypillisesti 13–14 vuotta ja sekarotuiset 12.
+Uudet mäyräkoirat Suomessa 2025
+1 577
+Kaikki muunnokset yhteensä. Vuonna 2021 niitä oli 2 556. Määrä on laskenut 38 %, kun kaikkien rotujen yhteismäärä on laskenut 29 %.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Selkäkuvaus ja silmät
+Molemmat vanhemmat on tutkittava, joitakin ulkomaisia koiria lukuun ottamatta. Kahdelta pienemmältä koolta vaaditaan myös polvitutkimus.
+Muunnokset
+Yhdeksän
+Kolme kokoa ja kolme karvanlaatua: lyhyt, pitkä ja karkea. Rotu on tehty metsästykseen maan päällä ja maan alla.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse yhtään rotua nimeltä.
+Kennelliitto
+Vuodesta 2025 lähtien molemmilta vanhemmilta on vaadittu selkäkuvaus, mutta tulokselle ei ole rajaa. Tammikuusta 2025 lokakuun 2026 puoliväliin syntyi 591 pentuetta. Niistä ainakin 139:llä oli vanhempi, jolla tiedettiin jo olevan vähintään viisi kalkkeutunutta välilevyä.
+Vasta luonnos
+Uusi asetus kieltäisi käyttämästä jalostukseen koiria, joilla on ollut välilevytyrä, ellei se johtunut vanhuudesta tai vammasta. Sama koskisi koiria, joilla on epilepsia. Luonnos ei mainitse yhtään rotua nimeltä eikä kalkkeutuneita välilevyjä. Sitä voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Kennelliitto, KoiraNet: mäyräkoirien kuolinsyyt
+- Kennelliitto: mäyräkoiran rotusivu ja jalostussäännöt
+- Pohjoismaiset mäyräkoirajärjestöt: raportti välilevysairaudesta ja kuvaustuloksista, 2025
+- Suomalaisten mäyräkoirien selkäkuvaukset ja välilevysairaus, 2014
+- Välilevytyrä tanskalaisten mäyräkoirien satunnaisotoksessa, 2020
+- DachsLife-omistajakysely, 2016
+- Hoitosuositus koiran välilevytyrään, 2022
+- Brittiläisten koirarotujen elinikä, 2024
+- Tanskan määräys koirien jalostuksesta, 2025
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Saksa: rotujärjestö
+- Itävalta: virallinen opas
+- Ruotsi: kennelklubi
+- Britannia: kennelklubi
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Mike McBey (CC BY 2.0), GabsterGabs (CC BY-SA 4.0), Dan Bennett (CC BY 2.0), Aruna (CC BY-SA 3.0), 4028mdk09 (CC BY-SA 3.0), Ettore Balocchi (CC BY 2.0), Seanavigatorsson Olaf Arndt (CC BY-SA 4.0), Romerito Pontes (CC BY 2.0). Pikkukuvat muista roduista: Englanninbulldoggi, Almonroth (CC BY-SA 3.0), Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0), Mopsi, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Englanninbulldoggi Ranskanbulldoggi Mopsi Welsh corgi
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Englanninbulldoggi: mitä rakenne merkitsee terveydelle
+
+URL: https://elainklinikkasaari.fi/rodut/englanninbulldoggi.html
+Last updated: 2026-12-27
+
+## Englanninbulldoggi: mitä rakenne merkitsee terveydelle
+
+### Vastauksemme: emme suosittele rotua
+
+Bulldogin ulkonäkö verottaa koko koiraa lonkista ja ihosta hengitykseen ja synnytyksiin. Kasvattaja, joka valitsee vanhemmat huolella, voi säästää pennut pahimmilta hengitysvaikeuksilta. Rakennetta hänkään ei voi muuttaa: jokaisella tutkitulla bulldogilla oli samat geenimuunnokset lyhyen kuonon ja kierteisen hännän taustalla.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Rodulla ei ole väliä, ja sekarotuinen käy yhtä hyvin, kunhan koira asuu jo Suomessa. Silloin rahasi eivät mene uusiin pentueisiin, joita teetetään ulkonäön takia.
+
+#### Tai keskikokoinen koira, jolla on normaali kuono
+
+Siltä puuttuvat vaivat, jotka johtuvat bulldogin kallosta ja rakenteesta. Muita sairauksia sekin voi periä, joten pyydä vanhempien tutkimustulokset. Bulldoggiristeytys ei ole ratkaisu, koska toinen vanhemmista on silti bulldoggi.
+
+#### Haluatko silti bulldogin pennun?
+
+Älä tyydy siihen, että ”hengitystesti on hyväksytty”. Se tarkoittaa, että koira käveli matkan ajoissa ja palautui siitä. Suomessa vuodesta 2021 lähtien syntyneistä 61 pentueesta ainakin 8:lla oli vanhempi, joka oli läpäissyt testin kohtalaisista tai vakavista hengitysoireista huolimatta.
+Englanninbulldoggi. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä. Tuloksille ei ole rajaa, ja joillekin ulkomaisille koirille tehdään poikkeus.
+- Molempien vanhempien lonkka- ja kyynärkuvaus Tulosten on oltava olemassa, olivat ne millaiset tahansa.
+- Molempien vanhempien silmätutkimus Alle kaksi vuotta vanha.
+- Molempien vanhempien hyväksytty hengitystesti Koira kävelee 1 000 metriä 12 minuutissa. Sen hengitysoireiden aste kirjataan, mutta asteelle ei ole rajaa.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Molempien vanhempien hengitysoireiden aste: 0 tai 1 Mitä pienempi aste (BOAS-aste), sen parempi. Kysy myös isästä. Joistakin maista tulevaa urosta voi käyttää ilman mitään hengitystestiä.
+- Lonkkien ja kyynärnivelten tarkat asteet Lonkkien aste C tarkoittaa jo lievää lonkkaniveldysplasiaa. Kyynärnivelten asteen pitäisi olla 0 tai 1.
+- Terveet silmäluomet Luomet eivät käänny sisäänpäin, eikä koiralla ole ylimääräisiä ripsiä tai kirsikkasilmää.
+- Miten emä on syntynyt ja miten se synnyttää Vältä pentuetta, jonka on suunniteltu syntyvän keisarinleikkauksella.
+- DNA-tulos uraattikivistä Se paljastaa perinnöllisen virheen, joka voi johtaa virtsakiviin.
+- Vanhemmat omin silmin nähtyinä Hiljainen hengitys levossa, hoikka vartalo ja häntä, joka roikkuu vapaana.
+Tarkistettu 0/10 Katso molempien vanhempien tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta. Rekisterikirja kertoo suvun, ei terveyttä. Jätä rekisteröimättömät tuontipennut ostamatta.
+
+#### Muissa maissa
+
+Mikään tarkistamamme maa ei kiellä rotua, mutta useat rajaavat, mitä koiria saa käyttää jalostukseen.
+Norja Korkein oikeus
+Vuonna 2023 oikeus päätti, että bulldoggeja saa jalostaa vain kennelklubin tiukkojen terveyssääntöjen mukaan. Oikeuden mukaan vastaus voi muuttua, jos vakavat hengitysvaikeudet eivät pian harvinaistu.
+Tanska Laki
+Molempien vanhempien hengitysoireiden aste on määritettävä ennen astutusta. Koiraa, jonka aste on 2 tai 3 tai jonka hengitysteitä on leikattu, ei saa käyttää jalostukseen. Kahden keisarinleikkauksen jälkeen narttua ei saa enää käyttää jalostukseen.
+Ruotsi Kennelklubi ja laki
+Kennelklubi rekisteröi pennut vain, jos molempien vanhempien hengitysoireiden aste on määritetty, eikä se hyväksy asteita 2 ja 3. Laki kieltää käyttämästä narttua jalostukseen kahden keisarinleikkauksen jälkeen.
+Alankomaat Laki
+Koiraa ei saa käyttää jalostukseen, jos sen kuonon pituus on alle 30 % kallon pituudesta, jos se hengittää levossa äänekkäästi tai jos sen sieraimet ovat selvästi ahtaat. Piirre lasketaan mukaan, vaikka se olisi poistettu leikkauksella.
+Britannia Koiranäyttely
+Vuodesta 2026 lähtien bulldoggi, jonka hengitysoireiden aste on 2 tai 3, ei ole voinut osallistua Crufts-koiranäyttelyyn.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Vaivat johtuvat rakenteesta, ja ne jäävät helposti huomaamatta. Suomalaisessa tutkimuksessa 37 omistajaa 100:sta ei ollut huomannut bulldogginsa iho- tai korvaoireita, joten koira kannattaa tarkastuttaa säännöllisesti.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- pyörtyy tai lyyhistyy, tai ikenet muuttuvat sinisiksi tai harmaiksi
+- on kuumissaan ja hädissään
+- yrittää virtsata, mutta mitään ei tule
+- ponnistelee synnyttäessään, mutta pentua ei tule
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- hengittää levossa äänekkäästi, tai hengitys katkeilee unessa
+- väsyy jo lyhyillä lenkeillä
+- iho kasvoissa tai hännän alla punoittaa, on märkä tai haisee
+- nuolee tassujaan tai saa korvatulehduksia yhä uudelleen
+- silmän sisänurkassa on punainen pullistuma, tai silmä vuotaa
+- on jäykkä, ontuu tai pomppii molemmilla takajaloillaan yhtä aikaa
+- virtsassa on verta, tai koira virtsaa usein
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Ihopoimut
+Puhdista ja kuivaa kasvojen poimut. Nosta myös häntää ja katso, miltä sen alla näyttää.
+Ruoka
+Pidä bulldoggisi hoikkana. Ylipaino lisää hengitysvaikeuksien riskiä.
+Lämpimät päivät
+Pysykää viileässä ja jättäkää raskas liikunta väliin. Brittiläisten eläinklinikoiden potilastiedoissa bulldogeilla oli lämpösairauksia paljon useammin kuin labradorinnoutajilla.
+Mieliala
+Rotujärjestön mukaan bulldoggi voi pysyä rauhallisena ja olla näyttämättä kipuaan. Muutos koirasi käytöksessä voi olla ensimmäinen merkki.
+
+### Rodun ongelmat kohta kohdalta
+
+Nivelet Lonkkanivel ei istu kunnolla
+27/28 bulldogista sairasti lonkkaniveldysplasiaa helsinkiläisessä tutkimuksessa
+Lonkkaniveldysplasia tarkoittaa, että lonkkanivel istuu huonosti. Luvussa ovat mukana myös lievät tapaukset, ja ne tutkimuksen koirat, jotka ontuivat, ontuivat vain vähän.
+Suomen viralliset röntgenkuvat kertovat samaa. Vuosina 2019–2022 syntyneistä 131 kuvatusta bulldogista vain 3:lla oli lonkat ilman dysplasiaa. Kyynärnivelissä tilanne on parempi: noin puolella kuvatuista ne olivat normaalit.
+Varaa aika, jos koirasi on jäykkä, ontuu tai nousee ylös vaivalloisesti.
+Synnytys Moni syntyy keisarinleikkauksella
+66–86/100 pentueesta syntyi kokonaan tai osittain keisarinleikkauksella norjalaisten ja aiempien brittiläisten lukujen mukaan
+Mukana ovat myös etukäteen suunnitellut keisarinleikkaukset, ja asiantuntijat ovat eri mieltä siitä, mistä leikkausten suuri määrä johtuu.
+Suomen rotujärjestön pienessä kyselyssä 15 emää 20:stä synnytti luonnollisesti, niistä kuusi joidenkin ongelmien kanssa. Tiedot ovat kasvattajien itse ilmoittamia.
+Odottaako bulldoggisi pentuja? Suunnittele synnytys eläinlääkärin kanssa hyvissä ajoin.
+Hengitys Hengästyy ja kuumenee helposti
+Noin 28/100 bulldogista kärsi kohtalaisista tai vakavista hengitysoireista suomalaisten jalostuskoirien hengitystesteissä
+Testiin kuuluu kilometrin kävely. 11 bulldoggia 100:sta ei läpäissyt sitä, ja 23 koiralla 195:stä ruumiinlämpö nousi yli 39,5 °C:n.
+Hengitysteiden leikkaus auttaa tiettyyn rajaan asti. Saksalaisessa tutkimuksessa leikattujen lyhytkuonoisten koirien kunto parani, mutta ei yhtä hyväksi kuin oireettomien lyhytkuonoisten koirien.
+Jos bulldoggi on kuumissaan ja hädissään, älä odota aamuun.
+Iho Poimut kasvoissa ja hännän alla
+Noin 6/100 bulldogista saa vuosittain ihopoimutulehduksen diagnoosin, Britannia
+Osuus ei ollut suurempi millään muulla tutkimuksen rodulla. Kierteinen häntä tekee oman poimunsa. Jos lääkehoito ei riitä, poimu voidaan joutua leikkaamaan.
+Bulldogeilla on myös ahtaammat korvakäytävät kuin koirilla, joiden kallo on normaali.
+Haju on hyvä syy katsoa tarkemmin.
+Silmät Punainen pullistuma silmänurkassa
+Noin 5/100 bulldogista saa vuosittain diagnoosin ”kirsikkasilmä”, Britannia
+Kyynelrauhanen luiskahtaa paikaltaan, usein jo ennen kuin koira täyttää vuoden. Se pitäisi siirtää takaisin eikä leikata pois, koska ilman sitä silmä voi kuivua.
+Suomalaisissa silmätarkastuksissa 104 bulldogilla 274:stä ei ollut perinnöllistä silmäsairautta. Yleisimmät viat olivat löysät tai sisäänpäin kääntyneet silmäluomet ja ylimääräiset ripset.
+Mene eläinlääkäriin ajoissa, kun rauhasen voi vielä pelastaa.
+Selkä Epämuodostuneita nikamia, yleensä ilman oireita
+22/28 bulldogista löytyi helsinkiläisessä tutkimuksessa ainakin yksi epämuodostunut nikama
+Kierteinen häntä koostuu epämuodostuneista nikamista, ja niitä on usein myös ylempänä selkärangassa. Useimmat koirat eivät koskaan oireile.
+Heikot tai horjuvat takajalat on aina tutkittava.
+Keskimääräinen kuolinikä, Suomi
+7 vuotta 5 kuukautta
+980 ilmoitettua kuolemaa, koirat syntyneet vuonna 1990 tai sen jälkeen. Brittiläisissä tutkimuksissa luku on noin 7–10 vuotta ja sekarotuisilla noin 12.
+Suomessa rekisteröidyt pentueet 2025
+7
+Vuonna 2014 niitä oli 37.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Lonkat, kyynärnivelet, silmät ja hengitys
+Molemmat vanhemmat on tutkittava, joitakin ulkomaisia koiria lukuun ottamatta.
+Alkuperäinen käyttö
+Taistelu härkää vastaan
+Britannia kielsi sen vuonna 1835. Nykyinen tanakka ja lyhytkuonoinen koira syntyi vasta sen jälkeen.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää käyttämästä jalostukseen eläintä, joka ei perinnöllisen ominaisuuden takia pysty lisääntymään luonnollisesti tai jonka jälkeläisille todennäköisesti koituisi haittaa. Emme löytäneet oikeustapausta, jossa tätä olisi punnittu bulldoggien kohdalla.
+Rotujärjestö
+Rotujärjestön mukaan hengitysvaikeuksista kärsiviä koiria ei saa käyttää jalostukseen, mutta se ei kerro, mikä aste on raja. Se ei myöskään halua uusia pentueita kahden keisarinleikkauksen jälkeen eikä yli kuusivuotiaalle nartulle.
+Vasta luonnos
+Uuden asetuksen mukaan useimmat bulldogit tarvitsisivat ennen jalostusta eläinlääkärin tarkastuksen ja selkärangan röntgenkuvauksen lyhyen kuonon ja kierteisen hännän takia. Kaksi keisarinleikkausta päättäisi minkä tahansa koiran jalostuskäytön. Rotua ei kiellettäisi. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Suomalaisten bulldoggien nivelet ja selkäranka, helsinkiläinen tutkimus, 2020
+- Kierteisen hännän taustalla oleva geeni, 2018
+- Suomalaisten jalostuskoirien hengitystestit, 2024
+- Brittiläisten rotukoirien keisarinleikkaukset, 2010
+- Brittiläisten koirien ihopoimutulehdukset, 2022
+- Brittiläisten koirien kirsikkasilmät, 2022
+- Norjan korkein oikeus bulldoggien jalostuksesta, 2023
+- Englanninbulldogin jalostuksen tavoiteohjelma 2026–2030
+- Kennelliitto, KoiraNet: englanninbulldoggien terveys ja kuolemat
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Tanska: laki
+- Ruotsi: kennelklubi ja laki
+- Alankomaat: laki
+- Britannia: koiranäyttely
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Mariwelis (CC BY-SA 4.0), Adam Jones (CC BY-SA 2.0), MarFreiman, 2 (CC BY 4.0), Joselodos (CC0), Mlbailey2 (CC0), OtisGD (CC0), Sternbesitzer (CC BY-SA 3.0), kaz (Pixabay) (CC0). Pikkukuvat muista roduista: Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0), Mopsi, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Ranskanbulldoggi Mopsi Welsh corgi Basset hound
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Ranskanbulldoggi: tunne selän ja hengityksen ongelmat
+
+URL: https://elainklinikkasaari.fi/rodut/ranskanbulldoggi.html
+Last updated: 2026-12-27
+
+## Ranskanbulldoggi: tunne selän ja hengityksen ongelmat
+
+### Vastauksemme: emme suosittele rotua
+
+Ranskanbulldogilla on kaksi isoa heikkoa kohtaa: selkä ja hengitys. Välilevytyrä tulee usein varhain, noin neljän vuoden iässä, ja litteät kasvot ahtauttavat hengitystiet. Suomen jalostussäännöt vaativat molempien tutkimista, mutta koira voi läpäistä testin selvistä hengitysoireista huolimatta.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Jos rakastat rotua, se voi olla myös ranskanbulldoggi, joka tarvitsee uuden kodin. Se ei lisää pentujen kysyntää. Varaudu viemään koira eläinlääkärin tarkastukseen, koska sillä voi jo olla terveysongelmia.
+
+#### Tai koira, jolla on kunnon kuono
+
+Etsi koira, jonka kuono on vähintään puolet kallon pituudesta. Brittiläisissä tutkimuksissa litteiden kasvojen hengityssairaus oli vain koirilla, joiden kuono oli tätä lyhyempi. Pidempikuonoisellakin koiralla voi olla muita perinnöllisiä vaivoja, joten tarkista myös vanhemmat. Ranskanbulldoggiristeytyskin tukee ranskanbulldoggien jalostusta.
+
+#### Haluatko silti ranskanbulldogin pennun?
+
+Valitse Kennelliittoon rekisteröity pentu, jonka molemmat vanhemmat on tutkittu. Suhtaudu varauksella ”harvinaisiin” väreihin, kuten siniseen: rotujärjestö varoittaa niihin liittyvästä ihosairaudesta.
+Ranskanbulldoggi. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä. Jos koiran omistaja asuu ulkomailla, koiralla voi teettää pentueen tai kaksi ilman tutkimuksia.
+- Molempien vanhempien selkäkuvaus ja polvitutkimus Jos vanhemman tulos on huono, kumppanin tuloksen on oltava parempi.
+- Molempien vanhempien sydän- ja silmätutkimus Alle kaksi vuotta vanhat.
+- Hengitystestin hyväksytty kävely molemmilta vanhemmilta Kävely on läpäistävä. Hengitysoireiden asteelle ei ole rajaa.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Selkäkuvausten tarkat tulokset Vältä kahden huonon tuloksen yhdistelmää. Selkäranka, josta ei löydy mitään poikkeavaa, on tällä rodulla hyvin harvinainen.
+- Hengitysoireiden aste 0 tai korkeintaan 1 Sana ”hyväksytty” kertoo vain testin kävelyosuudesta.
+- Selvästi avoimet sieraimet Tällä rodulla ahtaat sieraimet kertovat hengityksestä enemmän kuin kuonon pituus.
+- Ei nenän tai nielun leikkauksia Rotujärjestö neuvoo jättämään pois jalostuksesta koiran, joka on tarvinnut sellaisen.
+- Emän aiemmat synnytykset Rotujärjestö neuvoo lopettamaan kahden keisarinleikkauksen jälkeen.
+Tarkistettu 0/9 Hengitysoireiden aste (BOAS-aste) ja sierainten aste ovat julkisia KoiraNetissä, Kennelliiton avoimessa tietokannassa. Kaksi hyvin tutkittua vanhempaakaan ei takaa, että pentu hengittää vapaasti.
+
+#### Muissa maissa
+
+Mikään tarkistamamme maa ei kiellä rotua, mutta useat rajaavat, mitä koiria saa käyttää jalostukseen.
+Alankomaat Laki
+Koiraa ei saa käyttää jalostukseen, jos sen kuonon pituus on alle 30 % kallon pituudesta, jos se hengittää levossa äänekkäästi tai jos sen sieraimet ovat selvästi ahtaat. Piirre lasketaan mukaan, vaikka se olisi poistettu leikkauksella.
+Tanska Laki
+Molempien vanhempien hengitysoireiden aste on määritettävä ennen astutusta. Koiraa, jonka aste on 2 tai 3 tai jonka hengitysteitä on leikattu, ei saa käyttää jalostukseen. Kahden keisarinleikkauksen jälkeen narttua ei saa enää käyttää jalostukseen.
+Ruotsi Kennelklubi ja laki
+Kennelklubi rekisteröi pennut vain, jos molempien vanhempien hengitysoireiden aste on määritetty, eikä se hyväksy asteita 2 ja 3. Laki kieltää käyttämästä narttua jalostukseen kahden keisarinleikkauksen jälkeen.
+Saksa Laki ja tuomioistuin
+Koiria, joilla on haitallisia perinnöllisiä piirteitä, ei saa viedä näyttelyyn. Vuonna 2024 tuomioistuin katsoi, että yksi ranskanbulldoggi oli suljettu näyttelystä oikein perustein, koska sen lyhyt häntä ei peittänyt peräaukkoa.
+Britannia Koiranäyttely
+Vuodesta 2026 lähtien ranskanbulldoggi, jonka hengitysoireiden aste on 2 tai 3, ei ole voinut osallistua Crufts-koiranäyttelyyn.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Et ole aiheuttanut näitä ongelmia, ja niihin on helppo tottua. Tanskalaisessa kyselyssä 64 omistajaa 100:sta piti omaa ranskanbulldoggiaan terveempänä kuin muita rodun koiria.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- selkä tai niska kipeytyy äkillisesti
+- jalat ovat heikot tai laahaavat, tai koira ei pysty kävelemään
+- kieli tai ikenet ovat siniset, tai koira lyyhistyy tai pyörtyy
+- läähättää rajusti ja katse on lasittunut liikunnan jälkeen tai kuumalla
+- silmä on kipeä tai samea, tai koira siristää sitä
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- kuorsaa hereillä
+- väsyy lenkillä nopeammin kuin ennen
+- nukkuu katkonaisesti tai nukkuu lelu suussa
+- ruoka nousee takaisin ylös
+- iho kutiaa, koira ravistelee päätään tai korvat haisevat
+- poimut kasvoissa tai hännän ympärillä ovat kipeät
+- silmän sisänurkassa on punainen pullistuma
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Lenkin jälkeen
+Kuuntele hengitystä. Osa koirista kuulostaa levossa ihan tavalliselta, ja oireet tulevat vasta liikkuessa.
+Tavallisena päivänä
+Ole varovainen silloinkin, kun ei ole hellettä. Brittiläisten koirien lämpöhalvauksista suurin osa johtui liikunnasta, ei kuumista autoista. Jos koirasi ylikuumenee, vie se viileään, kastele se viileällä vedellä ja soita eläinlääkärille.
+Säännöllisesti
+Katso korvien sisään ja nuuhkaise niitä. Tarkista myös poimut kasvoissa ja hännän ympärillä.
+Paino
+Pidä koirasi hoikkana. Lihavilla ranskanbulldogeilla hengityssairaus on yleisempi.
+
+### Rodun ongelmat kohta kohdalta
+
+Selkä Välilevyt pettävät varhain
+79/755 Suomessa ilmoitetusta ranskanbulldogin kuolemasta johtui selkäsairaudesta
+Nämä koirat syntyivät 2000–2010, ja selkäsairauteen kuolleet elivät keskimäärin kuusi vuotta. Samoina vuosina syntyneillä mopseilla selkäsairauden osuus kuolemista oli puolet pienempi, ja siihen kuolleet elivät lähes kymmenen vuotta.
+Välilevytyrässä kahden selkänikaman välissä oleva pehmuste painaa selkäydintä. Se voi aiheuttaa kovaa kipua tai halvaantumisen. Useimmilla rodun koirilla on myös epämuodostuneita nikamia, mutta ne eivät yleensä aiheuta oireita.
+Älä jää odottamaan, meneekö äkillinen selkäkipu ohi. Soita eläinlääkärille vielä samana päivänä.
+Hengitys Äänekäs hengitys ei ole normaalia
+Noin 22/100 ranskanbulldogista kärsi kohtalaisista tai vakavista hengitysoireista suomalaisten jalostuskoirien hengitystesteissä
+Samoissa testeissä 37 koiraa 100:sta oli täysin oireettomia. Pahiten oireilevat koirat tulevat harvoin testiin, joten oireilevien todellinen osuus on luultavasti suurempi.
+Moni omistaja ei huomaa oireita. Cambridgen yliopiston tutkimuksessa kysyttiin 30 sairaan koiran omistajalta. Heistä 18 sanoi, että koira hengitti liikkuessaan äänekkäästi tai vaivalloisesti harvoin tai ei koskaan. Leikkaus voi tuoda pysyvän helpotuksen, mutta se ei paranna sairautta.
+Terve koira hengittää hiljaa. Jos koirasi kuorsaa hereillä, vie se tutkittavaksi.
+Synnytys Harva synnytys sujuu itsestään
+Noin 25/100 pentueesta syntyy täysin luonnollisesti suomalaisten kasvattajien mukaan
+Luku on rotujärjestön omasta kyselystä vuodelta 2020. Rotujärjestön mukaan vaikeat synnytykset ovat yleisiä, pääasiassa siksi, että pennut ja emän keho eivät sovi kooltaan ja muodoltaan yhteen. Muista pentueista osa syntyi keisarinleikkauksella, mutta eivät kaikki.
+Puhu eläinlääkärin kanssa ennen kuin suunnittelet pentuetta, älä vasta kun synnytys on alkanut.
+Iho Allergiat, korvat ja poimut
+Noin 30/100 koirasta kärsi iho-oireista Suomen rotujärjestön kyselyssä 2024
+Kyselyssä oli 296 koiraa, ja allergia oli 20 koiralla 100:sta. Brittiläisessä tutkimuksessa korvatulehdus oli rodun yleisin yksittäinen diagnoosi.
+Myös poimut kasvoissa ja hännän ympärillä voivat kipeytyä.
+Varaa aika, jos korva- tai ihovaiva palaa kerta toisensa jälkeen.
+Silmät Silmiä kannattaa tarkkailla
+Noin 33/100 koirasta oli kärsinyt jostakin silmävaivasta Suomen rotujärjestön kyselyssä
+Osa tästä johtuu rakenteesta: lyhyestä kuonosta, isosta silmämunasta ja matalasta silmäkuopasta. Nopeimmin on toimittava silmän haavaumissa, sillä ne sattuvat ja voivat viedä silmän.
+Klassiset perinnölliset silmäsairaudet eivät näytä olevan rodulla yleisiä.
+Kipeä tai puoliksi ummessa oleva silmä on näytettävä eläinlääkärille viipymättä.
+Keskimääräinen kuolinikä, Suomi
+8 vuotta 6 kuukautta
+755 koiraa, jotka syntyivät 2000–2010. Samoissa tiedoissa kääpiösnautserit elivät 11 vuotta 8 kuukautta.
+Suomen koirarekisterissä lokakuussa 2026
+Noin 2 550
+Noin 3 koiraa 10:stä on syntynyt ulkomailla. Kaikki koirat eivät ole rekisterissä.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Selkä, hengitys, sydän, silmät ja polvet
+Molemmat vanhemmat on tutkittava. Jos koiran omistaja asuu ulkomailla, koiralla voi teettää pentueen tai kaksi ilman tutkimuksia.
+Mistä rotu sai alkunsa
+Pariisista 1880-luvulla
+Työläiskortteleiden kasvattajat risteyttivät erilaisia koiria.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta todennäköisesti olisi haittaa pennuille tai emälle. Ruokaviraston mukaan narttua, joka ei rakenteensa takia pysty synnyttämään ilman keisarinleikkausta, ei saa käyttää jalostukseen.
+Kennelliitto
+Vuodesta 2026 lähtien molempien vanhempien on pitänyt läpäistä hengitystestin kävely. Sitä ennen riitti, että toinen läpäisi sen. Kennelliitto on myös hyväksynyt hankkeen, jossa ranskanbulldoggeja risteytetään muiden rotujen kanssa. Pentuja on tähän mennessä syntynyt kymmenen.
+Vasta luonnos
+Uusi asetus kieltäisi käyttämästä jalostukseen koiria, joilla on ollut välilevytyrä, ellei se johtunut vanhuudesta tai vammasta. Jos kuono on hyvin lyhyt, eläinlääkärin olisi ensin tarkastettava koira, ja jos häntä on kierteinen, selkäranka olisi röntgenkuvattava. Kyse ei ole rotukiellosta. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Kennelliitto, KoiraNet: ranskanbulldoggien kuolemat ja kuolinsyyt
+- Ranskanbulldogin jalostuksen tavoiteohjelma 2026–2030
+- Ranskanbulldoggien hermoston sairaudet, 2017
+- Suomalaisten jalostuskoirien hengitystestit, 2024
+- Kuonon pituus ja hengityssairaus, 2015
+- Cambridgen yliopisto: litteiden kasvojen hengityssairauden oireet
+- Valtakunnallinen koirarekisteri: tilastot roduittain
+- Alankomaiden säännöt litteäkasvoisten koirien jalostuksesta, 2023
+- Tanskan määräys koirien jalostuksesta, 2025
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Ruotsi: kennelklubi ja laki
+- Saksa: laki ja tuomioistuin
+- Britannia: koiranäyttely
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Pixel.la (CC0), Stephen Hanafin (CC BY-SA 2.0), Reba Spike (CC BY 2.0), Enricoreda99 (CC BY-SA 4.0), Video13 (CC BY-SA 4.0), anaroza (CC BY-SA 2.0), Maria Tsveshko (CC BY-SA 4.0), Reinhold Möller Ermell (CC BY-SA 4.0). Pikkukuvat muista roduista: Mopsi, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0), Cavalier kingcharlesinspanieli, Filip B (CC BY-SA 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Mopsi Welsh corgi Basset hound Cavalier kingcharlesinspanieli
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Munchkin: mitä lyhyet jalat merkitsevät kissalle
+
+URL: https://elainklinikkasaari.fi/rodut/munchkin.html
+Last updated: 2026-12-27
+
+## Munchkin: mitä lyhyet jalat merkitsevät kissalle
+
+### Vastauksemme: emme suosittele rotua
+
+Ongelma on lyhyissä jaloissa, ei pienessä koossa. Yksi geeni häiritsee luiden kasvua, ja jalkojen luut taipuvat ja kiertyvät. Kasvattaja ei voi poistaa geeniä ja säilyttää ulkonäköä, koska juuri geeni tekee jaloista lyhyet.
+
+#### Paras vaihtoehto: adoptoi kissa
+
+Etsi kissa, jolla on normaalipituiset jalat. Pidätkö munchkinin leikkisästä luonteesta? Mikään ei viittaa siihen, että se liittyisi lyhyisiin jalkoihin.
+
+#### Haluatko rotukissan?
+
+Valitse rotu, jolla ei ole äärimmäisiä piirteitä. Mikään rotu ei ole vapaa perinnöllisistä sairauksista: esimerkiksi maine coon pitäisi testata sydänlihassairautta aiheuttavan geenin varalta.
+
+#### Haluatko silti pennun?
+
+Valitse se silloin jostakin toisesta rodusta. Pitkäjalkainen ”munchkin” tulee samasta kasvatuksesta, ja kun ostat sellaisen, maksat kasvatuksen jatkumisesta. Jätä väliin myös lyhytjalkaiset risteytykset, kuten minuet ja bambino.
+Munchkin. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Kun valitset jonkin muun kissan
+
+#### Mitä suosittelemme
+
+Tämä on meidän neuvomme, ei lain vaatimus.
+- Normaalipituiset jalat Pennulla ja molemmilla vanhemmilla. Pyydä saada nähdä ne.
+- Kissaliiton rekisterikirja Kissaliitto noudattaa kattojärjestönsä FIFen sääntöjä. Ne sulkevat pois kissat, joiden neljässä viimeisessä sukupolvessa on yksikin kääpiökissa (lyhytjalkainen kissa).
+- Rodun omat terveystutkimukset Kysy, mitä tutkimuksia rotu tarvitsee, ja katso molempien vanhempien tulokset.
+- Pystyt korvat ja normaali turkki Luppakorvat ja paljas iho tuovat mukanaan omat terveysongelmansa.
+Tarkistettu 0/4 Haaveiletko silti lyhytjalkaisesta kissasta? Pyydämme: älä osta. Mikään testi tai terveen näköinen vanhempi ei tee lyhytjalkaisesta pennusta turvallista valintaa.
+
+#### Munchkin muissa maissa
+
+Harva maa mainitsee munchkinin nimeltä. Useimmissa haitallinen jalostus on kielletty vain yleisellä tasolla.
+Sveitsi Viranomaisohje
+Liittovaltion eläinlääkintäviranomainen pitää munchkinien kasvattamista kiellettynä, eikä niitä saa viedä näyttelyyn. Itse laissa rotua ei mainita.
+Alankomaat Laki
+Bambinon eli karvattoman, lyhytjalkaisen kissan kasvattaminen on kielletty. Hallituksen mukaan haitallisen jalostuksen yleinen kielto koskee myös kääpiökissoja.
+Saksa Asiantuntijoiden suositus
+Laki kieltää haitallisen jalostuksen, mutta ei mainitse rotuja. Asiantuntijaverkosto suosittelee, ettei yhtäkään munchkinia käytetä jalostukseen eikä viedä näyttelyyn.
+Skotlanti Viranomaisohje
+Munchkinien kasvattaminen rikkoisi todennäköisesti kasvattajan luvan ehtoja. Lupa tarvitaan, kun pentueita on vähintään kolme vuodessa.
+Ranska Kissarekisteri
+Virallinen kantakirja hyväksyy rodun ja sallii kahden munchkinin parittamisen.
+Euroopan unioni Laki, ei vielä käytössä
+Kissoja, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Monet lyhytjalkaiset kissat elävät aktiivista elämää. Luut ovat taipuneet syntymästä asti, mutta se, kuinka paljon siitä on kissalle haittaa, voi selvitä vasta iän myötä. Hyvällä hoidolla on merkitystä.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- takajalat ovat heikot, horjuvat tai laahaavat
+- ei yhtäkkiä enää pysty kävelemään
+- ei varaa jalalle lainkaan painoa
+- ponnistelee hiekkalaatikolla, mutta virtsaa tulee vain vähän tai ei ollenkaan
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- kävelee jäykästi, ontuu tai nousee hitaasti ylös
+- hyppii aiempaa vähemmän tai on luopunut lempi-ikkunalaudastaan
+- parahtaa, sähisee tai puree, kun sen nostaa syliin
+- peseytyy aiempaa vähemmän, tai turkki on selästä takussa
+- kasvaa vielä, ja sen etutassut kääntyvät yhä enemmän ulospäin
+- virtsaa usein, tai virtsassa on verta
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Kotona
+Laita sohvan, sängyn ja lempi-ikkunalaudan viereen askelmat tai ramppi, niin hyppyjä tulee vähemmän.
+Aina
+Pidä kissasi hoikkana. Ylipaino lisää nivelten kuormaa.
+Säännöllisesti
+Anna eläinlääkärin tarkistaa nivelet ja selkä, vaikka kissasi vaikuttaisi terveeltä.
+Kerran
+Leikkauta kissasi, jotta geeni ei siirry eteenpäin. Suomen lain mukaan omistajan on jo nyt estettävä suunnittelemattomat pentueet.
+
+### Rodun ongelmat kohta kohdalta
+
+Jalat Jalkojen luut taipuvat ja kiertyvät
+5/5 lyhytjalkaisesta kissasta löytyi röntgentutkimuksessa epämuodostuneita luita jokaisesta jalasta
+Tutkimus oli pieni, ja jalkojen taipuma vaihtelee paljon kissasta toiseen. Mutta jopa munchkinilla, jota saksalaiset tutkijat kutsuivat terveeksi, kyynärvarren luu oli taipunut noin 43 astetta.
+Taipuma kuormittaa niveliä epätasaisesti. Näiden nuorten kissojen röntgenkuvissa ei näkynyt nivelrikkoa, mutta kukaan ei ole seurannut tällaisia kissoja vanhuuteen asti.
+Ontuminen voi alkaa varhain. Vie ontuva pentu pian tutkittavaksi.
+Kipu Kukaan ei ole mitannut kipua
+1,1 % ja 0,9 % vakuutetuista munchkineista ja kaikista vakuutetuista kissoista kärsi Japanissa ontumisesta tai jalkakivusta, josta haettiin korvausta
+Ero on pieni, ja vakuutusyhtiö laskee samaan ryhmään myös pitkäjalkaiset munchkinit. Hakemuksissa ei myöskään näy kipu, jota kukaan ei ole huomannut.
+Yhdysvaltalaisen kissarekisterin mukaan rotu ei ole altis nivelrikolle, mutta mitään tutkimusta se ei mainitse. Tutkijoiden mukaan pitkän ajan tutkimukset puuttuvat yhä.
+Kissa peittelee kipuaan. Muutos sen tavoissa kertoo enemmän kuin naukuminen.
+Selkä Selkävaivat ovat avoin kysymys
+Yksittäisillä lyhytjalkaisilla kissoilla on kuvattu vakavia selkävaivoja. Kukaan ei ole laskenut, kuinka yleisiä ne ovat. Useat tutkijat arvelevat, ettei välilevytyrän riski ole näillä kissoilla yhtä suuri kuin lyhytjalkaisilla koirilla.
+Jos takajalat heikkenevät äkillisesti, vie kissa eläinlääkäriin vielä samana päivänä.
+Pentueet Miksi pentueet voivat olla pienempiä
+0/109 kissasta kantoi geeniä kahtena kopiona yhdysvaltalaisessa tutkimuksessa
+Yksi kopio tekee jaloista lyhyet. Kahden kopion arvellaan tappavan pennun jo ennen syntymää. Kukaan ei ole nähnyt niin tapahtuvan, mutta se sopii siihen, mitä kasvattajat kertovat: pentueet ovat pienempiä, kun molemmat vanhemmat ovat lyhytjalkaisia.
+Yksi lyhytjalkainen vanhempi riittää. Noin puolelle sen pennuista on odotettavissa lyhyet jalat.
+Virtsarakko Rakkokiviä, syytä ei tiedetä
+1,6 % ja 0,9 % vakuutetuista munchkineista ja kaikista vakuutetuista kissoista sai Japanissa virtsarakon kiviä, joista haettiin korvausta
+Myös muut virtsarakon ja virtsaamisen ongelmat olivat hieman tavallista yleisempiä. Nykytiedon mukaan ne eivät liity lyhyisiin jalkoihin mitenkään.
+Jos kolli ponnistelee eikä virtsaa tule, kyse on hätätapauksesta.
+Elinajanodote, Japani
+14,1 vuotta
+Lähellä kaikkien siellä vakuutettujen kissojen lukua, joka on 14,6 vuotta. Euroopasta emme löytäneet lukua.
+Uudet rekisteröinnit Kissaliitossa
+Ei yhtään
+Kissaliiton kattojärjestö FIFe on vuodesta 2004 kieltäytynyt hyväksymästä rotua. Muutamaa muuta Suomessa toimivaa kissayhdistystä se ei sido.
+Mistä nykyinen rotu sai alkunsa
+Louisianasta 1983
+Rotu polveutuu yhdestä tiineestä, lyhytjalkaisesta kissasta, joka löydettiin sieltä.
+Parannuskeino
+Ei ole
+Luita ei saa normaaleiksi. Kipua voidaan hoitaa, ja joskus leikkaus auttaa.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse lyhytjalkaisia kissoja, emmekä löytäneet tapausta, jossa sitä olisi sovellettu niihin.
+Kissaliitto
+Kissaliitossa kääpiökissoja ei saa kasvattaa, viedä näyttelyyn eikä mainostaa.
+Vasta luonnos
+Uusi jalostusasetus kieltäisi käyttämästä jalostukseen kissoja, joiden jalat ovat poikkeuksellisen lyhyet muuhun kehoon nähden. Niiden pitämistä, ostamista tai myymistä se ei kieltäisi. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Lyhytjalkaisten kissojen röntgenkuvat, 2021
+- Lyhyiden jalkojen geeni, Saksa, 2020
+- Lyhyiden jalkojen geeni, Yhdysvallat, 2020
+- Rotukissojen hyvinvointi, brittiläinen katsaus, 2025
+- Japanilaisia lemmikkivakuutuslukuja, 2026 (japaniksi)
+- Cats Protection: kissojen kääpiökasvu
+- Science for Animal Welfare (UFAW): munchkinin raajojen epämuodostuma
+- Kissaliiton rekisteröintisäännöt, 2026
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Asetus (EU) 2026/1818
+- Sveitsi: viranomaisohje
+- Alankomaat: laki
+- Saksa: asiantuntijoiden suositus
+- Skotlanti: viranomaisohje
+- Ranska: kissarekisteri
+Kuvat: Tasy Hong (CC0), Venezsian1573 (CC0), Sasha Krotov (CC BY 3.0), Egor Plenkin (CC BY 2.0), Doug McCaughan, 2, 3 (CC BY-SA 2.0), en:Pockle (CC BY-SA 3.0). Pikkukuvat muista roduista: Sfinx, Dmitry Makeev (CC BY-SA 4.0), Persialainen ja exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Sfinx Persialainen ja exotic Scottish fold Basset hound
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Persialainen ja exotic: mitä litteät kasvot merkitsevät
+
+URL: https://elainklinikkasaari.fi/rodut/persialainen-exotic.html
+Last updated: 2026-12-27
+
+## Persialainen ja exotic: mitä litteät kasvot merkitsevät
+
+### Vastauksemme: emme suosittele näitä rotuja
+
+Ongelma on litteissä kasvoissa. Ne ahtauttavat sieraimet, taivuttavat kyynelkanavat mutkalle ja jättävät hampaille liian vähän tilaa. Mitä litteämmät kasvot, sitä enemmän vikoja löytyy. Terveystestit eivät muuta tätä, sillä juuri litteiden kasvojen vuoksi näitä kissoja jalostetaan.
+
+#### Paras vaihtoehto: adoptoi kissa
+
+Eläinsuojelujärjestöt neuvovat samoin. Adoptoimalla vähennät myös litteäkasvoisten pentujen kysyntää.
+
+#### Haluatko rotukissan?
+
+Valitse rotu, jolla on normaalipituinen kuono, ja ota pentu terveystutkituista vanhemmista. Mikään rotu ei ole vapaa perinnöllisistä sairauksista: vanhemmassa ruotsalaisessa vakuutusaineistossa birmat ja maine coonit kuolivat sydänlihassairauteen useammin kuin persialaiset.
+
+#### Haluatko silti pennun?
+
+Katso silloin vanhempien kasvoja ennen kuin katsot papereita. Mitä vähemmän litteät kasvot, sitä vähemmän vikoja löytyy, mutta litteät kasvot ne ovat silti.
+Persialainen ja exotic. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Kissaliitto vaatii
+
+Kissaliitto vaatii nämä ennen kuin se rekisteröi pentueen. Ne ovat liiton omia sääntöjä, eivät laki, eivätkä ne koske pentuja, jotka myydään ilman sen rekisterikirjaa.
+- Todiste siitä, ettei kummallakaan vanhemmalla ole PKD:tä Joko vanhemman oma DNA-tulos tai tulokset, joiden mukaan sen omilla vanhemmilla ei ollut tautia.
+- Emolla enintään kaksi keisarinleikkauksella syntynyttä pentuetta Kysy, miten emon pentueet ovat syntyneet.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Avoimet sieraimet ja hiljainen hengitys Tarkista molemmat vanhemmat. Mene lähelle ja kuuntele.
+- Kuivat silmät, jotka eivät pullota Suomalaisessa kasvatuksen tavoiteohjelmassa jatkuva kyynelvuoto ja pullottavat silmät luetaan virheiksi.
+- Nenä, joka ei ole liian ylhäällä Kirsun yläreuna ei saisi olla alaluomia ylempänä.
+- Silmätutkimus, sydänultra ja PRA:n DNA-testi PRA on perinnöllinen sairaus, joka sokeuttaa kissanpentuja.
+Tarkistettu 0/6 Hyvät testitulokset eivät tee litteistä kasvoista terveitä. Jätä pentu ostamatta, jos kuulet vanhemman hengityksen tai jos karva sen silmien alla on aina märkä.
+
+#### Muissa maissa
+
+Mikään Euroopan maa ei kiellä persialaista tai exoticia rotuna.
+Alankomaat Laki
+Hallituksen mukaan haitallisen jalostuksen yleinen kielto koskee jo nyt lyhytkuonoisia kissoja. Tarkkoja rajoja, samanlaisia kuin koirilla, valmistellaan.
+Itävalta Laki ja tuomioistuin
+Jalostus, joka saa eläimet kärsimään, on kielletty, ja jokainen kissa arvioidaan erikseen. Vuonna 2025 tuomioistuin piti voimassa sakot, jotka oli määrätty sellaisten persialaisten kasvattamisesta, joiden nenä oli selvästi alaluomia ylempänä.
+Flanderi, Belgia Rotukissakasvatuksen säännöt
+Kissat, joilla on vakavia hengitysvaikeuksia tai ahtaat sieraimet, jätetään pois rotukissakasvatuksesta. Sydän-, munuais- ja DNA-tutkimukset ovat pakollisia.
+Sveitsi Viranomaisohje
+Litteäkasvoisia kissoja, joiden silmät vuotavat koko ajan tai joiden on vaikea hengittää, ei saa viedä näyttelyyn.
+FIFe, kansainvälinen Kissajärjestö
+1.1.2027 alkaen FIFen näyttelyissä hylätään kissat, joiden hengitys on äänekästä ja vaivalloista.
+Euroopan unioni Laki, ei vielä käytössä
+Kissoja, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Äänekäs hengitys ja vetiset silmät voivat näissä roduissa vaikuttaa normaaleilta, joten todellinen vaiva jää helposti huomaamatta. Tavoite on huomata se ajoissa.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- hengittää suu auki tai näkyvästi ponnistellen
+- siristää silmäänsä, tai silmä on kipeä tai samea
+- on saanut silmäänsä uuden tumman laikun
+- ponnistelee hiekkalaatikolla, mutta virtsaa tulee vain vähän tai ei ollenkaan
+- ponnistelee synnyttäessään, mutta pentua ei tule
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- kuorsaa yhä pahemmin, tai nenä vuotaa
+- toipuu leikistä hitaasti
+- silmät vuotavat koko ajan
+- pureskelee vaivalloisesti
+- iho tai turkki on muuttunut
+- ei ole koskaan käynyt munuaisten PKD-tutkimuksessa
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Joka päivä
+Katso molempia silmiä hyvässä valossa. Onko jompikumpi puoliummessa, tavallista vetisempi tai eri värinen kuin ennen?
+Leikin jälkeen
+Kuuntele kissasi hengitystä. Ääntä ei pidä kuitata sillä, että ”persialaiset nyt ovat sellaisia”.
+Kerran
+Selvitä, onko kissallasi perinnöllinen munuaissairaus PKD. Munuaisten ultraäänitutkimus tai DNA-testi kertoo sen.
+Ennen jokaista nukutusta
+Muistuta klinikan väkeä siitä, että kissallasi on litteät kasvot. Yhdessä tutkimuksessa vuodelta 2026 riski oli persialaisilla tavallista suurempi.
+
+### Rodun ongelmat kohta kohdalta
+
+Persialaisen kallo museossa.
+Hengitys Sieraimet kuin kapeat viirut
+Noin 18/100 kissasta kärsi jonkinlaisista hengitysvaikeuksista suomalaisen tavoiteohjelman kyselyssä
+Kysely oli pieni, 168 kissaa, ja oireet jäävät ihmisiltä usein huomaamatta. Vuonna 2017 otetuissa valokuvissa 76 ruotsalaisesta näyttelykissasta 86 %:lla oli selvästi ahtaat sieraimet. Vain 6 omistajaa 76:sta oli huomannut kissallaan hengitysvaikeuksia vähintään kerran viikossa.
+Sieraimia voidaan avartaa leikkauksella. Se auttaa useimpia kissoja, mutta ei tee hengityksestä normaalia.
+Jos kissasi hengittää suu auki, vie se heti eläinlääkäriin.
+Silmät Kyynelet eivät pääse poistumaan
+Joka viidennen kissan silmät eivät samassa suomalaisessa kyselyssä vuotaneet koskaan. Muilla ne vuotivat ainakin joskus
+Hyvin litteissä kasvoissa kyynelkanava on mutkalla, joten kyynelet valuvat kasvoille.
+Osalle kissoista tulee silmään myös tumma laikku, joka on kuollutta kudosta. Se voi olla kivulias. Toisessa suomalaisessa kyselyssä laikku oli ollut 5 %:lla 378 persialaisesta ja exoticista. Ranskalaisen silmäklinikan potilaista se oli 26 %:lla litteäkasvoisista kissoista ja 4 %:lla muista. Laikku poistetaan leikkauksella, mutta se voi uusiutua.
+Siristelevä silmä tai tumma laikku on näytettävä eläinlääkärille vielä samana päivänä.
+Hampaat Leuassa on liian vähän tilaa
+Persialaisen kallo museossa.
+Joka neljäs kissa oli suomalaisen kyselyn mukaan tarvinnut hampaiden poistoa
+Kun 50 persialaisen ja exoticin hampaat röntgenkuvattiin, 36:lla oli purentavika ja 28:lla hampaat olivat ahtaasti. Useimmilla kissoista oli myös iensairaus. Muita rotuja ei ollut mukana vertailukohtana.
+Jos pureskelu näyttää vaikealta, vie kissasi suun tarkastukseen.
+Munuaiset Testaus on vähentänyt PKD:tä
+49 % persialaisista sairasti PKD:tä brittiläisessä tutkimuksessa vuodelta 2001. Kissoja oli 132, ja moni niistä oli tullut nimenomaan PKD-tarkastukseen
+PKD:ssä munuaisiin kasvaa hitaasti nesterakkuloita, kunnes munuaiset lopulta pettävät. Litteät kasvot eivät aiheuta sitä.
+DNA-testi tuli vuonna 2004, ja kasvattajat alkoivat käyttää sitä. Vuoden 2013 brittiläisissä potilastiedoissa PKD oli merkitty enää 0,7 %:lle persialaisista, vaikka osa tapauksista on voinut jäädä huomaamatta. Tauti ei ole kadonnut, eikä kukaan ole julkaissut lukua Suomesta.
+Yksi geenikopio riittää aiheuttamaan PKD:n. Kissalla, jolla on PKD, ei pitäisi teettää pentuja.
+Aivot Kun kallo on painunut sisään
+29/47 hyvin litteäkasvoisesta persialaisesta löytyi saksalaisessa tutkimuksessa laajentuneet aivojen nestetilat
+Tämä koskee kaikkein äärimmäisimpiä kasvoja, joista käytetään joskus nimeä ”peke-face”. Kun kasvot olivat vähemmän litteät, muutosta ei ollut yhdelläkään 45 persialaisesta.
+Hyvin litteäkasvoiset kissat oli kutsuttu mukaan pääosin kasvattajien yhdistysten kautta, joten tutkimuksesta ei selviä, kuinka yleistä tämä on koko rodussa. Osalla oireet olivat lieviä tai niitä ei ollut lainkaan.
+Vaisu kissa, joka ei reagoi, tai pentu, joka ei pysy jaloillaan, on vietävä eläinlääkäriin.
+Tyypillinen kuolinikä, Britannia
+13½ vuotta
+Luku perustuu 575 persialaisen potilastietoihin. Se on suunnilleen sama kuin muilla brittiläisillä kissoilla.
+Uudet rekisteröinnit Kissaliitossa 2025
+65
+42 persialaista ja 23 exoticia. Vuonna 2020 niitä oli 110. Muiden rekisterien kissat eivät ole mukana.
+Pennun rekisteröintiin vaadittava testi
+PKD
+Kummallakaan vanhemmalla ei saa olla tätä perinnöllistä munuaissairautta. Sääntö koskee vain Kissaliiton pentueita.
+Mikä exotic on
+Lyhytkarvainen persialainen
+Molemmat rodut arvostellaan saman rotumääritelmän mukaan.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Hallitus mainitsee lain perusteluissa liioitellun lyhyet kuonot, mutta ei aseta rajaa.
+Kissaliitto
+Kissaliiton tavoiteohjelma neuvoo jättämään pois jalostuksesta kissan, joka ei pysty hengittämään normaalisti nenän kautta. Se on neuvo, ei sääntö, eikä ohjelma kerro, kuinka litteät kasvot saavat olla.
+Vasta luonnos
+Uusi jalostusasetus kieltäisi käyttämästä jalostukseen kissoja, joilla on rakenteen takia jatkuvia hengitysvaikeuksia tai joiden sieraimet ovat liian ahtaat normaaliin hengitykseen. Myös tällaisen vian takia leikatut kissat jäisivät pois jalostuksesta. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Persialaisen ja exoticin kasvatuksen tavoiteohjelma ja sen kysely, 2022
+- Persialaisten ja exoticien kasvot, näyttelykissat Ruotsissa, 2021
+- Litteäkasvoisten kissojen silmäsairaudet ranskalaisella silmäklinikalla, 2025
+- Persialaisten ja exoticien hammasröntgenkuvat, 2018
+- Litteäkasvoisten persialaisten kallo ja aivot, 2017
+- Persialaisten terveys brittiläisissä potilastiedoissa, 2019
+- Litteäkasvoisten kissojen sierainleikkaus, pitkän ajan tulokset, 2026
+- Kissaliiton rekisteröintisäännöt, 2026
+- Alankomaiden hallituksen kirje haitallisesta jalostuksesta, 24.9.2026
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Itävalta: laki ja tuomioistuin
+- Flanderi, Belgia: rotukissakasvatuksen säännöt
+- Sveitsi: viranomaisohje
+- FIFe, kansainvälinen: kissajärjestö
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Bibazi (CC BY 4.0), Елизавета 211201 (CC BY-SA 3.0), Reba Spike (CC BY 2.0), SeleneYang (CC BY-SA 4.0), Lucas Setin (CC BY-SA 4.0), Chris Dodds (CC BY-SA 2.0), Spike Summers (CC BY 2.0), Jill Warner (CC BY-SA 2.0). Pikkukuvat muista roduista: Munchkin, Tasy Hong (CC0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Sfinx, Dmitry Makeev (CC BY-SA 4.0), Basset hound, patchattack (CC BY-SA 2.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Munchkin Scottish fold Sfinx Basset hound
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Mopsi: mitä litteät kasvot tekevät hengitykselle ja silmille
+
+URL: https://elainklinikkasaari.fi/rodut/mopsi.html
+Last updated: 2026-12-27
+
+## Mopsi: mitä litteät kasvot tekevät hengitykselle ja silmille
+
+### Vastauksemme: emme suosittele rotua
+
+Mopsissa ihastutaan litteisiin kasvoihin ja isoihin, pyöreisiin silmiin. Juuri kasvot ovat ongelma: ilmalle jää liian vähän tilaa, ja silmät vahingoittuvat helposti. Terveystutkimukset auttavat kasvattajia välttämään pahimmat tapaukset, mutta mikään tutkimus ei tee kuonosta pidempää.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Aikuisen koiran terveys on jo tiedossa, joten voit kysyä, miten se hengittää, näkee ja kävelee. Kysy suomalaisista löytöeläintaloista ja järjestöistä, jotka etsivät koirille uusia koteja.
+
+#### Tai pieni koira, jolla on normaali kuono
+
+Brittiläisessä aineistossa puolet borderterriereistä tuli yli 14 vuoden ikään. Niillä on omat perinnölliset ongelmansa, kuten jokaisella rodulla, joten pyydä vanhempien terveystulokset.
+
+#### Haluatko silti mopsin pennun?
+
+Kysy rotujärjestöltä hankkeesta, jossa rotuun tuodaan pidempikuonoisia retromopseja. Se hyväksyttiin helmikuussa 2026, joten tuloksia ei vielä ole. Hankkeen ulkopuolella myytäviltä retromopseilta puuttuvat sen terveystutkimukset.
+Mopsi. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä.
+- Molempien vanhempien hyväksytty hengitystesti Jos mopsin hengitysoireiden aste on 3, sen pentuja ei rekisteröidä. Asteen 2 mopsille kelpaa kumppaniksi vain asteen 0 mopsi.
+- Molempien vanhempien silmätutkimus Alle kaksi vuotta vanha. Ulkomaisella koiralla voi teettää pentueen tai kaksi ilman sitä.
+- Molempien vanhempien polvitutkimus Pyydä nähdä aste.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Molempien vanhempien hengitysoireiden aste 0 tai 1 BOAS-aste 0 tarkoittaa, ettei oireita ole. Asteessa 1 hengityksestä kuuluu jonkin verran ääntä, mutta se ei hidasta koiraa.
+- Hengitystesti viimeisten kahden vuoden ajalta Hengitysvaikeudet voivat alkaa myöhemmin elämässä, mutta vähintään kaksivuotiaana saatu suomalainen tulos ei vanhene koskaan.
+- Avoimet sieraimet, ei hengitysteiden leikkausta Leikkaus kätkee sen, miten koira hengitti ennen sitä.
+- Terveet silmäluomet ja kirkkaat silmät Kysy sisäänpäin kääntyvistä luomista ja runsaasta ruskeasta pigmentistä silmässä.
+- DNA-tulos aivosairaudesta nimeltä NME Testiä ei vaadita, joten kysy siitä itse. Kahta riskigeeniä kantavaa koiraa ei pitäisi parittaa keskenään.
+Tarkistettu 0/9 Katso tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta. Hyvät tulokset pienentävät riskiä, mutta pentu voi silti sairastua.
+
+#### Muissa maissa
+
+Mikään tarkistamamme maa ei kiellä mopsia, mutta useat rajaavat, mitä koiria saa käyttää jalostukseen tai viedä näyttelyyn.
+Alankomaat Laki ja tuomioistuin
+Koiraa ei saa käyttää jalostukseen, jos sen kuonon pituus on alle 30 % kallon pituudesta, jos se hengittää levossa äänekkäästi tai jos sen sieraimet ovat selvästi ahtaat. Piirre lasketaan mukaan, vaikka se olisi poistettu leikkauksella. Tammikuussa 2026 alioikeus piti voimassa 1 500 euron sakon, koska jalostukseen oli käytetty mopsia, joka ei täyttänyt näitä ehtoja.
+Tanska Laki
+Molempien vanhempien hengitysoireiden aste on määritettävä ennen astutusta. Koiraa, jonka aste on 2 tai 3 tai jonka hengitysteitä on leikattu, ei saa käyttää jalostukseen. Aste on voimassa kaksi vuotta.
+Ruotsi Kennelklubi ja laki
+Kennelklubi rekisteröi pennut vain, jos molempien vanhempien hengitysoireiden aste on määritetty, eikä se hyväksy asteita 2 ja 3. Laki kieltää käyttämästä narttua jalostukseen kahden keisarinleikkauksen jälkeen.
+Itävalta Laki ja tuomioistuin
+Eläimiä, jotka kärsivät jalostuksensa takia, ei saa viedä näyttelyyn. Kahdessa tapauksessa tuomioistuin piti voimassa sakot siitä, että näyttelyyn oli viety mopsi, jonka oli vaikea hengittää.
+Britannia Koiranäyttely
+Vuodesta 2026 lähtien mopsi, jonka hengitysoireiden aste on 2 tai 3, ei ole voinut osallistua Crufts-koiranäyttelyyn.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Mopsin kuorsausta ja äänekästä hengitystä pidetään usein normaalina. Ne ovat merkkejä ahtaista hengitysteistä, ja eläinlääkäri voi auttaa.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- ikenet ovat siniset tai harmaat, tai koira pyörtyy tai lyyhistyy
+- hengittää vaivalloisesti, varsinkin lämpimällä
+- silmä on pullahtanut ulos kuopastaan
+- siristää silmäänsä, tai silmä on punainen tai samea
+- saa kouristuskohtauksen, kiertää kehää tai painaa päätään seinää vasten
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- hengittää levossa äänekkäästi
+- väsyy lenkillä nopeasti tai heräilee öisin
+- yökkäilee tai oksentaa
+- takajalat ovat huterat, tai etutassujen kynnet kuluvat
+- virtsaa tai ulostetta karkaa
+- nenäpoimu punoittaa, on märkä tai haisee
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Joka päivä
+Katso molempia silmiä hyvässä valossa. Mopsin silmät eivät ole yhtä herkkätuntoiset kuin muiden koirien, joten haavauma ei välttämättä näytä vaivaavan koiraasi.
+Nenäpoimu
+Tarkista se usein ja pidä se puhtaana ja kuivana.
+Aina
+Pidä koirasi hoikkana, sillä ylipaino vaikeuttaa hengitystä. Mopsi lihoo helposti: brittiläisissä potilastiedoissa lihavuus oli merkitty 17 mopsille 100:sta ja muista koirista 7:lle 100:sta.
+Lämpimällä säällä
+Levätkää varjossa ja jättäkää liikunta viileämpään aikaan. Mopsi ylikuumenee helpommin kuin labradorinnoutaja.
+
+### Rodun ongelmat kohta kohdalta
+
+Hengitys Ilmalle on liian vähän tilaa
+Noin 30/100 mopsista kärsi kohtalaisista tai vakavista hengitysoireista suomalaisten jalostuskoirien hengitystesteissä
+Kallo on lyhyt, mutta nenän ja nielun pehmytkudokset vievät liikaa tilaa ja tukkivat osan hengitysteistä. Luku on jalostuskoirien testeistä, joten lemmikkimopseilla tilanne voi olla huonompi.
+Pienessä brittiläisessä tutkimuksessa vuodelta 2026 yksikään 51 lemmikkimopsista ei hengittänyt normaalisti. Mopsiristeytyksiä oli 99, ja niistä 98 hengitti normaalisti. Leikkaus voi helpottaa hengitystä, mutta ei tee hengitysteistä normaaleja.
+Pyydä eläinlääkäriä tutkimaan mopsisi hengitys, jos se on äänekästä levossa tai koira väsyy nopeasti.
+Silmät Isot silmät, heikko suoja
+55/1 015 mopsista sai silmän haavauman vuoden aikana, Englanti
+Osuus oli tutkituista roduista suurin. Mopsin silmät pullottavat matalista kuopistaan, joten ne vahingoittuvat helposti. Silmä voi jopa pullahtaa ulos kuopastaan, mutta kukaan ei ole laskenut, miten usein niin käy.
+Useimmille mopseille kertyy silmään myös ruskeaa pigmenttiä, yleensä vähän tai kohtalaisesti. Saksalaisissa silmätutkimuksissa 7 mopsilla 10:stä oli sisäänpäin kääntyvät silmäluomet.
+Jos koirasi siristää tai hankaa silmäänsä tai silmään tulee uusi ruskea laikku, vie se eläinlääkäriin vielä samana päivänä.
+Selkä Takajalat muuttuvat huteriksi
+7–31/100 ruotsalaisesta mopsista käveli omistajien mukaan epänormaalisti
+Vaihteluväli on suuri, koska vain neljäsosa omistajista vastasi. Useimmilla näistä koirista oireet viittasivat hermostoon. Selkäydin vaurioituu hitaasti, usein vasta vanhemmalla iällä, eikä siihen ole DNA-testiä.
+Lähes kaikilla mopseilla on joitakin epämuodostuneita nikamia. Niitä on myös normaalisti kävelevillä koirilla, joten pelkkä röntgenkuva ei kerro paljon.
+Tutkituta huterat takajalat ajoissa. Vaiva pahenee yleensä hitaasti.
+Aivot Nuorten koirien aivosairaus
+2–3 mopsia vuodessa sairastuu Suomessa NME:hen erään eläinsairaalan arvion mukaan
+NME on tulehdus, joka tuhoaa aivokudosta. Se ei johdu litteistä kasvoista, ja sitä on muillakin pienillä roduilla. Se alkaa usein yhden ja kahden vuoden iän välillä, vaatii elinikäistä hoitoa ja voi johtaa kuolemaan.
+Suomessa se vaikuttaa harvinaiselta: rotujärjestön kyselyssä oli mukana 239 mopsia, eikä yksikään omistaja ilmoittanut siitä.
+Jos mopsisi saa kouristuskohtauksen, ota heti yhteyttä eläinlääkäriin.
+Iho Poimu nenän päällä
+Noin 2/100 mopsista saa vuosittain ihopoimutulehduksen diagnoosin, Britannia
+Useimmiten tulehtuu iho nenän ja silmien ympärillä. Yksi todennäköinen syy on se, että kasvojen iho ei ole kutistunut kallon mukana.
+Poimu vaikuttaa myös silmiin. Brittiläisessä tutkimuksessa, jossa oli mukana monia rotuja, silmän haavaumia oli enemmän koirilla, joilla oli nenäpoimu.
+Jos poimu haisee tai punoittaa, varaa aika.
+Keskimääräinen kuolinikä, Suomi
+9 vuotta 7 kuukautta
+1 178 ilmoitettua kuolemaa. Britanniassa puolet mopseista tuli yli 11½ vuoden ikään. Se on lähellä sekarotuisten lukua, joka on 12 vuotta.
+Kennelliittoon rekisteröidyt uudet mopsit 2025
+71
+Vuonna 2021 niitä oli 198. Rekisteröimättömät koirat eivät ole luvussa mukana.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Hengitys, silmät ja polvet
+Molemmat vanhemmat on tutkittava, joitakin ulkomaisia koiria lukuun ottamatta. Selkärangan röntgenkuvausta ei vaadita.
+Harvinaisempia kuin muilla koirilla
+Sydämen sivuäänet
+Brittiläisten eläinklinikoiden potilastiedoissa mopseilla on myös vähemmän rasvapatteja ja aggressiivisuutta.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta todennäköisesti koituu jälkeläisille merkittävää haittaa. Se ei mainitse yhtään rotua nimeltä eikä aseta rajaa kuonon pituudelle.
+Kennelliitto
+Hengitysoireiden asteen rajat ovat olleet voimassa vuodesta 2026. Ne eivät ulotu rekisteröimättömiin koiriin.
+Vasta luonnos
+Uuden asetuksen mukaan eläinlääkärin olisi tutkittava koiran hengitys, sieraimet, silmät ja ihopoimut ennen jalostusta, jos sen kuono on alle kolmasosan kallon pituudesta. Se koskisi lähes jokaista mopsia, ja kierteisen hännän takia tarvittaisiin lisäksi selkärangan röntgenkuvaus. Asetus ei kieltäisi rotua. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Suomalaisten jalostuskoirien hengitystestit, 2024
+- Mopsien ja mopsiristeytysten vertailu, 2026
+- Brittiläisten mopsien terveys, 2022
+- Koirien silmän haavaumat Englannissa, 2017
+- Ruotsalaisten mopsien kävelyvaikeudet, 2018
+- Aivosairaus NME ja sen DNA-testi, 2024
+- Brittiläisten koirarotujen elinikä, 2024
+- Kennelliitto, KoiraNet: mopsien terveys ja kuolemat
+- Kennelliitto: mopsi, jalostussäännöt ja retromopsihanke
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Alankomaat: laki ja tuomioistuin
+- Tanska: laki
+- Ruotsi: kennelklubi ja laki
+- Itävalta: laki ja tuomioistuin
+- Britannia: koiranäyttely
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Dminnaar (CC BY 3.0), U3193000 (CC BY-SA 4.0), Rick Harris (CC BY-SA 2.0), Giliguori (CC BY-SA 4.0), Maddl79 (CC BY-SA 4.0), Canarian (CC BY-SA 4.0), ♥ellie♥ (CC BY 2.0), Ank Kumar (CC BY-SA 4.0). Pikkukuvat muista roduista: Cavalier kingcharlesinspanieli, Filip B (CC BY-SA 3.0), Mäyräkoira, Jens Dohrn (CC BY-SA 4.0), Englanninbulldoggi, Almonroth (CC BY-SA 3.0), Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Cavalier kingcharlesinspanieli Mäyräkoira Englanninbulldoggi Ranskanbulldoggi
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Scottish fold: mitä luppakorvat merkitsevät kissalle
+
+URL: https://elainklinikkasaari.fi/rodut/scottish-fold.html
+Last updated: 2026-12-27
+
+## Scottish fold: mitä luppakorvat merkitsevät kissalle
+
+### Vastauksemme: emme suosittele rotua
+
+Ongelma on luppakorvissa. Sama geeni vaurioittaa rustoa ja luuta, pääasiassa tassuissa, ranteissa, kintereissä ja hännässä. Sitä ei voi jalostaa pois, koska ilman geeniä korvat eivät taitu.
+
+#### Paras vaihtoehto: adoptoi kissa
+
+Tavallinen kotikissa on järkevä valinta. Brittiläisessä aineistossa sekarotuiset kissat elivät pidempään kuin rotukissat.
+
+#### Haluatko rotukissan?
+
+Valitse rotu, jolla on pystyt korvat ja normaalipituinen kuono, ja Kissaliiton kasvattaja, joka teettää pentujen vanhemmille terveystutkimukset.
+
+#### Jätä väliin suorakorvainenkin
+
+”Scottish straight” tulee samoista pentueista. Kun ostat sellaisen, maksat samalla uusien foldien kasvattamisesta.
+Scottish fold. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Kun valitset jonkin muun kissan
+
+#### Mitä suosittelemme
+
+Tämä on meidän neuvomme, ei lain vaatimus.
+- Pystyt korvat pennulla ja molemmilla vanhemmilla Ei ”scottish”-kissoja eikä foldeja suvussa.
+- Kissaliiton rekisterikirja Kissaliitto noudattaa kattojärjestönsä FIFen sääntöjä. Ne sulkevat pois kissat, joiden neljässä viimeisessä sukupolvessa on yksikin fold.
+- Rodun omat terveystutkimukset Kysy, mitä tutkimuksia rotu tarvitsee, ja katso molempien vanhempien tulokset.
+- Harkitsetko brittiläistä lyhytkarvaa? Pyydä nähdä vanhempien sydänultrien tulokset: tanskalaisessa tutkimuksessa sydänlihassairaus oli 28 kissalla 329:stä. Joissakin virallisissa luetteloissa rotu lasketaan myös litteäkasvoisiin.
+Tarkistettu 0/4 Haaveiletko silti luppakorvaisesta kissasta? Pyydämme: älä osta. Mikään testi, taipuisa häntä tai terveen näköinen vanhempi ei tee luppakorvaisesta pennusta turvallista valintaa.
+
+#### Scottish fold muissa maissa
+
+Useat maat ovat menneet pidemmälle kuin Suomi.
+Alankomaat Laki
+Kissan pitäminen on ollut 1.1.2026 lähtien kiellettyä, jos sillä on luppakorvat aiheuttava geeni. Maassa jo olleet kissat saavat jäädä, jos niiden sirutuspäivästä on todiste, mutta näyttelyyn niitä ei saa viedä. Jos fold tuodaan maahan, vaikka vain lomalle, tarvitaan todiste siitä, että se on syntynyt ja sirutettu ennen tuota päivää.
+Flanderi, Belgia Laki
+Foldeja ei ole saanut kasvattaa eikä myydä lokakuusta 2021 lähtien. Oman kissansa saa pitää, mutta sitä ei saa myydä eikä antaa pois.
+Itävalta Laki ja tuomioistuin
+Eläintä, jolla on näkyviä haitallisia jalostuspiirteitä, ei saa hankkia eikä tuoda maahan. Vuonna 2026 alueellinen tuomioistuin määräsi 80 euron sakon henkilölle, joka oli ottanut foldin pennun vastaan lahjana.
+Norja Elintarvikeviranomainen
+Kissaa, jolla on geenistä kaksi kopiota, ei saa koskaan käyttää jalostukseen. Muukin foldien kasvattaminen on laitonta, ellei kasvattaja pysty osoittamaan asiakirjoilla, että pennut ovat terveitä.
+Skotlanti Viranomaisohje
+Foldien kasvattaminen rikkoisi todennäköisesti kasvattajan luvan ehtoja.
+Euroopan unioni Laki, ei vielä käytössä
+Kissoja, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Useimmille ostajille asiasta ei ole koskaan kerrottu. Geenin haitat vaihtelevat kissasta toiseen, eikä osalla näy oireita koskaan. Tavoite on, että omalla kissallasi on hyvä olla.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- ei pääse ylös tai ei suostu kävelemään
+- parahtaa kivusta, kun siihen koskee tai sen nostaa syliin
+- on lakannut syömästä
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- tekee aiempaa pienempiä hyppyjä tai epäröi ennen hyppyä
+- liikkuu kankeasti
+- tekee tarpeitaan hiekkalaatikon ohi tai pääsee laatikkoon vaivoin
+- peseytyy aiempaa vähemmän, tai turkki on takussa
+- piileskelee, nukkuu aiempaa enemmän tai ei pidä käsittelystä
+- on saanut kovan kyhmyn tai turvotusta kintereiden seudulle
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Nyt
+Varaa ensimmäinen tarkastus, vaikka nuori foldisi vaikuttaisi terveeltä. Käy sen jälkeen vähintään kerran vuodessa.
+Kotona
+Matalat makuupaikat tai askelmat, matalareunainen hiekkalaatikko, korotetut ruokakupit ja matot liukkaille lattioille.
+Joka kuukausi
+Seuraa, miten kissasi juoksee, hyppää ylös, hyppää alas, nousee portaita, laskeutuu portaita ja jahtaa lelua. Onko jokin muuttunut?
+Aina
+Älä koskaan teetä foldilla pentuja, oli kumppani mikä tahansa. Kun leikkautat kissasi, asia on hoidettu.
+Oletko viemässä kissaasi Alankomaihin, vaikka vain lomalle? Tarvitset todisteen siitä, että se on syntynyt ja sirutettu ennen 1.1.2026.
+
+### Rodun ongelmat kohta kohdalta
+
+Korvat Taittunut korva on sairauden merkki
+85/85 luppakorvaisesta kissasta kantoi geeniä yhdessä tutkimuksessa
+Yksi geeni tekee kaksi asiaa. Se taittaa korvan ja häiritsee sitä, miten rusto muuttuu luuksi.
+Kasvattajat parittavat foldit suorakorvaisten kissojen kanssa, jotta sairauden pahin muoto vältettäisiin. Geeniä se ei poista: jos pennulla on luppakorvat, sillä on geeni.
+Mikään geenitesti ei tee luppakorvaisesta pennusta turvallista ostosta.
+Nivelet Tassut, ranteet ja kintereet
+Noin 30/100 luppakorvaisesta kissasta sairastaa nivelsairautta, jonka eläinlääkäri pystyy toteamaan, arvioivat hollantilaiset asiantuntijat
+Nivelten ympärille kasvaa uutta luuta, ja ne jäykistyvät hitaasti. Kukaan ei voi ennustaa, kuinka pahaksi tauti juuri tietyllä pennulla kehittyy.
+Todellinen luku on epävarma: asiantuntijoiden oma haarukka on 10–50 kissaa 100:sta. Australialaisten klinikoiden potilastiedoissa sairaita oli vain noin 1 kissa 100:sta, osittain siksi, että kissan kipu jää helposti huomaamatta.
+Ensimmäiset oireet voivat tulla jo ennen kuin kissa täyttää vuoden.
+Häntä Lyhyt, jäykkä häntä on varoitus
+Joillakin foldeilla on lyhyt ja paksu häntä, joka ei taivu. Silloin sairaus on vaurioittanut hännän luita.
+Taipuisa häntä ei sulje sairautta pois. Kintereet voivat olla kipeät, vaikka häntä olisi normaali.
+Jos häntä on jäykkä, vie kissasi tutkittavaksi. Muutokset näkyvät röntgenkuvassa.
+Kipu Kissa peittelee kipuaan
+6 kysymystä kotona mietittäväksi: juoksu, hyppy ylös, hyppy alas, portaat ylös, portaat alas, jahtaaminen
+Useimmat nivelkipuiset kissat eivät onnu. Ne hyppivät ja peseytyvät vähemmän ja nukkuvat enemmän, joten kipu näyttää laiskuudelta tai vanhenemiselta.
+Yhdessä kissojen nivelrikkoa koskevassa tutkimuksessa nämä kuusi kysymystä paljastivat noin puolet sairaista kissoista. Jos jokin niistä on muuttunut, eläinlääkärissä kannattaa käydä. Vaikka mikään ei olisi muuttunut, sairaus on silti mahdollinen.
+Parannuskeinoa ei ole, mutta pitkäaikainen kivunlievitys auttaa monia kissoja, kun ne käyvät säännöllisesti kontrollissa.
+Sydän Sydänsairauksia on tavallista enemmän
+2,2 % ja 1,2 % vakuutetuista foldeista ja kaikista vakuutetuista kissoista sairasti Japanissa sydänlihassairautta, josta haettiin korvausta
+Luvut ovat japanilaiselta lemmikkivakuutusyhtiöltä. Ne kertovat yhteydestä, eivät syystä, ja yhtiö laskee foldeihin myös suorakorvaiset scottish-kissat.
+Jos kissa hengittää levossa nopeasti tai suu auki, vie se heti eläinlääkäriin.
+Ensimmäinen tunnettu kissa
+Susie, 1961
+Valkoinen maatilan kissa, jonka paimen löysi Skotlannissa.
+Milloin korvat taittuvat
+3–4 viikon iässä
+Jokainen pentu syntyy suorakorvaisena.
+Uudet rekisteröinnit Kissaliitossa
+Ei yhtään
+Suomen Kissaliitto ei hyväksy rotua.
+Hoito
+Kivunlievitys
+Parannuskeinoa ei ole, mutta kipua voidaan lievittää, myös pitkäaikaisesti.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse yhtään rotua nimeltä.
+Rekisterit
+Kissaliitto ei rekisteröi foldeja eikä ota niitä näyttelyihin, eikä kauppapaikka Tori salli niiden myymistä. Kaksi muuta kissajärjestöä, WCF ja CFA, joilla on yhdistyksiä Suomessa, rekisteröi niitä yhä.
+Vasta luonnos
+Uusi jalostusasetus kieltäisi käyttämästä jalostukseen luppakorvaisia kissoja. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Luppakorvat aiheuttava geeni, 2022
+- Alankomaiden riskinarviointitoimisto BuRO: koirien ja kissojen haitalliset piirteet, 2026
+- Australialaisten klinikoiden potilastiedot, 2023
+- International Cat Care: scottish foldin nivelsairaus
+- Omistajan tarkistuslista kissan nivelrikon tunnistamiseen, 2020
+- Brittiläisen lyhytkarvan sydänsairaudet, 2011
+- Kissaliiton rekisteröintisäännöt, 2026
+- Tori.fi: kissojen myynnin säännöt
+- Luppakorvaisten kissojen pitokielto Alankomaissa
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Flanderi, Belgia: laki
+- Itävalta: laki ja tuomioistuin
+- Norja: elintarvikeviranomainen
+- Skotlanti: viranomaisohje
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Nickolas Titkov (CC BY-SA 2.0), Sofia Lucas (CC BY-SA 4.0), Mihai Matei (CC BY-SA 3.0), Marija Yurlagina (CC BY 4.0), Oksana Sorochan (CC BY-SA 2.0), Hiroaki Kikuchi (CC BY-SA 4.0), Revolution will (CC BY-SA 3.0), Vladimir Pustovit (CC BY 2.0). Pikkukuvat muista roduista: Sfinx, Dmitry Makeev (CC BY-SA 4.0), Munchkin, Tasy Hong (CC0), Persialainen ja exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Basset hound, patchattack (CC BY-SA 2.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Sfinx Munchkin Persialainen ja exotic Basset hound
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Sfinx: mitä paljas iho merkitsee kissalle
+
+URL: https://elainklinikkasaari.fi/rodut/sfinx.html
+Last updated: 2026-12-27
+
+## Sfinx: mitä paljas iho merkitsee kissalle
+
+### Vastauksemme: emme suosittele rotua
+
+Karvattomuus on rodun koko idea, ja se on myös sen ongelma. Paljas iho tarvitsee hoitoa koko kissan elämän ajan, ja viikset ovat usein lyhyet tai katkeilleet tai puuttuvat kokonaan. Myös sydänsairaudet ovat yleisiä. Sanomme samaa muistakin karvattomista kissoista, kuten don sphynxistä, peterbaldista ja bambinosta.
+
+#### Paras vaihtoehto: adoptoi kissa
+
+Eläinsuojelujärjestö SEY sanoo samaa: tarjoa koti ensin kissalle, jolla sitä ei ole.
+
+#### Haluatko rotukissan?
+
+Valitse rotu, jolla on normaali turkki ja viikset, ja kysy, mitä terveystutkimuksia se tarvitsee, sillä jokaisella rodulla on omat ongelmansa. Devon rex ei ratkaise asiaa: sen viikset ovat usein taipuneet, ja sen iho on altis hiivalle.
+
+#### Haluatko silti pennun?
+
+Silloin tärkeintä on vanhempien sydän. Käytä alla olevaa listaa. Jätä väliin risteytykset, kuten bambino, elf ja dwelf, joilla on paljaan ihon lisäksi lyhyet jalat tai kaartuvat korvat.
+Sfinx. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Kissaliitto vaatii
+
+Kissaliitto vaatii nämä ennen kuin se rekisteröi pentueen. Ne ovat liiton omia sääntöjä, eivät laki, eivätkä ne koske pentuja, jotka myydään ilman sen rekisterikirjaa.
+- Molempien vanhempien normaali sydänultra Ultran tekee ennen astutusta eläinlääkäri, joka on perehtynyt sydänsairauksiin. Ultra on voimassa 12 kuukautta, mutta vain 6 kuukautta, jos kissa oli alle vuoden ikäinen.
+- Viikset molemmilla vanhemmilla Kissaliitossa jalostukseen ei saa käyttää kissoja, joilla ei ole viiksiä.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Suvun sydänsairaudet ja iät Kysy, kuinka vanhoja vanhemmat ja isovanhemmat ovat. Sydänsairaus tulee usein esiin vasta myöhemmin, vaikka nuorena tehty ultra olisi ollut normaali. Siksi vanhemmalla iällä uusitut ultrat kertovat enemmän.
+- CMS:n DNA-tulokset CMS on perinnöllinen lihasheikkous. Testiä vain suositellaan, joten kysy siitä itse.
+- Kissaliiton rekisterikirja Tarkista pentu ja sen vanhemmat Omakissa-palvelusta. Älä osta karvatonta ”kotikissaa” ilman papereita.
+Tarkistettu 0/5 Älä luota ”sydängeenitestiin”. Yhdenkään ei ole osoitettu toimivan sfinxillä. Eikä mikään sydänultra anna kissalle turkkia takaisin.
+
+#### Muissa maissa
+
+Vain Alankomaissa karvattomien kissojen pitäminen on kielletty.
+Alankomaat Laki
+Kissan pitäminen on ollut 1.1.2026 lähtien kiellettyä, jos siltä puuttuu pysyvästi toimiva turkki tai viikset. Maassa jo olleet kissat saavat jäädä, jos niiden sirutuspäivästä on todiste, mutta näyttelyyn niitä ei saa viedä. Jos kissa tuodaan maahan, vaikka vain lomalle, tarvitaan todiste siitä, että se on syntynyt ja sirutettu ennen tuota päivää.
+Saksa Tuomioistuin
+Huhtikuussa 2026 tuomioistuin piti voimassa määräyksen leikkauttaa kaksi jalostuskissaa, joilla ei ollut toimivia viiksiä. Kyse oli väliaikaisesta päätöksestä, joka koski näitä kahta kissaa, ei rotua.
+Itävalta Tuomioistuin
+Tuomioistuimet ovat pitäneet voimassa sakkoja yksittäisissä tapauksissa, joissa sfinxin viikset puuttuivat tai olivat surkastuneet. Muita rangaistuksia on alennettu tai kumottu.
+Sveitsi Viranomaisohje
+Karvattomia kissoja, joiden viikset ovat surkastuneet tai puuttuvat, ei saa viedä näyttelyyn.
+Skotlanti Viranomaisohje
+Luvan saaneille kissankasvattajille tarkoitetussa ohjeessa luetellaan karvattomien kissojen ongelmat, mutta niiden kasvattamista ei mainita todennäköisenä lupaehtojen rikkomisena.
+Euroopan unioni Laki, ei vielä käytössä
+Kissoja, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Moni omistaja rakastaa näitä kissoja ja pitää niistä hyvää huolta. Aloita sydämestä, sillä sydänsairaus on usein oireeton. Iho tarvitsee säännöllisesti pientä hoitoa.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- hengittää levossa nopeasti tai vaivalloisesti
+- pyörtyy tai lyyhistyy
+- jalat heikkenevät äkillisesti tai halvaantuvat
+- piiloutuu eikä suostu syömään
+- siristää silmäänsä, tai silmä on kipeä tai siinä on uusi tumma laikku
+- on leikkaamaton naaras, joka on väsynyt, ei syö tai vuotaa emättimestä
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- ei ole koskaan käynyt sydänultrassa
+- raapii itseään, tai iho punoittaa tai on näppyläinen
+- vaaleassa ihossa on rupia tai haavaumia
+- alaluomi kääntyy sisäänpäin
+- on pentu, joka on heikko tai yskii syödessään
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Kerran tai kaksi kuussa
+Suunnilleen näin usein useimmat sfinxit tarvitsevat pesun. Iho ei tarvitse öljyä.
+Säännöllisesti
+Tarkista korvat, kynnet ja kynsivallit ja puhdista niistä tumma, rasvainen lika.
+Auringossa ja kylmässä
+Järjestä varjopaikka ja pidä kissasi poissa kovasta auringosta. Pidä se lämpimänä ulkona ja kylmissä huoneissa.
+Jos kissallasi on sydämen vajaatoiminta
+Laske, montako kertaa se hengittää minuutissa nukkuessaan. Tavoite on alle 30. Jos luku on suurempi, soita eläinlääkärillesi.
+Oletko viemässä kissaasi Alankomaihin, vaikka vain lomalle? Tarvitset todisteen siitä, että se on syntynyt ja sirutettu ennen 1.1.2026.
+
+### Rodun ongelmat kohta kohdalta
+
+Sydän Sydänsairaus alkaa ilman oireita
+Noin 8/100 sfinxistä kärsi sydänongelmista suomalaisessa omistajakyselyssä
+Vain harva suomalainen lemmikkisfinx käy koskaan sydänultrassa, joten todellinen osuus voi olla suurempi. Tutkimuksissa, joissa kissat ultrattiin, sydänlihassairaus HCM löytyi noin yhdeltä kahdestatoista nuoresta sfinxistä ja keski-ikään mennessä jopa kahdelta viidestä. Suurin luku on kissoista, jotka olivat enimmäkseen sukua toisilleen.
+HCM:ssä sydämen seinämä kasvaa liian paksuksi. Karvattomuus ei aiheuta sitä. Hoidolla sairautta voidaan hallita, mutta ei parantaa.
+Yksi normaali ultra ei takaa, ettei HCM tule myöhemmin. Kysy meiltä, milloin ultra kannattaa uusia.
+Iho Iho ilman turkkia
+26/32 sfinxistä kantoi ihollaan hiivaa ruotsalaisessa tutkimuksessa
+Tutkimuksen kymmenestä tavallisesta kissasta hiivaa ei ollut yhdelläkään. Hiiva iholla ei vielä tarkoita, että kissa on sairas: 32 sfinxistä 5:llä iho oli rasvainen ja huonossa kunnossa.
+Kynsivalleihin, kainaloihin ja nivusiin ja joskus myös korviin kertyy tummaa, rasvaista likaa.
+Punainen, kutiava tai näppyläinen iho ei ole normaalia edes sfinxillä.
+Viikset Viikset ovat aistinelin
+Viiksien avulla eläin löytää tiensä pimeässä, saalistaa ja kohtaa muita. Osalla sfinxeistä on normaalit viikset, mutta kukaan ei ole laskenut, kuinka monella ei ole.
+Kukaan ei ole mitannut sitäkään, kuinka paljon viiksien puute haittaa lemmikkikissaa. Suomalaisen kasvatuksen tavoiteohjelman mukaan kissat eivät kärsi siitä. Eläinsuojelujärjestöt ovat eri mieltä.
+Älä leikkaa viiksiä, joita kissallasi on, vaikka ne olisivat taipuneet tai katkeilleet.
+Silmät Tummat laikut silmässä
+8-kertainen riski saada silmään tumma laikku kuollutta kudosta verrattuna israelilaisen silmäklinikan muihin kissoihin
+Nämä kissat olivat yhden klinikan potilaita, joten luku ei kerro, kuinka yleinen vaiva on kotioloissa. Myös sisäänpäin kääntyvät alaluomet olivat tavallista yleisempiä.
+Laikku voidaan poistaa. Se uusiutui 19 %:ssa sfinxien silmistä ja 6 %:ssa muiden kissojen silmistä.
+Uusi tumma laikku tai siristelevä silmä on näytettävä eläinlääkärille vielä samana päivänä.
+Kohtu Kohtutulehdukset
+Ruotsalaisessa vakuutusaineistossa vuosilta 1999–2006 sfinxeillä oli määräänsä nähden enemmän kohtutulehduksia kuin millään muulla rodulla. Vakuutettujen sfinxien määrää ei tiedetä, joten tarkka luku on epävarma.
+Jos naaraskissaasi ei ole tarkoitus käyttää jalostukseen, leikkauta se.
+Elinajanodote, Britannia
+6,7 vuotta
+Sekarotuisilla kissoilla se oli 11,9 vuotta. Sfinxin luku perustuu vain 18 kuolemaan, joten se on hyvin epävarma.
+Uudet rekisteröinnit Kissaliitossa 2025
+84
+Edellisvuonna niitä oli 123. Muualla rekisteröidyt pennut eivät ole mukana.
+Pennun rekisteröintiin vaadittava tutkimus
+Sydänultra
+Molempien vanhempien tuloksen on oltava normaali. Sääntö koskee vain Kissaliiton pentueita.
+Sopiiko allergiselle?
+Ei
+Suomalaisen rotuyhdistyksen mukaan osa ihmisistä saa karvattomasta kissasta enemmän oireita kuin turkillisesta.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse karvattomia kissoja eikä viiksiä.
+Kissaliitto
+Kissaliiton säännöt sydänultrasta ja viiksistä eivät sido kasvattajia, jotka rekisteröivät pentunsa muualle. Sen kattojärjestö FIFe vaatii 1.1.2027 alkaen, että ultran tekee hyväksytty sydäneläinlääkäri eli kardiologi.
+Vasta luonnos
+Uuden jalostusasetuksen luonnoksessa ei ole kohtaa karvattomista kissoista eikä viiksistä. Asetus kieltäisi käyttämästä jalostukseen kissoja, jotka tarvitsevat jatkuvaa lääkitystä perinnölliseen sairauteen, sekä eläimiä, jotka eivät piirteidensä takia pysty käyttämään aistejaan normaalisti. Luonnosta voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Kissarotujen terveys Suomessa, omistajakysely, 2016
+- Nuorten sfinxien sydänultrat Thaimaassa, 2026
+- Sfinxien sydänultrat Uudessa-Seelannissa, 2024
+- Hiiva sfinxien iholla Ruotsissa, 2009
+- Sfinxien silmäsairaudet, 2022
+- Brittiläisten kissarotujen elinajanodote, 2024
+- Suomalainen sfinxien rotuyhdistys: ihon, korvien ja kynsien hoito
+- Kissaliiton rekisteröintisäännöt, 2026
+- Alankomaiden säännöt eläinten pidosta, 3.33 artikla
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Alankomaat: laki
+- Saksa: tuomioistuin
+- Itävalta: tuomioistuin
+- Sveitsi: viranomaisohje
+- Skotlanti: viranomaisohje
+- Euroopan unioni: laki, ei vielä käytössä
+Kuvat: Dmitry Makeev, 2, 3, 4, 5 (CC BY-SA 4.0), KolorowyMisiu (CC BY-SA 4.0), Erin Hennessy (CC BY-SA 3.0), Sunny Ripert (CC BY-SA 2.0). Pikkukuvat muista roduista: Munchkin, Tasy Hong (CC0), Persialainen ja exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Munchkin Persialainen ja exotic Scottish fold Basset hound
+Kaikki 11 rotua
+Soita Varaa aika
+
+---
+
+# Welsh corgi: tunne terveysongelmat ennen kuin valitset
+
+URL: https://elainklinikkasaari.fi/rodut/welsh-corgi.html
+Last updated: 2026-12-27
+
+## Welsh corgi: tunne terveysongelmat ennen kuin valitset
+
+### Vastauksemme: emme suosittele kumpaakaan rotua
+
+Corgissa ihastutaan lyhyisiin jalkoihin ja tanakkaan vartaloon, ja moni corgi elää pitkään. Mutta lähes jokaisella testatulla corgilla on geeni, joka saa selän välilevyt rappeutumaan varhain. Cardigan kärsii siitä paljon pahemmin kuin pembroke.
+
+#### Paras vaihtoehto: adoptoi aikuinen koira
+
+Valitse mieluiten koira, joka asuu jo Suomessa. Ulkomailta tuotu koira voi kantaa tartuntatauteja.
+
+#### Tai valitse normaalipituiset jalat
+
+Shetlanninlammaskoira on valpas paimenkoira, joka elää tyypillisesti suunnilleen yhtä pitkään. Välilevygeeniä ei löytynyt niiltä harvoilta, jotka testattiin. Rodun heikko kohta on merleväri eli marmorikuvioinen turkki, joten tarkista, etteivät molemmat vanhemmat ole merlevärisiä.
+
+#### Haluatko silti corgin pennun?
+
+Valitse Kennelliittoon rekisteröity pentue. Liiton säännöt estävät kaksi riskialtista yhdistelmää: kaksi merleväristä cardigania ja kaksi pembrokea, jotka ovat syntyneet töpöhäntäisinä.
+Welsh corgi. Eläinklinikka Saari, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ota tämä lista mukaan kasvattajalle
+
+#### Suomessa vaaditaan
+
+Kennelliitto vaatii nämä tutkimukset ennen kuin se rekisteröi pentueen. Vaatimus on liiton sääntö, ei laki, eikä se koske pentuja, jotka myydään rekisteröimättöminä. Joillekin ulkomaisille koirille tehdään poikkeus.
+- Molempien vanhempien selkäkuvaus 1.1.2027 alkaen pembrokea, jolla on vähintään viisi kalkkeutunutta (kovettunutta) välilevyä, ei voi käyttää jalostukseen. Cardigan, jolla niitä on yhtä monta, tarvitsee kumppanin, jolla niitä on enintään kaksi.
+- Molempien vanhempien lonkka- ja kyynärkuvaus Jos vanhemman tulos on huono, kumppanin tuloksen on oltava hyvä.
+- Molempien vanhempien silmätodistus Astutushetkellä alle kaksi vuotta vanha.
+- Ei kahden töpöhäntäisen pembroken eikä kahden merlevärisen cardiganin yhdistelmää Tällaisten parien pentuja ei rekisteröidä. Merle on marmorikuvioinen turkin väri.
+- Mikrosiru ja merkintä valtakunnallisessa koirarekisterissä Molempien on oltava kunnossa ennen kuin haet pennun kotiin. Tämä koskee jokaista koiraa, oli sillä rekisterikirja tai ei.
+
+#### Suosittelemme lisäksi
+
+Nämä menevät pidemmälle kuin Suomen säännöt.
+- Molemmilla vanhemmilla selkäkuvauksen tulos IDD0 tai IDD1 Se tarkoittaa enintään kahta kalkkeutunutta välilevyä. Vuonna 2025 cardiganien 44 pentueesta 14:llä oli vanhempi, jolla tiedettiin jo olevan niitä vähintään viisi.
+- Ei lonkkien astetta D tai E, kyynärnivelten aste INC0 tai INC1 Lonkkien aste on A tai B noin 12 kuvatulla cardiganilla 100:sta ja 23 kuvatulla pembrokella 100:sta. C on lievä aste, joka ei yleensä aiheuta oireita.
+- Suvun selkäkivut, halvaantumiset ja selkäleikkaukset Kysy vanhemmista, isovanhemmista ja pentuesisaruksista.
+- Pembroke: töpöhäntägeenin testi molemmilta vanhemmilta Koira voi kantaa geeniä, vaikka sen häntä näyttäisi lähes normaalilta.
+- Cardigan: merlegeenin testi kolmiväriseltä vanhemmalta Kolmivärisellä koiralla merle voi olla piilossa.
+- Ulkomaisen vanhemman tulokset sen kotimaasta Sillä voi teettää pentueen tai kaksi ilman suomalaisia tutkimuksia.
+Tarkistettu 0/11 Katso tulokset KoiraNetistä, Kennelliiton avoimesta tietokannasta, ennen kuin maksat mitään. Kysy kalkkeutuneiden välilevyjen tarkkaa lukumäärää, älä pelkästään astetta.
+
+#### Muissa maissa
+
+Emme löytäneet Euroopasta maata, jonka laissa corgi mainittaisiin nimeltä.
+Ruotsi Kennelklubi
+Kahden merlevärisen cardiganin pentuja ei rekisteröidä. Kahden luonnostaan töpöhäntäisen pembroken pennut rekisteröidään, mutta rotujärjestö pyytää kasvattajia olemaan varovaisia tällaisten parien kanssa.
+Britannia Kennelklubi
+Kahden merlevärisen vanhemman pentuja ei rekisteröidä. Luonnollinen töpöhäntä on merkitty pembroken rekisterikirjaan vuodesta 2008 lähtien.
+Sveitsi Laki
+Koiran hännän typistäminen on kielletty, ja kiellettyä on myös tuoda maahan koira, jonka häntä on typistetty. Jos koira on syntynyt töpöhäntäisenä, omistajan on ilmoitettava siitä.
+Alankomaat Viranomaisen lausunto
+Vuonna 2026 elintarviketurvallisuusviranomaisen riskinarviointitoimisto nimesi perinnölliset lyhyet jalat yhdeksi koirien yhdeksästä haitallisesta piirteestä ja luetteli molemmat corgit. Se neuvoi myös harkitsemaan kieltoa parittaa kahta merleväristä koiraa keskenään.
+Tanska Laki
+Laki, jonka mukaan selkäkuvaus on mäyräkoirille pakollinen, ei koske corgeja.
+Euroopan unioni Laki, ei vielä käytössä
+Koiria, joilla on liioiteltuja piirteitä, ei saa 31.8.2028 alkaen ottaa näyttelyihin, eivätkä kasvattajat saa käyttää niitä jalostukseen 1.7.2030 alkaen. Vielä ei ole määritelty, mikä on liioiteltua. Säännöt tulevat koskemaan myös Suomea.
+
+### Tämä ei ole sinun syytäsi
+
+Moni corgi elää pitkään, ja useimmilla pembrokeilla kalkkeutuneita välilevyjä on vain vähän. Jos koira saa välilevytyrän, se useimmiten toipuu.
+
+#### Soita eläinlääkärille heti, myös yöllä
+
+- ei pysty kävelemään tai laahaa takajalkojaan
+- alkaa äkillisesti horjua takajaloillaan
+- vinkaisee, kun sen nostaa, tai seisoo selkä köyryssä: eläinlääkäriin vielä samana päivänä
+- ei pysty pidättämään virtsaansa
+- siristää kipeää silmäänsä
+- ponnistelee, mutta virtsaa ei tule
+(06) 321 7300 Ma–pe klo 7:45–17:00. Muina aikoina soita päivystävälle eläinlääkärille, 0600 399 299.
+
+#### Varaa aika
+
+- ei halua hypätä, nousta portaita tai lähteä lenkille
+- pomppii kuin jänis tai nousee levon jälkeen vaivalloisesti
+- ontuu pentuna etujalkaansa
+- heikkenee vanhana hitaasti takajaloistaan
+- virtsaa usein, tai virtsassa on verta
+- on merlevärinen cardigan ja kuulee tai näkee huonosti
+Varaa aika
+
+### Pienet tavat, joista on eniten apua
+
+Aina
+Pidä koirasi hoikkana. Ylipaino lisää välilevytyrän riskiä ja pahentaa kipeitä lonkkia.
+Joka päivä
+Liikuta koiraasi säännöllisesti. Hyvät lihakset tukevat selkää ja niveliä.
+Jos selkä on kipeä
+Anna koirasi levätä ja vie se tutkittavaksi, vaikka kipu vaikuttaisi lievältä.
+Kun koirasi vanhenee
+Katso, miten se nousee ylös ja kävelee. Jäykkyyden panee helposti iän piikkiin, mutta syynä voivat olla kipeät lonkat.
+
+### Rodun ongelmat kohta kohdalta
+
+Pitkähäntäinen pembroke.
+Selkä Välilevyt vanhenevat liian varhain
+Noin 25/100 Suomessa selkäkuvatusta cardiganista löytyi vähintään viisi kalkkeutunutta välilevyä
+Pembrokeilla osuus oli alle 2 koiraa 100:sta. Kalkkeutunut välilevy on kovettunut. Se voi revetä ja painaa selkäydintä, mikä aiheuttaa kipua ja joskus halvaantumisen. Taustalla oleva geeni lyhentää myös jalkoja hieman, mutta lyhyet jalat eivät ole vaivan syy.
+Cardiganit, joiden kuolinsyyksi ilmoitettiin selkäsairaus, elivät keskimäärin kahdeksan vuotta. Vanhuuteen kuolleet elivät lähes 14 vuotta. Lepo tai leikkaus auttaa useimpia koiria, mutta välilevytyrä voi uusiutua.
+Ennen halvaantumista selkä on usein lievästi kipeä. Älä jää odottamaan, että kipu menee ohi.
+Lonkat Huonot lonkat röntgenkuvassa
+Noin 50/100 Suomessa lonkkakuvatusta cardiganista löytyi kohtalainen tai vakava lonkkaniveldysplasia
+Pembrokeilla osuus oli noin 35 koiraa 100:sta. Lonkkaniveldysplasia tarkoittaa, että lonkkanivel on löysä tai huonosti muotoutunut.
+Paljon harvempi koira kuitenkin kärsii siitä. Suomen rotujärjestön kyselyissä noin joka kahdeksas omistaja oli nähnyt merkkejä kipeistä lonkista. Yhdysvalloissa tutkittiin 399 pembrokea, ja noin 7 koiralla 100:sta oli nivelrikkoa lonkissa.
+Jos koirasi lonkat ovat kipeät, pelkkä ylipainon pudottaminen voi riittää lievittämään oireita.
+Häntä Pembroken töpöhäntägeeni
+Pitkähäntäinen pembroke.
+2 geenikopiota eli yksi kummaltakin vanhemmalta voi tappaa pennun jo ennen syntymää tai jättää sen vaikeasti epämuodostuneeksi
+Osa pembrokeista syntyy töpöhäntäisinä. Koira, jolla on geenistä yksi kopio, voi yleensä hyvin: norjalaisessa tutkimuksessa kuvattiin 19 tällaista aikuista koiraa, eikä yhdenkään selkärangasta löytynyt synnynnäistä vikaa.
+Vaara syntyy, kun molemmat vanhemmat kantavat geeniä. Samassa tutkimuksessa kahdella pennulla oli kaksi kopiota. Ne syntyivät ilman peräaukkoa, ja niiden selkärangassa oli useita vikoja.
+Älä koskaan parita kahta töpöhäntäistä pembrokea keskenään.
+Kuulo Kun molemmat vanhemmat ovat merlevärisiä
+Noin 25/100 koirasta oli kuuro toisesta tai molemmista korvistaan, kun merlegeeni oli tullut kummaltakin vanhemmalta
+Tämä koskee cardiganeja, jotka voivat olla merlevärisiä. Kun geeni tuli vain toiselta vanhemmalta, osuus oli alle 4 koiraa 100:sta. Tutkimuksessa oli 153 merleväristä koiraa useista roduista, joten pelkistä corgeista ei ole lukua.
+Koirilla, joilla on kaksi kopiota, on kuvattu myös silmävikoja.
+Jos pentu on korvien seudulta hyvin valkoinen, sen kuulo pitäisi tutkia ennen kuin se muuttaa uuteen kotiin.
+Hermosto Ikääntyvä pembroke heikkenee hitaasti
+8 vuotta tai enemmän on tavallinen ikä, kun ensimmäiset oireet ilmaantuvat
+Degeneratiivinen myelopatia tuhoaa hitaasti selkäydintä. Se ei satu, mutta takajalat heikkenevät kuukausien tai vuosien aikana, eikä parannuskeinoa ole. Sairaus on perinnöllinen, eikä se johdu lyhyistä jaloista.
+Yhdysvaltalaisessa geenitietokannassa yli puolella pembrokeista oli riskigeenit, mutta vain harva sairastuu. Yhdessä yhdysvaltalaisessa eläinsairaalassa tauti oli alle 1 pembrokella 100:sta.
+Välilevytyrä sattuu yleensä ja tulee usein äkillisesti. Eläinlääkäri osaa erottaa nämä kaksi toisistaan.
+Keskimääräinen kuolinikä, Suomi
+Noin 10 vuotta
+Pembroke 10 vuotta 6 kuukautta, cardigan 10 vuotta 3 kuukautta. Luvut ovat omistajien ilmoittamista kuolemista. Brittiläisessä aineistossa kumpikin elää tyypillisesti noin 13 vuotta.
+Uudet corgit Suomessa 2025
+445
+265 cardigania ja 180 pembrokea. Vuonna 2026 uusia pembrokeja oli marraskuun 28. päivään mennessä jo 209.
+Pennun rekisteröintiin vaadittavat terveystutkimukset
+Selkä, lonkat, kyynärnivelet ja silmät
+Molemmat vanhemmat on tutkittava, joitakin ulkomaisia koiria lukuun ottamatta.
+Kaksi rotua
+Pembroke ja cardigan
+Molemmat ovat walesilaisia karjakoiria, ja niitä on pidetty kahtena rotuna vuodesta 1934. Cardiganilla on pidempi runko.
+
+### Säännöt Suomessa
+
+Nyt voimassa
+Suomen laki kieltää jalostuksen, josta jälkeläisille todennäköisesti tulee haitallisia ominaisuuksia. Se ei mainitse yhtään rotua nimeltä.
+Kennelliitto
+Kalkkeutuneiden välilevyjen rajat tulevat voimaan 1.1.2027. Siihen asti selkäkuvaus vaaditaan, mutta tulosta ei rajoiteta.
+Vasta luonnos
+Uusi asetus kieltäisi käyttämästä jalostukseen koiria, joilla on vakava lonkka- tai kyynärniveldysplasia, ja koiria, joilla on ollut välilevytyrä, ellei se johtunut vanhuudesta tai vammasta. Luonnos ei mainitse yhtään rotua nimeltä eikä myöskään kalkkeutuneita välilevyjä, merleväriä tai luonnollista töpöhäntää. Sitä voi kommentoida 4.2.2027 asti, ja asetusta on tarkoitus soveltaa vuodesta 2028 alkaen.
+Lähteet ja kuvien tekijät
+- Kennelliitto, KoiraNet: cardiganien lonkat ja kuolinsyyt
+- Pembroken jalostuksen tavoiteohjelma 2025–2029
+- Cardiganin jalostuksen tavoiteohjelma 2025–2029
+- Kennelliitto: ennen jalostusta vaadittavat terveystutkimukset
+- Lyhyiden jalkojen geenit koiraroduilla, 2020
+- Töpöhäntäiset pembroket Norjassa, 2008
+- Merleväristen koirien kuulo, 2009
+- Brittiläisten koirarotujen elinikä, 2024
+- Maa- ja metsätalousministeriö: jalostusasetuksen luonnos, 10.12.2026
+- Asetus (EU) 2026/1818
+- Ruotsi: kennelklubi
+- Britannia: kennelklubi
+- Sveitsi: laki
+- Alankomaat: viranomaisen lausunto
+- Tanska: laki
+Kuvat: Wwonderbread (CC BY-SA 4.0), Kaiwenouyang (CC BY-SA 4.0), FatFairfax (CC BY-SA 3.0), Capersfish (CC0), GrzegorzWicher (CC BY-SA 4.0), Suttogo (CC BY-SA 4.0), Pleple2000 (CC BY-SA 3.0), Lvmubio (CC BY-SA 4.0). Pikkukuvat muista roduista: Ranskanbulldoggi, David Merinas Ariza (CC BY 3.0), Mopsi, Nicklas Iversen (CC BY-SA 4.0), Basset hound, patchattack (CC BY-SA 2.0), Cavalier kingcharlesinspanieli, Filip B (CC BY-SA 3.0). Kaikki kuvat ovat Wikimedia Commonsista, ja niitä on rajattu.
+Tiedot tarkistettu 27.12.2026. Eläinlääkäri Assaf Wydra, Eläinklinikka Saari. Kuvien eläimet ovat esimerkkejä rodusta. Emme tunne niitä emmekä niiden terveydentilaa.
+
+### Oppaan muut rodut
+
+Ranskanbulldoggi Mopsi Basset hound Cavalier kingcharlesinspanieli
+Kaikki 11 rotua
+Soita Varaa aika
 
 ---
 

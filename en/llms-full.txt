@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 106 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 118 English pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · Swedish: https://elainklinikkasaari.fi/sv/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -4046,6 +4046,1888 @@ Call (06) 321 7300
 Book online
 Gerbyntie 18, 65230 Vaasa · Mon–Fri 7:45–17:00
 ← Back to homepage
+
+---
+
+# Breed health guide: which breed?
+
+URL: https://elainklinikkasaari.fi/en/breeds/
+Last updated: 2026-12-27
+
+## Which breed?
+
+Dogs and cats whose looks come with health problems. See what goes wrong, what to ask a breeder, and how to look after the one you already have.
+
+### Dogs
+
+- Basset Hound Sad eyes, long ears, short legs. All three come with health risks.
+- Cavalier King Charles Spaniel A skull too small for the brain, and a heart that wears out early.
+- Dachshund Many live long, but the discs in the back age early.
+- English Bulldog The whole body pays for the look: joints, births, breathing and skin.
+- French Bulldog Back disease can start at four, and the flat face narrows the airway.
+- Pug A face so short that breathing is hard and the eyes are easily hurt.
+- Welsh Corgi A gene ages the discs early. Cardigans are hit harder than Pembrokes.
+
+### Cats
+
+- Munchkin The short legs come from a disorder of growing bone.
+- Persian and Exotic The flat face narrows the nose, bends the tear ducts and crowds the teeth.
+- Scottish Fold The gene that folds the ear also damages cartilage and bone.
+- Sphynx Bare skin that needs care for life, and a heart that needs checking.
+Photo credits
+Basset Hound: patchattack (CC BY-SA 2.0); Cavalier King Charles Spaniel: Filip B (CC BY-SA 3.0); Dachshund: Jens Dohrn (CC BY-SA 4.0); English Bulldog: Almonroth (CC BY-SA 3.0); French Bulldog: David Merinas Ariza (CC BY 3.0); Munchkin: Tasy Hong (CC0); Persian and Exotic: 冰 孙 / iscuen (CC BY-SA 2.0); Pug: Nicklas Iversen (CC BY-SA 4.0); Scottish Fold: Peter Perepelkin (CC BY-SA 3.0); Sphynx: Dmitry Makeev (CC BY-SA 4.0); Welsh Corgi: FatFairfax (CC BY-SA 3.0). All from Wikimedia Commons, cropped.
+
+---
+
+# Basset Hound: health problems to know before you choose
+
+URL: https://elainklinikkasaari.fi/en/breeds/basset-hound.html
+Last updated: 2026-12-27
+
+## Basset Hound: health problems to know before you choose
+
+### Our answer: be careful
+
+People love the Basset Hound’s sad eyes, long ears and short legs. All three come with health risks. We advise caution with the whole breed, and a clear no to dogs with dragging ears, red hanging eyelids or a belly near the ground.
+
+#### First choice: adopt an adult
+
+You can see how the ears, eyelids, skin and back turned out. The Finnish Basset Hound association finds new homes for Bassets.
+
+#### Or choose another build
+
+A Beagle has longer legs and tighter skin, but needs long walks and gets ear infections too. A mixed breed of normal build is another good choice.
+
+#### Set on a Basset puppy?
+
+Then the parents matter more than the puppy. Use the list below, and be ready to hear “not this year”: Finland had three litters in 2025.
+Basset Hound. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club registers Basset puppies without any health tests. This is all that is required.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### The breed clubs’ own rules
+
+A dog can be bred without these, but the breed clubs’ breeding programme says both parents must have them.
+- Eye certificates for both parents Including the drainage-angle test, which shows the risk of glaucoma.
+- No eyelid surgery on either parent Dogs that needed it are left out of breeding.
+
+#### We also recommend
+
+These go further than any rule in Finland.
+- Eyelids that lie against the eye No red showing, on either parent.
+- Official X⁠-⁠rays of hips, elbows and back Recommended by the breed clubs, not required.
+- DNA results for Lafora disease and open-angle glaucoma Lafora is a form of epilepsy. Two dogs that carry the same disease gene should never be paired.
+- Both parents standing and moving outdoors Clear air under the chest, dry skin, and ears that end near the tip of the nose.
+- Slipped discs, twisted stomach and age at death in the family Ask directly.
+0 of 8 checked Look the results up in KoiraNet, the Finnish Kennel Club’s open database, before you pay anything. Walk away if “extra long ears” or “champion wrinkles” are the selling point.
+
+#### In other countries
+
+We found no country that bans the Basset.
+Austria Official guide
+An official guide lists a glaucoma check with the drainage-angle test as compulsory, and only dogs with a clear result may be bred. The guide helps the authorities but isn’t a law itself.
+Switzerland Law
+A dog whose eyelids always roll in or out, or whose skin folds stay inflamed, must be assessed before breeding. The worst cases may not be bred. The law names no breed.
+The Netherlands Official advice
+In 2026 the food safety authority’s risk office named the Basset for its bowed front legs, its eyelids and its loose skin. The law bans harmful breeding in general.
+United Kingdom Kennel club
+Show judges are told to watch for seven visible problems, among them the eyelids, the ears and the skin. A Basset that wins its breed must pass a vet check.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many Bassets have good lives, and much of the trouble can be caught early.
+
+#### Call a vet now, day or night
+
+- a swelling belly, or retching with nothing coming up
+- a red, painful or cloudy eye, or sudden loss of sight
+- wobbling, dragging the hind legs, or sudden strong back or neck pain
+- a seizure or collapse
+- a female that strains without a puppy arriving
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- ears that smell, itch or hurt
+- greasy or smelly skin
+- an eyelid that hangs more than before, or an eye that keeps running
+- slower on stairs or walks
+- a puppy that limps
+Book a visit
+
+### Small habits that help most
+
+Every day
+Check the skin folds and keep them dry. Walk your dog for at least an hour in total.
+Every week
+Look into the ears and smell them.
+Always
+Keep your dog slim. It’s the most useful thing you can do: extra weight makes the breed’s other problems worse.
+When you lift
+Support the chest and the hindquarters. A ramp helps at the car.
+
+### What goes wrong, part by part
+
+The ears of this Basset touch the ground.
+Eyes Eyelids that hang open
+53 of 58 Bassets had an eyelid fault in Finnish eye tests
+In Finnish eye tests, 53 of 58 Bassets born since 2018 had an eyelid opening that was too large, or eyelids that turned outwards. Many dogs live with it: in the breed club’s survey, two in three owners reported no eye or eyelid problem.
+Glaucoma is much rarer and far more serious. Pressure rises inside the eye, which is painful and can blind.
+A red, painful or cloudy eye needs a vet now, day or night.
+Ears Ears that get infected
+The ears of this Basset touch the ground.
+17 of 59 Bassets had an ear infection within one year, UK
+At British clinics, 17 of 59 Bassets had an ear infection in one year, the highest share of any breed. The group is small, so the true figure is uncertain, and nobody has counted it in Finland.
+A hanging ear adds to the risk, but it isn’t the whole story. Poor skin matters too.
+Smell the ears every week. A changed smell is often the first sign.
+Skin Folds that trap trouble
+About 2 of 100 Bassets a year were diagnosed with inflamed skin folds, UK
+About 2 in 100 British Bassets are diagnosed with inflamed skin folds each year, the fourth highest share of all breeds.
+Even healthy Bassets carry more yeast on their skin than mixed-breed dogs, and nobody knows why. Greasy or itchy skin can be helped with medicated washing.
+Check the folds every day and keep them dry.
+Back Discs that slip
+15 of 153 recorded Basset deaths in Finland were caused by back disease
+Back disease caused 15 of 153 recorded Basset deaths in Finland. In Beagles it was 8 of 984.
+One of the genes behind the short legs is also linked to slipped discs, and 29 of 32 Bassets tested carried it.
+Wobbly or dragging hind legs, or sudden strong back pain, can’t wait.
+Legs Short legs are a growth disorder
+3½ months is the age when signs of faulty front-leg growth can begin
+The short legs aren’t just a style. They come from a disorder of growing cartilage, and every Basset has it, even one with a more moderate build. Front feet that turn outwards are typical.
+In a Danish study, signs of faulty growth in the front leg began at 3½ months of age.
+Have a limping puppy or a bent front leg checked soon, not “when it has grown”.
+Stomach A stomach that can twist
+18 of 270 dogs in the Finnish club’s survey had had a twisted stomach
+In the Finnish breed club’s survey, 18 of 270 dogs had had a twisted stomach. It is most common in large, deep-chested dogs, and it can kill within hours.
+A swelling belly and retching with nothing coming up: go to a vet at once.
+Average age at death, Finland
+9 years 9 months
+153 dogs born 2000–2009. British studies give 11 to 12½ years.
+New Bassets in Finland, 2025
+30
+24 puppies from three litters, and six imports.
+Health tests needed to register a puppy
+None
+The breed clubs do ask for two eye certificates before mating.
+Temperament
+Calm and gentle
+So say Finnish owners. The breed club adds: stubborn.
+
+### The breed standard asked for it
+
+1908, from a book on dog health.
+London, 2009.
+Show dogs are judged against a written standard. Until 2010 the international one asked for a visible red lower eyelid.
+The American standard, from 1964, still does. It also wants “extremely long” ears.
+The sentence is gone. The hanging eyelids aren’t.
+What judges looked for | Until 2010 | Today
+Lower eyelid | Red of the lid shows, “though not excessively” | The sentence is gone
+Ears | “Well beyond” the end of the muzzle | “Only slightly beyond” it
+Skin | Loose | “Without any exaggeration”
+Under the chest | Not mentioned | Enough room to move freely
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It names no breed.
+The breed clubs
+They demand an eye examination and a drainage-angle test before mating. Puppies can still be registered without them.
+Still a draft
+A new breeding decree is out for comment until 4 February 2027 and is planned to apply from 2028. It names no breed, but would stop breeding from dogs that have needed eyelid surgery.
+Sources and photo credits
+- Finnish Kennel Club, KoiraNet: eye tests, deaths and registrations of Basset Hounds
+- Breeding programme for the Basset Hound in Finland 2025–2029, with the owner survey
+- Ear infection in UK dogs, 2021
+- Skin-fold dermatitis in UK dogs, 2022
+- Short-leg genes and disc disease, 2019
+- Lifespan of UK dog breeds, 2024
+- International breed standard no. 163
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Regulation (EU) 2026/1818
+- Austria: official guide
+- Switzerland: law
+- The Netherlands: official advice
+- United Kingdom: kennel club
+Photos: Galanza (CC BY-SA 4.0), thecoolspringpack (CC BY 2.0), Pedro Simões (CC BY 2.0), Cristian Bortes (CC BY 2.0), David Hadley (CC BY-SA 3.0), AngieMile (CC BY-SA 3.0), Jelly Dude (CC BY 2.0), Lilly M (CC BY-SA 2.5), Jiří Zelenka / Pohled 111 (CC BY-SA 4.0), F. T. Barton, 1908 (public domain). Small photos of other breeds: Cavalier King Charles Spaniel, Filip B (CC BY-SA 3.0), Dachshund, Jens Dohrn (CC BY-SA 4.0), English Bulldog, Almonroth (CC BY-SA 3.0), French Bulldog, David Merinas Ariza (CC BY 3.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Cavalier King Charles Spaniel Dachshund English Bulldog French Bulldog
+All 11 breeds
+Call Book a visit
+
+---
+
+# Cavalier King Charles Spaniel: health problems to know before you choose
+
+URL: https://elainklinikkasaari.fi/en/breeds/cavalier-king-charles-spaniel.html
+Last updated: 2026-12-27
+
+## Cavalier King Charles Spaniel: health problems to know before you choose
+
+### Our answer: we don’t recommend the breed
+
+People fall for the Cavalier’s sweet, doll-like head. In practically every Cavalier, the back of the skull is too small for the brain, and the heart tends to wear out early. Testing the parents can lower the odds. It can’t give the brain more room.
+
+#### First choice: adopt an adult dog
+
+It can be a Cavalier too, if you love the breed. Have its heart checked early, and learn the signs of nerve pain.
+
+#### Or choose a normal-shaped head
+
+Papillons and Tibetan Terriers have one, and in British data they typically lived longer than Cavaliers. They have inherited diseases of their own, so ask what the parents were tested for. A “cavapoo” can still carry some of the Cavalier’s risks.
+
+#### Set on a Cavalier puppy?
+
+Then look at how the parents’ tests turned out, not only that they were done. Good results lower the risk, but they don’t remove it.
+Cavalier King Charles Spaniel. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them. It asks for the tests, not for good results.
+- A heart check of both parents Less than a year old at mating. A dog with a murmur also needs an ultrasound.
+- An MRI scan of both parents It looks for fluid-filled cavities in the spinal cord (syringomyelia) and is taken when the dog is two years or older.
+- An eye examination and a kneecap check Also for both parents.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Both parents at least three years old at mating The spinal disease and early heart disease often show only after that age.
+- An MRI scan taken after the age of three, with a good result The best grade is SM0. Accept SM1 only if the other parent is SM0.
+- A heart with no murmur A heart ultrasound tells you even more.
+- Grandparents with healthy hearts at five or older The Finnish breed club recommends this too.
+- DNA results for episodic falling and curly coat with dry eye These are two inherited diseases of the breed. At least one parent should be clear of each. The tests are voluntary in Finland, so ask.
+- The same results for a parent from abroad Finland lets such a dog have a litter or two without the tests.
+0 of 10 checked Look the results up in KoiraNet, the Finnish Kennel Club’s open database, before you pay anything. “The litter meets the club’s rules” doesn’t mean that both parents had a clear scan.
+
+#### In other countries
+
+Norway and Denmark have the strictest rules we found.
+Norway Supreme Court
+In 2023 the court ruled, by three votes to two, that breeding purebred Cavaliers as they are today is unlawful. Owning, importing and selling one is still legal, and the ban doesn’t cover crosses with other breeds.
+Denmark Law
+Since July 2025 every Cavalier needs an MRI scan and a heart ultrasound before its first mating. Poor results rule a dog out.
+The Netherlands Kennel club
+Puppies get a pedigree only if both parents have had an MRI scan and a yearly heart check. A murmur before the age of five normally rules a dog out.
+Sweden Kennel club
+Both parents need a clear heart certificate less than a year old, and the examination is done at three years at the earliest. An MRI scan isn’t required.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many Cavaliers never show signs of the spinal disease, and there is help for those that do. The heart is worth following from the start.
+
+#### Call a vet now, day or night
+
+- fast or laboured breathing at rest
+- fainting or collapse
+- legs that suddenly give way
+- crying out in pain that doesn’t stop
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- scratches the air near its neck without touching the skin
+- yelps when picked up or when changing position
+- dislikes being touched around the head, neck or shoulders
+- avoids stairs or jumps
+- tires easily or loses weight
+- shakes its head or seems to hear less
+- stiffens and falls over in play, but stays awake
+Book a visit
+
+### Small habits that help most
+
+Once a year
+Have the heart listened to, even if your dog seems well.
+While your dog sleeps
+Count the breaths for one minute. Under 30 is normal. A number that keeps rising can be an early warning of heart failure, so call a vet.
+Every week
+Smell your dog’s breath and watch how it chews. In a Finnish owner survey, about 30 in 100 Cavaliers had had teeth removed.
+Before a blood test
+Say that your dog is a Cavalier. Many are born with few but large platelets, the cells that stop bleeding. It isn’t a disease, but it can look like one.
+
+### What goes wrong, part by part
+
+Brain Too little room in the skull
+About 56 of 100 dogs aged 3–5 had fluid-filled cavities in the spinal cord in official Finnish scans
+When the back of the skull is too small, the fluid around the brain and spinal cord can’t flow freely. With age, many dogs get fluid-filled cavities in the spinal cord. This is called syringomyelia.
+Most dogs with cavities never show signs. The Finnish figure comes from dogs scanned for breeding or because they had signs, so it isn’t an average for the whole breed.
+A good scan at a young age is no promise. The result can get worse later.
+Pain Nerve pain that can’t be cured
+19 of 123 six-year-old Cavaliers had signs of syringomyelia in a Danish study
+Not every owner replied to the Danish survey, so the researchers give a range: about 8 to 15 in 100.
+The pain comes from damaged nerves, and ordinary painkillers may not be enough. Other medicines help many dogs, usually for life. An operation can help too, but the trouble often comes back.
+Not every sore dog cries. Moving less, avoiding stairs and sleeping badly can also be signs of pain.
+Heart A valve that wears out early
+About 26 of 100 Cavalier deaths reported in Finland were caused by heart disease
+A valve in the heart thickens and starts to leak. A vet hears it as a murmur, and in Finland murmurs are found at about seven years of age. The disease is inherited and doesn’t come from the shape of the head.
+In a study of several breeds, medicine started at the right stage delayed heart failure by about 15 months. The drug’s maker paid for the study.
+If your dog has a murmur, ask for a heart ultrasound. It shows when medicine is needed.
+Ears Mucus behind the eardrum
+32–38% of Dutch breeding dogs over three had mucus in the middle ear on a scan
+This is often called glue ear. It can cause deafness, poor balance and pain, and it is easily confused with syringomyelia. In Cavaliers it has been linked to a thicker soft palate and a narrower airway behind the nose.
+A vet can flush the ear under anaesthesia. It usually has to be done more than once.
+Has your dog stopped hearing you? It may be more than age, so have the ears checked.
+Eyes Extra lashes and dry eyes
+393 Finnish Cavaliers born 2013–2022 were found to have extra eyelashes
+Extra lashes can rub against the eye. Only about a third of Finnish Cavaliers have had their eyes examined, so nobody knows the true share.
+In a Finnish owner survey, about 6 in 100 said their dog had dry eyes. A severe form, together with a rough, curly coat, is present from birth.
+Book a visit if an eye is red, runs or seems sore.
+Average age at death, Finland
+9 years 10 months
+Deaths that owners reported in 2013–2023. British studies give about 10½ to 12 years.
+New Cavaliers in Finland, 2025
+261
+In 2021 there were 512. That’s a fall of about half, while all breeds together fell by 29%.
+Health tests needed to register a puppy
+Heart, brain scan, eyes and knees
+Both parents need them, with an exception for some dogs from abroad. The brain scan (MRI) was added in 2025.
+A breed of its own
+Since 1945
+It began in the 1920s, when prizes were offered for toy spaniels of the old, longer-nosed type.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It names no breed.
+The Finnish Kennel Club
+There is no pass mark for the brain scan or the heart, so dogs with cavities or a murmur can still be bred.
+Still a draft
+A new decree would stop breeding from dogs with syringomyelia that causes signs, and from dogs under eight that have degenerative heart disease, such as a worn valve. Vets would have to report both. The draft names no breed, is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Breeding programme for the Cavalier in Finland 2025–2029, with the owner survey
+- Finnish Kennel Club, KoiraNet: registrations by breed
+- Finnish Kennel Club: health tests required before breeding
+- Signs of syringomyelia in Danish Cavaliers, 2015
+- MRI scans of 1,020 Dutch Cavaliers, 2017
+- Guidelines for heart valve disease in dogs, 2019
+- Trial of early heart medicine in dogs, 2016
+- Lifespan of UK dog breeds, 2024
+- Supreme Court of Norway, judgment HR-2023-1901-A
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Denmark: law
+- The Netherlands: kennel club
+- Sweden: kennel club
+- European Union: law, not yet in use
+Photos: Chad Davis (CC BY-SA 2.0), Sheba_Also, 2, 3 (CC BY-SA 2.0), Austin Kirk (CC0), Austin Kirk (CC BY 2.0), Aaron vad (CC BY-SA 4.0), Chad Davis (CC BY 2.0). Small photos of other breeds: Dachshund, Jens Dohrn (CC BY-SA 4.0), English Bulldog, Almonroth (CC BY-SA 3.0), French Bulldog, David Merinas Ariza (CC BY 3.0), Pug, Nicklas Iversen (CC BY-SA 4.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Dachshund English Bulldog French Bulldog Pug
+All 11 breeds
+Call Book a visit
+
+---
+
+# Dachshund: health problems to know before you choose
+
+URL: https://elainklinikkasaari.fi/en/breeds/dachshund.html
+Last updated: 2026-12-27
+
+## Dachshund: health problems to know before you choose
+
+### Our answer: we don’t recommend the breed
+
+People fall for the Dachshund’s short legs and long body, and many Dachshunds live long lives. The back is the reason for our answer. One of the two genes that shorten the legs also makes the discs in the spine age early.
+
+#### First choice: adopt an adult dog
+
+It doesn’t create demand for new litters. If it’s a Dachshund, ask if it has ever had a sore back.
+
+#### Or choose normal-length legs
+
+A Border Terrier is small and typically lives about as long. The disc gene wasn’t found in the few Border Terriers tested. The breed has a raised risk of Cushing’s syndrome, a hormone disease.
+
+#### Set on a Dachshund puppy?
+
+Then the parents’ back X⁠-⁠rays matter most. They show which dogs carry the higher risk. Nobody has yet shown that X⁠-⁠raying has made the disease rarer.
+Dachshund. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them. There is no limit on the back result.
+- A back X⁠-⁠ray of both parents Taken at two years or older.
+- An eye examination of both parents Some inherited eye diseases rule a dog out.
+- A kneecap check for the two smaller sizes Grade 1 is the worst result allowed.
+- No pairing of two dappled dogs Dappled dogs have a marbled coat. Puppies of two dappled parents can be born deaf.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Back X⁠-⁠ray grade IDD0 or IDD1 for both parents It means no more than two calcified (hardened) discs. Ask for the exact number too.
+- The same X⁠-⁠ray for a parent from abroad Finland lets such a dog have a litter or two without it.
+- Back pain, back surgery and early deaths in the family Ask about parents, grandparents and littermates.
+- Parents aged three or more Early back trouble has then had time to show. The Swedish breed club recommends this.
+- DNA result for the disc gene (CDDY), if there is one One normal copy of the gene is a good sign: in a Nordic study, dogs with one had fewer calcified discs on X⁠-⁠ray. The X⁠-⁠ray still matters.
+- DNA tests that fit the variety For example, for Lafora disease, a form of epilepsy, in miniature wire-haired dogs.
+0 of 11 checked Look the results up in KoiraNet, the Finnish Kennel Club’s open database, before you pay anything. The breed club’s “Plus list” is a good start, but it still accepts parents with up to seven calcified discs.
+
+#### In other countries
+
+Denmark is the only country we found with a law of its own on breeding Dachshunds.
+Denmark Law
+Since July 2025 every Dachshund must have its back X⁠-⁠rayed, at two to four years of age, before its first mating. A dog with five or more calcified discs may be bred only once, and only with a low-risk partner.
+Germany Breed club
+Every Dachshund needs a test for the disc gene and a back X⁠-⁠ray before breeding. The X⁠-⁠ray result doesn’t affect the approval yet.
+Austria Official guide
+It recommends a back X⁠-⁠ray and a test for the disc gene but doesn’t require them. Two dappled dogs may not be paired.
+Sweden Kennel club
+The official back X⁠-⁠ray is voluntary.
+United Kingdom Kennel club
+The back X⁠-⁠ray is voluntary, and few dogs take part. Puppies of two dappled parents haven’t been registered since 2010.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many Dachshunds live to a good age without back trouble. If yours gets a sore back, there is help.
+
+#### Call a vet now, day or night
+
+- wobbly or weak hind legs, or paws that drag
+- can’t stand or walk
+- can’t pass urine
+- a hunched back, a stiff neck, or yelping when lifted: see a vet the same day
+- a seizure
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- hesitates before jumping onto the sofa
+- is less keen to use the stairs or to move
+- has had back trouble before and seems stiff again
+- has sore gums or loose teeth
+- seems to see worse than before
+- has put on weight
+Book a visit
+
+### Small habits that help most
+
+Every day
+Keep your dog moving. In an owner survey, dogs that exercised for more than an hour a day had less disc disease. Sick dogs may simply have been walked less, so this isn’t proof.
+Always
+Keep your dog slim. Extra weight raised the risk of slipped discs in a British study of many breeds.
+Stairs and jumps
+Stairs needn’t be banned for a healthy dog. Avoid big jumps down, for example from a car. Lift your dog or use a ramp.
+If the back hurts
+Put your dog in a crate and keep it still until a vet has seen it. Keep up the rest even when painkillers make it feel better.
+
+### What goes wrong, part by part
+
+Back Discs that slip in mid-life
+7 years 10 months was the average age of Finnish Dachshunds reported to have died of back disease
+Dogs that died of old age were almost 14. The discs are shock absorbers between the bones of the spine. In Dachshunds they harden early, and a hard disc can burst and press on the spinal cord.
+Most Dachshunds never have this. In a random Danish sample, 18 in 100 had had a slipped disc diagnosed. It usually happens between the ages of four and seven.
+Any back pain needs a vet the same day.
+Legs When the hind legs give way
+About 69 of 100 Dachshunds diagnosed with a slipped disc couldn’t walk when a vet first saw them
+This comes from a mostly British owner survey. Mild cases are often missed, so the true share is probably lower. The signs often come on within a day.
+Some dogs recover with rest and pain relief. After surgery, over 90 in 100 walk again if they could still feel their hind feet. If they couldn’t, it’s about 50 to 60 in 100.
+Weak or paralysed hind legs are an emergency. Go the same day to a clinic that can scan the back and operate.
+Build Two genes behind the short legs
+About 23 of 100 Dachshunds X⁠-⁠rayed in Finland had five or more calcified discs
+Two genes make the legs short. The one with the smaller effect on the legs also harms the discs, and most Dachshunds have two copies of it. Among Dachshunds, a longer back hasn’t been shown to raise the risk.
+In a Finnish study, 4 of 44 dogs with no calcified discs had had disc disease. With five or more, it was 26 of 39, or about two in three.
+An X⁠-⁠ray only shows the risk. Some dogs with many calcified discs never fall ill.
+Eyes Inherited loss of sight
+Some Dachshunds inherit a disease that slowly destroys the retina, the part of the eye that senses light. In standard wire-haired dogs, the first signs of one form come between ten months and three years of age. By about six the retina is destroyed.
+Miniature long-haired dogs have another form. Its DNA test can’t say for sure which dogs will go blind.
+Dogs with these eye diseases are kept out of registered breeding in Finland. Ask to see the parents’ eye certificates.
+Brain Epilepsy in some varieties
+About 5 of 100 long-haired Dachshunds have epilepsy, according to a Finnish owner survey
+That figure hasn’t been confirmed by other studies.
+Miniature wire-haired dogs can inherit Lafora disease, a severe form of epilepsy. After DNA testing began, mainly in Britain, the share of tested dogs at risk fell from about 10 to 3 in 100. The Finnish breed club says the disease hasn’t been found in the Finnish dogs tested.
+If your dog has a seizure, note the time, keep it safe from bumps, and call a vet.
+Average age at death, Finland
+10 years 7 months
+7,460 dogs born 1990–2019. In British data, Dachshunds typically live 13 to 14 years and crossbreeds 12.
+New Dachshunds in Finland, 2025
+1,577
+All varieties together. In 2021 there were 2,556. That’s a fall of 38%, while all breeds together fell by 29%.
+Health tests needed to register a puppy
+Back X⁠-⁠ray and eyes
+Both parents need them, with an exception for some dogs from abroad. The two smaller sizes also need a kneecap check.
+Varieties
+Nine
+Three sizes, each with a smooth, long or wire coat. The breed was made for hunting above and below ground.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It names no breed.
+The Finnish Kennel Club
+Since 2025 both parents need a back X⁠-⁠ray, but there is no limit on the result. Of 591 litters born from January 2025 to mid-October 2026, at least 139 had a parent already known to have five or more calcified discs.
+Still a draft
+A new decree would stop breeding from dogs that have had a slipped disc, unless it came from old age or an injury. The same goes for dogs with epilepsy. The draft names no breed and doesn’t mention calcified discs. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Finnish Kennel Club, KoiraNet: causes of death in Dachshunds
+- Finnish Kennel Club: Dachshund breed page and breeding rules
+- Nordic Dachshund clubs: report on disc disease and X⁠-⁠ray results, 2025
+- Back X⁠-⁠rays and disc disease in Finnish Dachshunds, 2014
+- Slipped discs in a random sample of Danish Dachshunds, 2020
+- DachsLife owner survey, 2016
+- Guidelines for treating slipped discs in dogs, 2022
+- Lifespan of UK dog breeds, 2024
+- Danish order on dog breeding, 2025
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Germany: breed club
+- Austria: official guide
+- Sweden: kennel club
+- United Kingdom: kennel club
+- European Union: law, not yet in use
+Photos: Mike McBey (CC BY 2.0), GabsterGabs (CC BY-SA 4.0), Dan Bennett (CC BY 2.0), Aruna (CC BY-SA 3.0), 4028mdk09 (CC BY-SA 3.0), Ettore Balocchi (CC BY 2.0), Seanavigatorsson Olaf Arndt (CC BY-SA 4.0), Romerito Pontes (CC BY 2.0). Small photos of other breeds: English Bulldog, Almonroth (CC BY-SA 3.0), French Bulldog, David Merinas Ariza (CC BY 3.0), Pug, Nicklas Iversen (CC BY-SA 4.0), Welsh Corgi, FatFairfax (CC BY-SA 3.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+English Bulldog French Bulldog Pug Welsh Corgi
+All 11 breeds
+Call Book a visit
+
+---
+
+# English Bulldog: what the build means for its health
+
+URL: https://elainklinikkasaari.fi/en/breeds/english-bulldog.html
+Last updated: 2026-12-27
+
+## English Bulldog: what the build means for its health
+
+### Our answer: we don’t recommend the breed
+
+The whole dog pays for the bulldog look, from hips and skin to breathing and birth. Breeders who choose the parents with care can spare puppies the worst breathing trouble. They can’t change the shape: every bulldog tested had the same altered genes behind the short face and the corkscrew tail.
+
+#### First choice: adopt an adult
+
+Any breed or mix that already lives in Finland. Your money then doesn’t pay for new litters bred for the look.
+
+#### Or a medium-sized dog with a normal muzzle
+
+It avoids the trouble that comes from the bulldog’s skull and body. It can still inherit other diseases, so ask for the parents’ test results. A bulldog mix isn’t the answer, because one parent is still a bulldog.
+
+#### Set on a bulldog puppy?
+
+Don’t settle for “breathing test passed”. It means the dog finished a walk in time and recovered. Of 61 Finnish litters born since 2021, at least 8 had a parent that had passed with moderate or severe breathing signs.
+English Bulldog. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them. It sets no limit on the grades, and some dogs from abroad are let off.
+- Hip and elbow X⁠-⁠rays of both parents The results must exist, whatever they are.
+- An eye examination of both parents Less than two years old.
+- A passed breathing test for both parents The dog walks 1,000 metres in 12 minutes. Its breathing grade is written down, but there is no limit on it.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- The breathing grade of both parents: 0 or 1 The lower the grade, the better. Ask about the father too. A male from some countries can be used without any breathing test.
+- The hip and elbow grades themselves Hip grade C already means mild hip dysplasia. For elbows, look for 0 or 1.
+- Healthy eyelids No eyelids that roll in, no extra eyelashes and no cherry eye.
+- How the mother was born, and how she gives birth Avoid a litter whose birth was planned as a caesarean.
+- DNA result for urate stones It shows an inherited fault that can lead to stones in the urine.
+- The parents in front of you Quiet breathing at rest, a lean body and a tail that hangs loose.
+0 of 10 checked Look both parents up in KoiraNet, the Finnish Kennel Club’s open database. A pedigree shows the family, not the health. Leave unregistered imported puppies alone.
+
+#### In other countries
+
+No country we checked bans the breed, but several limit which dogs may be bred.
+Norway Supreme Court
+In 2023 the court ruled that bulldogs may be bred only within the kennel club’s strict health rules. It said the answer may change if severe breathing trouble doesn’t soon become rarer.
+Denmark Law
+Both parents need a breathing grade before mating. Dogs with grade 2 or 3, and dogs operated on for their breathing, may not be bred. After two caesareans, no female may be bred again.
+Sweden Kennel club and law
+The kennel club registers puppies only if both parents have a breathing grade, and it bars grades 2 and 3. The law stops breeding from a female after two caesareans.
+The Netherlands Law
+A dog may not be bred if its muzzle is under 30% of the length of its skull, if it breathes noisily at rest, or if its nostrils are clearly narrowed. A feature removed by surgery still counts.
+United Kingdom Dog show
+Since 2026, bulldogs with breathing grade 2 or 3 can’t take part in the Crufts dog show.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+The trouble comes from the build, and it is easy to miss. In a Finnish study, 37 in 100 owners hadn’t noticed their bulldog’s skin or ear signs, so regular check-ups are worth it.
+
+#### Call a vet now, day or night
+
+- fainting, collapse, or gums that turn blue or grey
+- a hot, distressed dog
+- straining to pee with nothing coming out
+- a female that strains without a puppy arriving
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- loud breathing at rest, or pauses in breathing during sleep
+- tiring on short walks
+- red, wet or smelly skin in the face or under the tail
+- licking the paws, or ear infections that come back
+- a red lump in the inner corner of the eye, or a watery eye
+- stiffness, limping, or hopping with both hind legs together
+- blood in the urine, or peeing often
+Book a visit
+
+### Small habits that help most
+
+Skin folds
+Clean and dry the folds of the face, and lift the tail to check underneath.
+Food
+Keep your bulldog lean. Being overweight raises the risk of breathing trouble.
+Warm days
+Stay in the cool and skip hard exercise. In British vet records, bulldogs had heat illness far more often than Labradors.
+Mood
+The breed club says bulldogs may stay calm and not show pain. A change in how your dog behaves can be the first sign.
+
+### What goes wrong, part by part
+
+Joints Hips that don’t fit
+27 of 28 bulldogs had hip dysplasia in a Helsinki study
+Hip dysplasia means that the hip joint fits badly. The figure includes mild cases, and the dogs in the study that limped did so only slightly.
+Official Finnish X⁠-⁠rays point the same way. Of 131 bulldogs born in 2019–2022 and X⁠-⁠rayed, only 3 had hips without dysplasia. Elbows do better: about half of the dogs X⁠-⁠rayed had normal ones.
+Stiffness, a limp or trouble getting up is worth a visit.
+Birth Many births by caesarean
+66 to 86 in 100 litters were born wholly or partly by caesarean, in Norwegian and older British figures
+Caesareans planned in advance are included, and experts disagree about the cause.
+In a small survey by the Finnish breed club, 15 of 20 mothers gave birth naturally, six of them with some problems. The breeders reported this themselves.
+Is your bulldog expecting? Plan the birth with a vet in good time.
+Breathing Short of breath, and quick to overheat
+About 28 of 100 bulldogs had moderate or severe breathing signs in Finland’s breeding test
+The test includes a one-kilometre walk. 11 in 100 bulldogs failed it, and 23 of 195 got hotter than 39.5 °C.
+Airway surgery helps up to a point. In a German study of short-faced dogs, dogs that had surgery became fitter, but not as fit as short-faced dogs without symptoms.
+A bulldog that is hot and struggling can’t wait until morning.
+Skin Folds in the face and under the tail
+About 6 of 100 bulldogs a year were diagnosed with inflamed skin folds, UK
+No other breed in the study had a higher share. The corkscrew tail makes a fold of its own. When treatment with medicine isn’t enough, the fold may have to be operated on.
+Bulldogs also have narrower ear canals than dogs with a normal skull.
+A smell is a good reason to look closer.
+Eyes A red lump in the corner of the eye
+About 5 of 100 bulldogs a year were diagnosed with “cherry eye”, UK
+A tear gland slips out of place, often before the dog turns one. It should be put back, not cut out, because without it the eye can become dry.
+In Finnish eye tests, 104 of 274 bulldogs had no inherited eye disease. The most common faults were loose or rolled-in eyelids and extra eyelashes.
+See a vet early, while the gland can still be saved.
+Back Misshapen bones, usually silent
+22 of 28 bulldogs had at least one misshapen bone in the spine, Helsinki study
+The corkscrew tail is made of misshapen bones, and they often appear further up the spine too. Most dogs never show signs of it.
+Weak or wobbly hind legs always need a check.
+Average age at death, Finland
+7 years 5 months
+980 reported deaths of dogs born since 1990. British studies give about 7 to 10 years, and about 12 for crossbreeds.
+Litters registered in Finland, 2025
+7
+In 2014 there were 37.
+Health tests needed to register a puppy
+Hips, elbows, eyes and breathing
+For both parents, with exceptions for dogs from abroad.
+First used for
+Bull-baiting
+Britain banned it in 1835. The squat, short-faced dog we know came after that.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding from an animal that can’t reproduce naturally because of an inherited trait, or whose offspring would probably be harmed. We found no court case that tests this on bulldogs.
+The breed club
+It says dogs with breathing difficulties must not be bred, but names no grade. It also wants no more litters after two caesareans, or from a female over six.
+Still a draft
+Under a new decree, most bulldogs would need a vet’s examination and a spine X⁠-⁠ray before breeding, because of the short muzzle and the corkscrew tail. Two caesareans would end any dog’s breeding. The breed wouldn’t be banned. Comments close on 4 February 2027, and the decree is planned to apply from 2028.
+Sources and photo credits
+- Joints and spine of Finnish bulldogs, Helsinki study, 2020
+- The gene behind the corkscrew tail, 2018
+- Breathing tests of Finnish breeding dogs, 2024
+- Caesareans in British pedigree dogs, 2010
+- Skin-fold dermatitis in UK dogs, 2022
+- Cherry eye in UK dogs, 2022
+- Norway’s Supreme Court on bulldog breeding, 2023
+- Breeding programme for the English Bulldog in Finland 2026–2030
+- Finnish Kennel Club, KoiraNet: health and deaths of English Bulldogs
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Denmark: law
+- Sweden: kennel club and law
+- The Netherlands: law
+- United Kingdom: dog show
+- European Union: law, not yet in use
+Photos: Mariwelis (CC BY-SA 4.0), Adam Jones (CC BY-SA 2.0), MarFreiman, 2 (CC BY 4.0), Joselodos (CC0), Mlbailey2 (CC0), OtisGD (CC0), Sternbesitzer (CC BY-SA 3.0), kaz (Pixabay) (CC0). Small photos of other breeds: French Bulldog, David Merinas Ariza (CC BY 3.0), Pug, Nicklas Iversen (CC BY-SA 4.0), Welsh Corgi, FatFairfax (CC BY-SA 3.0), Basset Hound, patchattack (CC BY-SA 2.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+French Bulldog Pug Welsh Corgi Basset Hound
+All 11 breeds
+Call Book a visit
+
+---
+
+# French Bulldog: back and breathing problems to know about
+
+URL: https://elainklinikkasaari.fi/en/breeds/french-bulldog.html
+Last updated: 2026-12-27
+
+## French Bulldog: back and breathing problems to know about
+
+### Our answer: we don’t recommend the breed
+
+The French Bulldog has two big weak spots: the back and the breathing. Slipped discs often come early, around the age of four, and the flat face narrows the airway. Finnish breeding rules test for both, but a dog can pass with obvious breathing signs.
+
+#### First choice: adopt an adult
+
+If you love the breed, it can be a French Bulldog that needs a new home. That doesn’t add to the demand for puppies. Plan a vet check, as it may already have health problems.
+
+#### Or a dog with a real muzzle
+
+Look for a muzzle at least half as long as the skull. In British studies, only dogs with shorter ones had the flat-face breathing disease. A dog with a longer muzzle can still have other inherited problems, so check the parents too. A “Frenchie mix” still feeds French Bulldog breeding.
+
+#### Set on a French Bulldog puppy?
+
+Choose one registered with the Finnish Kennel Club, with both parents tested. Be wary of “rare” colours such as blue: the breed club warns of a skin disease linked to them.
+French Bulldog. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them. Dogs owned abroad can be used for a litter or two without them.
+- Back X⁠-⁠rays and a kneecap check for both parents A parent with a poor result needs a partner with a better one.
+- Heart and eye checks of both parents Less than two years old.
+- A passed breathing walk for both parents The walk must be passed. There is no limit on the breathing grade.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- The back X⁠-⁠ray grades themselves Avoid two poor results together. A spine without any findings is very rare in this breed.
+- Breathing grade 0, or 1 at most The word “passed” tells you only about the walking part of the test.
+- Wide open nostrils In this breed, narrow nostrils say more about the breathing than the length of the muzzle does.
+- No operation on the nose or throat The breed club advises against breeding from a dog that has needed one.
+- The mother’s earlier births The club’s advice is to stop after two caesareans.
+0 of 9 checked Breathing and nostril grades are public in KoiraNet, the Finnish Kennel Club’s open database. Even two well-tested parents can’t guarantee a puppy that breathes freely.
+
+#### In other countries
+
+No country we checked bans the breed, but several limit which dogs may be bred.
+The Netherlands Law
+A dog may not be bred if its muzzle is under 30% of the length of its skull, if it breathes noisily at rest, or if its nostrils are clearly narrowed. A feature removed by surgery still counts.
+Denmark Law
+Both parents need a breathing grade before mating. Dogs with grade 2 or 3, and dogs operated on for their breathing, may not be bred. After two caesareans, no female may be bred again.
+Sweden Kennel club and law
+The kennel club registers puppies only if both parents have a breathing grade, and it bars grades 2 and 3. The law stops breeding from a female after two caesareans.
+Germany Law and court
+Dogs with harmful inherited features may not be shown. In 2024 a court agreed that one French Bulldog had been rightly kept out of a show, because its short tail didn’t cover the anus.
+United Kingdom Dog show
+Since 2026, French Bulldogs with breathing grade 2 or 3 can’t take part in the Crufts dog show.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+You didn’t cause these problems, and they are easy to get used to. In a Danish survey, 64 in 100 owners thought their own French Bulldog was healthier than others of the breed.
+
+#### Call a vet now, day or night
+
+- sudden pain in the back or neck
+- weak or dragging legs, or a dog that can’t walk
+- a blue tongue or gums, collapse or fainting
+- heavy panting and glazed eyes after exercise or in the heat
+- a painful, squinting or cloudy eye
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- snoring while awake
+- getting tired sooner than before on walks
+- broken sleep, or sleeping with a toy in the mouth
+- food that comes back up
+- itchy skin, head shaking or smelly ears
+- sore folds in the face or around the tail
+- a red lump in the inner corner of the eye
+Book a visit
+
+### Small habits that help most
+
+After a walk
+Listen to the breathing. Some dogs sound fine at rest, and the signs come only with exercise.
+On an ordinary day
+Be careful even when there is no heatwave. Most heatstroke in British dogs came from exercise, not from hot cars. If your dog overheats, move it to a cool place, wet it with cool water and call a vet.
+Regularly
+Look into the ears and smell them, and check the folds in the face and around the tail.
+Weight
+Keep your dog slim. Obese French Bulldogs have breathing disease more often.
+
+### What goes wrong, part by part
+
+Back Discs that slip early
+79 of 755 reported deaths of Finnish French Bulldogs were caused by back disease
+These dogs were born in 2000–2010, and the ones with back disease died at six on average. Among Pugs of the same age group, back disease caused half as large a share of deaths, and those dogs died at almost ten.
+In a slipped disc, the cushion between two bones of the spine presses on the spinal cord. It can cause strong pain or paralysis. Most of the breed also have misshapen bones in the spine, but those usually cause no signs.
+Don’t wait to see if sudden back pain passes. Call a vet the same day.
+Breathing Noise that isn’t normal
+About 22 of 100 French Bulldogs had moderate or severe breathing signs in Finnish breeding tests
+In the same tests, 37 in 100 had no signs at all. The worst-affected dogs seldom come to be tested, so the real share of dogs with signs is probably higher.
+Many owners don’t notice. In a Cambridge study, 18 of 30 owners of affected dogs said their dog never or rarely breathed loudly or with difficulty during exercise. Surgery can bring lasting relief, but it isn’t a cure.
+A healthy dog breathes quietly. Have a dog that snores while awake checked.
+Birth Few births go by themselves
+About 25 of 100 litters are born completely naturally, according to Finnish breeders
+This comes from the breed club’s own survey in 2020. The club calls difficult births common, mainly because the puppies and the mother’s body don’t match in size and shape. The other litters weren’t all caesareans.
+Talk to a vet before you plan a litter, not when the birth has started.
+Skin Allergies, ears and folds
+About 30 of 100 dogs had skin signs in the Finnish breed club’s 2024 survey
+Of the 296 dogs, 20 in 100 had an allergy. Ear inflammation was the most common single diagnosis in a British study of the breed.
+Folds in the face and around the tail can get sore as well.
+Ear or skin trouble that keeps coming back is worth a visit.
+Eyes Eyes that need a closer look
+About 33 of 100 dogs had had some eye problem in the Finnish breed club’s survey
+Part of this comes from the build: a short muzzle, a large eyeball and a shallow socket. Sores on the eye are the ones to act on fast, because they hurt and can cost the eye.
+The classic inherited eye diseases don’t seem to be common in the breed.
+A sore or half-closed eye needs a vet without delay.
+Average age at death, Finland
+8 years 6 months
+755 dogs born in 2000–2010. Miniature Schnauzers in the same records reached 11 years 8 months.
+In Finland’s dog register, October 2026
+About 2,550
+About 3 in 10 were born abroad. Not every dog is in the register.
+Health tests needed to register a puppy
+Back, breathing, heart, eyes, knees
+For both parents. A dog owned abroad can be used for a litter or two without them.
+Where the breed began
+Paris, 1880s
+Breeders in the working-class quarters crossed different dogs.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that would probably harm the puppies or the mother. The Finnish Food Authority says a female that can’t give birth without a caesarean because of her build may not be bred.
+The Finnish Kennel Club
+Since 2026 both parents must pass the breathing walk. Before that, one was enough. The club has also approved a project that crosses French Bulldogs with other breeds. Ten puppies have been born so far.
+Still a draft
+A new decree would stop breeding from dogs that have had a slipped disc, unless age or an injury caused it. A very short muzzle would call for a vet’s examination first, and a corkscrew tail for a spine X⁠-⁠ray. It isn’t a breed ban. Comments are open until 4 February 2027, and the planned start is 2028.
+Sources and photo credits
+- Finnish Kennel Club, KoiraNet: deaths and causes of death of French Bulldogs
+- Breeding programme for the French Bulldog in Finland 2026–2030
+- Diseases of the nervous system in French Bulldogs, 2017
+- Breathing tests of Finnish breeding dogs, 2024
+- Muzzle length and breathing disease, 2015
+- University of Cambridge: signs of flat-face breathing disease
+- National dog register: statistics by breed
+- Dutch rules for breeding flat-faced dogs, 2023
+- Danish order on dog breeding, 2025
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Sweden: kennel club and law
+- Germany: law and court
+- United Kingdom: dog show
+- European Union: law, not yet in use
+Photos: Pixel.la (CC0), Stephen Hanafin (CC BY-SA 2.0), Reba Spike (CC BY 2.0), Enricoreda99 (CC BY-SA 4.0), Video13 (CC BY-SA 4.0), anaroza (CC BY-SA 2.0), Maria Tsveshko (CC BY-SA 4.0), Reinhold Möller Ermell (CC BY-SA 4.0). Small photos of other breeds: Pug, Nicklas Iversen (CC BY-SA 4.0), Welsh Corgi, FatFairfax (CC BY-SA 3.0), Basset Hound, patchattack (CC BY-SA 2.0), Cavalier King Charles Spaniel, Filip B (CC BY-SA 3.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Pug Welsh Corgi Basset Hound Cavalier King Charles Spaniel
+All 11 breeds
+Call Book a visit
+
+---
+
+# Munchkin: what the short legs mean for the cat
+
+URL: https://elainklinikkasaari.fi/en/breeds/munchkin.html
+Last updated: 2026-12-27
+
+## Munchkin: what the short legs mean for the cat
+
+### Our answer: we don’t recommend the breed
+
+The problem is the short legs, not a small body. One gene disturbs how the bones grow, and the leg bones end up bent and twisted. Breeders can’t remove the gene and keep the look, because the gene is what makes the legs short.
+
+#### First choice: adopt a cat
+
+Look for one with legs of normal length. If it’s the playful character you like, nothing suggests that it comes with the short legs.
+
+#### Want a pedigree cat?
+
+Choose a breed without extreme features. No breed is free of inherited disease: Maine Coons, for example, should be tested for a gene that causes heart muscle disease.
+
+#### Set on a kitten?
+
+Then choose one from another breed. A long-legged “Munchkin” comes from the same breeding, and buying one pays for more of it. Skip short-legged crosses such as the Minuet and the Bambino too.
+Munchkin. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Choosing another cat instead
+
+#### What we recommend
+
+This is our advice, not something the law requires.
+- Legs of normal length On the kitten and on both parents. Ask to see them.
+- A Kissaliitto pedigree Kissaliitto, the Finnish cat federation, follows its parent federation FIFe, whose rules shut out any cat with a dwarf (short-legged) cat in the last four generations.
+- The breed’s own health tests Ask which tests the breed needs, and see the results for both parents.
+- Upright ears and a normal coat Folded ears and bare skin bring health problems of their own.
+0 of 4 checked Set on short legs? Please don’t buy. No test and no healthy-looking parent makes a short-legged kitten a safe choice.
+
+#### The Munchkin in other countries
+
+Few countries name the Munchkin. Most only have a general ban on harmful breeding.
+Switzerland Official guidance
+The federal veterinary office treats breeding Munchkins as banned, and no Munchkin may be shown. The law itself doesn’t name the breed.
+The Netherlands Law
+Breeding the Bambino, a hairless cat with short legs, is banned. The government says the general ban on harmful breeding covers dwarf cats too.
+Germany Expert advice
+The law bans harmful breeding without naming breeds. An expert network recommends that no Munchkin is bred or shown.
+Scotland Official guidance
+Breeding Munchkins would probably break the conditions of a breeder’s licence. A licence is needed from three litters a year.
+France Cat registry
+The official stud book accepts the breed and allows two Munchkins to be paired.
+European Union Law, not yet in use
+From 31 August 2028, cats with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many short-legged cats live active lives. The bones are bent from birth, but how much that troubles the cat may only show with age. Good care makes a difference.
+
+#### Call a vet now, day or night
+
+- weak, wobbly or dragging hind legs
+- suddenly can’t walk
+- won’t put any weight on a leg
+- strains in the litter tray with little or no urine
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- walks stiffly, limps or gets up slowly
+- jumps less, or has given up a favourite windowsill
+- cries, hisses or bites when picked up
+- grooms less, or has a matted coat over the back
+- is growing, and its front feet turn out more and more
+- pees often, or has blood in the urine
+Book a visit
+
+### Small habits that help most
+
+At home
+Put steps or a ramp by the sofa, the bed and the favourite windowsill, so there is less jumping.
+Always
+Keep your cat slim. Extra weight adds to the load on its joints.
+Regularly
+Have a vet check the joints and back, even if your cat seems fine.
+Once
+Have your cat neutered, so the gene isn’t passed on. Finnish law already says owners must prevent unplanned litters.
+
+### What goes wrong, part by part
+
+Legs Bent and twisted leg bones
+5 of 5 short-legged cats in an X⁠-⁠ray study had misshapen bones in every leg
+The study was small, and how bent the legs are varies a lot from cat to cat. But even a Munchkin that German researchers called healthy had a forearm bone bent by about 43 degrees.
+The bend loads the joints unevenly. No arthritis showed on the X⁠-⁠rays of these young cats, but nobody has followed such cats into old age.
+Lameness can start early. Have a limping kitten checked soon.
+Pain Nobody has measured the pain
+1.1% and 0.9% of insured Munchkins and of all insured cats in Japan had a claim for limping or leg pain
+The difference is small, and the insurer counts long-legged Munchkins in the same group. Claims also can’t show pain that nobody noticed.
+An American cat registry says the breed isn’t prone to arthritis, but names no study. Researchers say long-term studies are still missing.
+Cats hide pain. A change in habits tells more than crying does.
+Back Back trouble: an open question
+Serious back trouble has been described in individual short-legged cats. Nobody has counted how common it is. Several researchers think these cats don’t share the high risk of slipped discs that short-legged dogs have.
+If the hind legs suddenly go weak, see a vet the same day.
+Litters Why litters can be smaller
+0 of 109 cats in an American study had two copies of the gene
+One copy gives short legs. Two copies are thought to kill the kitten before birth. Nobody has seen it happen, but it fits what breeders report: smaller litters when both parents have short legs.
+One short-legged parent is enough. About half of its kittens can be expected to have short legs.
+Bladder Bladder stones, for unknown reasons
+1.6% and 0.9% of insured Munchkins and of all insured cats in Japan had a claim for bladder stones
+Other bladder and urine problems were also a little more common. As far as anyone knows, the short legs have nothing to do with it.
+A male cat that strains without passing urine is an emergency.
+Life expectancy, Japan
+14.1 years
+Close to the 14.6 years for all insured cats there. We found no figure from Europe.
+New registrations in Kissaliitto
+None
+Its parent federation FIFe has refused the breed since 2004. A few other cat associations in Finland aren’t bound by that.
+Where today’s breed began
+Louisiana, 1983
+It goes back to one pregnant, short-legged cat that was found there.
+Cure
+None
+The bones can’t be made normal. Pain can be treated, and surgery sometimes helps.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It doesn’t name short-legged cats, and we found no case where it had been used on them.
+Kissaliitto
+Dwarf cats can’t be bred, shown or advertised within Kissaliitto.
+Still a draft
+A new breeding decree would ban breeding from cats whose legs are exceptionally short for their body. It wouldn’t ban keeping, buying or selling them. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- X⁠-⁠rays of short-legged cats, 2021
+- The gene behind the short legs, Germany, 2020
+- The gene behind the short legs, USA, 2020
+- Welfare of pedigree cats, British review, 2025
+- Japanese pet insurance figures, 2026 (in Japanese)
+- Cats Protection: dwarfism in cats
+- Science for Animal Welfare (UFAW): Munchkin limb deformity
+- Kissaliitto registration rules, 2026
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Regulation (EU) 2026/1818
+- Switzerland: official guidance
+- The Netherlands: law
+- Germany: expert advice
+- Scotland: official guidance
+- France: cat registry
+Photos: Tasy Hong (CC0), Venezsian1573 (CC0), Sasha Krotov (CC BY 3.0), Egor Plenkin (CC BY 2.0), Doug McCaughan, 2, 3 (CC BY-SA 2.0), en:Pockle (CC BY-SA 3.0). Small photos of other breeds: Sphynx, Dmitry Makeev (CC BY-SA 4.0), Persian and Exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish Fold, Peter Perepelkin (CC BY-SA 3.0), Basset Hound, patchattack (CC BY-SA 2.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Sphynx Persian and Exotic Scottish Fold Basset Hound
+All 11 breeds
+Call Book a visit
+
+---
+
+# Persian and Exotic: why the flat face matters
+
+URL: https://elainklinikkasaari.fi/en/breeds/persian-exotic.html
+Last updated: 2026-12-27
+
+## Persian and Exotic: why the flat face matters
+
+### Our answer: we don’t recommend these breeds
+
+The flat face is the problem. It narrows the nostrils, bends the tear ducts and leaves too little room for the teeth. The flatter the face, the more faults are found. Health tests can’t change that, because the flat face is what these cats are bred for.
+
+#### First choice: adopt a cat
+
+Animal welfare groups give the same advice. Adopting also lowers the demand for flat-faced kittens.
+
+#### Want a pedigree cat?
+
+Choose a breed with a normal-length face, from health-tested parents. No breed is free of inherited disease: in older Swedish insurance data, Birmans and Maine Coons died of heart muscle disease more often than Persians.
+
+#### Set on a kitten?
+
+Then look at the parents’ faces before their papers. Fewer faults are found in less flat faces, but they are still flat faces.
+Persian and Exotic. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required by Kissaliitto
+
+Kissaliitto, the Finnish cat federation, asks for these before it registers a litter. They are its own rules, not the law, and kittens sold without its pedigree don’t need them.
+- Proof that both parents are clear of PKD Either their own DNA result, or results showing that their parents were clear.
+- At most two litters by caesarean for the mother Ask how her litters were born.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Open nostrils and quiet breathing Check both parents. Stand close and listen.
+- Dry eyes that don’t bulge The Finnish breeding programme counts constant tears and bulging eyes as faults.
+- A nose that isn’t set too high The top edge of the bare nose skin shouldn’t be above the lower eyelids.
+- Eye examination, heart scan and a DNA test for PRA PRA is an inherited disease that blinds kittens.
+0 of 6 checked Good test results don’t make a flat face healthy. Walk away if you can hear a parent breathing, or if the fur under its eyes is always wet.
+
+#### In other countries
+
+No European country bans the Persian or the Exotic as a breed.
+The Netherlands Law
+The government says the general ban on harmful breeding already covers short-nosed cats. Exact limits, like the ones for dogs, are being worked out.
+Austria Law and court
+Breeding that makes animals suffer is banned, and each cat is judged on its own. In 2025 a court upheld fines for breeding Persians whose nose sat clearly above the lower eyelids.
+Flanders, Belgium Pedigree rules
+Cats with serious breathing problems or narrow nostrils are kept out of pedigree breeding. Heart, kidney and DNA tests are compulsory.
+Switzerland Official guidance
+Flat-faced cats whose eyes run all the time, or who have trouble breathing, may not be shown.
+FIFe, international Cat federation
+From 1 January 2027, cats with loud, difficult breathing are disqualified from its shows.
+European Union Law, not yet in use
+From 31 August 2028, cats with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Noisy breathing and wet eyes can seem normal in these breeds, so real trouble is easy to miss. The aim is to spot it early.
+
+#### Call a vet now, day or night
+
+- breathing with an open mouth, or breathing that looks like hard work
+- a painful, squinting or cloudy eye
+- a new dark patch on the eye
+- straining in the litter tray with little or no urine
+- a female that strains without a kitten arriving
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- snoring that gets worse, or a runny nose
+- a long recovery after play
+- eyes that run all the time
+- trouble chewing
+- changes in the skin or coat
+- a cat whose kidneys have never been checked for PKD
+Book a visit
+
+### Small habits that help most
+
+Every day
+Look at both eyes in good light. Is either eye half-closed, wetter than usual or a different colour?
+After play
+Listen to your cat’s breathing. Noise isn’t “just how Persians are”.
+Once
+Find out if your cat has PKD, an inherited kidney disease. An ultrasound of the kidneys or a DNA test will tell.
+Before any anaesthetic
+Remind the team that your cat has a flat face. One study from 2026 found a higher risk in Persians.
+
+### What goes wrong, part by part
+
+The skull of a Persian, in a museum.
+Breathing Nostrils like narrow slits
+About 18 of 100 cats in the Finnish breeding programme’s survey had some breathing trouble
+The survey was small, 168 cats, and people often miss the signs. In photos of 76 Swedish show cats from 2017, 86% had clearly narrow nostrils. Only 6 of the 76 owners had noticed breathing trouble at least once a week.
+Surgery can widen the nostrils. It helps most cats, but it doesn’t make the breathing normal.
+If your cat breathes with its mouth open, see a vet at once.
+Eyes Tears that can’t drain
+1 in 5 cats in the same Finnish survey never had watery eyes. The rest did, at least sometimes
+A very flat face bends the tear duct, so tears run down the face instead.
+Some cats also get a dark patch of dead tissue on the eye. It can hurt. In another Finnish survey, 5% of 378 Persians and Exotics had one. Among patients at a French eye clinic it was 26% of flat-faced cats and 4% of others. Surgery removes the patch, but it can come back.
+A squinting eye or a dark patch needs a vet the same day.
+Teeth Too little room in the jaw
+The skull of a Persian, in a museum.
+1 in 4 cats in the Finnish survey had needed teeth removed
+In an X⁠-⁠ray study of 50 Persians and Exotics, 36 had a bad bite and 28 had crowded teeth. Most of them also had gum disease. The study had no other breeds to compare with.
+If chewing looks difficult, have your cat’s mouth checked.
+Kidneys Testing has pushed PKD back
+49% of 132 Persians in a British study from 2001 had PKD. Many of them had come in for a PKD check
+In PKD, cysts slowly grow in the kidneys until the kidneys fail. The flat face doesn’t cause it.
+A DNA test came in 2004, and breeders began to use it. In British vet records from 2013, PKD was noted in only 0.7% of Persians, though some cases may have been missed. It isn’t gone, and nobody has published a count for Finland.
+One copy of the gene is enough to cause PKD. A cat that has it shouldn’t have kittens.
+Brain When the skull is pushed in
+29 of 47 very flat-faced Persians in a German study had enlarged fluid spaces in the brain
+This is about the most extreme faces, sometimes called “peke-face”. None of the 45 Persians with a less flat face had the change.
+The very flat-faced cats were mostly invited through breeding clubs, so the study can’t say how common this is in the whole breed. Some had only mild signs or none.
+A cat that is dull and doesn’t react, or a kitten that can’t stand, needs a vet.
+Typical age at death, UK
+13½ years
+From 575 Persians in vet records. That is about the same as other British cats.
+New registrations in Kissaliitto, 2025
+65
+42 Persians and 23 Exotics. In 2020 there were 110. Cats in other registries aren’t counted.
+Test needed to register a kitten
+PKD
+Both parents must be clear of this inherited kidney disease. The rule covers Kissaliitto litters only.
+What an Exotic is
+A short-haired Persian
+Both breeds are judged by the same written standard.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. The government’s explanation of the law mentions exaggeratedly short muzzles, but sets no limit.
+Kissaliitto
+Its breeding programme advises against breeding from a cat that can’t breathe normally through the nose. That is advice, not a rule, and it doesn’t say how flat a face may be.
+Still a draft
+A new breeding decree would ban breeding from cats with constant breathing difficulty caused by their build, or with nostrils too narrow for normal breathing. Cats operated on for such a fault would be ruled out too. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Breeding programme for the Persian and Exotic in Finland, with its survey, 2022
+- Faces of Persian and Exotic show cats in Sweden, 2021
+- Eye disease in flat-faced cats at a French eye clinic, 2025
+- Dental X⁠-⁠rays of Persians and Exotics, 2018
+- Skull and brain of flat-faced Persians, 2017
+- Health of Persians in British vet records, 2019
+- Nostril surgery in flat-faced cats, long-term results, 2026
+- Kissaliitto registration rules, 2026
+- Dutch government letter on harmful breeding, 24-09-2026
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Austria: law and court
+- Flanders, Belgium: pedigree rules
+- Switzerland: official guidance
+- FIFe, international: cat federation
+- European Union: law, not yet in use
+Photos: Bibazi (CC BY 4.0), Елизавета 211201 (CC BY-SA 3.0), Reba Spike (CC BY 2.0), SeleneYang (CC BY-SA 4.0), Lucas Setin (CC BY-SA 4.0), Chris Dodds (CC BY-SA 2.0), Spike Summers (CC BY 2.0), Jill Warner (CC BY-SA 2.0). Small photos of other breeds: Munchkin, Tasy Hong (CC0), Scottish Fold, Peter Perepelkin (CC BY-SA 3.0), Sphynx, Dmitry Makeev (CC BY-SA 4.0), Basset Hound, patchattack (CC BY-SA 2.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Munchkin Scottish Fold Sphynx Basset Hound
+All 11 breeds
+Call Book a visit
+
+---
+
+# Pug: what the flat face does to breathing and eyes
+
+URL: https://elainklinikkasaari.fi/en/breeds/pug.html
+Last updated: 2026-12-27
+
+## Pug: what the flat face does to breathing and eyes
+
+### Our answer: we don’t recommend the breed
+
+People fall for the Pug’s flat face and big round eyes. That face is the problem: it leaves too little room for air, and the eyes are easily hurt. Health tests help breeders avoid the worst cases, but no test can make the nose longer.
+
+#### First choice: adopt an adult
+
+A grown dog’s health is already known, so you can ask how it breathes, sees and walks. Try Finnish shelters and rehoming organisations.
+
+#### Or a small dog with a normal muzzle
+
+In British data, half of Border Terriers lived past 14 years. They have inherited problems of their own, as every breed does, so ask for the parents’ health results.
+
+#### Set on a Pug puppy?
+
+Ask the breed club about its project that brings longer-muzzled Retro Pugs into the breed. It was approved in February 2026, so there are no results yet. Retro Pugs sold outside it come without its health checks.
+Pug. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them.
+- A passed breathing test for both parents Puppies of a grade 3 Pug aren’t registered. A grade 2 Pug may be paired only with a grade 0 Pug.
+- An eye examination of both parents Less than two years old. Dogs from abroad are let off for a litter or two.
+- A kneecap check of both parents Ask to see the grade.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Breathing grade 0 or 1 for both parents Grade 0 means no signs. Grade 1 means some noise that doesn’t slow the dog down.
+- A breathing test from the last two years Breathing trouble can start later in life, but a Finnish result from the age of two onwards never expires.
+- Open nostrils, and no airway surgery An operation hides how the dog breathed before it.
+- Healthy eyelids and clear eyes Ask about eyelids that roll inwards and heavy brown pigment on the eye.
+- DNA result for the brain disease NME It isn’t required, so you have to ask. Two dogs with the risk gene shouldn’t be paired.
+0 of 9 checked Look the results up in KoiraNet, the Finnish Kennel Club’s open database. Good results lower the risk, but a puppy can still be affected.
+
+#### In other countries
+
+No country we checked bans the Pug, but several limit which dogs may be bred or shown.
+The Netherlands Law and court
+A dog may not be bred if its muzzle is under 30% of the length of its skull, if it breathes noisily at rest, or if its nostrils are clearly narrowed. A feature removed by surgery still counts. In January 2026 a district court upheld a €1,500 fine for breeding from a Pug that didn’t meet these limits.
+Denmark Law
+Both parents need a breathing grade before mating. Dogs with grade 2 or 3, and dogs operated on for their breathing, may not be bred. A grade is valid for two years.
+Sweden Kennel club and law
+The kennel club registers puppies only if both parents have a breathing grade, and it bars grades 2 and 3. The law stops breeding from a female after two caesareans.
+Austria Law and court
+Animals that suffer because of how they were bred may not be shown. In two cases a court upheld fines for showing a Pug that struggled to breathe.
+United Kingdom Dog show
+Since 2026, Pugs with breathing grade 2 or 3 can’t take part in the Crufts dog show.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Snoring and noisy breathing are often taken for normal in a Pug. They are signs of a narrow airway, and a vet can help.
+
+#### Call a vet now, day or night
+
+- blue or grey gums, fainting or collapse
+- struggling to breathe, above all in warm weather
+- an eye out of its socket
+- a squinting, red or cloudy eye
+- a seizure, walking in circles, or pressing the head against a wall
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- noisy breathing at rest
+- tiring quickly on walks, or waking at night
+- gagging or vomiting
+- wobbly hind legs, or front nails that wear down
+- leaking urine or droppings
+- a nose fold that is red, wet or smelly
+Book a visit
+
+### Small habits that help most
+
+Every day
+Look at both eyes in good light. A Pug’s eyes are less sensitive than other dogs’ eyes, so a sore may not seem to bother your dog.
+The nose fold
+Look into it often, and keep it clean and dry.
+Always
+Keep your dog lean, because extra weight makes breathing harder. Pugs gain it easily: British vets recorded obesity in 17 of 100 Pugs and 7 of 100 other dogs.
+In warm weather
+Rest in the shade and leave the exercise for a cooler time. Pugs overheat more easily than Labradors.
+
+### What goes wrong, part by part
+
+Breathing Too little room for air
+About 30 of 100 Pugs had moderate or severe breathing signs in Finnish breeding tests
+The skull is short, but the soft parts inside the nose and throat take up too much space and partly block the airway. The figure comes from breeding tests, so pet Pugs may do worse.
+In a small British study from 2026, none of 51 pet Pugs breathed normally. Among 99 Pug crosses, 98 did. An operation can ease the breathing, but it doesn’t make the airway normal.
+Ask your vet for a breathing check if your Pug is noisy at rest or tires quickly.
+Eyes Big eyes with little protection
+55 of 1,015 Pugs had a sore on the eye within one year, England
+It was the highest share of the breeds studied. A Pug’s eyes bulge from shallow sockets, so they are easily hurt. An eye can even slip out of its socket, but nobody has counted how often.
+Most Pugs also get some brown pigment on the eye, usually mild to moderate. In German eye examinations, 7 in 10 had eyelids that roll inwards.
+Squinting, rubbing or a new brown patch: see a vet the same day.
+Back Hind legs that turn wobbly
+7 to 31 in 100 Swedish Pugs walked abnormally, according to their owners
+The range is wide because only a quarter of the owners answered. In most of these dogs the signs pointed to the nerves. The spinal cord is damaged slowly, often late in life, and there’s no DNA test for it.
+Nearly all Pugs have some misshapen bones in the spine. Dogs that walk normally have them too, so an X⁠-⁠ray alone doesn’t say much.
+Have wobbly legs checked early. The trouble usually gets worse slowly.
+Brain A brain disease in young dogs
+2 or 3 a year Pugs fall ill with NME in Finland, one animal hospital estimates
+NME is an inflammation that destroys brain tissue. The flat face doesn’t cause it, and other small breeds get it too. It often starts between the ages of one and two, needs lifelong treatment and can be fatal.
+It seems uncommon here: in the Finnish breed club’s survey of 239 Pugs, no owner reported it.
+If your Pug has a seizure, contact a vet at once.
+Skin The fold over the nose
+About 2 of 100 Pugs a year were diagnosed with inflamed skin folds, UK
+It is mostly the skin around the nose and eyes. One likely reason is that the skin of the face didn’t shrink along with the skull.
+The fold matters for the eyes too. In a British study of many breeds, dogs with a nose fold had more eye sores.
+If the fold smells or looks red, book a visit.
+Average age at death, Finland
+9 years 7 months
+1,178 reported deaths. In Britain, half of Pugs lived past 11½ years, close to the 12 years of crossbreeds.
+New Pugs in the Finnish Kennel Club, 2025
+71
+Down from 198 in 2021. Unregistered dogs aren’t in the count.
+Health tests needed to register a puppy
+Breathing, eyes and kneecaps
+Both parents are tested, with some exceptions for dogs from abroad. A spine X⁠-⁠ray isn’t required.
+Less common than in other dogs
+Heart murmurs
+British vet records also show fewer fatty lumps and less aggression.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that is likely to cause the offspring significant harm. It names no breed and sets no limit for the muzzle.
+The Finnish Kennel Club
+The limits on the breathing grade have applied since 2026. They don’t reach unregistered dogs.
+Still a draft
+A new decree would require a vet to check breathing, nostrils, eyes and skin folds before breeding a dog whose muzzle is under a third of its skull length. That means nearly every Pug, and a corkscrew tail would add a spine X⁠-⁠ray. It wouldn’t ban the breed, is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Breathing tests of Finnish breeding dogs, 2024
+- Pugs compared with Pug crosses, 2026
+- Health of Pugs in the UK, 2022
+- Eye sores in dogs in England, 2017
+- Walking problems in Swedish Pugs, 2018
+- The brain disease NME and its DNA test, 2024
+- Lifespan of UK dog breeds, 2024
+- Finnish Kennel Club, KoiraNet: health and deaths of Pugs
+- Finnish Kennel Club: the Pug, breeding rules and Retro Pug project
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- The Netherlands: law and court
+- Denmark: law
+- Sweden: kennel club and law
+- Austria: law and court
+- United Kingdom: dog show
+- European Union: law, not yet in use
+Photos: Dminnaar (CC BY 3.0), U3193000 (CC BY-SA 4.0), Rick Harris (CC BY-SA 2.0), Giliguori (CC BY-SA 4.0), Maddl79 (CC BY-SA 4.0), Canarian (CC BY-SA 4.0), ♥ellie♥ (CC BY 2.0), Ank Kumar (CC BY-SA 4.0). Small photos of other breeds: Cavalier King Charles Spaniel, Filip B (CC BY-SA 3.0), Dachshund, Jens Dohrn (CC BY-SA 4.0), English Bulldog, Almonroth (CC BY-SA 3.0), French Bulldog, David Merinas Ariza (CC BY 3.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Cavalier King Charles Spaniel Dachshund English Bulldog French Bulldog
+All 11 breeds
+Call Book a visit
+
+---
+
+# Scottish Fold: why the folded ears matter
+
+URL: https://elainklinikkasaari.fi/en/breeds/scottish-fold.html
+Last updated: 2026-12-27
+
+## Scottish Fold: why the folded ears matter
+
+### Our answer: we don’t recommend the breed
+
+The folded ears are the problem. The same gene damages cartilage and bone, mainly in the paws, wrists, ankles and tail. It can’t be bred out, because without it the ears don’t fold.
+
+#### First choice: adopt a cat
+
+An ordinary house cat is a sound choice. In British data, crossbred cats lived longer than pedigree cats.
+
+#### Want a pedigree cat?
+
+Choose a breed with upright ears and a normal-length face, from a Kissaliitto breeder who health-tests the parents.
+
+#### Skip the straight-eared one too
+
+A “Scottish Straight” comes from the same litters. Buying one pays for breeding more Folds.
+Scottish Fold. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Choosing another cat instead
+
+#### What we recommend
+
+This is our advice, not something the law requires.
+- Upright ears on the kitten and both parents No “Scottish” or Fold cats among the relatives.
+- A Kissaliitto pedigree Kissaliitto, the Finnish cat federation, follows its parent federation FIFe, whose rules shut out any cat with a Fold in the last four generations.
+- The breed’s own health tests Ask which tests the breed needs, and see the results for both parents.
+- Thinking of a British Shorthair? Ask for the parents’ heart scans: 28 of 329 had heart muscle disease in a Danish study. Some official lists also count the breed as flat-faced.
+0 of 4 checked Set on folded ears? Please don’t buy. No test, flexible tail or healthy-looking parent makes a folded-ear kitten a safe choice.
+
+#### The Scottish Fold in other countries
+
+Several countries have gone further than Finland.
+The Netherlands Law
+Since 1 January 2026 it has been forbidden to keep a cat with the fold gene. Cats that were already there may stay with proof of their microchip date, but may not be shown. A Fold brought in, even on holiday, needs proof that it was born and chipped before that date.
+Flanders, Belgium Law
+Breeding and selling Folds has been banned since October 2021. Owners may keep their cat, but may not sell it or give it away.
+Austria Law and court
+Acquiring or importing an animal with visible harmful breeding traits is banned. In 2026 a regional court fined a person €80 for accepting a Fold kitten as a gift.
+Norway Food safety authority
+Breeding from a cat with two copies of the gene is always illegal. Other Fold breeding is illegal too, unless the breeder can document that the kittens are healthy.
+Scotland Official guidance
+Breeding Folds would probably break the conditions of a breeder’s licence.
+European Union Law, not yet in use
+From 31 August 2028, cats with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Most buyers were never told. How badly the gene affects a cat varies, and some never show signs. The aim is to keep yours comfortable.
+
+#### Call a vet now, day or night
+
+- can’t get up, or won’t walk
+- cries out in pain when touched or lifted
+- has stopped eating
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- makes smaller jumps, or stops to think before jumping
+- moves stiffly
+- misses the litter tray, or struggles to get in
+- grooms less, or has a matted coat
+- hides, sleeps more or dislikes being handled
+- has a hard lump or swelling around the ankles
+Book a visit
+
+### Small habits that help most
+
+Now
+Book a first check even if your young Fold seems fine. After that, at least once a year.
+At home
+Low beds or steps, a litter tray with a low side, raised bowls, and rugs on slippery floors.
+Every month
+Watch your cat run, jump up, jump down, climb stairs, come down them and chase a toy. Has anything changed?
+Always
+Never breed from a Fold, with any partner. Neutering settles it.
+Taking your cat to the Netherlands, even on holiday? You need proof that it was born and chipped before 1 January 2026.
+
+### What goes wrong, part by part
+
+Ears The fold is the sign of the disease
+85 of 85 folded-ear cats in one study carried the gene
+One gene does two things. It folds the ear, and it disturbs how cartilage turns into bone.
+Breeders pair Folds with straight-eared cats to avoid the worst form. It doesn’t remove the gene: a kitten with folded ears has it.
+No gene test can make a folded-ear kitten a safe buy.
+Joints Paws, wrists and ankles
+About 30 of 100 folded-ear cats have joint disease a vet can diagnose, Dutch experts estimate
+New bone grows around the joints, and they slowly stiffen. Nobody can predict how bad it gets for a given kitten.
+The true figure is uncertain: the experts’ own range runs from 10 to 50 in 100. In Australian clinic records it was only about 1 in 100, partly because pain in cats is easy to miss.
+The first signs can come before a cat is one year old.
+Tail A short, stiff tail is a warning
+Some Folds have a short, thick tail that doesn’t bend. It means the bones there are affected.
+A flexible tail doesn’t rule the disease out. Cats with a normal tail can still have sore ankles.
+If the tail is stiff, have your cat examined. X⁠-⁠rays show the changes.
+Pain Cats hide it
+6 questions to ask at home: running, jumping up, jumping down, stairs up, stairs down, chasing
+Most cats with sore joints don’t limp. They jump less, groom less and sleep more, so it looks like laziness or age.
+In a study of arthritis in cats, those six questions caught about half of the sick ones. A change in any of them is worth a visit. No change doesn’t rule it out.
+There’s no cure, but long-term pain relief works for many cats, with regular checks.
+Heart Heart disease shows up more often
+2.2% and 1.2% of insured Folds and of all insured cats in Japan had a claim for heart muscle disease
+This comes from a Japanese pet insurer. It shows a link, not a cause, and the insurer counts straight-eared Scottish cats as Folds too.
+Fast or open-mouthed breathing at rest needs a vet at once.
+First known cat
+Susie, 1961
+A white farm cat found by a shepherd in Scotland.
+When the ears fold
+At 3–4 weeks
+Every kitten is born with straight ears.
+New registrations in Kissaliitto
+None
+The Finnish cat federation doesn’t accept the breed.
+Treatment
+Pain relief
+There’s no cure, but pain can be eased, including over the long term.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It names no breed.
+The registries
+Kissaliitto doesn’t register or show Folds, and the online marketplace Tori doesn’t allow them to be sold. Two other cat organisations with clubs in Finland, WCF and CFA, still register them.
+Still a draft
+A new breeding decree would ban breeding from cats with folded ears. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- The gene behind the folded ear, 2022
+- Dutch risk office BuRO: harmful traits in dogs and cats, 2026
+- Australian clinic records, 2023
+- International Cat Care: Scottish Fold joint disease
+- Owner checklist for arthritis in cats, 2020
+- Heart disease in British Shorthairs, 2011
+- Kissaliitto registration rules, 2026
+- Tori.fi rules for selling cats
+- Dutch ban on keeping fold-eared cats
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Flanders, Belgium: law
+- Austria: law and court
+- Norway: food safety authority
+- Scotland: official guidance
+- European Union: law, not yet in use
+Photos: Nickolas Titkov (CC BY-SA 2.0), Sofia Lucas (CC BY-SA 4.0), Mihai Matei (CC BY-SA 3.0), Marija Yurlagina (CC BY 4.0), Oksana Sorochan (CC BY-SA 2.0), Hiroaki Kikuchi (CC BY-SA 4.0), Revolution will (CC BY-SA 3.0), Vladimir Pustovit (CC BY 2.0). Small photos of other breeds: Sphynx, Dmitry Makeev (CC BY-SA 4.0), Munchkin, Tasy Hong (CC0), Persian and Exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Basset Hound, patchattack (CC BY-SA 2.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Sphynx Munchkin Persian and Exotic Basset Hound
+All 11 breeds
+Call Book a visit
+
+---
+
+# Sphynx: what bare skin means for the cat
+
+URL: https://elainklinikkasaari.fi/en/breeds/sphynx.html
+Last updated: 2026-12-27
+
+## Sphynx: what bare skin means for the cat
+
+### Our answer: we don’t recommend the breed
+
+The missing coat is the point of the breed, and it’s also the problem. Bare skin needs care for life, and the whiskers are often short, broken or missing. Heart disease is common too. We say the same about other hairless cats, such as the Don Sphynx, the Peterbald and the Bambino.
+
+#### First choice: adopt a cat
+
+The Finnish animal welfare organisation SEY says the same: first offer a home to a cat that has none.
+
+#### Want a pedigree cat?
+
+Choose a breed with a normal coat and whiskers, and ask which health tests it needs, because every breed has its own problems. A Devon Rex isn’t a way round this: its whiskers are often bent, and its skin is prone to yeast.
+
+#### Set on a kitten?
+
+Then the parents’ hearts come first. Use the list below. Skip crosses such as the Bambino, Elf and Dwelf, which add short legs or curled ears to the bare skin.
+Sphynx. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required by Kissaliitto
+
+Kissaliitto, the Finnish cat federation, asks for these before it registers a litter. They are its own rules, not the law, and kittens sold without its pedigree don’t need them.
+- Normal heart scans for both parents Done before mating, by a vet experienced in heart disease. A scan is valid for 12 months, or 6 if the cat was under a year old.
+- Whiskers on both parents Kissaliitto doesn’t allow breeding from cats that have none.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Heart disease and ages in the family Ask how old the parents and grandparents are. Heart disease often appears after a normal early scan, so scans repeated at older ages tell more.
+- DNA results for CMS CMS is an inherited muscle weakness. The test is only recommended, so you have to ask.
+- A Kissaliitto pedigree Check the kitten and its parents in the Omakissa service. Don’t buy a hairless “house cat” without papers.
+0 of 5 checked Don’t rely on a “heart gene test”. None has been shown to work for the Sphynx. And no heart scan can give a cat its coat back.
+
+#### In other countries
+
+Only the Netherlands bans keeping hairless cats.
+The Netherlands Law
+Since 1 January 2026 it has been forbidden to keep a cat that permanently lacks a working coat or whiskers. Cats that were already there may stay with proof of their microchip date, but may not be shown. A cat brought in, even on holiday, needs proof that it was born and chipped before that date.
+Germany Court
+In April 2026 a court upheld an order to neuter two breeding cats that had no working whiskers. It was an interim ruling about those two cats, not about the breed.
+Austria Court
+Courts have upheld fines in single cases where Sphynx cats had missing or stunted whiskers. Other penalties were cut or set aside.
+Switzerland Official guidance
+Hairless cats with stunted or missing whiskers may not be shown.
+Scotland Official guidance
+The guidance for licensed cat breeders lists the problems of hairless cats, but doesn’t count breeding them as a likely breach of the licence conditions.
+European Union Law, not yet in use
+From 31 August 2028, cats with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many owners love these cats and look after them well. Start with the heart, because the disease often gives no signs. The skin needs small, regular care.
+
+#### Call a vet now, day or night
+
+- fast or laboured breathing at rest
+- fainting or collapse
+- sudden weakness or paralysis in the legs
+- hiding and refusing food
+- a painful or squinting eye, or a new dark patch on it
+- an unneutered female that is tired, won’t eat or has a discharge
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- a heart that has never been scanned
+- red, itchy or spotty skin
+- crusts or sores on pale skin
+- a lower eyelid that rolls inwards
+- a kitten that is weak, or coughs when it eats
+Book a visit
+
+### Small habits that help most
+
+Once or twice a month
+Most Sphynx need a wash about this often. The skin doesn’t need oil.
+Regularly
+Check the ears, claws and claw folds, and clean away dark, greasy dirt.
+In sun and cold
+Offer shade and keep your cat out of strong sun. Keep it warm outdoors and in cold rooms.
+If your cat has heart failure
+Count its breaths for a minute while it sleeps. The aim is under 30. If you count more, call your vet.
+Taking your cat to the Netherlands, even on holiday? You need proof that it was born and chipped before 1 January 2026.
+
+### What goes wrong, part by part
+
+Heart Heart disease that starts silently
+About 8 of 100 Sphynx in a Finnish owner survey had a heart problem
+Few pet Sphynx in Finland are ever scanned, so the true share may be higher. Studies that scanned the cats found heart muscle disease, HCM, in about 1 in 12 young Sphynx and in up to 2 in 5 by middle age. The highest figure comes from cats that were mostly related.
+In HCM the heart’s wall grows too thick. The missing hair doesn’t cause it. Treatment can manage it, but not cure it.
+One normal scan doesn’t rule out HCM later. Ask us when to scan again.
+Skin Skin without a coat
+26 of 32 Sphynx in a Swedish study carried yeast on their skin
+None of the ten ordinary cats in the study did. Carrying yeast isn’t the same as being ill: 5 of the 32 had greasy, unhealthy skin.
+Dark, greasy dirt collects in the claw folds, armpits and groin, and sometimes in the ears.
+Red, itchy or spotty skin isn’t normal, even in a Sphynx.
+Whiskers Whiskers are a sense organ
+Animals use whiskers to find their way in the dark, to hunt and to meet others. Some Sphynx have normal whiskers, but nobody has counted how many don’t.
+Nobody has measured how much the loss harms a pet cat either. The Finnish breeding programme says the cats don’t suffer from it. Animal welfare groups disagree.
+Don’t trim the whiskers your cat has, even if they are bent or broken.
+Eyes Dark patches on the eye
+8 times the odds of a dead, dark patch on the eye, compared with other cats at an Israeli eye clinic
+These cats were patients at one clinic, so the figure doesn’t tell how common the problem is at home. Lower eyelids that roll inwards were also more common.
+The patch can be removed. It came back in 19% of the Sphynx eyes and in 6% of other cats’ eyes.
+A new dark patch or a squinting eye needs a vet the same day.
+Womb Infections of the womb
+In Swedish insurance data from 1999–2006, Sphynx had more womb infections for their number than any other breed. How many Sphynx were insured isn’t known, so the exact figure is uncertain.
+If your female isn’t meant for breeding, have her neutered.
+Life expectancy, UK
+6.7 years
+For crossbred cats it was 11.9. The Sphynx figure rests on only 18 deaths, so it is very uncertain.
+New registrations in Kissaliitto, 2025
+84
+The year before there were 123. Kittens registered elsewhere aren’t counted.
+Test needed to register a kitten
+Heart scan
+Both parents need a normal result. The rule covers Kissaliitto litters only.
+Good for people with allergies?
+No
+The Finnish breed club says some people react more to a hairless cat than to one with a coat.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It doesn’t mention hairless cats or whiskers.
+Kissaliitto
+Its rules on heart scans and whiskers don’t bind breeders who register their kittens elsewhere. From 1 January 2027, its parent federation FIFe requires a scan by an approved heart vet, a cardiologist.
+Still a draft
+As drafted, a new breeding decree has no clause about hairless cats or whiskers. It would stop breeding from cats that need constant medicine for an inherited disease, and from animals whose features stop them using their senses normally. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Health of cat breeds in Finland, owner survey, 2016
+- Heart scans of young Sphynx in Thailand, 2026
+- Heart scans of Sphynx in New Zealand, 2024
+- Yeast on the skin of Sphynx in Sweden, 2009
+- Eye disease in Sphynx, 2022
+- Life expectancy of UK cat breeds, 2024
+- Finnish Sphynx breed club: care of the skin, ears and claws
+- Kissaliitto registration rules, 2026
+- Dutch rules on keeping animals, article 3.33
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- The Netherlands: law
+- Germany: court
+- Austria: court
+- Switzerland: official guidance
+- Scotland: official guidance
+- European Union: law, not yet in use
+Photos: Dmitry Makeev, 2, 3, 4, 5 (CC BY-SA 4.0), KolorowyMisiu (CC BY-SA 4.0), Erin Hennessy (CC BY-SA 3.0), Sunny Ripert (CC BY-SA 2.0). Small photos of other breeds: Munchkin, Tasy Hong (CC0), Persian and Exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish Fold, Peter Perepelkin (CC BY-SA 3.0), Basset Hound, patchattack (CC BY-SA 2.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+Munchkin Persian and Exotic Scottish Fold Basset Hound
+All 11 breeds
+Call Book a visit
+
+---
+
+# Welsh Corgi: health problems to know before you choose
+
+URL: https://elainklinikkasaari.fi/en/breeds/welsh-corgi.html
+Last updated: 2026-12-27
+
+## Welsh Corgi: health problems to know before you choose
+
+### Our answer: we don’t recommend either breed
+
+People love the corgi’s short legs and sturdy body, and many corgis live long. But nearly every corgi tested carries a gene that makes the discs in the spine age early. The Cardigan is hit much harder than the Pembroke.
+
+#### First choice: adopt an adult dog
+
+Prefer one that already lives in Finland. Dogs brought in from abroad can carry infections.
+
+#### Or choose normal-length legs
+
+A Shetland Sheepdog is an alert herding dog that typically lives about as long. The disc gene wasn’t found in the few tested. Its weak point is the merle colour, a marbled coat, so check that the parents aren’t both merle.
+
+#### Set on a corgi puppy?
+
+Choose a litter registered with the Finnish Kennel Club. Its rules stop two risky pairings: two merle Cardigans, and two Pembrokes born with short tails.
+Welsh Corgi. Saari Animal Clinic, Vaasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Take this list to the breeder
+
+#### Required in Finland
+
+The Finnish Kennel Club asks for the tests before it registers a litter. That is a club rule, not the law, and puppies sold without registration don’t need them. Some dogs from abroad are let off.
+- A back X⁠-⁠ray of both parents From 1 January 2027, a Pembroke with five or more calcified (hardened) discs can’t be used for breeding. A Cardigan with that many needs a partner with two or fewer.
+- Hip and elbow X⁠-⁠rays of both parents A parent with a poor result needs a partner with a good one.
+- An eye certificate for both parents Less than two years old at mating.
+- No pairing of two short-tailed Pembrokes or two merle Cardigans Puppies of such pairs aren’t registered. Merle is a marbled coat colour.
+- A microchip and an entry in the national dog register Both must be in place before you take the puppy home. This applies to every dog, with or without a pedigree.
+
+#### We also recommend
+
+These go further than the rules in Finland.
+- Back X⁠-⁠ray grade IDD0 or IDD1 for both parents It means no more than two calcified discs. In 2025, 14 of 44 Cardigan litters had a parent already known to have five or more.
+- No hip grade D or E, and elbow grade INC0 or INC1 About 12 in 100 Cardigans and 23 in 100 Pembrokes X⁠-⁠rayed have hip grade A or B. C is mild and usually causes no signs.
+- Back pain, paralysis or back surgery in the family Ask about parents, grandparents and littermates.
+- Pembroke: a short-tail gene test for both parents A dog can carry the gene even if its tail looks almost normal.
+- Cardigan: a merle gene test for a tricolour parent Merle can be hidden in a tricolour dog.
+- Home-country results for a parent from abroad It can have a litter or two without the Finnish tests.
+0 of 11 checked Look the results up in KoiraNet, the Finnish Kennel Club’s open database, before you pay anything. Ask for the exact number of calcified discs, not only the grade.
+
+#### In other countries
+
+We found no country in Europe with a law that names the corgi.
+Sweden Kennel club
+Puppies of two merle Cardigans aren’t registered. Puppies of two naturally short-tailed Pembrokes are, but the breed club asks breeders to be careful with such pairs.
+United Kingdom Kennel club
+Puppies of two merle parents aren’t registered. Since 2008, a naturally short tail is noted on a Pembroke’s registration certificate.
+Switzerland Law
+Cutting a dog’s tail is banned, and so is importing a dog with a cut tail. Owners must report a dog that was born with a short tail.
+The Netherlands Official advice
+In 2026 the food safety authority’s risk office named inherited short legs as one of nine harmful traits in dogs and listed both corgis. It also advised considering a ban on pairing two merle dogs.
+Denmark Law
+The law that makes a back X⁠-⁠ray compulsory for Dachshunds doesn’t cover corgis.
+European Union Law, not yet in use
+From 31 August 2028, dogs with excessive features must be kept out of shows. From 1 July 2030, breeders may not breed from them. What counts as excessive isn’t defined yet. The rules will apply in Finland too.
+
+### It isn’t your fault
+
+Many corgis live long, and most Pembrokes have few calcified discs. If a disc does slip, most dogs recover.
+
+#### Call a vet now, day or night
+
+- can’t walk, or drags its hind legs
+- suddenly wobbles on its hind legs
+- cries out when lifted, or stands with a hunched back: see a vet the same day
+- loses control of its bladder
+- has a painful eye that it squints with
+- strains but can’t pass urine
+(06) 321 7300 Mon–Fri 7:45–17:00. At other times call the on-call vet, 0600 399 299.
+
+#### Book a visit
+
+- doesn’t want to jump, climb stairs or go for walks
+- hops like a rabbit, or struggles to get up after a rest
+- limps on a front leg as a puppy
+- gets slowly weaker in the hind legs in old age
+- passes urine often, or has blood in it
+- is a merle Cardigan and hears or sees badly
+Book a visit
+
+### Small habits that help most
+
+Always
+Keep your dog slim. Extra weight raises the risk of a slipped disc, and it makes sore hips worse.
+Every day
+Give your dog regular exercise. Good muscles support the back and joints.
+If the back is sore
+Let your dog rest, and have it checked even if the pain seems mild.
+As your dog gets older
+Notice how it gets up and walks. Stiffness is easily put down to age, but it can come from sore hips.
+
+### What goes wrong, part by part
+
+A Pembroke with a long tail.
+Back Discs that age too early
+About 25 of 100 Cardigans X⁠-⁠rayed in Finland had five or more calcified discs
+In Pembrokes it was under 2 in 100. A calcified disc has hardened. It can burst and press on the spinal cord, which causes pain and sometimes paralysis. The gene behind it also shortens the legs a little, but short legs aren’t the cause.
+Cardigans reported to have died of back disease were eight years old on average. Those that died of old age were almost 14. Rest or surgery helps most dogs, but a slipped disc can come back.
+Mild back pain often comes before paralysis. Don’t wait for it to pass.
+Hips Poor hips on X⁠-⁠ray
+About 50 of 100 Cardigans X⁠-⁠rayed in Finland had moderate or severe hip dysplasia
+In Pembrokes it was about 35 in 100. Hip dysplasia means that the hip joint is loose or badly shaped.
+Far fewer dogs feel it. In Finnish club surveys, about one owner in eight had seen signs of sore hips. In an American study of 399 Pembrokes, about 7 in 100 had arthritis in the hips.
+If your dog’s hips are sore, losing extra weight can be enough to ease the signs.
+Tail The Pembroke’s short-tail gene
+A Pembroke with a long tail.
+2 copies of the gene, one from each parent, can kill a puppy before birth or leave it badly malformed
+Some Pembrokes are born with a short tail. A dog with one copy of the gene is usually fine: a Norwegian study X⁠-⁠rayed 19 such adults and found no birth defects in the spine.
+The danger comes when both parents carry the gene. Two puppies in the same study had two copies. They were born without an anal opening and with several defects in the spine.
+Never pair two short-tailed Pembrokes.
+Hearing When both parents are merle
+About 25 of 100 dogs with the merle gene from both parents were deaf in one or both ears
+This applies to Cardigans, which can be merle. With the gene from only one parent, it was under 4 in 100. The study covered 153 merle dogs of several breeds, so there is no figure for corgis alone.
+Eye defects have also been described in dogs with two copies.
+A puppy that is very white around the ears should have a hearing test before it moves to its new home.
+Nerves Slow weakness in older Pembrokes
+8 years or older is the usual age when the first signs appear
+Degenerative myelopathy slowly destroys the spinal cord. It doesn’t hurt, but the hind legs get weaker over months or years, and there is no cure. It is inherited and doesn’t come from the short legs.
+Over half of the Pembrokes in an American gene database had the risk genes, yet few fall ill. At one American animal hospital, fewer than 1 in 100 Pembrokes had the disease.
+A slipped disc usually hurts and often comes suddenly. A vet can tell the two apart.
+Average age at death, Finland
+About 10 years
+Pembroke 10 years 6 months, Cardigan 10 years 3 months, in deaths that owners reported. In British data both typically live about 13 years.
+New corgis in Finland, 2025
+445
+265 Cardigans and 180 Pembrokes. By 28 November 2026 there were already 209 new Pembrokes for that year.
+Health tests needed to register a puppy
+Back, hips, elbows and eyes
+Both parents need them, with an exception for some dogs from abroad.
+Two breeds
+Pembroke and Cardigan
+Both are cattle dogs from Wales, treated as two breeds since 1934. The Cardigan has the longer body.
+
+### What the rules say in Finland
+
+In force now
+Finnish law bans breeding that will probably give the offspring harmful features. It names no breed.
+The Finnish Kennel Club
+The limits on calcified discs start on 1 January 2027. Until then the X⁠-⁠ray is required, but its result isn’t limited.
+Still a draft
+A new decree would stop breeding from dogs with severe hip or elbow dysplasia, and from dogs that have had a slipped disc, unless it came from old age or an injury. It names no breed and doesn’t mention calcified discs, merle or natural short tails. It is out for comment until 4 February 2027 and is planned to apply from 2028.
+Sources and photo credits
+- Finnish Kennel Club, KoiraNet: hips and causes of death in Cardigans
+- Breeding programme for the Pembroke in Finland 2025–2029
+- Breeding programme for the Cardigan in Finland 2025–2029
+- Finnish Kennel Club: health tests required before breeding
+- Short-leg genes in dog breeds, 2020
+- Short-tailed Pembrokes in Norway, 2008
+- Hearing in merle dogs, 2009
+- Lifespan of UK dog breeds, 2024
+- Ministry of Agriculture and Forestry: draft breeding decree, 10-12-2026
+- Regulation (EU) 2026/1818
+- Sweden: kennel club
+- United Kingdom: kennel club
+- Switzerland: law
+- The Netherlands: official advice
+- Denmark: law
+Photos: Wwonderbread (CC BY-SA 4.0), Kaiwenouyang (CC BY-SA 4.0), FatFairfax (CC BY-SA 3.0), Capersfish (CC0), GrzegorzWicher (CC BY-SA 4.0), Suttogo (CC BY-SA 4.0), Pleple2000 (CC BY-SA 3.0), Lvmubio (CC BY-SA 4.0). Small photos of other breeds: French Bulldog, David Merinas Ariza (CC BY 3.0), Pug, Nicklas Iversen (CC BY-SA 4.0), Basset Hound, patchattack (CC BY-SA 2.0), Cavalier King Charles Spaniel, Filip B (CC BY-SA 3.0). All from Wikimedia Commons, cropped.
+Facts checked 27 December 2026. Veterinarian Assaf Wydra, Saari Animal Clinic. The animals in the photos show the breed. We don’t know them or their health.
+
+### Other breeds in the guide
+
+French Bulldog Pug Basset Hound Cavalier King Charles Spaniel
+All 11 breeds
+Call Book a visit
 
 ---
 

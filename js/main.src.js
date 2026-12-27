@@ -870,6 +870,7 @@ const translations = {
 
   // Navigation - Articles
   'nav.articles': { fi: 'Artikkelit', sv: 'Artiklar', en: 'Articles' },
+  'nav.breeds': { fi: 'Rodut', sv: 'Raser', en: 'Breeds' },
   'nav.shop': { fi: 'Verkkokauppa', sv: 'Webbutik', en: 'Online shop' },
   'shop.eyebrow': { fi: 'Verkkokauppa', sv: 'Webbutik', en: 'Online shop' },
   'shop.title': { fi: 'Lemmikkiruokaa verkosta, nouto klinikalta', sv: 'Husdjursfoder från nätet, avhämtning på kliniken', en: 'Pet food online, collected at the clinic' },

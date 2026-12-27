@@ -2,7 +2,7 @@
 
 > Eläinklinikka Saari is a family-owned small-animal veterinary clinic in Vaasa, Finland, operating since 1989. It cares for dogs, cats and small mammals, as well as exotic species and wildlife, and offers dentistry, surgery (orthopedic, soft-tissue), cardiology, ultrasound, endoscopy, vaccinations, laboratory and imaging (X-ray, ultrasound). Further examinations and more complex operations are done at the clinic itself: heart ultrasound, ECG, abdominal ultrasound, digital and dental X-ray, endoscopy, most laboratory tests (in-house laboratory), and orthopaedic surgery (cruciate ligament repair with TTA or lateral suture, fracture surgery and patellar luxation surgery). 24-hour Holter recordings are also offered; the pet wears the recorder at home. Service is available in Finnish, Swedish and English. Address: Gerbyntie 18, 65230 Vaasa. Phone: +358 6 321 7300. Open Monday–Friday 07:45–17:00.
 
-> The text of all 106 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
+> The text of all 118 Swedish pages on https://elainklinikkasaari.fi, generated from the live pages: home and price list first, articles near the end. Same content in other languages: Finnish: https://elainklinikkasaari.fi/llms-full.txt · English: https://elainklinikkasaari.fi/en/llms-full.txt. Short index: https://elainklinikkasaari.fi/llms.txt. Machine-readable prices: https://elainklinikkasaari.fi/pricing.md. Prices are in euros including VAT. When this file and a page disagree, the page is correct.
 
 ---
 
@@ -4036,6 +4036,1888 @@ Ring (06) 321 7300
 Boka tid online
 Gerbyvägen 18, 65230 Vasa · mån–fre 7.45–17.00
 ← Tillbaka till startsidan
+
+---
+
+# Hälsoguide för hund- och kattraser: vilken ras?
+
+URL: https://elainklinikkasaari.fi/sv/raser/
+Last updated: 2026-12-27
+
+## Vilken ras?
+
+Hundar och katter vars utseende för med sig hälsoproblem. Se vad som går fel, vad du ska fråga uppfödaren och hur du sköter den du redan har.
+
+### Hundar
+
+- Basset hound Sorgsna ögon, långa öron och korta ben. Alla tre innebär hälsorisker.
+- Cavalier king charles spaniel En skalle som är för liten för hjärnan, och ett hjärta som slits ut i förtid.
+- Engelsk bulldogg Hela kroppen får betala för utseendet: leder, valpning, andning och hud.
+- Fransk bulldogg Ryggsjukdom kan börja vid fyra års ålder, och det platta ansiktet gör luftvägarna trånga.
+- Mops Ett ansikte så kort att det är svårt att andas och ögonen lätt skadas.
+- Tax Många lever länge, men diskarna i ryggen åldras i förtid.
+- Welsh corgi En gen gör att diskarna åldras i förtid. Cardigan drabbas hårdare än pembroke.
+
+### Katter
+
+- Munchkin De korta benen beror på en störning i skelettets tillväxt.
+- Perser och exotic Det platta ansiktet gör näsan trång, böjer tårkanalerna och tränger ihop tänderna.
+- Scottish fold Genen som viker örat skadar också brosk och benvävnad.
+- Sphynx Bar hud som behöver skötas hela livet, och ett hjärta som behöver kontrolleras.
+Fotografer och licenser
+Basset hound: patchattack (CC BY-SA 2.0); Cavalier king charles spaniel: Filip B (CC BY-SA 3.0); Engelsk bulldogg: Almonroth (CC BY-SA 3.0); Fransk bulldogg: David Merinas Ariza (CC BY 3.0); Mops: Nicklas Iversen (CC BY-SA 4.0); Munchkin: Tasy Hong (CC0); Perser och exotic: 冰 孙 / iscuen (CC BY-SA 2.0); Scottish fold: Peter Perepelkin (CC BY-SA 3.0); Sphynx: Dmitry Makeev (CC BY-SA 4.0); Tax: Jens Dohrn (CC BY-SA 4.0); Welsh corgi: FatFairfax (CC BY-SA 3.0). Alla från Wikimedia Commons, beskurna.
+
+---
+
+# Basset hound: hälsoproblem att känna till innan du väljer
+
+URL: https://elainklinikkasaari.fi/sv/raser/basset-hound.html
+Last updated: 2026-12-27
+
+## Basset hound: hälsoproblem att känna till innan du väljer
+
+### Vårt svar: var försiktig
+
+Många faller för basset houndens sorgsna ögon, långa öron och korta ben. Alla tre innebär hälsorisker. Vårt råd är försiktighet med hela rasen och ett klart nej till hundar med öron som släpar i marken, röda hängande ögonlock eller magen nära marken.
+
+#### I första hand: adoptera en vuxen hund
+
+Då ser du hurdana öronen, ögonlocken, huden och ryggen har blivit. Den finländska basset hound-föreningen hittar nya hem åt bassetar.
+
+#### Eller en hund med annan kroppsbyggnad
+
+En beagle har längre ben och stramare hud, men behöver långa promenader och får öroninflammation den också. En blandras med normal kroppsbyggnad är ett annat bra val.
+
+#### Har du bestämt dig för en bassetvalp?
+
+Då är föräldrarna viktigare än valpen. Använd listan nedan och var beredd på svaret ”inte i år”: i Finland föddes tre kullar 2025.
+Basset hound. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben registrerar bassetvalpar utan några hälsotester. Det här är allt som krävs.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Rasklubbarnas egna regler
+
+Det går att avla på en hund utan det här, men enligt rasklubbarnas avelsprogram ska båda föräldrarna uppfylla kraven.
+- Ögonintyg för båda föräldrarna Också undersökningen av ögats kammarvinkel ska ingå. Den visar risken för glaukom.
+- Ingen ögonlocksoperation på någon av föräldrarna Hundar som har behövt en sådan används inte i avel.
+
+#### Vi rekommenderar också
+
+Det här går längre än någon regel i Finland.
+- Ögonlock som ligger an mot ögat Inget rött ska synas hos någon av föräldrarna.
+- Officiella röntgenbilder av höfter, armbågar och rygg Rasklubbarna rekommenderar dem men kräver dem inte.
+- DNA-resultat för Laforas sjukdom och för glaukom med öppen kammarvinkel Laforas sjukdom är en form av epilepsi. Två hundar som bär på samma sjukdomsgen ska aldrig paras med varandra.
+- Båda föräldrarna, stående och i rörelse utomhus Ordentligt med luft under bröstkorgen, torr hud och öron som slutar nära nosspetsen.
+- Diskbråck, magomvridning och dödsålder i släkten Fråga rakt ut.
+0 av 8 avbockade Slå upp resultaten i KoiraNet, Finska Kennelklubbens öppna databas, innan du betalar något. Tacka nej om ”extra långa öron” eller ”championrynkor” är försäljningsargumentet.
+
+#### I andra länder
+
+Vi hittade inget land som förbjuder basset hounden.
+Österrike Officiell handbok
+Enligt en officiell handbok är en glaukomkontroll med undersökning av kammarvinkeln obligatorisk, och bara hundar utan anmärkning får användas i avel. Handboken är ett stöd för myndigheterna men ingen lag i sig.
+Schweiz Lag
+En hund vars ögonlock alltid rullar inåt eller utåt, eller vars hudveck är ständigt inflammerade, måste bedömas före avel. De svåraste fallen får inte användas i avel. Lagen nämner ingen ras.
+Nederländerna Officiella råd
+År 2026 nämnde livsmedelsmyndighetens riskenhet basset hounden på grund av de krumma frambenen, ögonlocken och den lösa huden. Lagen förbjuder skadlig avel i allmänna ordalag.
+Storbritannien Kennelklubb
+Utställningsdomarna uppmanas att vara uppmärksamma på sju synliga problem, bland annat med ögonlocken, öronen och huden. En basset som vinner sin ras måste klara en veterinärkontroll.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många bassetar lever ett gott liv, och en stor del av besvären går att upptäcka tidigt.
+
+#### Ring veterinär genast, dag som natt
+
+- en mage som svullnar, eller försök att kräkas utan att något kommer upp
+- ett rött, smärtande eller grumligt öga, eller plötslig synförlust
+- vinglighet, bakben som släpar eller plötslig stark smärta i rygg eller nacke
+- ett krampanfall eller kollaps
+- en tik som krystar utan att det kommer någon valp
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- öron som luktar, kliar eller gör ont
+- fet eller illaluktande hud
+- ett ögonlock som hänger mer än förr, eller ett öga som rinner hela tiden
+- en hund som blivit långsammare i trappor eller på promenader
+- en valp som haltar
+Boka tid
+
+### Små vanor som hjälper mest
+
+Varje dag
+Kontrollera hudvecken och håll dem torra. Gå ut med hunden i minst en timme sammanlagt.
+Varje vecka
+Titta i öronen och lukta på dem.
+Alltid
+Håll hunden slank. Det är det nyttigaste du kan göra: övervikt förvärrar rasens andra problem.
+När du lyfter
+Stöd både bröstkorgen och bakdelen. Vid bilen är en ramp till hjälp.
+
+### Vad som går fel, del för del
+
+Den här bassetens öron når marken.
+Ögon Ögonlock som hänger
+53 av 58 bassetar hade ett fel på ögonlocken vid ögonundersökningar i Finland
+Vid ögonundersökningar i Finland hade 53 av 58 bassetar födda 2018 eller senare en för stor ögonöppning eller ögonlock som vek sig utåt. Många hundar lever med det: i rasklubbens enkät uppgav två av tre ägare att hunden inte hade några problem med ögonen eller ögonlocken.
+Glaukom är mycket ovanligare och betydligt allvarligare. Trycket stiger inne i ögat, vilket gör ont och kan göra hunden blind.
+Ring veterinär genast, dag som natt, om ett öga är rött eller grumligt eller gör ont.
+Öron Öron som blir inflammerade
+Den här bassetens öron når marken.
+17 av 59 bassetar hade öroninflammation någon gång under ett år, Storbritannien
+På brittiska djurkliniker hade 17 av 59 bassetar öroninflammation under ett år, den högsta andelen av alla raser. Gruppen är liten, så den verkliga siffran är osäker, och i Finland har ingen räknat fallen.
+Ett hängande öra ökar risken, men det är inte hela förklaringen. Dålig hud spelar också in.
+Lukta på öronen varje vecka. En förändrad lukt är ofta det första tecknet.
+Hud Hudveck där problemen samlas
+Ungefär 2 av 100 bassetar om året fick diagnosen inflammerade hudveck, Storbritannien
+Ungefär 2 av 100 brittiska bassetar får varje år diagnosen inflammerade hudveck, den fjärde högsta andelen av alla raser.
+Också friska bassetar har mer jästsvamp på huden än blandrashundar, och ingen vet varför. Fet eller kliande hud går att lindra med medicinskt schampo.
+Kontrollera vecken varje dag och håll dem torra.
+Rygg Risk för diskbråck
+15 av 153 rapporterade dödsfall bland bassetar i Finland berodde på ryggsjukdom
+Ryggsjukdom låg bakom 15 av 153 rapporterade dödsfall bland bassetar i Finland. Bland beaglar var det 8 av 984.
+En av generna bakom de korta benen kopplas också till diskbråck, och 29 av 32 testade bassetar bar på den.
+Vingliga eller släpande bakben, eller plötslig stark ryggsmärta, kan inte vänta.
+Ben Korta ben är en tillväxtstörning
+3½ månader är den ålder då tecken på störd tillväxt i frambenen kan börja synas
+De korta benen är inte bara en fråga om utseende. De beror på en störning i det växande brosket, och den finns hos varje basset, också hos dem med måttligare kroppsbyggnad. Framtassar som pekar utåt är typiskt.
+I en dansk studie började tecknen på störd tillväxt i frambenet vid 3½ månaders ålder.
+Haltar valpen eller har den ett krokigt framben? Låt undersöka den snart, inte först ”när den har vuxit klart”.
+Mage En mage som kan vrida sig
+18 av 270 hundar i den finländska rasklubbens enkät hade haft magomvridning
+I den finländska rasklubbens enkät hade 18 av 270 hundar haft magomvridning. Den är vanligast hos stora hundar med djup bröstkorg, och den kan döda inom några timmar.
+Om magen svullnar och hunden försöker kräkas utan att något kommer upp: åk genast till veterinär.
+Genomsnittsålder vid döden, Finland
+9 år 9 månader
+153 hundar födda 2000–2009. Brittiska studier anger 11 till 12½ år.
+Nya bassetar i Finland, 2025
+30
+24 valpar ur tre kullar och sex importerade hundar.
+Hälsotester som krävs för att registrera en valp
+Inga
+Rasklubbarna kräver däremot två ögonintyg före parning.
+Temperament
+Lugn och mild
+Det säger finländska ägare. Rasklubben tillägger: envis.
+
+### Rasstandarden ville ha det så
+
+1908, ur en bok om hundars hälsa.
+London, 2009.
+Utställningshundar bedöms efter en skriven standard. Fram till 2010 stod det i den internationella rasstandarden att det röda i det undre ögonlocket skulle synas.
+Den amerikanska standarden, från 1964, kräver det fortfarande. Den vill också ha ”extremt långa” öron.
+Meningen är borta. De hängande ögonlocken är kvar.
+Vad domarna tittade efter | Till 2010 | I dag
+Undre ögonlock | Det röda i ögonlocket syns, ”dock inte överdrivet” | Meningen är borta
+Öron | ”Klart förbi” nosspetsen | ”Bara något förbi” den
+Hud | Lös | ”Utan någon överdrift”
+Under bröstkorgen | Nämns inte | Tillräckligt med utrymme för att röra sig fritt
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner ingen ras.
+Rasklubbarna
+De kräver en ögonundersökning och en undersökning av kammarvinkeln före parning. Valpar kan ändå registreras utan dem.
+Fortfarande ett utkast
+En ny avelsförordning är på remiss till den 4 februari 2027 och är tänkt att gälla från 2028. Den nämner ingen ras, men skulle sätta stopp för avel med hundar vars ögonlock har behövt opereras.
+Källor och fotografer
+- Finska Kennelklubben, KoiraNet: ögonundersökningar, dödsfall och registreringar för basset hound
+- Avelsprogrammet för basset hound i Finland 2025–2029, med ägarenkäten
+- Öroninflammation hos hundar i Storbritannien, 2021
+- Hudvecksinflammation hos hundar i Storbritannien, 2022
+- Generna bakom korta ben och disksjukdom, 2019
+- Hundrasers livslängd i Storbritannien, 2024
+- Internationella rasstandarden nr 163
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Förordning (EU) 2026/1818
+- Österrike: officiell handbok
+- Schweiz: lag
+- Nederländerna: officiella råd
+- Storbritannien: kennelklubb
+Foton: Galanza (CC BY-SA 4.0), thecoolspringpack (CC BY 2.0), Pedro Simões (CC BY 2.0), Cristian Bortes (CC BY 2.0), David Hadley (CC BY-SA 3.0), AngieMile (CC BY-SA 3.0), Jelly Dude (CC BY 2.0), Lilly M (CC BY-SA 2.5), Jiří Zelenka / Pohled 111 (CC BY-SA 4.0), F. T. Barton, 1908 (public domain). Små foton av andra raser: Cavalier king charles spaniel, Filip B (CC BY-SA 3.0), Tax, Jens Dohrn (CC BY-SA 4.0), Engelsk bulldogg, Almonroth (CC BY-SA 3.0), Fransk bulldogg, David Merinas Ariza (CC BY 3.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Cavalier king charles spaniel Tax Engelsk bulldogg Fransk bulldogg
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Cavalier king charles spaniel: hälsoproblem att känna till
+
+URL: https://elainklinikkasaari.fi/sv/raser/cavalier-king-charles-spaniel.html
+Last updated: 2026-12-27
+
+## Cavalier king charles spaniel: hälsoproblem att känna till
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Många faller för cavalierens söta, dockliknande huvud. Hos praktiskt taget varje cavalier är skallens bakre del för liten för hjärnan, och hjärtat slits ofta ut i förtid. Tester av föräldrarna kan minska risken. De kan inte ge hjärnan mer plats.
+
+#### I första hand: adoptera en vuxen hund
+
+Det kan också vara en cavalier om du älskar rasen. Låt undersöka hjärtat tidigt och lär dig tecknen på nervsmärta.
+
+#### Eller en hund med normal huvudform
+
+Papillon och tibetansk terrier har en sådan, och enligt brittiska data levde de i regel längre än cavalierer. De har sina egna ärftliga sjukdomar, så fråga vad föräldrarna har testats för. En ”cavapoo” kan ändå bära på en del av cavalierens risker.
+
+#### Har du bestämt dig för en cavaliervalp?
+
+Titta då på vad föräldrarnas undersökningar visade, inte bara på att de är gjorda. Goda resultat minskar risken men tar inte bort den.
+Cavalier king charles spaniel. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade. Klubben kräver att undersökningarna är gjorda, inte att resultaten är bra.
+- Hjärtundersökning av båda föräldrarna Undersökningen ska vara mindre än ett år gammal vid parningen. En hund med blåsljud behöver också ultraljud.
+- Magnetröntgen av båda föräldrarna Den visar om det finns vätskefyllda håligheter i ryggmärgen (syringomyeli) och görs när hunden är minst två år.
+- Ögonundersökning och knäundersökning Också de krävs av båda föräldrarna.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Båda föräldrarna minst tre år vid parningen Ryggmärgssjukdomen och tidig hjärtsjukdom visar sig ofta först efter den åldern.
+- Magnetröntgen efter tre års ålder, med bra resultat Bästa graden är SM0. Godta SM1 bara om den andra föräldern har SM0.
+- Ett hjärta utan blåsljud Ett hjärtultraljud berättar ännu mer.
+- Mor- och farföräldrar med friskt hjärta vid minst fem års ålder Det rekommenderar också den finländska rasklubben.
+- DNA-resultat för ”episodic falling” och för krullig päls med torra ögon Det här är två ärftliga sjukdomar hos rasen. För båda sjukdomarna gäller att minst en av föräldrarna bör vara fri. Testerna är frivilliga i Finland, så fråga.
+- Samma resultat för en förälder från utlandet I Finland får en sådan hund ha en eller två kullar utan undersökningarna.
+0 av 10 avbockade Slå upp resultaten i KoiraNet, Finska Kennelklubbens öppna databas, innan du betalar något. ”Kullen uppfyller klubbens regler” betyder inte att båda föräldrarnas magnetröntgen var utan anmärkning.
+
+#### I andra länder
+
+Norge och Danmark har de strängaste reglerna vi hittade.
+Norge Högsta domstolen
+År 2023 slog domstolen fast, med tre röster mot två, att det är olagligt att föda upp renrasiga cavalierer sådana som de är i dag. Det är fortfarande lagligt att äga, importera och sälja en cavalier, och förbudet gäller inte korsningar med andra raser.
+Danmark Lag
+Sedan juli 2025 måste varje cavalier genomgå magnetröntgen och hjärtultraljud före sin första parning. Med dåliga resultat får hunden inte användas i avel.
+Nederländerna Kennelklubb
+Valparna får stamtavla bara om båda föräldrarna har magnetröntgats och får hjärtat undersökt varje år. Ett blåsljud före fem års ålder utesluter normalt hunden från avel.
+Sverige Kennelklubb
+Båda föräldrarna måste ha ett hjärtintyg utan anmärkning som är mindre än ett år gammalt, och undersökningen görs tidigast vid tre års ålder. Magnetröntgen krävs inte.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många cavalierer får aldrig några symtom av ryggmärgssjukdomen, och det finns hjälp för dem som får det. Håll koll på hjärtat redan från början.
+
+#### Ring veterinär genast, dag som natt
+
+- snabb eller ansträngd andning i vila
+- svimning eller kollaps
+- ben som plötsligt viker sig
+- en hund som skriker av smärta och inte slutar
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- kliar i tomma luften vid halsen utan att röra vid huden
+- gnäller till när du lyfter upp den eller när den byter ställning
+- vill inte bli rörd vid huvudet, halsen eller skuldrorna
+- undviker trappor eller hopp
+- blir lätt trött eller går ner i vikt
+- skakar på huvudet eller verkar höra sämre
+- stelnar till och faller omkull under lek men är vaken hela tiden
+Boka tid
+
+### Små vanor som hjälper mest
+
+En gång om året
+Låt en veterinär lyssna på hjärtat, också när hunden verkar må bra.
+Medan hunden sover
+Räkna andetagen i en minut. Under 30 är normalt. Om siffran fortsätter att stiga kan det vara en tidig varning för hjärtsvikt, så ring veterinären.
+Varje vecka
+Lukta på hundens andedräkt och titta på hur den tuggar. I en finländsk ägarenkät hade ungefär 30 av 100 cavalierer fått tänder utdragna.
+Före ett blodprov
+Säg att hunden är en cavalier. Många föds med få men stora blodplättar, de celler som stoppar blödningar. Det är ingen sjukdom men kan se ut som en.
+
+### Vad som går fel, del för del
+
+Hjärna För lite plats i skallen
+Ungefär 56 av 100 hundar i åldern 3–5 år hade vätskefyllda håligheter i ryggmärgen vid officiell magnetröntgen i Finland
+När skallens bakre del är för liten kan vätskan kring hjärnan och ryggmärgen inte flöda fritt. Med åren får många hundar vätskefyllda håligheter i ryggmärgen. Det kallas syringomyeli.
+De flesta hundar med håligheter får aldrig några symtom. Den finländska siffran gäller hundar som magnetröntgats inför avel eller för att de hade symtom, så den är inget genomsnitt för hela rasen.
+Ett bra resultat i unga år är ingen garanti. Det kan bli sämre senare.
+Smärta Nervsmärta som inte går att bota
+19 av 123 sexåriga cavalierer hade symtom på syringomyeli i en dansk studie
+Alla ägare svarade inte på den danska enkäten, så forskarna anger ett spann: ungefär 8 till 15 av 100.
+Smärtan kommer från skadade nerver, och vanliga smärtstillande medel räcker inte alltid. Andra läkemedel hjälper många hundar, men de behövs oftast livet ut. En operation kan också hjälpa, men besvären kommer ofta tillbaka.
+Det är inte alla hundar som skriker när de har ont. Att hunden rör sig mindre, undviker trappor eller sover dåligt kan också vara tecken på smärta.
+Hjärta En hjärtklaff som slits ut i förtid
+Ungefär 26 av 100 rapporterade dödsfall bland cavalierer i Finland berodde på hjärtsjukdom
+En klaff i hjärtat blir tjockare och börjar läcka. Veterinären hör det som ett blåsljud, och i Finland upptäcks blåsljuden vid ungefär sju års ålder. Sjukdomen är ärftlig och beror inte på huvudets form.
+I en studie av flera raser kom hjärtsvikten ungefär 15 månader senare när medicinen sattes in i rätt skede. Läkemedlets tillverkare betalade studien.
+Har hunden blåsljud, be om ett hjärtultraljud. Det visar när medicin behövs.
+Öron Slem bakom trumhinnan
+32–38 % av nederländska avelshundar över tre år hade slem i mellanörat vid magnetröntgen
+Det kallas ofta limöra, på engelska ”glue ear”. Det kan orsaka dövhet, dålig balans och smärta och förväxlas lätt med syringomyeli. Hos cavalierer har det kopplats till en tjockare mjuk gom och en trängre luftväg bakom näsan.
+En veterinär kan spola örat under narkos. Det måste oftast göras mer än en gång.
+Har hunden slutat höra dig? Det kan vara mer än åldern, så låt undersöka öronen.
+Ögon Extra ögonfransar och torra ögon
+393 finländska cavalierer födda 2013–2022 visade sig ha extra ögonfransar
+Extra ögonfransar kan skava mot ögat. Bara ungefär en tredjedel av cavaliererna i Finland har fått ögonen undersökta, så ingen vet hur stor andelen egentligen är.
+I en finländsk ägarenkät uppgav ungefär 6 av 100 att hunden hade torra ögon. En svår form, tillsammans med sträv och krullig päls, finns från födseln.
+Boka tid om ett öga är rött, rinner eller verkar göra ont.
+Genomsnittsålder vid döden, Finland
+9 år 10 månader
+Dödsfall som ägarna rapporterat 2013–2023. Brittiska studier anger ungefär 10½ till 12 år.
+Nya cavalierer i Finland, 2025
+261
+År 2021 var de 512. Det är en minskning med ungefär hälften, medan alla raser sammanlagt minskade med 29 %.
+Hälsotester som krävs för att registrera en valp
+Hjärta, hjärna, ögon och knän
+Krävs av båda föräldrarna, med undantag för en del hundar från utlandet. Magnetröntgen av hjärnan kom till 2025.
+Egen ras
+Sedan 1945
+Allt började på 1920-talet, då priser utlovades för små spanielar av den gamla typen med längre nos.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner ingen ras.
+Finska Kennelklubben
+Det finns ingen gräns för godkänt vid magnetröntgen eller hjärtundersökning, så hundar med håligheter eller blåsljud kan fortfarande användas i avel.
+Fortfarande ett utkast
+En ny förordning skulle stoppa avel med hundar som har syringomyeli med symtom, och med hundar under åtta år som har en degenerativ hjärtsjukdom, till exempel en utsliten klaff. Veterinärer skulle bli skyldiga att anmäla båda sjukdomarna. Utkastet nämner ingen ras, är på remiss till den 4 februari 2027 och är tänkt att gälla från 2028.
+Källor och fotografer
+- Avelsprogrammet för cavalier i Finland 2025–2029, med ägarenkäten
+- Finska Kennelklubben, KoiraNet: registreringar per ras
+- Finska Kennelklubben: hälsotester som krävs före avel
+- Symtom på syringomyeli hos danska cavalierer, 2015
+- Magnetröntgen av 1 020 nederländska cavalierer, 2017
+- Riktlinjer för hjärtklaffsjukdom hos hund, 2019
+- Studie av tidig hjärtmedicin för hundar, 2016
+- Hundrasers livslängd i Storbritannien, 2024
+- Norges högsta domstol, dom HR-2023-1901-A
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Danmark: lag
+- Nederländerna: kennelklubb
+- Sverige: kennelklubb
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Chad Davis (CC BY-SA 2.0), Sheba_Also, 2, 3 (CC BY-SA 2.0), Austin Kirk (CC0), Austin Kirk (CC BY 2.0), Aaron vad (CC BY-SA 4.0), Chad Davis (CC BY 2.0). Små foton av andra raser: Tax, Jens Dohrn (CC BY-SA 4.0), Engelsk bulldogg, Almonroth (CC BY-SA 3.0), Fransk bulldogg, David Merinas Ariza (CC BY 3.0), Mops, Nicklas Iversen (CC BY-SA 4.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Tax Engelsk bulldogg Fransk bulldogg Mops
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Tax: hälsoproblem att känna till innan du väljer
+
+URL: https://elainklinikkasaari.fi/sv/raser/tax.html
+Last updated: 2026-12-27
+
+## Tax: hälsoproblem att känna till innan du väljer
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Många faller för taxens korta ben och långa kropp, och många taxar lever länge. Ryggen är skälet till vårt svar. En av de två generna som gör benen korta gör också att diskarna i ryggen åldras i förtid.
+
+#### I första hand: adoptera en vuxen hund
+
+Då ökar inte efterfrågan på nya kullar. Är det en tax, fråga om den någon gång har haft ont i ryggen.
+
+#### Eller en hund med normallånga ben
+
+En borderterrier är liten och lever i regel ungefär lika länge. Diskgenen hittades inte hos de få borderterrier som har testats. Rasen har förhöjd risk för Cushings syndrom, en hormonsjukdom.
+
+#### Har du bestämt dig för en taxvalp?
+
+Då är föräldrarnas ryggröntgen viktigast. Den visar vilka hundar som har högre risk. Ännu har ingen visat att röntgningen har gjort sjukdomen ovanligare.
+Tax. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade. För ryggresultatet finns ingen gräns.
+- Ryggröntgen av båda föräldrarna Tagen vid minst två års ålder.
+- Ögonundersökning av båda föräldrarna Vissa ärftliga ögonsjukdomar utesluter hunden från avel.
+- Knäundersökning för de två mindre storlekarna Grad 1 är det sämsta resultat som godkänns.
+- Ingen parning av två tigrerade hundar Tigrerade taxar (merle) har marmorerad päls. Valpar till två tigrerade föräldrar kan födas döva.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Ryggröntgen med grad IDD0 eller IDD1 för båda föräldrarna Det betyder högst två förkalkade (hårdnade) diskar. Fråga också efter det exakta antalet.
+- Samma röntgen för en förälder från utlandet I Finland får en sådan hund ha en eller två kullar utan den.
+- Ryggsmärta, ryggoperationer och tidiga dödsfall i släkten Fråga om föräldrar, mor- och farföräldrar och kullsyskon.
+- Föräldrar som fyllt tre år Då har tidiga ryggproblem hunnit visa sig. Det här rekommenderar den svenska rasklubben.
+- DNA-resultat för diskgenen (CDDY), om det finns En normal kopia av genen är ett gott tecken: i en nordisk studie hade hundar med en sådan färre förkalkade diskar på röntgenbilderna. Röntgen behövs ändå.
+- DNA-tester som passar varianten Till exempel för Laforas sjukdom, en form av epilepsi, hos strävhåriga dvärgtaxar.
+0 av 11 avbockade Slå upp resultaten i KoiraNet, Finska Kennelklubbens öppna databas, innan du betalar något. Rasklubbens ”Pluslista” är en bra början, men den godkänner fortfarande föräldrar med upp till sju förkalkade diskar.
+
+#### I andra länder
+
+Danmark är det enda land vi hittade som har en egen lag om avel med taxar.
+Danmark Lag
+Sedan juli 2025 måste varje tax ryggröntgas, vid två till fyra års ålder, före sin första parning. En hund med fem eller fler förkalkade diskar får paras bara en gång, och då bara med en partner som har låg risk.
+Tyskland Rasklubb
+Varje tax måste testas för diskgenen och ryggröntgas före avel. Röntgenresultatet påverkar ännu inte godkännandet.
+Österrike Officiell handbok
+Handboken rekommenderar ryggröntgen och test för diskgenen men kräver dem inte. Två tigrerade hundar får inte paras med varandra.
+Sverige Kennelklubb
+Den officiella ryggröntgen är frivillig.
+Storbritannien Kennelklubb
+Ryggröntgen är frivillig, och få hundar deltar. Valpar till två tigrerade föräldrar har inte registrerats sedan 2010.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många taxar blir gamla utan ryggproblem. Får din tax ont i ryggen finns det hjälp.
+
+#### Ring veterinär genast, dag som natt
+
+- vingliga eller svaga bakben, eller tassar som släpar
+- en hund som inte kan stå eller gå
+- en hund som inte kan kissa
+- krum rygg, stel nacke eller gnäll när du lyfter hunden: till veterinär samma dag
+- ett krampanfall
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- tvekar innan den hoppar upp i soffan
+- drar sig för trappor eller för att röra på sig
+- har haft ryggproblem förut och verkar stel igen
+- har ömt tandkött eller lösa tänder
+- verkar se sämre än förr
+- har gått upp i vikt
+Boka tid
+
+### Små vanor som hjälper mest
+
+Varje dag
+Se till att hunden rör på sig. I en ägarenkät var disksjukdom ovanligare hos hundar som fick motion mer än en timme om dagen. Sjuka hundar kan förstås ha promenerat mindre, så det är inget bevis.
+Alltid
+Håll hunden slank. Övervikt ökade risken för diskbråck i en brittisk studie av många raser.
+Trappor och hopp
+En frisk hund får gå i trappor. Undvik höga hopp ner, till exempel från bilen. Lyft hunden eller använd en ramp.
+Om ryggen gör ont
+Sätt hunden i en bur och håll den stilla tills en veterinär har undersökt den. Fortsätt med vilan även om smärtstillande medicin får den att må bättre.
+
+### Vad som går fel, del för del
+
+Rygg Diskbråck mitt i livet
+7 år 10 månader var genomsnittsåldern för finländska taxar som rapporterats ha dött av ryggsjukdom
+Hundar som dog av ålderdom var nästan 14. Diskarna är stötdämpare mellan ryggkotorna. Hos taxar hårdnar de tidigt, och en hård disk kan brista och trycka på ryggmärgen.
+De flesta taxar råkar aldrig ut för det. I ett slumpmässigt urval av danska taxar hade 18 av 100 fått diagnosen diskbråck. Det händer oftast i 4–7 års ålder.
+Vid all ryggsmärta ska hunden till veterinär samma dag.
+Ben När bakbenen inte bär
+Ungefär 69 av 100 taxar med diagnosen diskbråck kunde inte gå när en veterinär undersökte dem första gången
+Uppgiften kommer från en ägarenkät, främst brittisk. Lindriga fall blir ofta oupptäckta, så den verkliga andelen är troligen lägre. Symtomen kommer ofta inom ett dygn.
+En del hundar återhämtar sig med vila och smärtlindring. Efter en operation går över 90 av 100 igen om de fortfarande hade känsel i baktassarna. Var känseln borta är det ungefär 50 till 60 av 100.
+Svaga eller förlamade bakben är ett akutfall. Åk samma dag till en klinik som kan ta bilder av ryggen och operera.
+Kroppsbyggnad Två gener bakom de korta benen
+Ungefär 23 av 100 ryggröntgade taxar i Finland hade fem eller fler förkalkade diskar
+Två gener gör benen korta. Den som påverkar benen minst skadar också diskarna, och de flesta taxar har två kopior av den. Att en längre rygg skulle öka risken bland taxar har inte kunnat visas.
+I en finländsk studie hade 4 av 44 hundar utan förkalkade diskar haft disksjukdom. Med fem eller fler var det 26 av 39, alltså ungefär två av tre.
+Röntgen visar bara risken. En del hundar med många förkalkade diskar blir aldrig sjuka.
+Ögon Ärftlig synförlust
+En del taxar ärver en sjukdom som långsamt förstör näthinnan, den del av ögat som uppfattar ljus. Hos normalstora strävhåriga taxar kommer de första tecknen på en av formerna mellan tio månaders och tre års ålder. Vid ungefär sex års ålder är näthinnan förstörd.
+Långhåriga dvärgtaxar har en annan form. DNA-testet för den kan inte säkert säga vilka hundar som blir blinda.
+Hundar med de här ögonsjukdomarna får inte användas i registrerad avel i Finland. Be att få se föräldrarnas ögonintyg.
+Hjärna Epilepsi hos vissa varianter
+Ungefär 5 av 100 långhåriga taxar har epilepsi, enligt en finländsk ägarenkät
+Den siffran har inte bekräftats i andra studier.
+Strävhåriga dvärgtaxar kan ärva Laforas sjukdom, en svår form av epilepsi. Sedan DNA-testningen kom i gång, främst i Storbritannien, har andelen testade hundar i riskzonen sjunkit från ungefär 10 till 3 av 100. Enligt den finländska rasklubben har sjukdomen inte hittats hos de finländska hundar som testats.
+Får hunden ett krampanfall, ta tid på det, se till att den inte slår sig och ring veterinär.
+Genomsnittsålder vid döden, Finland
+10 år 7 månader
+7 460 hundar födda 1990–2019. Enligt brittiska data lever taxar i regel 13 till 14 år och blandrashundar 12.
+Nya taxar i Finland, 2025
+1 577
+Alla varianter sammanlagt. År 2021 var de 2 556. Det är en minskning med 38 %, medan alla raser sammanlagt minskade med 29 %.
+Hälsotester som krävs för att registrera en valp
+Ryggröntgen och ögon
+Krävs av båda föräldrarna, med undantag för en del hundar från utlandet. För de två mindre storlekarna krävs också en knäundersökning.
+Varianter
+Nio
+Tre storlekar, var och en med kort, långt eller strävt hårlag. Rasen togs fram för jakt både ovan och under jord.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner ingen ras.
+Finska Kennelklubben
+Sedan 2025 måste båda föräldrarna ryggröntgas, men det finns ingen gräns för resultatet. Av 591 kullar födda från januari 2025 till mitten av oktober 2026 hade minst 139 en förälder som redan konstaterats ha fem eller fler förkalkade diskar.
+Fortfarande ett utkast
+En ny förordning skulle stoppa avel med hundar som har haft diskbråck, om det inte berodde på ålderdom eller en skada. Detsamma skulle gälla hundar med epilepsi. Utkastet nämner ingen ras och tar inte upp förkalkade diskar. Det är på remiss till den 4 februari 2027 och är tänkt att gälla från 2028.
+Källor och fotografer
+- Finska Kennelklubben, KoiraNet: dödsorsaker hos taxar
+- Finska Kennelklubben: rassida och avelsregler för tax
+- Nordiska taxklubbar: rapport om disksjukdom och röntgenresultat, 2025
+- Ryggröntgen och disksjukdom hos finländska taxar, 2014
+- Diskbråck i ett slumpmässigt urval av danska taxar, 2020
+- DachsLife, ägarenkät, 2016
+- Riktlinjer för behandling av diskbråck hos hund, 2022
+- Hundrasers livslängd i Storbritannien, 2024
+- Danska förordningen om hundavel, 2025
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Tyskland: rasklubb
+- Österrike: officiell handbok
+- Sverige: kennelklubb
+- Storbritannien: kennelklubb
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Mike McBey (CC BY 2.0), GabsterGabs (CC BY-SA 4.0), Dan Bennett (CC BY 2.0), Aruna (CC BY-SA 3.0), 4028mdk09 (CC BY-SA 3.0), Ettore Balocchi (CC BY 2.0), Seanavigatorsson Olaf Arndt (CC BY-SA 4.0), Romerito Pontes (CC BY 2.0). Små foton av andra raser: Engelsk bulldogg, Almonroth (CC BY-SA 3.0), Fransk bulldogg, David Merinas Ariza (CC BY 3.0), Mops, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Engelsk bulldogg Fransk bulldogg Mops Welsh corgi
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Engelsk bulldogg: vad kroppsbyggnaden betyder för hälsan
+
+URL: https://elainklinikkasaari.fi/sv/raser/engelsk-bulldogg.html
+Last updated: 2026-12-27
+
+## Engelsk bulldogg: vad kroppsbyggnaden betyder för hälsan
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Hela hunden får betala för bulldoggens utseende, från höfter och hud till andning och valpning. Uppfödare som väljer föräldrarna med omsorg kan bespara valparna de värsta andningsproblemen. De kan inte ändra själva formen: varje testad bulldogg hade samma förändrade gener bakom det korta ansiktet och skruvsvansen.
+
+#### I första hand: adoptera en vuxen hund
+
+Vilken ras eller blandning som helst som redan bor i Finland. Då går dina pengar inte till nya kullar som föds upp för utseendets skull.
+
+#### Eller en medelstor hund med normal nos
+
+Då slipper du problemen som kommer av bulldoggens skalle och kropp. Den kan ändå ärva andra sjukdomar, så fråga efter föräldrarnas testresultat. En bulldoggsblandning är ingen lösning, för den ena föräldern är fortfarande en bulldogg.
+
+#### Har du bestämt dig för en bulldoggsvalp?
+
+Nöj dig inte med ”godkänt andningstest”. Det betyder att hunden gick en promenad inom utsatt tid och återhämtade sig. Av 61 finländska kullar födda sedan 2021 hade minst 8 en förälder som godkänts trots måttliga eller svåra andningssymtom.
+Engelsk bulldogg. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade. Klubben sätter ingen gräns för graderna, och en del hundar från utlandet slipper kraven.
+- Höft- och armbågsröntgen av båda föräldrarna Resultaten måste finnas, oavsett hurdana de är.
+- Ögonundersökning av båda föräldrarna Undersökningen ska vara mindre än två år gammal.
+- Godkänt andningstest (BOAS-test) för båda föräldrarna Hunden går 1 000 meter på 12 minuter. Andningen får en BOAS-grad som antecknas, men det finns ingen gräns för den.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Båda föräldrarnas BOAS-grad: 0 eller 1 Ju lägre grad, desto bättre. Fråga också om pappan. En hane från vissa länder får användas helt utan andningstest.
+- Själva höft- och armbågsgraderna Höftgrad C betyder redan lindrig höftledsdysplasi. För armbågarna ska du leta efter 0 eller 1.
+- Friska ögonlock Inga ögonlock som rullar inåt, inga extra ögonfransar och inget ”cherry eye”.
+- Hur mamman själv föddes och hur hon valpar Undvik en kull där kejsarsnitt var planerat från början.
+- DNA-resultat för uratstenar Det visar ett ärftligt fel som kan leda till urinsten.
+- Föräldrarna på nära håll Tyst andning i vila, slank kropp och en svans som hänger fritt.
+0 av 10 avbockade Slå upp båda föräldrarna i KoiraNet, Finska Kennelklubbens öppna databas. En stamtavla visar släkten, inte hälsan. Låt bli oregistrerade importvalpar.
+
+#### I andra länder
+
+Inget land vi har kontrollerat förbjuder rasen, men flera begränsar vilka hundar som får användas i avel.
+Norge Högsta domstolen
+År 2023 slog domstolen fast att bulldoggar får födas upp bara inom ramen för kennelklubbens stränga hälsoregler. Domstolen sade att svaret kan ändras om svåra andningsproblem inte snart blir ovanligare.
+Danmark Lag
+Båda föräldrarna måste ha en BOAS-grad före parning. Hundar med grad 2 eller 3, och hundar som opererats för andningen, får inte användas i avel. Efter två kejsarsnitt får ingen tik användas i avel igen.
+Sverige Kennelklubb och lag
+Kennelklubben registrerar valpar bara om båda föräldrarna har en BOAS-grad, och den utesluter grad 2 och 3. Lagen stoppar avel med en tik efter två kejsarsnitt.
+Nederländerna Lag
+En hund får inte användas i avel om nosen är kortare än 30 % av skallens längd, om den andas högljutt i vila eller om näsborrarna är tydligt trånga. Ett drag som opererats bort räknas ändå.
+Storbritannien Hundutställning
+Sedan 2026 får bulldoggar med BOAS-grad 2 eller 3 inte delta i hundutställningen Crufts.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Besvären kommer av kroppsbyggnaden, och de är lätta att missa. I en finländsk studie hade 37 av 100 ägare inte märkt sin bulldoggs hud- eller öronsymtom, så regelbundna kontroller lönar sig.
+
+#### Ring veterinär genast, dag som natt
+
+- svimning, kollaps eller tandkött som blir blått eller grått
+- en överhettad, orolig hund
+- en hund som krystar för att kissa utan att det kommer något
+- en tik som krystar utan att det kommer någon valp
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- högljudd andning i vila, eller andningsuppehåll under sömnen
+- trötthet redan på korta promenader
+- röd, fuktig eller illaluktande hud i ansiktet eller under svansen
+- en hund som slickar på tassarna, eller öroninflammationer som kommer tillbaka
+- en röd knöl i den inre ögonvrån, eller ett rinnande öga
+- stelhet, hälta eller hopp med båda bakbenen samtidigt
+- blod i urinen, eller att hunden kissar ofta
+Boka tid
+
+### Små vanor som hjälper mest
+
+Hudveck
+Rengör och torka vecken i ansiktet, och lyft på svansen och kontrollera under den.
+Mat
+Håll bulldoggen slank. Övervikt ökar risken för andningsproblem.
+Varma dagar
+Håll er i svalkan och hoppa över hård motion. Enligt brittiska veterinärjournaler blev bulldoggar sjuka av värme långt oftare än labradorer.
+Humör
+Enligt rasklubben kan en bulldogg förbli lugn och inte visa att den har ont. Att hunden beter sig annorlunda kan vara det första tecknet.
+
+### Vad som går fel, del för del
+
+Leder Höftleder som inte passar ihop
+27 av 28 bulldoggar hade höftledsdysplasi i en studie från Helsingfors
+Höftledsdysplasi betyder att höftleden passar dåligt ihop. Siffran omfattar också lindriga fall, och de hundar i studien som haltade gjorde det bara lite.
+Officiella röntgenresultat i Finland pekar åt samma håll. Av 131 röntgade bulldoggar födda 2019–2022 hade bara 3 höfter utan dysplasi. Armbågarna klarar sig bättre: ungefär hälften av de röntgade hundarna hade normala armbågar.
+Stelhet, hälta eller svårigheter att komma upp är värda ett besök.
+Valpning Många föds med kejsarsnitt
+66 till 86 av 100 kullar föddes helt eller delvis med kejsarsnitt, enligt norska och äldre brittiska uppgifter
+Kejsarsnitt som planerats i förväg ingår, och experterna är oense om orsaken.
+I en liten enkät från den finländska rasklubben födde 15 av 20 tikar naturligt, sex av dem med vissa problem. Uppgifterna kommer från uppfödarna själva.
+Väntar din bulldogg valpar? Planera valpningen med en veterinär i god tid.
+Andning Andfådd och snabbt överhettad
+Ungefär 28 av 100 bulldoggar hade måttliga eller svåra andningssymtom i det finländska andningstestet inför avel
+I testet ingår en promenad på en kilometer. 11 av 100 bulldoggar blev underkända, och 23 av 195 blev varmare än 39,5 °C.
+En operation av luftvägarna hjälper, men bara till en viss gräns. I en tysk studie av kortnosiga hundar fick de opererade hundarna bättre kondition, men inte lika bra som kortnosiga hundar utan symtom.
+En bulldogg som är överhettad och kämpar för att andas kan inte vänta till morgonen.
+Hud Veck i ansiktet och under svansen
+Ungefär 6 av 100 bulldoggar om året fick diagnosen inflammerade hudveck, Storbritannien
+Ingen annan ras i studien hade en högre andel. Skruvsvansen bildar ett eget veck. När medicinsk behandling inte räcker kan vecket behöva opereras.
+Bulldoggar har också trängre hörselgångar än hundar med normal skalle.
+Luktar det illa är det skäl att titta närmare.
+Ögon En röd knöl i ögonvrån
+Ungefär 5 av 100 bulldoggar om året fick diagnosen ”cherry eye”, Storbritannien
+En tårkörtel glider ur sitt läge, ofta innan hunden fyllt ett år. Den ska läggas tillbaka, inte skäras bort, för utan den kan ögat bli torrt.
+Vid ögonundersökningar i Finland hade 104 av 274 bulldoggar ingen ärftlig ögonsjukdom. De vanligaste felen var lösa eller inåtrullade ögonlock och extra ögonfransar.
+Ta hunden till veterinär tidigt, medan körteln ännu går att rädda.
+Rygg Missbildade kotor, oftast utan symtom
+22 av 28 bulldoggar hade minst en missbildad ryggkota, studie från Helsingfors
+Skruvsvansen består av missbildade kotor, och sådana finns ofta också högre upp i ryggraden. De flesta hundar får aldrig några symtom av dem.
+Svaga eller vingliga bakben ska alltid undersökas.
+Genomsnittsålder vid döden, Finland
+7 år 5 månader
+980 rapporterade dödsfall bland hundar födda 1990 eller senare. Brittiska studier anger ungefär 7 till 10 år, och ungefär 12 för blandrashundar.
+Registrerade kullar i Finland, 2025
+7
+År 2014 var de 37.
+Hälsotester som krävs för att registrera en valp
+Höfter, armbågar, ögon och andning
+För båda föräldrarna, med vissa undantag för hundar från utlandet.
+Användes först till
+Tjurhetsning
+Storbritannien förbjöd det 1835. Den satta, kortnosiga hund som vi känner i dag kom först därefter.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel med ett djur som inte kan föröka sig naturligt på grund av en ärftlig egenskap, eller vars avkomma sannolikt skulle ta skada. Vi hittade inget rättsfall där det här har prövats när det gäller bulldoggar.
+Rasklubben
+Klubben säger att hundar med andningssvårigheter inte får användas i avel, men anger ingen grad. Den vill inte heller se fler kullar efter två kejsarsnitt, eller från en tik över sex år.
+Fortfarande ett utkast
+Enligt en ny förordning skulle de flesta bulldoggar behöva en veterinärundersökning och röntgen av ryggraden före avel, på grund av den korta nosen och skruvsvansen. Efter två kejsarsnitt skulle ingen tik få användas i avel mer. Rasen skulle inte förbjudas. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Leder och ryggrad hos finländska bulldoggar, studie från Helsingfors, 2020
+- Genen bakom skruvsvansen, 2018
+- Andningstester av finländska avelshundar, 2024
+- Kejsarsnitt hos brittiska rashundar, 2010
+- Hudvecksinflammation hos hundar i Storbritannien, 2022
+- Cherry eye hos hundar i Storbritannien, 2022
+- Norges högsta domstol om bulldoggsavel, 2023
+- Avelsprogrammet för engelsk bulldogg i Finland 2026–2030
+- Finska Kennelklubben, KoiraNet: hälsa och dödsfall hos engelsk bulldogg
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Danmark: lag
+- Sverige: kennelklubb och lag
+- Nederländerna: lag
+- Storbritannien: hundutställning
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Mariwelis (CC BY-SA 4.0), Adam Jones (CC BY-SA 2.0), MarFreiman, 2 (CC BY 4.0), Joselodos (CC0), Mlbailey2 (CC0), OtisGD (CC0), Sternbesitzer (CC BY-SA 3.0), kaz (Pixabay) (CC0). Små foton av andra raser: Fransk bulldogg, David Merinas Ariza (CC BY 3.0), Mops, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Fransk bulldogg Mops Welsh corgi Basset hound
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Fransk bulldogg: rygg- och andningsproblem att känna till
+
+URL: https://elainklinikkasaari.fi/sv/raser/fransk-bulldogg.html
+Last updated: 2026-12-27
+
+## Fransk bulldogg: rygg- och andningsproblem att känna till
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Den franska bulldoggen har två stora svagheter: ryggen och andningen. Diskbråck kommer ofta tidigt, i fyraårsåldern, och det platta ansiktet gör luftvägarna trånga. De finländska avelsreglerna kräver test av båda, men en hund kan bli godkänd trots tydliga andningssymtom.
+
+#### I första hand: adoptera en vuxen hund
+
+Älskar du rasen kan det vara en fransk bulldogg som behöver ett nytt hem. Det ökar inte efterfrågan på valpar. Räkna med en veterinärkontroll, för hunden kan redan ha hälsoproblem.
+
+#### Eller en hund med ordentlig nos
+
+Leta efter en nos som är minst hälften så lång som skallen. I brittiska studier hade bara hundar med kortare nos den andningssjukdom som hör ihop med platt ansikte. En hund med längre nos kan ändå ha andra ärftliga problem, så kontrollera föräldrarna också. En ”frenchie-mix” bidrar ändå till aveln av franska bulldoggar.
+
+#### Har du bestämt dig för en fransk bulldoggsvalp?
+
+Välj en valp som är registrerad i Finska Kennelklubben och har två testade föräldrar. Var på din vakt mot ”sällsynta” färger som blått: rasklubben varnar för en hudsjukdom som kopplas till dem.
+Fransk bulldogg. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade. Hundar som ägs utomlands får användas till en eller två kullar utan dem.
+- Ryggröntgen och knäundersökning av båda föräldrarna En förälder med dåligt resultat måste ha en partner med ett bättre.
+- Hjärt- och ögonundersökning av båda föräldrarna Undersökningarna ska vara mindre än två år gamla.
+- Godkänd promenad i andningstestet (BOAS-testet) för båda föräldrarna Promenaden måste vara godkänd. För BOAS-graden finns ingen gräns.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Själva graderna från ryggröntgen Undvik två dåliga resultat tillsammans. En ryggrad helt utan anmärkning är mycket ovanlig hos den här rasen.
+- BOAS-grad 0, eller högst 1 Ordet ”godkänd” berättar bara om promenaden i testet.
+- Vida, öppna näsborrar Hos den här rasen säger trånga näsborrar mer om andningen än nosens längd gör.
+- Ingen operation i näsan eller svalget Rasklubben avråder från avel med en hund som har behövt en sådan.
+- Mammans tidigare valpningar Klubbens råd är att sluta efter två kejsarsnitt.
+0 av 9 avbockade Graderna för andning och näsborrar är offentliga i KoiraNet, Finska Kennelklubbens öppna databas. Inte ens två väl testade föräldrar kan garantera en valp som andas fritt.
+
+#### I andra länder
+
+Inget land vi har kontrollerat förbjuder rasen, men flera begränsar vilka hundar som får användas i avel.
+Nederländerna Lag
+En hund får inte användas i avel om nosen är kortare än 30 % av skallens längd, om den andas högljutt i vila eller om näsborrarna är tydligt trånga. Ett drag som opererats bort räknas ändå.
+Danmark Lag
+Båda föräldrarna måste ha en BOAS-grad före parning. Hundar med grad 2 eller 3, och hundar som opererats för andningen, får inte användas i avel. Efter två kejsarsnitt får ingen tik användas i avel igen.
+Sverige Kennelklubb och lag
+Kennelklubben registrerar valpar bara om båda föräldrarna har en BOAS-grad, och den utesluter grad 2 och 3. Lagen stoppar avel med en tik efter två kejsarsnitt.
+Tyskland Lag och domstol
+Hundar med skadliga ärftliga drag får inte ställas ut. År 2024 höll en domstol med om att det var rätt att stänga ute en fransk bulldogg från en utställning, för att den korta svansen inte täckte anus.
+Storbritannien Hundutställning
+Sedan 2026 får franska bulldoggar med BOAS-grad 2 eller 3 inte delta i hundutställningen Crufts.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Du har inte orsakat problemen, och det är lätt att vänja sig vid dem. I en dansk enkät tyckte 64 av 100 ägare att deras egen franska bulldogg var friskare än andra av samma ras.
+
+#### Ring veterinär genast, dag som natt
+
+- plötslig smärta i rygg eller nacke
+- svaga eller släpande ben, eller en hund som inte kan gå
+- blå tunga eller blått tandkött, kollaps eller svimning
+- en hund som flämtar kraftigt och har glansig blick efter motion eller i värme
+- ett öga som gör ont, kisar eller är grumligt
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- snarkning när hunden är vaken
+- en hund som blir trött tidigare än förr på promenaderna
+- orolig sömn, eller en hund som sover med en leksak i munnen
+- mat som kommer upp igen
+- kliande hud, huvudskakningar eller öron som luktar
+- ömma veck i ansiktet eller kring svansen
+- en röd knöl i den inre ögonvrån
+Boka tid
+
+### Små vanor som hjälper mest
+
+Efter promenaden
+Lyssna på andningen. En del hundar låter bra i vila och får symtom först när de rör på sig.
+En helt vanlig dag
+Var försiktig också när det inte är värmebölja. De flesta värmeslag hos brittiska hundar berodde på motion, inte på heta bilar. Blir hunden överhettad, flytta den till ett svalt ställe, blöt ner den med svalt vatten och ring veterinär.
+Regelbundet
+Titta i öronen och lukta på dem, och kontrollera vecken i ansiktet och kring svansen.
+Vikt
+Håll hunden slank. Kraftigt överviktiga franska bulldoggar har oftare andningssjukdom.
+
+### Vad som går fel, del för del
+
+Rygg Diskbråck i unga år
+79 av 755 rapporterade dödsfall bland franska bulldoggar i Finland berodde på ryggsjukdom
+De här hundarna var födda 2000–2010, och de som hade ryggsjukdom dog i genomsnitt vid sex års ålder. Bland mopsar i samma åldersgrupp var ryggsjukdomens andel av dödsfallen hälften så stor, och de hundarna dog vid nästan tio års ålder.
+Vid diskbråck trycker dynan mellan två ryggkotor på ryggmärgen. Det kan ge stark smärta eller förlamning. De flesta hundar av rasen har dessutom missbildade ryggkotor, men de ger oftast inga symtom.
+Vänta inte för att se om plötslig ryggsmärta går över. Ring veterinär samma dag.
+Andning Ljud som inte är normala
+Ungefär 22 av 100 franska bulldoggar hade måttliga eller svåra andningssymtom i finländska andningstester inför avel
+I samma tester hade 37 av 100 inga symtom alls. De svårast drabbade hundarna testas sällan, så den verkliga andelen hundar med symtom är troligen högre.
+Många ägare märker inget. I en studie från Cambridge sade 18 av 30 ägare till drabbade hundar att hunden aldrig eller sällan andades högljutt eller ansträngt under motion. En operation kan ge bestående lindring, men den botar inte.
+En frisk hund andas tyst. Låt undersöka en hund som snarkar när den är vaken.
+Valpning Få valpningar går av sig själva
+Ungefär 25 av 100 kullar föds helt naturligt, enligt finländska uppfödare
+Uppgiften kommer från rasklubbens egen enkät 2020. Enligt klubben är svåra valpningar vanliga, främst för att valparna och mammans kropp inte passar ihop i storlek och form. Det betyder inte att alla andra kullar föddes med kejsarsnitt.
+Tala med en veterinär innan du planerar en kull, inte när valpningen har börjat.
+Hud Allergier, öron och hudveck
+Ungefär 30 av 100 hundar hade hudsymtom i den finländska rasklubbens enkät 2024
+Av de 296 hundarna hade 20 av 100 en allergi. Öroninflammation var den vanligaste enskilda diagnosen i en brittisk studie av rasen.
+Vecken i ansiktet och kring svansen kan också bli ömma.
+Öron- eller hudbesvär som kommer tillbaka gång på gång är värda ett besök.
+Ögon Ögon att hålla koll på
+Ungefär 33 av 100 hundar hade haft något ögonproblem i den finländska rasklubbens enkät
+En del av det beror på kroppsbyggnaden: kort nos, stor ögonglob och grund ögonhåla. Sår på ögat är det som brådskar mest, för de gör ont och kan leda till att hunden förlorar ögat.
+De klassiska ärftliga ögonsjukdomarna verkar inte vara vanliga hos rasen.
+Om hunden har ett ömt eller halvslutet öga ska den till veterinär utan dröjsmål.
+Genomsnittsålder vid döden, Finland
+8 år 6 månader
+755 hundar födda 2000–2010. Dvärgschnauzrar i samma statistik blev 11 år 8 månader.
+I Finlands hundregister, oktober 2026
+Ungefär 2 550
+Ungefär 3 av 10 är födda utomlands. Alla hundar finns inte i registret.
+Hälsotester som krävs för att registrera en valp
+Rygg, andning, hjärta, ögon, knän
+För båda föräldrarna. En hund som ägs utomlands får användas till en eller två kullar utan tester.
+Här uppstod rasen
+Paris, 1880-talet
+Uppfödare i arbetarkvarteren korsade olika hundar.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt skulle skada valparna eller mamman. Enligt Livsmedelsverket får man inte avla på en tik som på grund av sin kroppsbyggnad bara kan föda med kejsarsnitt.
+Finska Kennelklubben
+Sedan 2026 måste båda föräldrarna klara promenaden i andningstestet. Tidigare räckte det med den ena. Klubben har också godkänt ett projekt där franska bulldoggar korsas med andra raser. Hittills har tio valpar fötts.
+Fortfarande ett utkast
+En ny förordning skulle stoppa avel med hundar som har haft diskbråck, om det inte berodde på ålder eller en skada. En mycket kort nos skulle först kräva en veterinärundersökning, och en skruvsvans röntgen av ryggraden. Det är inget rasförbud. Utkastet är på remiss till den 4 februari 2027, och planen är att förordningen börjar gälla 2028.
+Källor och fotografer
+- Finska Kennelklubben, KoiraNet: dödsfall och dödsorsaker hos fransk bulldogg
+- Avelsprogrammet för fransk bulldogg i Finland 2026–2030
+- Sjukdomar i nervsystemet hos fransk bulldogg, 2017
+- Andningstester av finländska avelshundar, 2024
+- Nosens längd och andningssjukdom, 2015
+- University of Cambridge: tecken på andningssjukdom hos hundar med platt ansikte
+- Nationella hundregistret: statistik per ras
+- Nederländska regler för avel med kortnosiga hundar, 2023
+- Danska förordningen om hundavel, 2025
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Sverige: kennelklubb och lag
+- Tyskland: lag och domstol
+- Storbritannien: hundutställning
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Pixel.la (CC0), Stephen Hanafin (CC BY-SA 2.0), Reba Spike (CC BY 2.0), Enricoreda99 (CC BY-SA 4.0), Video13 (CC BY-SA 4.0), anaroza (CC BY-SA 2.0), Maria Tsveshko (CC BY-SA 4.0), Reinhold Möller Ermell (CC BY-SA 4.0). Små foton av andra raser: Mops, Nicklas Iversen (CC BY-SA 4.0), Welsh corgi, FatFairfax (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0), Cavalier king charles spaniel, Filip B (CC BY-SA 3.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Mops Welsh corgi Basset hound Cavalier king charles spaniel
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Munchkin: vad de korta benen betyder för katten
+
+URL: https://elainklinikkasaari.fi/sv/raser/munchkin.html
+Last updated: 2026-12-27
+
+## Munchkin: vad de korta benen betyder för katten
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Problemet är de korta benen, inte en liten kropp. En enda gen stör skelettets tillväxt, så att skelettet i benen blir böjt och vridet. Uppfödare kan inte ta bort genen och behålla utseendet, för det är genen som gör benen korta.
+
+#### I första hand: adoptera en katt
+
+Leta efter en katt med normallånga ben. Är det den lekfulla personligheten du gillar finns det inget som tyder på att den hör ihop med de korta benen.
+
+#### Vill du ha en raskatt?
+
+Välj en ras utan extrema drag. Ingen ras är fri från ärftliga sjukdomar: maine coon, till exempel, bör testas för en gen som orsakar hjärtmuskelsjukdom.
+
+#### Har du bestämt dig för en kattunge?
+
+Välj då en av en annan ras. En långbent ”munchkin” kommer ur samma avel, och köper du en sådan betalar du för att den aveln fortsätter. Låt också bli kortbenta korsningar som minuet och bambino.
+Munchkin. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### När du väljer en annan katt i stället
+
+#### Det här rekommenderar vi
+
+Det här är våra råd, inget som lagen kräver.
+- Normallånga ben Hos kattungen och båda föräldrarna. Be att få se dem.
+- Stamtavla från Kissaliitto Kissaliitto, det finländska kattförbundet, följer sin takorganisation FIFe. Dess regler utesluter alla katter som har en dvärgkatt (kortbent katt) i de fyra senaste generationerna.
+- Rasens egna hälsotester Fråga vilka tester rasen behöver och be att få se resultaten för båda föräldrarna.
+- Upprättstående öron och normal päls Vikta öron och bar hud för med sig sina egna hälsoproblem.
+0 av 4 avbockade Vill du absolut ha en kortbent katt? Snälla, låt bli att köpa en. Inget test och ingen förälder som ser frisk ut gör en kortbent kattunge till ett tryggt val.
+
+#### Munchkin i andra länder
+
+Få länder nämner munchkinkatten vid namn. De flesta har bara ett allmänt förbud mot skadlig avel.
+Schweiz Officiell vägledning
+Den federala veterinärmyndigheten betraktar avel med munchkinkatter som förbjuden, och ingen munchkinkatt får ställas ut. Själva lagen nämner inte rasen.
+Nederländerna Lag
+Avel med bambino, en hårlös katt med korta ben, är förbjuden. Regeringen säger att det allmänna förbudet mot skadlig avel också omfattar dvärgkatter.
+Tyskland Expertråd
+Lagen förbjuder skadlig avel utan att nämna raser. Ett expertnätverk rekommenderar att ingen munchkinkatt används i avel eller ställs ut.
+Skottland Officiell vägledning
+Avel med munchkinkatter skulle sannolikt bryta mot villkoren i uppfödarens tillstånd. Tillstånd krävs från och med tre kullar om året.
+Frankrike Kattregister
+Den officiella stamboken godkänner rasen och tillåter att två munchkinkatter paras med varandra.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska katter med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många kortbenta katter lever ett aktivt liv. Skelettet i benen är böjt från födseln, men hur mycket det besvärar katten visar sig kanske först med åldern. God skötsel gör skillnad.
+
+#### Ring veterinär genast, dag som natt
+
+- har svaga, vingliga eller släpande bakben
+- kan plötsligt inte gå
+- stöder inte alls på ett av benen
+- krystar i kattlådan men får ut lite eller ingen urin
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- går stelt, haltar eller reser sig långsamt
+- hoppar mindre, eller har övergett sin favoritplats i fönstret
+- skriker till, fräser eller biter när du lyfter upp den
+- tvättar sig mindre eller har tovig päls på ryggen
+- växer och får framtassar som pekar allt mer utåt
+- kissar ofta eller har blod i urinen
+Boka tid
+
+### Små vanor som hjälper mest
+
+Hemma
+Ordna trappsteg eller en ramp vid soffan, sängen och favoritfönstret, så behöver katten hoppa mindre.
+Alltid
+Håll katten slank. Övervikt ökar belastningen på lederna.
+Regelbundet
+Låt en veterinär undersöka lederna och ryggen, även om katten verkar må bra.
+En gång
+Låt kastrera katten, så att genen inte förs vidare. Enligt lagen i Finland ska ägare redan nu förhindra oplanerade kullar.
+
+### Vad som går fel, del för del
+
+Ben Böjt och vridet skelett i benen
+5 av 5 kortbenta katter i en röntgenstudie hade missformat skelett i alla fyra benen
+Studien var liten, och hur krokiga benen är varierar mycket från katt till katt. Men till och med en munchkinkatt som tyska forskare kallade frisk hade ett underarmsben som var böjt ungefär 43 grader.
+Böjningen gör att lederna belastas ojämnt. De här unga katterna hade ingen artros som syntes på röntgen, men ingen har följt sådana katter upp i hög ålder.
+Hälta kan börja tidigt. Dröj inte med att låta undersöka en kattunge som haltar.
+Smärta Ingen har mätt smärtan
+1,1 % och 0,9 % av de försäkrade munchkinkatterna respektive alla försäkrade katter i Japan hade en ägare som sökte ersättning för hälta eller smärta i benen
+Skillnaden är liten, och försäkringsbolaget räknar långbenta munchkinkatter till samma grupp. Försäkringsstatistik kan inte heller visa smärta som ingen har märkt.
+Ett amerikanskt kattregister säger att rasen inte är särskilt utsatt för artros, men hänvisar inte till någon studie. Forskare säger att långtidsstudier ännu saknas.
+Katter döljer smärta. Förändrade vanor säger mer än skrik.
+Rygg Ryggproblem: en öppen fråga
+Allvarliga ryggproblem har beskrivits hos enskilda kortbenta katter. Ingen har räknat hur vanligt det är. Flera forskare tror att de här katterna inte har samma höga risk för diskbråck som kortbenta hundar.
+Blir bakbenen plötsligt svaga ska katten till veterinär samma dag.
+Kullar Därför kan kullarna bli mindre
+0 av 109 katter i en amerikansk studie hade två kopior av genen
+En kopia ger korta ben. Två kopior tros göra att kattungen dör före födseln. Ingen har sett det hända, men det stämmer med vad uppfödare berättar: mindre kullar när båda föräldrarna har korta ben.
+Det räcker med en kortbent förälder. Ungefär hälften av kattungarna kan väntas få korta ben.
+Urinblåsa Blåsstenar av okänd orsak
+1,6 % och 0,9 % av de försäkrade munchkinkatterna respektive alla försäkrade katter i Japan hade en ägare som sökte ersättning för blåsstenar
+Andra urinvägsproblem var också lite vanligare. Så vitt man vet har de korta benen inget med saken att göra.
+En hankatt som krystar utan att få ut någon urin är ett akutfall.
+Förväntad livslängd, Japan
+14,1 år
+Nära siffran för alla försäkrade katter där, 14,6 år. Vi hittade ingen siffra från Europa.
+Nya registreringar i Kissaliitto
+Inga
+Takorganisationen FIFe har vägrat godkänna rasen sedan 2004. Några andra kattföreningar i Finland är inte bundna av det.
+Här uppstod dagens ras
+Louisiana, 1983
+Den går tillbaka till en dräktig, kortbent katt som hittades där.
+Botemedel
+Inget
+Skelettet går inte att göra normalt igen. Smärtan går att behandla, och ibland hjälper en operation.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner inte kortbenta katter, och vi hittade inget fall där den hade tillämpats på dem.
+Kissaliitto
+Dvärgkatter får inte användas i avel, ställas ut eller annonseras inom Kissaliitto.
+Fortfarande ett utkast
+En ny avelsförordning skulle förbjuda avel med katter som har exceptionellt korta ben i förhållande till kroppen. Den skulle inte förbjuda någon att ha, köpa eller sälja dem. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Röntgen av kortbenta katter, 2021
+- Genen bakom de korta benen, Tyskland, 2020
+- Genen bakom de korta benen, USA, 2020
+- Raskatters välfärd, brittisk översikt, 2025
+- Japansk djurförsäkringsstatistik, 2026 (på japanska)
+- Cats Protection: dvärgväxt hos katter
+- Science for Animal Welfare (UFAW): munchkinkattens missbildade ben
+- Kissaliittos registreringsregler, 2026
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Förordning (EU) 2026/1818
+- Schweiz: officiell vägledning
+- Nederländerna: lag
+- Tyskland: expertråd
+- Skottland: officiell vägledning
+- Frankrike: kattregister
+Foton: Tasy Hong (CC0), Venezsian1573 (CC0), Sasha Krotov (CC BY 3.0), Egor Plenkin (CC BY 2.0), Doug McCaughan, 2, 3 (CC BY-SA 2.0), en:Pockle (CC BY-SA 3.0). Små foton av andra raser: Sphynx, Dmitry Makeev (CC BY-SA 4.0), Perser och exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Sphynx Perser och exotic Scottish fold Basset hound
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Perser och exotic: därför spelar det platta ansiktet roll
+
+URL: https://elainklinikkasaari.fi/sv/raser/perser-exotic.html
+Last updated: 2026-12-27
+
+## Perser och exotic: därför spelar det platta ansiktet roll
+
+### Vårt svar: vi rekommenderar inte de här raserna
+
+Det platta ansiktet är själva problemet. Det gör näsborrarna trånga, böjer tårkanalerna och lämnar för lite plats för tänderna. Ju plattare ansiktet är, desto fler fel hittas. Hälsotester kan inte ändra på det, för det är just det platta ansiktet som de här katterna avlas för.
+
+#### I första hand: adoptera en katt
+
+Djurskyddsorganisationer ger samma råd. Att adoptera minskar också efterfrågan på kattungar med platt ansikte.
+
+#### Vill du ha en raskatt?
+
+Välj en ras med normallång nos och hälsotestade föräldrar. Ingen ras är fri från ärftliga sjukdomar: enligt äldre svenska försäkringsdata dog birma och maine coon oftare av hjärtmuskelsjukdom än perser.
+
+#### Har du bestämt dig för en kattunge?
+
+Titta då på föräldrarnas ansikten innan du tittar på deras papper. Hos mindre platta ansikten hittas färre fel, men platta är de ändå.
+Perser och exotic. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Kissaliitto kräver
+
+Kissaliitto, det finländska kattförbundet, kräver det här innan det registrerar en kull. Det är förbundets egna regler, inte lag, och de gäller inte kattungar som säljs utan förbundets stamtavla.
+- Bevis på att båda föräldrarna är fria från PKD Antingen deras eget DNA-resultat eller resultat som visar att deras föräldrar var fria.
+- Högst två av mammans kullar födda med kejsarsnitt Fråga hur hennes kullar har fötts.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Öppna näsborrar och tyst andning Kontrollera båda föräldrarna. Gå nära och lyssna.
+- Ögon som varken rinner eller står ut Det finländska avelsprogrammet räknar ständigt tårflöde och utstående ögon som fel.
+- En nos som inte sitter för högt Överkanten på nosspegeln, den hårlösa huden på nosen, ska inte ligga högre än de undre ögonlocken.
+- Ögonundersökning, hjärtultraljud och DNA-test för PRA PRA är en ärftlig sjukdom som gör kattungar blinda.
+0 av 6 avbockade Bra testresultat gör inte ett platt ansikte sunt. Tacka nej om du hör när en av föräldrarna andas, eller om pälsen under ögonen alltid är våt.
+
+#### I andra länder
+
+Inget land i Europa förbjuder perser eller exotic som ras.
+Nederländerna Lag
+Regeringen säger att det allmänna förbudet mot skadlig avel redan omfattar kortnosiga katter. Exakta gränser, som de som finns för hundar, håller på att tas fram.
+Österrike Lag och domstol
+Avel som gör att djur lider är förbjuden, och varje katt bedöms för sig. År 2025 fastställde en domstol böter för avel med perser vars nos satt tydligt högre än de undre ögonlocken.
+Flandern, Belgien Stamtavleregler
+Katter med allvarliga andningsproblem eller trånga näsborrar får inte användas i avel med stamtavla. Hjärt-, njur- och DNA-tester är obligatoriska.
+Schweiz Officiell vägledning
+Katter med platt ansikte vars ögon rinner hela tiden, eller som har svårt att andas, får inte ställas ut.
+FIFe, internationellt Kattorganisation
+Från den 1 januari 2027 diskvalificeras katter med högljudd, ansträngd andning från FIFes utställningar.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska katter med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Högljudd andning och våta ögon kan verka normalt hos de här raserna, så verkliga besvär är lätta att missa. Målet är att upptäcka dem tidigt.
+
+#### Ring veterinär genast, dag som natt
+
+- andning med öppen mun, eller andning som ser ansträngd ut
+- ett öga som gör ont, kisar eller är grumligt
+- en ny mörk fläck på ögat
+- en katt som krystar i kattlådan men får ut lite eller ingen urin
+- en hona som krystar utan att det kommer någon kattunge
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- snarkning som blir värre, eller rinnande nos
+- lång återhämtning efter lek
+- ögon som rinner hela tiden
+- svårigheter att tugga
+- förändringar i hud eller päls
+- njurar som aldrig har kontrollerats för PKD
+Boka tid
+
+### Små vanor som hjälper mest
+
+Varje dag
+Titta på båda ögonen i bra ljus. Är något av dem halvslutet, våtare än vanligt eller har det ändrat färg?
+Efter leken
+Lyssna på kattens andning. Att den låter är inget som ”bara hör till rasen”.
+En gång
+Ta reda på om katten har PKD, en ärftlig njursjukdom. En ultraljudsundersökning av njurarna eller ett DNA-test ger svar.
+Före varje narkos
+Påminn personalen om att katten har platt ansikte. En studie från 2026 visade högre risk hos perser.
+
+### Vad som går fel, del för del
+
+Skallen från en perser, på ett museum.
+Andning Näsborrar som smala springor
+Ungefär 18 av 100 katter i det finländska avelsprogrammets enkät hade någon form av andningsbesvär
+Enkäten var liten, 168 katter, och tecknen är lätta att missa. På foton av 76 svenska utställningskatter från 2017 hade 86 % tydligt trånga näsborrar. Bara 6 av de 76 ägarna hade märkt andningsbesvär minst en gång i veckan.
+En operation kan vidga näsborrarna. Den hjälper de flesta katter men gör inte andningen normal.
+Andas katten med öppen mun ska den genast till veterinär.
+Ögon Tårar som inte rinner undan
+1 av 5 katter i samma finländska enkät hade aldrig rinnande ögon. Resten hade det, åtminstone ibland
+Ett mycket platt ansikte böjer tårkanalen, så att tårarna rinner ner över ansiktet i stället.
+En del katter får också en mörk fläck av död vävnad på ögat. Den kan göra ont. I en annan finländsk enkät hade 5 % av 378 perser och exotic en sådan. Bland patienterna på en fransk ögonklinik var det 26 % av katterna med platt ansikte och 4 % av de andra. Fläcken kan opereras bort, men den kan komma tillbaka.
+Om katten kisar med ett öga eller har en mörk fläck på ögat ska den till veterinär samma dag.
+Tänder För lite plats i käken
+Skallen från en perser, på ett museum.
+1 av 4 katter i den finländska enkäten hade behövt få tänder utdragna
+I en röntgenstudie av 50 perser och exotic hade 36 katter felaktigt bett och 28 katter trångställda tänder. De flesta av dem hade också tandköttssjukdom. I studien fanns inga andra raser att jämföra med.
+Ser det svårt ut för katten att tugga, låt undersöka munnen.
+Njurar Tester har trängt tillbaka PKD
+49 % av 132 perser i en brittisk studie från 2001 hade PKD. Många av dem hade kommit just för en PKD-kontroll
+Vid PKD växer cystor långsamt i njurarna, tills njurarna sviktar. Det beror inte på det platta ansiktet.
+Ett DNA-test kom 2004, och uppfödarna började använda det. I brittiska veterinärjournaler från 2013 fanns PKD antecknat hos bara 0,7 % av perserna, men en del fall kan ha missats. Sjukdomen är inte borta, och ingen har publicerat någon siffra för Finland.
+En enda kopia av genen räcker för att ge PKD. En katt som har sjukdomen bör inte få kattungar.
+Hjärna När skallen är intryckt
+29 av 47 perser med mycket platt ansikte i en tysk studie hade förstorade vätskerum i hjärnan
+Det här gäller de mest extrema ansiktena, ibland kallade ”peke-face”. Ingen av de 45 perserna med mindre platt ansikte hade förändringen.
+Katterna med mycket platt ansikte hade till största delen bjudits in via avelsföreningar, så studien kan inte säga hur vanligt det här är i hela rasen. En del hade bara lindriga symtom eller inga alls.
+En katt som är slö och inte reagerar, eller en kattunge som inte kan stå, ska till veterinär.
+Vanlig ålder vid döden, Storbritannien
+13½ år
+Enligt veterinärjournaler för 575 perserkatter. Det är ungefär detsamma som för andra brittiska katter.
+Nya registreringar i Kissaliitto, 2025
+65
+42 perser och 23 exotic. År 2020 var de 110. Katter i andra register är inte medräknade.
+Test som krävs för att registrera en kattunge
+PKD
+Båda föräldrarna måste vara fria från den här ärftliga njursjukdomen. Regeln gäller bara kullar i Kissaliitto.
+Vad är en exotic?
+En korthårig perser
+Båda raserna bedöms efter samma skrivna standard.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Regeringens motivering till lagen nämner överdrivet korta nosar men sätter ingen gräns.
+Kissaliitto
+Förbundets avelsprogram avråder från avel med en katt som inte kan andas normalt genom näsan. Det är ett råd, inte en regel, och det säger inte hur platt ett ansikte får vara.
+Fortfarande ett utkast
+En ny avelsförordning skulle förbjuda avel med katter som har ständiga andningssvårigheter på grund av sin kroppsbyggnad, eller för trånga näsborrar för att andas normalt. Katter som opererats för ett sådant fel skulle också uteslutas. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Avelsprogrammet för perser och exotic i Finland, med enkät, 2022
+- Ansiktet hos utställda perser och exotic i Sverige, 2021
+- Ögonsjukdomar hos katter med platt ansikte på en fransk ögonklinik, 2025
+- Tandröntgen av perser och exotic, 2018
+- Skalle och hjärna hos perser med platt ansikte, 2017
+- Perserkattens hälsa enligt brittiska veterinärjournaler, 2019
+- Näsborrsoperation hos katter med platt ansikte, resultat på lång sikt, 2026
+- Kissaliittos registreringsregler, 2026
+- Nederländska regeringens brev om skadlig avel, 24 september 2026
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Österrike: lag och domstol
+- Flandern, Belgien: stamtavleregler
+- Schweiz: officiell vägledning
+- FIFe, internationellt: kattorganisation
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Bibazi (CC BY 4.0), Елизавета 211201 (CC BY-SA 3.0), Reba Spike (CC BY 2.0), SeleneYang (CC BY-SA 4.0), Lucas Setin (CC BY-SA 4.0), Chris Dodds (CC BY-SA 2.0), Spike Summers (CC BY 2.0), Jill Warner (CC BY-SA 2.0). Små foton av andra raser: Munchkin, Tasy Hong (CC0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Sphynx, Dmitry Makeev (CC BY-SA 4.0), Basset hound, patchattack (CC BY-SA 2.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Munchkin Scottish fold Sphynx Basset hound
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Mops: vad det platta ansiktet gör med andningen och ögonen
+
+URL: https://elainklinikkasaari.fi/sv/raser/mops.html
+Last updated: 2026-12-27
+
+## Mops: vad det platta ansiktet gör med andningen och ögonen
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Många faller för mopsens platta ansikte och stora, runda ögon. Just det ansiktet är problemet: det lämnar för lite plats för luften, och ögonen skadas lätt. Hälsotester hjälper uppfödare att undvika de värsta fallen, men det går inte att testa fram en längre nos.
+
+#### I första hand: adoptera en vuxen hund
+
+En vuxen hunds hälsa är redan känd, så du kan fråga hur den andas, ser och går. Hör dig för hos finländska djurhem och föreningar som hittar nya hem åt hundar.
+
+#### Eller en liten hund med normal nos
+
+Enligt brittiska data levde hälften av borderterrierna längre än 14 år. De har sina egna ärftliga problem, som alla raser, så fråga efter föräldrarnas hälsoresultat.
+
+#### Har du bestämt dig för en mopsvalp?
+
+Fråga rasklubben om projektet där retromopsar med längre nos korsas in i rasen. Det godkändes i februari 2026, så det finns inga resultat ännu. Retromopsar som säljs utanför projektet har inte genomgått dess hälsokontroller.
+Mops. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade.
+- Godkänt andningstest (BOAS-test) för båda föräldrarna Valpar till en mops med BOAS-grad 3 registreras inte. En mops med grad 2 får paras bara med en mops med grad 0.
+- Ögonundersökning av båda föräldrarna Undersökningen ska vara mindre än två år gammal. Hundar från utlandet slipper kravet för en eller två kullar.
+- Knäundersökning av båda föräldrarna Be att få se graden.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- BOAS-grad 0 eller 1 för båda föräldrarna Grad 0 betyder inga symtom. Grad 1 betyder att andningen låter en del, men att det inte bromsar hunden.
+- Andningstest från de senaste två åren Andningsproblem kan börja senare i livet, men ett finländskt test som gjorts vid minst två års ålder gäller livet ut.
+- Öppna näsborrar och ingen operation av luftvägarna En operation döljer hur hunden andades innan.
+- Friska ögonlock och klara ögon Fråga om ögonlock som rullar inåt och om kraftigt brunt pigment på ögat.
+- DNA-resultat för hjärnsjukdomen NME Det krävs inte, så du måste fråga. Två hundar med riskgenen bör inte paras med varandra.
+0 av 9 avbockade Slå upp resultaten i KoiraNet, Finska Kennelklubbens öppna databas. Goda resultat minskar risken, men en valp kan ändå drabbas.
+
+#### I andra länder
+
+Inget land vi har kontrollerat förbjuder mopsen, men flera begränsar vilka hundar som får användas i avel eller ställas ut.
+Nederländerna Lag och domstol
+En hund får inte användas i avel om nosen är kortare än 30 % av skallens längd, om den andas högljutt i vila eller om näsborrarna är tydligt trånga. Ett drag som opererats bort räknas ändå. I januari 2026 fastställde en distriktsdomstol böter på 1 500 euro för avel med en mops som inte uppfyllde de här gränserna.
+Danmark Lag
+Båda föräldrarna måste ha en BOAS-grad före parning. Hundar med grad 2 eller 3, och hundar som opererats för andningen, får inte användas i avel. Graden gäller i två år.
+Sverige Kennelklubb och lag
+Kennelklubben registrerar valpar bara om båda föräldrarna har en BOAS-grad, och den utesluter grad 2 och 3. Lagen stoppar avel med en tik efter två kejsarsnitt.
+Österrike Lag och domstol
+Djur som lider på grund av hur de har avlats får inte ställas ut. I två fall fastställde en domstol böter för att någon hade ställt ut en mops som kämpade för att andas.
+Storbritannien Hundutställning
+Sedan 2026 får mopsar med BOAS-grad 2 eller 3 inte delta i hundutställningen Crufts.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Snarkning och högljudd andning tas ofta för normalt hos en mops. De är tecken på trånga luftvägar, och en veterinär kan hjälpa.
+
+#### Ring veterinär genast, dag som natt
+
+- blått eller grått tandkött, svimning eller kollaps
+- en hund som kämpar för att andas, framför allt i värme
+- ett öga som åkt ut ur ögonhålan
+- ett öga som kisar, är rött eller grumligt
+- ett krampanfall, eller en hund som går i cirklar eller trycker huvudet mot en vägg
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- högljudd andning i vila
+- en hund som snabbt blir trött på promenader eller vaknar på nätterna
+- kväljningar eller kräkningar
+- vingliga bakben, eller klor på framtassarna som slits ner
+- urin eller avföring som läcker
+- ett nosveck som är rött, fuktigt eller illaluktande
+Boka tid
+
+### Små vanor som hjälper mest
+
+Varje dag
+Titta på båda ögonen i bra ljus. En mops har mindre känsliga ögon än andra hundar, så det märks kanske inte på hunden att den har ett sår.
+Nosvecket
+Titta ofta i det och håll det rent och torrt.
+Alltid
+Håll hunden slank, för övervikt gör det svårare att andas. Mopsar går lätt upp i vikt: brittiska veterinärer antecknade fetma hos 17 av 100 mopsar och 7 av 100 andra hundar.
+När det är varmt
+Vila i skuggan och spara motionen till en svalare stund. Mopsar blir lättare överhettade än labradorer.
+
+### Vad som går fel, del för del
+
+Andning För lite plats för luften
+Ungefär 30 av 100 mopsar hade måttliga eller svåra andningssymtom i finländska andningstester inför avel
+Skallen är kort, men de mjuka delarna i näsan och svalget tar för mycket plats och täpper delvis till luftvägarna. Siffran kommer från tester inför avel, så det kan stå sämre till med mopsar som är familjehundar.
+I en liten brittisk studie från 2026 andades ingen av 51 mopsar som var familjehundar normalt. Bland 99 mopskorsningar var det 98 som gjorde det. En operation kan underlätta andningen, men luftvägarna blir inte normala.
+Be veterinären kontrollera andningen om din mops låter i vila eller snabbt blir trött.
+Ögon Stora ögon med lite skydd
+55 av 1 015 mopsar hade sår på ögat någon gång under ett år, England
+Det var den högsta andelen bland de studerade raserna. En mops har utstående ögon i grunda ögonhålor, så de skadas lätt. Ett öga kan till och med åka ut ur ögonhålan, men ingen har räknat hur ofta.
+De flesta mopsar får också en del brunt pigment på ögat, oftast lindrigt till måttligt. Vid tyska ögonundersökningar hade 7 av 10 mopsar ögonlock som rullar inåt.
+Om hunden kisar, gnuggar ögat eller får en ny brun fläck: till veterinär samma dag.
+Rygg Bakben som blir vingliga
+7 till 31 av 100 svenska mopsar gick onormalt, enligt sina ägare
+Spannet är stort eftersom bara en fjärdedel av ägarna svarade. Hos de flesta av de här hundarna tydde tecknen på att felet satt i nerverna. Ryggmärgen skadas långsamt, ofta sent i livet, och det finns inget DNA-test för det.
+Nästan alla mopsar har några missbildade ryggkotor. Också hundar som går normalt har sådana, så enbart en röntgenbild säger inte så mycket.
+Är hunden vinglig på benen ska den undersökas tidigt. Besvären blir oftast långsamt värre.
+Hjärna En hjärnsjukdom hos unga hundar
+2 eller 3 mopsar om året insjuknar i NME i Finland, uppskattar ett djursjukhus
+NME är en inflammation som förstör hjärnvävnad. Den beror inte på det platta ansiktet, och andra små raser får den också. Den börjar ofta i 1–2 års ålder, kräver livslång behandling och kan leda till döden.
+Den verkar ovanlig här: i den finländska rasklubbens enkät om 239 mopsar nämnde ingen ägare sjukdomen.
+Får din mops ett krampanfall, kontakta genast veterinär.
+Hud Vecket över nosen
+Ungefär 2 av 100 mopsar om året fick diagnosen inflammerade hudveck, Storbritannien
+Det gäller främst huden kring nosen och ögonen. En trolig orsak är att huden i ansiktet inte krympte i takt med skallen.
+Vecket har betydelse för ögonen också. I en brittisk studie av många raser hade hundar med nosveck oftare sår på ögat.
+Luktar vecket illa eller är det rött, boka tid.
+Genomsnittsålder vid döden, Finland
+9 år 7 månader
+1 178 rapporterade dödsfall. I Storbritannien levde hälften av mopsarna längre än 11½ år, nära blandrashundarnas 12 år.
+Nya mopsar i Finska Kennelklubben, 2025
+71
+År 2021 var de 198. Oregistrerade hundar är inte medräknade.
+Hälsotester som krävs för att registrera en valp
+Andning, ögon och knän
+Båda föräldrarna testas, med vissa undantag för hundar från utlandet. Röntgen av ryggraden krävs inte.
+Ovanligare än hos andra hundar
+Blåsljud på hjärtat
+Brittiska veterinärjournaler visar också färre fettknölar och mindre aggressivitet.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt orsakar avkomman betydande skada. Den nämner ingen ras och sätter ingen gräns för nosen.
+Finska Kennelklubben
+Gränserna för BOAS-graden har gällt sedan 2026. De gäller inte oregistrerade hundar.
+Fortfarande ett utkast
+En ny förordning skulle kräva att en veterinär kontrollerar andning, näsborrar, ögon och hudveck före avel med en hund vars nos är kortare än en tredjedel av skallens längd. Det gäller nästan varje mops, och för en skruvsvans skulle också röntgen av ryggraden krävas. Rasen skulle inte förbjudas. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Andningstester av finländska avelshundar, 2024
+- Mopsar jämförda med mopskorsningar, 2026
+- Mopsens hälsa i Storbritannien, 2022
+- Sår på ögat hos hundar i England, 2017
+- Gångproblem hos svenska mopsar, 2018
+- Hjärnsjukdomen NME och dess DNA-test, 2024
+- Hundrasers livslängd i Storbritannien, 2024
+- Finska Kennelklubben, KoiraNet: hälsa och dödsfall hos mops
+- Finska Kennelklubben: mops, avelsregler och retromopsprojektet
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Nederländerna: lag och domstol
+- Danmark: lag
+- Sverige: kennelklubb och lag
+- Österrike: lag och domstol
+- Storbritannien: hundutställning
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Dminnaar (CC BY 3.0), U3193000 (CC BY-SA 4.0), Rick Harris (CC BY-SA 2.0), Giliguori (CC BY-SA 4.0), Maddl79 (CC BY-SA 4.0), Canarian (CC BY-SA 4.0), ♥ellie♥ (CC BY 2.0), Ank Kumar (CC BY-SA 4.0). Små foton av andra raser: Cavalier king charles spaniel, Filip B (CC BY-SA 3.0), Tax, Jens Dohrn (CC BY-SA 4.0), Engelsk bulldogg, Almonroth (CC BY-SA 3.0), Fransk bulldogg, David Merinas Ariza (CC BY 3.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Cavalier king charles spaniel Tax Engelsk bulldogg Fransk bulldogg
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Scottish fold: därför spelar de vikta öronen roll
+
+URL: https://elainklinikkasaari.fi/sv/raser/scottish-fold.html
+Last updated: 2026-12-27
+
+## Scottish fold: därför spelar de vikta öronen roll
+
+### Vårt svar: vi rekommenderar inte rasen
+
+De vikta öronen är själva problemet. Samma gen skadar brosk och benvävnad, främst i tassarna, karpallederna, haserna och svansen. Den går inte att avla bort, för utan genen viker sig inte öronen.
+
+#### I första hand: adoptera en katt
+
+En vanlig huskatt är ett klokt val. Enligt brittiska data levde blandraskatter längre än raskatter.
+
+#### Vill du ha en raskatt?
+
+Välj en ras med upprättstående öron och normallång nos, från en uppfödare inom Kissaliitto som hälsotestar föräldrarna.
+
+#### Välj bort katten med raka öron också
+
+En ”Scottish straight” kommer ur samma kullar. Köper du en sådan betalar du för att det föds upp fler foldkatter.
+Scottish fold. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### När du väljer en annan katt i stället
+
+#### Det här rekommenderar vi
+
+Det här är våra råd, inget som lagen kräver.
+- Upprättstående öron hos kattungen och båda föräldrarna Inga ”Scottish”-katter eller foldkatter i släkten.
+- Stamtavla från Kissaliitto Kissaliitto, det finländska kattförbundet, följer sin takorganisation FIFe. Dess regler utesluter alla katter som har en foldkatt i de fyra senaste generationerna.
+- Rasens egna hälsotester Fråga vilka tester rasen behöver och be att få se resultaten för båda föräldrarna.
+- Funderar du på ett brittiskt korthår? Fråga efter föräldrarnas hjärtultraljud: i en dansk studie hade 28 av 329 en hjärtmuskelsjukdom. En del officiella listor räknar också rasen som kortnosig.
+0 av 4 avbockade Vill du absolut ha en katt med vikta öron? Snälla, låt bli att köpa en. Inget test, ingen rörlig svans och ingen förälder som ser frisk ut gör en kattunge med vikta öron till ett tryggt val.
+
+#### Scottish fold i andra länder
+
+Flera länder har gått längre än Finland.
+Nederländerna Lag
+Sedan den 1 januari 2026 är det förbjudet att hålla en katt med foldgenen. Katter som redan fanns i landet får stanna om chipdatumet kan bevisas, men de får inte ställas ut. För en foldkatt som tas in i landet, om så bara på semester, krävs bevis på att den är född och chippad före det datumet.
+Flandern, Belgien Lag
+Sedan oktober 2021 är det förbjudet att föda upp och sälja foldkatter. Ägarna får behålla sin katt, men inte sälja den eller ge bort den.
+Österrike Lag och domstol
+Det är förbjudet att skaffa eller importera ett djur med synliga tecken på skadlig avel. År 2026 dömde en regional domstol en person till 80 euro i böter för att ha tagit emot en foldkattunge i gåva.
+Norge Livsmedelsmyndighet
+Att avla på en katt med två kopior av genen är alltid olagligt. Också annan avel med foldkatter är olaglig, om inte uppfödaren kan dokumentera att kattungarna är friska.
+Skottland Officiell vägledning
+Avel med foldkatter skulle sannolikt bryta mot villkoren i uppfödarens tillstånd.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska katter med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+De flesta köpare har aldrig fått veta det här. Hur hårt genen drabbar varierar från katt till katt, och en del får aldrig några symtom. Målet är att din katt ska ha det bekvämt.
+
+#### Ring veterinär genast, dag som natt
+
+- kan inte resa sig eller vill inte gå
+- skriker av smärta när du rör vid den eller lyfter upp den
+- har slutat äta
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- hoppar lägre eller kortare, eller tvekar före hoppet
+- rör sig stelt
+- gör sina behov utanför kattlådan eller har svårt att komma ner i den
+- tvättar sig mindre eller har tovig päls
+- gömmer sig, sover mer eller vill inte att du tar i den
+- har en hård knöl eller svullnad kring haserna
+Boka tid
+
+### Små vanor som hjälper mest
+
+Nu
+Boka en första kontroll även om din unga foldkatt verkar må bra. Därefter minst en gång om året.
+Hemma
+Låga sovplatser eller trappsteg, en kattlåda med låg kant, upphöjda matskålar och mattor på hala golv.
+Varje månad
+Titta på när katten springer, hoppar upp, hoppar ner, går uppför trappan, går nerför den och jagar en leksak. Har något förändrats?
+Alltid
+Använd aldrig en foldkatt i avel, oavsett partner. Med en kastrering är saken ur världen.
+Ska katten med till Nederländerna, om så bara på semester? Då behöver du bevis på att den är född och chippad före den 1 januari 2026.
+
+### Vad som går fel, del för del
+
+Öron Det vikta örat är tecknet på sjukdomen
+85 av 85 katter med vikta öron i en studie bar på genen
+En och samma gen gör två saker. Den viker örat, och den stör omvandlingen av brosk till benvävnad.
+Uppfödare parar foldkatter med katter som har raka öron för att undvika den svåraste formen. Genen försvinner inte för det: har kattungen vikta öron, så har den genen.
+Inget gentest kan göra en kattunge med vikta öron till ett tryggt köp.
+Leder Tassar, karpalleder och haser
+Ungefär 30 av 100 katter med vikta öron har en ledsjukdom som en veterinär kan konstatera, uppskattar nederländska experter
+Ny benvävnad växer kring lederna, som långsamt stelnar. Ingen kan förutse hur illa det blir för en viss kattunge.
+Den verkliga siffran är osäker: experternas eget spann går från 10 till 50 av 100. I australiska klinikjournaler var det bara ungefär 1 av 100, delvis för att smärta hos katter är lätt att missa.
+De första tecknen kan komma innan katten har fyllt ett år.
+Svans En kort, stel svans är en varning
+En del foldkatter har en kort, tjock svans som inte går att böja. Det betyder att svanskotorna är angripna.
+En rörlig svans utesluter inte sjukdomen. Också katter med normal svans kan ha ont i haserna.
+Är svansen stel ska du låta undersöka katten. Förändringarna syns på röntgen.
+Smärta Katter döljer att de har ont
+6 frågor att ställa hemma: springa, hoppa upp, hoppa ner, uppför trappan, nerför trappan, jaga
+De flesta katter med ömma leder haltar inte. De hoppar mindre, tvättar sig mindre och sover mer, så det ser ut som lathet eller ålder.
+I en studie av artros hos katter fångade de sex frågorna upp ungefär hälften av de sjuka. Har något av det här förändrats är det värt ett besök. Att inget har förändrats utesluter inte artros.
+Det finns inget botemedel, men långvarig smärtlindring fungerar för många katter, med regelbundna kontroller.
+Hjärta Hjärtsjukdom är vanligare
+2,2 % och 1,2 % av de försäkrade foldkatterna respektive alla försäkrade katter i Japan hade en ägare som sökte ersättning för hjärtmuskelsjukdom
+Uppgiften kommer från ett japanskt djurförsäkringsbolag. Den visar ett samband, inte en orsak, och bolaget räknar också Scottish-katter med raka öron som foldkatter.
+Andas katten snabbt eller med öppen mun i vila ska den genast till veterinär.
+Första kända katten
+Susie, 1961
+En vit bondgårdskatt som en herde hittade i Skottland.
+När öronen viker sig
+Vid 3–4 veckors ålder
+Alla kattungar föds med raka öron.
+Nya registreringar i Kissaliitto
+Inga
+Det finländska kattförbundet godkänner inte rasen.
+Behandling
+Smärtlindring
+Det finns inget botemedel, men smärtan går att lindra, också på lång sikt.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner ingen ras.
+Kattförbunden
+Kissaliitto registrerar inte foldkatter och tar inte in dem på utställningar, och nätmarknaden Tori tillåter inte att de säljs. Två andra kattorganisationer med klubbar i Finland, WCF och CFA, registrerar dem fortfarande.
+Fortfarande ett utkast
+En ny avelsförordning skulle förbjuda avel med katter som har vikta öron. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Genen bakom de vikta öronen, 2022
+- Nederländska riskenheten BuRO: skadliga drag hos hundar och katter, 2026
+- Australiska klinikjournaler, 2023
+- International Cat Care: ledsjukdomen hos Scottish fold
+- Checklista för ägare: artros hos katt, 2020
+- Hjärtsjukdom hos brittiskt korthår, 2011
+- Kissaliittos registreringsregler, 2026
+- Tori.fi: regler för försäljning av katter
+- Nederländernas förbud mot att hålla katter med vikta öron
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Flandern, Belgien: lag
+- Österrike: lag och domstol
+- Norge: livsmedelsmyndighet
+- Skottland: officiell vägledning
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Nickolas Titkov (CC BY-SA 2.0), Sofia Lucas (CC BY-SA 4.0), Mihai Matei (CC BY-SA 3.0), Marija Yurlagina (CC BY 4.0), Oksana Sorochan (CC BY-SA 2.0), Hiroaki Kikuchi (CC BY-SA 4.0), Revolution will (CC BY-SA 3.0), Vladimir Pustovit (CC BY 2.0). Små foton av andra raser: Sphynx, Dmitry Makeev (CC BY-SA 4.0), Munchkin, Tasy Hong (CC0), Perser och exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Basset hound, patchattack (CC BY-SA 2.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Sphynx Munchkin Perser och exotic Basset hound
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Sphynx: vad den bara huden betyder för katten
+
+URL: https://elainklinikkasaari.fi/sv/raser/sphynx.html
+Last updated: 2026-12-27
+
+## Sphynx: vad den bara huden betyder för katten
+
+### Vårt svar: vi rekommenderar inte rasen
+
+Att pälsen saknas är själva idén med rasen, och det är också problemet. Bar hud behöver skötas hela livet, och morrhåren är ofta korta, avbrutna eller saknas. Hjärtsjukdom är också vanligt. Vi säger detsamma om andra hårlösa katter, som don sphynx, peterbald och bambino.
+
+#### I första hand: adoptera en katt
+
+Den finländska djurskyddsorganisationen SEY säger detsamma: erbjud först ett hem åt en katt som inte har något.
+
+#### Vill du ha en raskatt?
+
+Välj en ras med normal päls och normala morrhår, och fråga vilka hälsotester den behöver, för varje ras har sina egna problem. En devon rex är ingen lösning: den har ofta böjda morrhår och en hud som lätt får jästsvamp.
+
+#### Har du bestämt dig för en kattunge?
+
+Då kommer föräldrarnas hjärtan först. Använd listan nedan. Låt bli korsningar som bambino, elf och dwelf, som utöver den bara huden har korta ben eller bakåtböjda öron.
+Sphynx. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Kissaliitto kräver
+
+Kissaliitto, det finländska kattförbundet, kräver det här innan det registrerar en kull. Det är förbundets egna regler, inte lag, och de gäller inte kattungar som säljs utan förbundets stamtavla.
+- Normalt hjärtultraljud för båda föräldrarna Gjort före parningen av en veterinär med erfarenhet av hjärtsjukdomar. Undersökningen gäller i 12 månader, eller 6 om katten var under ett år.
+- Morrhår hos båda föräldrarna Kissaliitto tillåter inte avel med katter som saknar morrhår.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Hjärtsjukdom och ålder i släkten Fråga hur gamla föräldrarna och mor- och farföräldrarna är. Hjärtsjukdom visar sig ofta efter ett normalt ultraljud i unga år, så ultraljud som upprepas i högre ålder säger mer.
+- DNA-resultat för CMS CMS är en ärftlig muskelsvaghet. Testet är bara en rekommendation, så du måste fråga.
+- Stamtavla från Kissaliitto Kontrollera kattungen och dess föräldrar i tjänsten Omakissa. Köp inte en hårlös ”huskatt” utan papper.
+0 av 5 avbockade Lita inte på ett ”gentest för hjärtat”. Inget sådant har visat sig fungera för sphynx. Och inget hjärtultraljud kan ge en katt pälsen tillbaka.
+
+#### I andra länder
+
+Bara i Nederländerna är det förbjudet att hålla hårlösa katter.
+Nederländerna Lag
+Sedan den 1 januari 2026 är det förbjudet att hålla en katt som permanent saknar fungerande päls eller morrhår. Katter som redan fanns i landet får stanna om chipdatumet kan bevisas, men de får inte ställas ut. För en katt som tas in i landet, om så bara på semester, krävs bevis på att den är född och chippad före det datumet.
+Tyskland Domstol
+I april 2026 fastställde en domstol ett beslut om att två avelskatter utan fungerande morrhår skulle kastreras. Avgörandet var interimistiskt, alltså tillfälligt, och gällde just de två katterna, inte rasen.
+Österrike Domstol
+Domstolar har i enskilda fall fastställt böter när sphynxkatter saknade morrhår eller hade förkrympta sådana. Andra straff har sänkts eller upphävts.
+Schweiz Officiell vägledning
+Hårlösa katter med förkrympta eller saknade morrhår får inte ställas ut.
+Skottland Officiell vägledning
+Vägledningen för kattuppfödare med tillstånd tar upp hårlösa katters problem, men räknar inte avel med dem som ett sannolikt brott mot tillståndsvillkoren.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska katter med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många ägare älskar de här katterna och sköter dem väl. Börja med hjärtat, för sjukdomen ger ofta inga symtom. Huden behöver lite men regelbunden skötsel.
+
+#### Ring veterinär genast, dag som natt
+
+- snabb eller ansträngd andning i vila
+- svimning eller kollaps
+- plötslig svaghet eller förlamning i benen
+- en katt som gömmer sig och vägrar äta
+- ett öga som gör ont eller kisar, eller en ny mörk fläck på det
+- en okastrerad hona som är trött, inte vill äta eller har flytning
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- ett hjärta som aldrig har undersökts med ultraljud
+- röd eller kliande hud, eller hud med utslag
+- skorpor eller sår på ljus hud
+- ett undre ögonlock som rullar inåt
+- en kattunge som är svag, eller som hostar när den äter
+Boka tid
+
+### Små vanor som hjälper mest
+
+En eller två gånger i månaden
+Ungefär så ofta behöver de flesta sphynxkatter badas. Huden behöver ingen olja.
+Regelbundet
+Kontrollera öronen, klorna och hudvecken kring klorna, och ta bort mörk, fettig smuts.
+I sol och kyla
+Se till att det finns skugga och håll katten borta från stark sol. Håll den varm utomhus och i kalla rum.
+Om katten har hjärtsvikt
+Räkna andetagen i en minut medan den sover. Målet är under 30. Blir det fler, ring veterinären.
+Ska katten med till Nederländerna, om så bara på semester? Då behöver du bevis på att den är född och chippad före den 1 januari 2026.
+
+### Vad som går fel, del för del
+
+Hjärta Hjärtsjukdom som börjar i tysthet
+Ungefär 8 av 100 sphynxkatter i en finländsk ägarenkät hade hjärtproblem
+Få sällskapskatter av rasen undersöks med hjärtultraljud i Finland, så den verkliga andelen kan vara högre. I studier där katterna undersöktes hittades hjärtmuskelsjukdomen HCM hos ungefär 1 av 12 unga sphynxkatter och hos upp till 2 av 5 när de blivit medelålders. Den högsta siffran kommer från katter som till största delen var släkt med varandra.
+Vid HCM blir hjärtats vägg för tjock. Det beror inte på att pälsen saknas. Behandling kan hålla sjukdomen i schack men inte bota den.
+Ett normalt ultraljud utesluter inte HCM senare. Fråga oss när det är dags för nästa.
+Hud Hud utan päls
+26 av 32 sphynxkatter i en svensk studie hade jästsvamp på huden
+Ingen av de tio vanliga katterna i studien hade det. Att ha jästsvamp på huden är inte detsamma som att vara sjuk: 5 av de 32 hade fet, ohälsosam hud.
+Mörk, fettig smuts samlas i hudvecken kring klorna, i armhålorna och ljumskarna och ibland i öronen.
+Röd eller kliande hud, eller hud med utslag, är inte normalt, inte ens hos en sphynx.
+Morrhår Morrhåren är ett sinnesorgan
+Djur använder morrhåren för att hitta i mörker, för att jaga och när de möter andra. En del sphynxkatter har normala morrhår, men ingen har räknat hur många som inte har det.
+Ingen har heller mätt hur mycket förlusten skadar en sällskapskatt. Det finländska avelsprogrammet säger att katterna inte lider av den. Djurskyddsorganisationer är av annan åsikt.
+Klipp inte de morrhår katten har, även om de är böjda eller avbrutna.
+Ögon Mörka fläckar på ögat
+8 gånger så hög risk för en död, mörk fläck på ögat, jämfört med andra katter på en israelisk ögonklinik
+De här katterna var patienter på en och samma klinik, så siffran säger inte hur vanligt problemet är hemma hos folk. Undre ögonlock som rullar inåt var också vanligare.
+Fläcken kan opereras bort. Den kom tillbaka i 19 % av sphynxkatternas ögon och i 6 % av andra katters ögon.
+Om katten har fått en ny mörk fläck på ögat eller kisar med ett öga ska den till veterinär samma dag.
+Livmoder Livmoderinflammation
+Enligt svenska försäkringsdata från 1999–2006 hade sphynx fler livmoderinflammationer i förhållande till sitt antal än någon annan ras. Hur många sphynxkatter som var försäkrade är inte känt, så den exakta siffran är osäker.
+Ska din hona inte användas i avel, låt kastrera henne.
+Förväntad livslängd, Storbritannien
+6,7 år
+För blandraskatter var den 11,9. Siffran för sphynx bygger på bara 18 dödsfall, så den är mycket osäker.
+Nya registreringar i Kissaliitto, 2025
+84
+Året innan var de 123. Kattungar som registrerats någon annanstans är inte medräknade.
+Test som krävs för att registrera en kattunge
+Hjärtultraljud
+Båda föräldrarna måste ha ett normalt resultat. Regeln gäller bara kullar i Kissaliitto.
+Bra för allergiker?
+Nej
+Enligt den finländska rasföreningen reagerar en del människor kraftigare på en hårlös katt än på en med päls.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner varken hårlösa katter eller morrhår.
+Kissaliitto
+Förbundets regler om hjärtultraljud och morrhår binder inte uppfödare som registrerar sina kattungar någon annanstans. Från den 1 januari 2027 kräver takorganisationen FIFe att ultraljudet görs av en godkänd hjärtveterinär, en kardiolog.
+Fortfarande ett utkast
+Som utkastet ser ut nu har den nya avelsförordningen ingen punkt om hårlösa katter eller morrhår. Den skulle stoppa avel med katter som behöver ständig medicinering för en ärftlig sjukdom, och med djur vars egenskaper hindrar dem från att använda sina sinnen normalt. Utkastet är på remiss till den 4 februari 2027, och förordningen är tänkt att gälla från 2028.
+Källor och fotografer
+- Kattrasers hälsa i Finland, ägarenkät, 2016
+- Hjärtultraljud av unga sphynxkatter i Thailand, 2026
+- Hjärtultraljud av sphynxkatter i Nya Zeeland, 2024
+- Jästsvamp på huden hos sphynxkatter i Sverige, 2009
+- Ögonsjukdomar hos sphynx, 2022
+- Förväntad livslängd för kattraser i Storbritannien, 2024
+- Finländska rasföreningen för sphynx: skötsel av hud, öron och klor
+- Kissaliittos registreringsregler, 2026
+- Nederländska regler om att hålla djur, artikel 3.33
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Nederländerna: lag
+- Tyskland: domstol
+- Österrike: domstol
+- Schweiz: officiell vägledning
+- Skottland: officiell vägledning
+- Europeiska unionen: lag, tillämpas inte ännu
+Foton: Dmitry Makeev, 2, 3, 4, 5 (CC BY-SA 4.0), KolorowyMisiu (CC BY-SA 4.0), Erin Hennessy (CC BY-SA 3.0), Sunny Ripert (CC BY-SA 2.0). Små foton av andra raser: Munchkin, Tasy Hong (CC0), Perser och exotic, 冰 孙 / iscuen (CC BY-SA 2.0), Scottish fold, Peter Perepelkin (CC BY-SA 3.0), Basset hound, patchattack (CC BY-SA 2.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Munchkin Perser och exotic Scottish fold Basset hound
+Alla 11 raser
+Ring Boka tid
+
+---
+
+# Welsh corgi: hälsoproblem att känna till innan du väljer
+
+URL: https://elainklinikkasaari.fi/sv/raser/welsh-corgi.html
+Last updated: 2026-12-27
+
+## Welsh corgi: hälsoproblem att känna till innan du väljer
+
+### Vårt svar: vi rekommenderar ingen av raserna
+
+Många faller för corgins korta ben och stadiga kropp, och många corgis lever länge. Men nästan varje testad corgi bär på en gen som gör att diskarna i ryggen åldras i förtid. Cardigan drabbas mycket hårdare än pembroke.
+
+#### I första hand: adoptera en vuxen hund
+
+Helst en som redan bor i Finland. Hundar som tas in från utlandet kan bära på smittor.
+
+#### Eller en hund med normallånga ben
+
+En shetland sheepdog är en vaken vallhund som i regel lever ungefär lika länge. Diskgenen hittades inte hos de få som har testats. Rasens svaga punkt är merlefärgen, en marmorerad päls, så kontrollera att inte båda föräldrarna är merlefärgade.
+
+#### Har du bestämt dig för en corgivalp?
+
+Välj en kull som är registrerad i Finska Kennelklubben. Klubbens regler stoppar två riskfyllda kombinationer: två merlefärgade cardiganer, och två pembroke som fötts med stubbsvans.
+Welsh corgi. Djurklinik Saari, Vasa, (06) 321 7300, elainklinikkasaari.fi
+
+### Ta med listan till uppfödaren
+
+#### Krävs i Finland
+
+Finska Kennelklubben kräver undersökningarna innan den registrerar en kull. Det är klubbens regel, inte lag, och den gäller inte valpar som säljs oregistrerade. En del hundar från utlandet slipper kraven.
+- Ryggröntgen av båda föräldrarna Från den 1 januari 2027 får en pembroke med fem eller fler förkalkade (hårdnade) diskar inte användas i avel. En cardigan med så många måste ha en partner med högst två.
+- Höft- och armbågsröntgen av båda föräldrarna En förälder med dåligt resultat måste ha en partner med ett bra.
+- Ögonintyg för båda föräldrarna Mindre än två år gammalt vid parningen.
+- Ingen parning av två pembroke med stubbsvans eller två merlefärgade cardiganer Valpar ur sådana kombinationer registreras inte. Merle är en marmorerad pälsfärg.
+- Mikrochip och registrering i det nationella hundregistret Båda ska vara klara innan du hämtar hem valpen. Det gäller alla hundar, med eller utan stamtavla.
+
+#### Vi rekommenderar också
+
+Det här går längre än reglerna i Finland.
+- Ryggröntgen med grad IDD0 eller IDD1 för båda föräldrarna Det betyder högst två förkalkade diskar. År 2025 hade 14 av 44 cardigankullar en förälder som redan konstaterats ha fem eller fler.
+- Ingen höftgrad D eller E, och armbågsgrad INC0 eller INC1 Ungefär 12 av 100 röntgade cardiganer och 23 av 100 röntgade pembroke har höftgrad A eller B. C är lindrigt och ger oftast inga symtom.
+- Ryggsmärta, förlamning eller ryggoperationer i släkten Fråga om föräldrar, mor- och farföräldrar och kullsyskon.
+- Pembroke: gentest för stubbsvans för båda föräldrarna En hund kan bära på genen även om svansen ser nästan normal ut.
+- Cardigan: gentest för merle för en trefärgad förälder Merle kan vara dolt hos en trefärgad hund.
+- Resultat från hemlandet för en förälder från utlandet Den får ha en eller två kullar utan de finländska undersökningarna.
+0 av 11 avbockade Slå upp resultaten i KoiraNet, Finska Kennelklubbens öppna databas, innan du betalar något. Fråga efter det exakta antalet förkalkade diskar, inte bara graden.
+
+#### I andra länder
+
+Vi hittade inget land i Europa med en lag som nämner corgin.
+Sverige Kennelklubb
+Valpar till två merlefärgade cardiganer registreras inte. Valpar till två pembroke med naturlig stubbsvans registreras, men rasklubben uppmanar uppfödarna att vara försiktiga med sådana kombinationer.
+Storbritannien Kennelklubb
+Valpar till två merlefärgade föräldrar registreras inte. Sedan 2008 antecknas naturlig stubbsvans i pembrokens registreringsbevis.
+Schweiz Lag
+Det är förbjudet att kupera en hunds svans och att importera en hund med kuperad svans. Ägare måste anmäla en hund som fötts med stubbsvans.
+Nederländerna Officiella råd
+År 2026 nämnde livsmedelsmyndighetens riskenhet ärftligt korta ben som ett av nio skadliga drag hos hundar och tog upp båda corgiraserna. Den rådde också till att överväga ett förbud mot att para två merlefärgade hundar.
+Danmark Lag
+Lagen som gör ryggröntgen obligatorisk för taxar gäller inte corgis.
+Europeiska unionen Lag, tillämpas inte ännu
+Från den 31 augusti 2028 ska hundar med överdrivna drag hållas borta från utställningar. Från den 1 juli 2030 får uppfödare inte använda dem i avel. Vad som räknas som överdrivet är ännu inte fastslaget. Reglerna kommer att gälla också i Finland.
+
+### Det är inte ditt fel
+
+Många corgis lever länge, och de flesta pembroke har få förkalkade diskar. Om hunden ändå får diskbråck återhämtar sig de flesta.
+
+#### Ring veterinär genast, dag som natt
+
+- kan inte gå, eller släpar bakbenen
+- blir plötsligt vinglig på bakbenen
+- skriker till när du lyfter den, eller står med krum rygg: till veterinär samma dag
+- kan inte hålla urinen
+- har ett öga som gör ont och kisar med det
+- krystar men får inte ut någon urin
+(06) 321 7300 Mån–fre 7:45–17:00. Andra tider ringer du jourveterinären, 0600 399 299.
+
+#### Boka tid
+
+- vill inte hoppa, gå i trappor eller gå på promenad
+- hoppar som en kanin, eller har svårt att komma upp efter vilan
+- haltar på ett framben som valp
+- blir långsamt svagare i bakbenen på äldre dagar
+- kissar ofta eller har blod i urinen
+- är en merlefärgad cardigan och hör eller ser dåligt
+Boka tid
+
+### Små vanor som hjälper mest
+
+Alltid
+Håll hunden slank. Övervikt ökar risken för diskbråck och förvärrar ömma höfter.
+Varje dag
+Ge hunden regelbunden motion. Bra muskler stöder ryggen och lederna.
+Om ryggen är öm
+Låt hunden vila, och låt undersöka den även om smärtan verkar lindrig.
+När hunden blir äldre
+Lägg märke till hur den reser sig och går. Stelhet skylls lätt på åldern, men den kan bero på ömma höfter.
+
+### Vad som går fel, del för del
+
+En pembroke med lång svans.
+Rygg Diskar som åldras i förtid
+Ungefär 25 av 100 ryggröntgade cardiganer i Finland hade fem eller fler förkalkade diskar
+Hos pembroke var det under 2 av 100. En förkalkad disk har hårdnat. Den kan brista och trycka på ryggmärgen, vilket ger smärta och ibland förlamning. Genen bakom det gör också benen lite kortare, men de korta benen är inte orsaken.
+Cardiganer som rapporterats ha dött av ryggsjukdom var i genomsnitt åtta år. De som dog av ålderdom var nästan 14. Vila eller operation hjälper de flesta hundar, men ett diskbråck kan komma tillbaka.
+Lindrig ryggsmärta kommer ofta före förlamning. Vänta inte på att den ska gå över.
+Höfter Dåliga höfter på röntgen
+Ungefär 50 av 100 höftröntgade cardiganer i Finland hade måttlig eller svår höftledsdysplasi
+Hos pembroke var det ungefär 35 av 100. Höftledsdysplasi betyder att höftleden är lös eller illa formad.
+Långt färre hundar känner av det. I finländska klubbenkäter hade ungefär var åttonde ägare sett tecken på ömma höfter. I en amerikansk studie av 399 pembroke hade ungefär 7 av 100 artros i höfterna.
+Har hunden ömma höfter kan det räcka att den går ner i vikt för att besvären ska lätta.
+Svans Pembrokens gen för stubbsvans
+En pembroke med lång svans.
+2 kopior av genen, en från varje förälder, kan göra att valpen dör före födseln eller blir svårt missbildad
+En del pembroke föds med stubbsvans. En hund med en kopia av genen mår oftast bra: i en norsk studie röntgades 19 sådana vuxna hundar, och inga medfödda defekter hittades i ryggraden.
+Faran uppstår när båda föräldrarna bär på genen. Två valpar i samma studie hade två kopior. De föddes utan analöppning och med flera defekter i ryggraden.
+Para aldrig två pembroke med stubbsvans.
+Hörsel När båda föräldrarna är merlefärgade
+Ungefär 25 av 100 hundar med merlegenen från båda föräldrarna var döva på ena eller båda öronen
+Det här gäller cardigan, som kan vara merlefärgad. Med genen från bara den ena föräldern var det under 4 av 100. Studien omfattade 153 merlefärgade hundar av flera raser, så det finns ingen siffra för enbart corgis.
+Ögondefekter har också beskrivits hos hundar med två kopior.
+En valp som är mycket vit kring öronen bör få hörseln testad innan den flyttar till sitt nya hem.
+Nerver Smygande svaghet hos äldre pembroke
+8 år eller äldre är hunden oftast när de första tecknen visar sig
+Degenerativ myelopati förstör långsamt ryggmärgen. Det gör inte ont, men bakbenen blir svagare under månader eller år, och det finns inget botemedel. Sjukdomen är ärftlig och beror inte på de korta benen.
+Över hälften av alla pembroke i en amerikansk gendatabas hade riskgenerna, men få blir sjuka. På ett amerikanskt djursjukhus hade färre än 1 av 100 pembroke sjukdomen.
+Ett diskbråck gör oftast ont och kommer ofta plötsligt. En veterinär kan skilja de två åt.
+Genomsnittsålder vid döden, Finland
+Ungefär 10 år
+Pembroke 10 år 6 månader, cardigan 10 år 3 månader, enligt dödsfall som ägarna rapporterat. Enligt brittiska data lever båda i regel ungefär 13 år.
+Nya corgis i Finland, 2025
+445
+265 cardiganer och 180 pembroke. Den 28 november 2026 var antalet nya pembroke för det året redan 209.
+Hälsotester som krävs för att registrera en valp
+Rygg, höfter, armbågar och ögon
+Krävs av båda föräldrarna, med undantag för en del hundar från utlandet.
+Två raser
+Pembroke och cardigan
+Båda är boskapshundar från Wales och räknas som två raser sedan 1934. Cardigan har den längre kroppen.
+
+### Så säger reglerna i Finland
+
+Gäller nu
+Lagen i Finland förbjuder avel som sannolikt ger avkomman skadliga egenskaper. Den nämner ingen ras.
+Finska Kennelklubben
+Gränserna för förkalkade diskar börjar gälla den 1 januari 2027. Fram till dess krävs röntgen, men det finns ingen gräns för resultatet.
+Fortfarande ett utkast
+En ny förordning skulle stoppa avel med hundar som har svår höftleds- eller armbågsledsdysplasi, och med hundar som har haft diskbråck, om det inte berodde på ålderdom eller en skada. Utkastet nämner ingen ras och tar inte upp förkalkade diskar, merle eller naturlig stubbsvans. Det är på remiss till den 4 februari 2027 och är tänkt att gälla från 2028.
+Källor och fotografer
+- Finska Kennelklubben, KoiraNet: höfter och dödsorsaker hos cardigan
+- Avelsprogrammet för pembroke i Finland 2025–2029
+- Avelsprogrammet för cardigan i Finland 2025–2029
+- Finska Kennelklubben: hälsotester som krävs före avel
+- Generna bakom korta ben hos olika hundraser, 2020
+- Pembroke med stubbsvans i Norge, 2008
+- Hörseln hos merlefärgade hundar, 2009
+- Hundrasers livslängd i Storbritannien, 2024
+- Jord- och skogsbruksministeriet: utkast till förordning om djuravel, 10 december 2026
+- Förordning (EU) 2026/1818
+- Sverige: kennelklubb
+- Storbritannien: kennelklubb
+- Schweiz: lag
+- Nederländerna: officiella råd
+- Danmark: lag
+Foton: Wwonderbread (CC BY-SA 4.0), Kaiwenouyang (CC BY-SA 4.0), FatFairfax (CC BY-SA 3.0), Capersfish (CC0), GrzegorzWicher (CC BY-SA 4.0), Suttogo (CC BY-SA 4.0), Pleple2000 (CC BY-SA 3.0), Lvmubio (CC BY-SA 4.0). Små foton av andra raser: Fransk bulldogg, David Merinas Ariza (CC BY 3.0), Mops, Nicklas Iversen (CC BY-SA 4.0), Basset hound, patchattack (CC BY-SA 2.0), Cavalier king charles spaniel, Filip B (CC BY-SA 3.0). Alla från Wikimedia Commons, beskurna.
+Fakta kontrollerade den 27 december 2026. Veterinär Assaf Wydra, Djurklinik Saari. Djuren på fotona visar rasen. Vi känner dem inte och vet inget om deras hälsa.
+
+### Andra raser i guiden
+
+Fransk bulldogg Mops Basset hound Cavalier king charles spaniel
+Alla 11 raser
+Ring Boka tid
 
 ---
 
