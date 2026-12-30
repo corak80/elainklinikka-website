@@ -962,11 +962,11 @@ const articles = [
       { text: 'thisisFINLAND: Iconic Finnish nature symbols stand out.', url: 'https://finland.fi/life-society/iconic-finnish-nature-symbols-stand-out/', label: 'finland.fi' }
     ],
     metaDesc: {
-      fi: "Kissalle myrkylliset kasvit: liljat voivat tappaa kissan. Mitkä joulukukat ja huonekasvit ovat haitallisia, mitkä turvallisempia ja mitä tehdä.",
-      sv: "Giftiga växter för katter: liljor kan döda, och många blommor och krukväxter är skadliga. Se säkrare växter och vad du gör om katten har tuggat på en växt.",
-      en: "Plants poisonous to cats: why lilies can kill, which Christmas flowers and houseplants are harmful, safer plants and what to do if your cat chews one."
+      fi: "Onko kasvi myrkyllinen kissalle tai koiralle? Hae 108 kasvin joukosta ja katso, milloin on syytä soittaa eläinlääkärille. Liljat voivat tappaa kissan.",
+      sv: "Är växten giftig för katt eller hund? Sök bland 108 växter och se hur bråttom det är att kontakta en veterinär. Liljor kan döda en katt.",
+      en: "Is a plant poisonous to a cat or a dog? Search 108 plants by name and see how soon to call a vet. Lilies can kill a cat."
     },
-    seoTitle: { fi: "Kissalle myrkylliset kasvit – liljat ja huonekasvit", sv: "Giftiga växter för katter – liljor, julblommor, krukväxter", en: "Plants Poisonous to Cats – Lilies and Houseplants" }
+    seoTitle: { fi: "Kissalle ja koiralle myrkylliset kasvit – hae nimellä", sv: "Giftiga växter för katter och hundar – sök på namn", en: "Plants Poisonous to Cats and Dogs – Search by Name" }
   },
   {
     slug: 'koira-yskii',
