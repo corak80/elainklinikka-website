@@ -1,0 +1,177 @@
+/* Plant search (widgets/plant-search.js): a spread from an old flora. The plants stand on the white page as cut-outs of
+   old plates; the answer is one solid field of colour. Fraunces (already hosted for the partner pages) names plants and
+   verdicts, an old-style italic writes the Latin, Inter does the rest. Red/amber/green only answer "how soon"; a mild upset is slate, because it is not an all-clear. */
+@font-face { font-family: Fraunces; font-style: normal; font-weight: 100 900; font-display: swap; src: url("/fonts/fraunces-latin.woff2") format("woff2"); }
+@font-face { font-family: "Plate Italic"; font-style: italic; font-weight: 400; font-display: swap; src: url("/fonts/ebgaramond-italic-latin.woff2") format("woff2"); }
+.plant-search { --ink: #1a1a2e; --slate: #3d4054; --muted: #5c5f73; --line: #dcdde5; --blush: #fdf2f7; --pink: #E58DB4; --mulberry: #9e3468;
+  --flora: Fraunces, Georgia, "Times New Roman", serif; --plate: "Plate Italic", Georgia, serif; --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  margin: 2.5rem 0 3rem; color: var(--ink); }
+.plant-search [hidden] { display: none !important; }
+.plant-search [data-level] { --lane: #4a4d63; --lane-ink: #3d4054; --lane-wash: #f1f1f5; }
+.plant-search [data-level="now"] { --lane: #b42318; --lane-ink: #8f1d14; --lane-wash: #fef0ee; }
+.plant-search [data-level="call"] { --lane: #b54708; --lane-ink: #8a3505; --lane-wash: #fff5e0; }
+.plant-search [data-level="none"] { --lane: #067647; --lane-ink: #075c38; --lane-wash: #e9f7ef; }
+.plant-search .ps-ico { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.plant-search img { display: block; max-width: 100%; height: auto; border-radius: 0; box-shadow: none; mix-blend-mode: multiply; }
+.plant-search .ps-initial { display: block; font: italic 400 7rem/0.8 var(--plate); color: #ecd3df; user-select: none; }
+
+/* the spread */
+.plant-search .ps-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); grid-template-rows: auto auto auto 1fr; column-gap: 3.5rem; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.plant-search .ps-ask { grid-column: 1; padding-top: 1.75rem; }
+.article-content .plant-search h2 { margin: 0 0 0.9rem; max-width: 13ch; font: 500 clamp(2.1rem, 1.35rem + 3.1vw, 3.6rem)/1 var(--flora); letter-spacing: -0.028em; color: var(--ink); text-wrap: balance; }
+.article-content .plant-search .ps-ask p { margin: 0; max-width: 46ch; font-size: 1.03rem; line-height: 1.55; color: var(--slate); }
+.plant-search .ps-field { margin-top: 1.6rem; scroll-margin-top: 110px; }
+.plant-search .ps-label { display: block; margin: 0; padding: 0; font-size: 0.9rem; font-weight: 650; }
+.plant-search .ps-input { display: flex; align-items: center; gap: 0.35rem; border-bottom: 2px solid var(--ink); transition: border-color 200ms, box-shadow 200ms; }
+.plant-search .ps-input:focus-within { border-color: var(--mulberry); box-shadow: 0 2px 0 var(--mulberry); }
+.plant-search .ps-input input { flex: 1; min-width: 0; height: 68px; padding: 0; border: 0; border-radius: 0; outline: 0; background: transparent; font: 500 clamp(1.6rem, 1.3rem + 1.1vw, 2.15rem)/1.2 var(--flora);
+  letter-spacing: -0.015em; color: var(--ink); caret-color: var(--mulberry); }
+.plant-search .ps-input input::placeholder { color: #70738a; font-family: var(--plate); font-style: italic; font-weight: 400; opacity: 1; }
+.plant-search .ps-input button { display: grid; place-items: center; flex: none; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--slate); cursor: pointer; transition: background-color 200ms; }
+.plant-search .ps-clear:hover { background: var(--blush); }
+.plant-search .ps-input .ps-go { background: var(--pink); color: var(--ink); }
+.plant-search .ps-input .ps-go:hover { background: #df78a6; }
+
+/* the stage: four plants standing on the line, or the one you asked about */
+.plant-search .ps-stage { grid-column: 2; grid-row: 1 / span 4; position: relative; min-height: 31rem; padding-top: 1.75rem; }
+.plant-search .ps-examples { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 0.85fr); align-items: end; --tall: 26rem; height: 29.25rem; margin-left: 0.5rem; }
+.plant-search .ps-ex { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; padding: 0; border: 0; background: transparent; color: var(--ink); font: italic 400 1.2rem/1.1 var(--plate); cursor: pointer; }
+.plant-search .ps-ex img { width: auto; max-width: none; height: calc(var(--h) * var(--tall)); transform-origin: 50% 100%; transition: transform 500ms var(--ease); }
+.plant-search .ps-ex span { display: grid; place-items: start center; width: 100%; height: 2.9rem; padding-top: 0.55rem; border-top: 1px solid var(--ink); text-align: center; }
+.plant-search .ps-ex:nth-child(1) { --h: 1; } .plant-search .ps-ex:nth-child(2) { --h: 0.66; } .plant-search .ps-ex:nth-child(3) { --h: 0.42; } .plant-search .ps-ex:nth-child(4) { --h: 0.5; }
+.plant-search .ps-ex:hover img { transform: scale(1.045) rotate(-1deg); }
+.plant-search .ps-ex:hover span { color: var(--mulberry); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.plant-search .ps-plate { position: sticky; top: 100px; margin: 0; }
+.plant-search .ps-plate img { width: auto; max-width: 100%; max-height: min(36rem, 72vh); margin: 0 auto; animation: ps-grow 800ms var(--ease) both; }
+.plant-search .ps-plate .ps-initial { font-size: 21rem; text-align: center; }
+.article-content .plant-search .ps-plate figcaption { margin: 0.9rem auto 0; max-width: 30ch; font-size: 0.84rem; line-height: 1.4; text-align: center; text-wrap: balance; color: var(--muted); }
+
+/* the answer */
+.plant-search .ps-out { grid-column: 1; padding-top: 2.1rem; scroll-margin-top: 110px; }
+.article-content .plant-search .ps-name { margin: 0; font: 500 clamp(2.3rem, 1.6rem + 2.9vw, 3.7rem)/0.98 var(--flora); letter-spacing: -0.03em; color: var(--ink); outline: 0; overflow-wrap: anywhere; text-wrap: balance; }
+.article-content .plant-search .ps-latin { margin: 0.5rem 0 0; font: italic 400 1.5rem/1.25 var(--plate); color: var(--muted); }
+.plant-search .ps-verdicts { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 1.35rem; }
+.plant-search .ps-verdict { flex: 1 1 15rem; padding: 1.15rem 1.35rem 1.3rem; background: var(--lane); color: #fff; animation: ps-wipe 520ms var(--ease) both; }
+.plant-search .ps-verdict + .ps-verdict { animation-delay: 90ms; }
+.article-content .plant-search .ps-verdict p { margin: 0; font-size: 1rem; line-height: 1.5; color: #fff; }
+.article-content .plant-search .ps-verdict .ps-who { font-size: 0.92rem; font-weight: 650; }
+.article-content .plant-search .ps-verdict .ps-verdict-lead { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0.2rem 0 0.45rem; font: 550 clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem)/1.1 var(--flora); letter-spacing: -0.015em; }
+.plant-search .ps-verdict-lead .ps-ico { width: 27px; height: 27px; margin-top: 0.08em; }
+.article-content .plant-search .ps-verdict .ps-do { font-weight: 650; }
+.article-content .plant-search .ps-verdict .ps-signs { margin-top: 0.35rem; }
+.article-content .plant-search .ps-extra { flex: 0 0 100%; margin: 0; padding: 0.95rem 1.35rem 0; font-size: 1.03rem; line-height: 1.5; color: var(--ink); }
+.plant-search .ps-back { display: inline-flex; align-items: center; min-height: 44px; margin: -0.9rem 0 0.35rem; padding: 0; border: 0; background: transparent; font: inherit; font-size: 0.95rem; font-weight: 650;
+  color: var(--mulberry); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.plant-search .ps-missing { padding: 1.15rem 1.35rem 1.3rem; background: var(--ink); animation: ps-wipe 520ms var(--ease) both; }
+.article-content .plant-search .ps-missing p { margin: 0; line-height: 1.5; color: #fff; }
+.article-content .plant-search .ps-missing .ps-missing-lead { margin-bottom: 0.35rem; font: 550 clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem)/1.1 var(--flora); }
+
+/* several plants fit */
+.article-content .plant-search .ps-lead { margin: 0 0 0.75rem; font-size: 1rem; font-weight: 650; line-height: 1.45; color: var(--ink); }
+.article-content .plant-search .ps-hits { list-style: none; margin: 0 0 1rem; padding: 0; border-bottom: 1px solid var(--line); }
+.article-content .plant-search .ps-hits li { margin: 0; padding: 0; }
+.article-content .plant-search :is(.ps-hits, .ps-group) li::before { content: none; }
+.plant-search .ps-hit { display: grid; grid-template-columns: 58px minmax(0, 1fr) auto; align-items: center; gap: 1rem; width: 100%; padding: 0.45rem 0; border: 0; border-top: 1px solid var(--line); background: transparent; font: inherit; text-align: left; color: var(--ink); cursor: pointer; }
+.plant-search .ps-mini { display: grid; place-items: center; height: 66px; }
+.plant-search .ps-mini img { width: auto; max-width: 58px; max-height: 66px; }
+.plant-search .ps-mini .ps-initial { font-size: 3.4rem; line-height: 1; }
+.plant-search .ps-hit-names { display: grid; gap: 0.1rem; }
+.plant-search .ps-hit-name { font: 550 1.3rem/1.15 var(--flora); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.plant-search .ps-hit:hover .ps-hit-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.plant-search .ps-hit-sub { font: italic 400 1.14rem/1.25 var(--plate); color: var(--muted); overflow-wrap: anywhere; }
+.plant-search .ps-hit-level { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.7rem; background: var(--lane); color: #fff; font-size: 0.86rem; font-weight: 650; line-height: 1.2; }
+.plant-search .ps-hit-level .ps-ico { width: 16px; height: 16px; }
+
+.plant-search .ps-call { grid-column: 1; display: flex; flex-wrap: wrap; gap: 0.75rem 0.9rem; padding-top: 1.3rem; }
+.plant-search .ps-call-item { display: grid; justify-items: start; align-content: start; gap: 0.35rem; }
+.article-content .plant-search a.ps-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 50px; padding: 0.7rem 1.3rem; border-radius: 999px; font-size: 1.02rem; font-weight: 650; line-height: 1; text-decoration: none; white-space: nowrap; color: var(--ink); transition: background-color 200ms, border-color 200ms; }
+.article-content .plant-search a.ps-btn-action { background: var(--pink); }
+.article-content .plant-search a.ps-btn-action:hover { background: #df78a6; }
+.article-content .plant-search a.ps-btn-line { background: #fff; box-shadow: inset 0 0 0 1.5px #b9bbc9; }
+.article-content .plant-search a.ps-btn-line:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.plant-search .ps-call-note { padding-left: 1.3rem; font-size: 0.86rem; line-height: 1.3; color: var(--muted); }
+
+/* every plant, by level */
+.plant-search .ps-list { margin-top: 3rem; }
+.article-content .plant-search h3 { margin: 0 0 1.1rem; font: 500 clamp(1.5rem, 1.25rem + 1.1vw, 2.1rem)/1.1 var(--flora); letter-spacing: -0.02em; color: var(--ink); text-wrap: balance; }
+.plant-search .ps-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+.article-content .plant-search a.ps-tab { display: flex; flex-direction: column; justify-content: space-between; gap: 0.6rem; min-height: 7.4rem; padding: 0.85rem 1rem 0.95rem; background: var(--lane-wash); color: var(--lane-ink); text-decoration: none; transition: background-color 250ms, color 250ms; }
+.article-content .plant-search a.ps-tab:hover { background: color-mix(in srgb, var(--lane) 18%, #fff); }
+.article-content .plant-search a.ps-tab[aria-expanded="true"] { background: var(--lane); color: #fff; }
+.plant-search .ps-count { font: 500 2.9rem/0.9 var(--flora); letter-spacing: -0.04em; font-variant-numeric: lining-nums; }
+.plant-search .ps-tab-name { display: flex; align-items: flex-start; gap: 0.45rem; font-size: 0.97rem; font-weight: 650; line-height: 1.25; }
+.plant-search .ps-tab-name .ps-ico { width: 18px; height: 18px; margin-top: 0.05rem; }
+.plant-search .ps-group { scroll-margin-top: 110px; }
+.article-content .plant-search .ps-group h4 { margin: 2rem 0 0; font: 550 1.35rem/1.2 var(--flora); color: var(--lane-ink); }
+.plant-search.ps-js .ps-group h4 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.article-content .plant-search .ps-group ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.6rem, 1fr)); gap: 2.1rem 1.6rem; margin: 2.1rem 0 0; padding: 0; }
+.article-content .plant-search .ps-group li { position: relative; margin: 0; padding: 0; font-size: 0.9rem; line-height: 1.42; color: var(--slate); }
+.plant-search .ps-shelf .ps-initial { padding: 0 0.12em 0.22em; line-height: 1; }
+.plant-search .ps-shelf { display: grid; place-items: end center; height: 11.5rem; margin-bottom: 0.7rem; border-bottom: 1px solid var(--ink); overflow: hidden; }
+.plant-search .ps-shelf img { width: auto; max-width: 100%; max-height: 11.5rem; transform-origin: 50% 100%; transition: transform 500ms var(--ease); }
+.plant-search .ps-group li:hover .ps-shelf img { transform: scale(1.05); }
+.plant-search .ps-pick { display: block; padding: 0; border: 0; background: transparent; font: 550 1.16rem/1.15 var(--flora); letter-spacing: -0.01em; text-align: left; color: var(--ink); overflow-wrap: anywhere; }
+.plant-search button.ps-pick { cursor: pointer; }
+.plant-search .ps-pick + .ps-li-signs { margin-top: 0.4rem; }
+.plant-search button.ps-pick::after { content: ""; position: absolute; inset: 0; }
+.plant-search .ps-group li:hover .ps-pick { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.plant-search .ps-group li i { display: block; margin: 0.12rem 0 0.35rem; font: italic 400 1.12rem/1.2 var(--plate); color: var(--muted); }
+.plant-search .ps-li-dog { font-weight: 600; }
+.article-content .plant-search .ps-note { margin: 2rem 0 0; padding-top: 0.9rem; border-top: 2px solid var(--ink); max-width: none; font-size: 0.86rem; line-height: 1.5; color: var(--muted); }
+
+.plant-search :is(button, a):focus-visible { outline: 3px solid var(--mulberry); outline-offset: 3px; }
+.plant-search .ps-pick:focus-visible { outline: 0; }
+.plant-search .ps-pick:focus-visible::after { outline: 3px solid var(--mulberry); outline-offset: 5px; }
+.plant-search .ps-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media print { .plant-search .ps-form, .plant-search .ps-tabs, .plant-search .ps-shelf { display: none !important; } .plant-search .ps-group[hidden] { display: block !important; } }
+@keyframes ps-grow { from { clip-path: inset(100% 0 0 0); transform: translateY(18px); } to { clip-path: inset(0); transform: none; } }
+@keyframes ps-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+/* the article column is 704px; the spread needs more */
+@media (min-width: 1160px) { .plant-search { position: relative; left: 50%; width: 1064px; margin-left: -532px; } }
+@media (max-width: 1159px) and (min-width: 761px) { .plant-search .ps-form { grid-template-columns: minmax(0, 1fr) minmax(0, 17rem); column-gap: 1.75rem; } .plant-search .ps-examples { margin-left: 0; } .plant-search .ps-ex:nth-child(n+3) { display: none; } .plant-search .ps-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .plant-search { margin: 1.75rem -1rem 2.25rem; }
+  .plant-search .ps-form { grid-template-columns: minmax(0, 1fr) 40%; grid-template-rows: none; column-gap: 0.5rem; }
+  .plant-search .ps-ask, .plant-search .ps-call { grid-column: 1 / -1; }
+  .plant-search .ps-ask { padding-top: 1.1rem; }
+  .plant-search .ps-field { margin-top: 1.1rem; }
+  .plant-search .ps-input input { height: 60px; }
+  .plant-search .ps-stage { grid-column: 1 / -1; grid-row: auto; min-height: 0; padding-top: 1.1rem; }
+  .plant-search .ps-examples { --tall: 12rem; height: auto; margin: 0; }
+  .plant-search .ps-ex { font-size: 1.08rem; }
+  .plant-search .ps-out, .plant-search .ps-out > * { grid-column: 1 / -1; }
+  .plant-search[data-stage="peek"] .ps-stage, .plant-search[data-stage="missing"] .ps-stage { display: none; }
+  /* name on the left, its plate on the right, the verdict across under both */
+  .plant-search[data-stage="plant"] .ps-out { display: contents; }
+  .plant-search[data-stage="plant"] .ps-head { grid-column: 1; grid-row: 2; align-self: end; padding: 1.4rem 0 0.4rem; }
+  .plant-search[data-stage="plant"] .ps-stage { grid-column: 2; grid-row: 2; align-self: end; padding-top: 1.1rem; }
+  .plant-search[data-stage="plant"] .ps-verdicts { grid-column: 1 / -1; grid-row: 3; margin-top: 0; }
+  .plant-search[data-stage="plant"] .ps-call { grid-row: 4; }
+  /* the longest word decides the size, so that a name never breaks inside a word */
+  .article-content .plant-search .ps-name { font-size: min(2.35rem, calc((60vw - 2.4rem) / (var(--word) * 0.63))); overflow-wrap: normal; }
+  .plant-search .ps-plate { position: static; }
+  .plant-search .ps-plate img { max-height: 12.5rem; margin: 0 0 0 auto; }
+  .plant-search .ps-plate .ps-initial { font-size: min(9rem, 32vw); text-align: right; }
+  .plant-search .ps-plate figcaption { display: none; }
+  .plant-search .ps-verdict { padding: 1rem 1.05rem 1.1rem; }
+  .article-content .plant-search .ps-extra { padding: 0.85rem 0 0; }
+  .plant-search .ps-call { display: grid; gap: 0.7rem; }
+  .plant-search .ps-call-item { justify-items: stretch; }
+  .article-content .plant-search a.ps-btn { justify-content: center; }
+  .plant-search .ps-call-note { padding-left: 0; text-align: center; }
+  .plant-search .ps-hit { grid-template-columns: 52px minmax(0, 1fr); gap: 0.2rem 0.85rem; padding: 0.6rem 0; }
+  .plant-search .ps-mini { grid-row: 1 / span 2; }
+  .plant-search .ps-mini img { max-width: 52px; }
+  .plant-search .ps-hit-level { justify-self: start; padding: 0.28rem 0.55rem; font-size: 0.82rem; }
+  .plant-search .ps-list { margin-top: 2.25rem; }
+  .plant-search .ps-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .article-content .plant-search h2 { max-width: 15ch; }
+  .article-content .plant-search a.ps-tab { min-height: 6.2rem; padding: 0.7rem 0.8rem 0.8rem; }
+  .plant-search .ps-count { font-size: 2.3rem; }
+  /* a shelf you swipe */
+  .article-content .plant-search .ps-group ul { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 9.4rem; gap: 1rem; margin: 1.4rem -1.5rem 0 0; padding: 0 1.5rem 0.6rem 0; overflow-x: auto; scroll-snap-type: x proximity; overscroll-behavior-x: contain; }
+  .plant-search .ps-group li { scroll-snap-align: start; }
+}
+@media (max-width: 350px) { .article-content .plant-search a.ps-tab { padding-inline: 0.45rem; font-size: 0.8rem; letter-spacing: -0.01em; } }
+@media (prefers-reduced-motion: reduce) { .plant-search *, .plant-search *::after { transition: none !important; animation: none !important; } }

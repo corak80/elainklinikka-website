@@ -5934,7 +5934,7 @@ Call Book a visit
 # Articles | Saari Animal Clinic
 
 URL: https://elainklinikkasaari.fi/en/articles/
-Last updated: 2026-12-18
+Last updated: 2026-12-30
 
 ## Articles
 
@@ -6089,7 +6089,7 @@ Emergency
 
 ### Plants Poisonous to Cats – Lilies, Christmas Flowers and Houseplants
 
-Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but lilies can kill a cat. If your cat has chewed a plant and you are not sure it is safe, call your vet and take the plant, or a photo of it, with you.
+Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but some can kill, and lilies are the most dangerous to cats. If your cat has chewed a plant and you do not know whether it is poisonous, call your vet and take the plant, or a photo of it, with you.
 Pet Health
 20.11.2026
 
@@ -7250,7 +7250,7 @@ Back to homepage
 # Plants Poisonous to Cats – Lilies and Houseplants
 
 URL: https://elainklinikkasaari.fi/en/articles/plants-poisonous-to-cats.html
-Last updated: 2026-11-20
+Last updated: 2026-12-30
 
 Emergency
 20.11.2026
@@ -7258,37 +7258,162 @@ Emergency
 ## Plants Poisonous to Cats – Lilies, Christmas Flowers and Houseplants
 
 Veterinarian Assaf Wydra, Eläinklinikka Saari
-Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but lilies can kill a cat. If your cat has chewed a plant and you are not sure it is safe, call your vet and take the plant, or a photo of it, with you.
+Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but some can kill, and lilies are the most dangerous to cats. If your cat has chewed a plant and you do not know whether it is poisonous, call your vet and take the plant, or a photo of it, with you.
+
+#### All 108 plants, most dangerous to cats first
+
+16 Go to a vet now 24 Poisonous: call a vet 39 Usually only a mild upset 29 Not known to be poisonous
+
+##### Go to a vet now
+
+- Angel’s trumpet and thorn apple Brugmansia, Datura Heart problems, tremors or seizures, wide pupils, vomiting and diarrhoea.
+- Autumn crocus Colchicum Kidney failure, vomiting and diarrhoea, stomach pain, tiredness.
+- Azalea Rhododendron simsii Heart problems, vomiting and diarrhoea, drooling, tiredness.
+- Castor bean Ricinus communis Kidney failure, tremors or seizures, vomiting and diarrhoea, tiredness.
+- Cowbane Cicuta virosa Heart problems, tremors or seizures, trouble breathing, drooling.
+- Day lily Hemerocallis Kidney failure, vomiting and diarrhoea, tiredness. Dog: usually only a mild upset (drooling, vomiting and diarrhoea).
+- Foxglove Digitalis Heart problems, tremors or seizures, vomiting and diarrhoea, tiredness.
+- Laburnum Tremors or seizures, unsteady walking, vomiting and diarrhoea, stomach pain.
+- Lily Lilium Kidney failure, vomiting and diarrhoea, tiredness. Dog: usually only a mild upset (drooling, vomiting and diarrhoea).
+- Lily of the valley Convallaria majalis Heart problems, tremors or seizures, vomiting and diarrhoea, drooling.
+- Monkshood Aconitum Heart problems, trouble breathing, vomiting and diarrhoea, drooling.
+- Oleander Nerium oleander Heart problems, vomiting and diarrhoea, drooling, tiredness.
+- Rhododendron Heart problems, vomiting and diarrhoea, drooling, tiredness.
+- S Sago palm Cycas revoluta Liver failure, tremors or seizures, vomiting and diarrhoea, tiredness.
+- Tobacco Nicotiana Heart problems, tremors or seizures, vomiting and diarrhoea, drooling.
+- Yew Taxus Heart problems, tremors or seizures, trouble breathing, vomiting and diarrhoea.
+
+##### Poisonous: call a vet
+
+- A Aloe vera Vomiting and diarrhoea, tiredness.
+- Amaryllis Hippeastrum Drooling, vomiting and diarrhoea, stomach pain, tremors or seizures.
+- Baneberry Actaea Sore mouth, vomiting and diarrhoea.
+- Cannabis Tiredness, unsteady walking, vomiting and diarrhoea, tremors or seizures.
+- Christmas rose Helleborus Drooling, vomiting and diarrhoea, stomach pain, heart problems.
+- Crown imperial Fritillaria Vomiting and diarrhoea.
+- Cyclamen Drooling, vomiting and diarrhoea, heart problems, tremors or seizures.
+- Daffodil Narcissus Vomiting and diarrhoea, drooling, tiredness, heart problems.
+- Delphinium Delphinium, Consolida Vomiting and diarrhoea, drooling, tiredness, tremors or seizures.
+- D Dracaena Vomiting and diarrhoea, drooling, unsteady walking, wide pupils. Dog: call a vet (vomiting and diarrhoea, drooling, tiredness, unsteady walking).
+- Dumb cane Dieffenbachia Sore mouth, drooling, vomiting and diarrhoea, trouble breathing.
+- Giant hogweed Heracleum Skin irritation, sore mouth, vomiting and diarrhoea.
+- Hyacinth Hyacinthus orientalis Vomiting and diarrhoea, drooling, tiredness.
+- K Kalanchoe Vomiting and diarrhoea, drooling, tiredness, heart problems.
+- L Lobelia Vomiting and diarrhoea, drooling, tiredness, trouble breathing.
+- Lupin Lupinus Trouble breathing, tremors or seizures.
+- Mezereon Daphne mezereum Sore mouth, drooling, vomiting and diarrhoea, skin irritation.
+- Mistletoe Viscum album Vomiting and diarrhoea, drooling, unsteady walking, heart problems.
+- Onion, garlic and chives Allium Vomiting and diarrhoea, tiredness, anaemia, trouble breathing.
+- Rhubarb Rheum Vomiting and diarrhoea, drooling, tremors or seizures, kidney failure.
+- Snowdrop Galanthus Drooling, vomiting and diarrhoea, stomach pain, unsteady walking.
+- Squill Scilla Vomiting and diarrhoea, stomach pain, heart problems.
+- Tomato and potato plants (green parts) Solanum lycopersicum, Solanum tuberosum Vomiting and diarrhoea, drooling, tiredness, unsteady walking.
+- Tulip Tulipa Vomiting and diarrhoea, drooling, tiredness.
+
+##### Usually only a mild upset
+
+- Anthurium Sore mouth, drooling.
+- Arrowhead plant Syngonium Sore mouth, drooling, vomiting and diarrhoea.
+- A Asparagus fern Asparagus densiflorus, Asparagus setaceus Vomiting and diarrhoea, skin irritation.
+- Baby’s breath Gypsophila Vomiting and diarrhoea, tiredness.
+- Begonia Sore mouth, drooling, vomiting and diarrhoea, skin irritation.
+- Buttercup and marsh marigold Ranunculus, Caltha palustris Sore mouth, drooling, vomiting and diarrhoea.
+- Calla lily Zantedeschia Sore mouth, drooling, vomiting and diarrhoea.
+- Carnation Dianthus Vomiting and diarrhoea, skin irritation.
+- Christmas tree Abies, Picea Sore mouth, drooling, vomiting and diarrhoea.
+- Chrysanthemum Vomiting and diarrhoea, drooling.
+- Crocus Drooling, vomiting and diarrhoea.
+- Dahlia Vomiting and diarrhoea, skin irritation.
+- Elephant’s ear Alocasia, Colocasia Sore mouth, drooling, vomiting and diarrhoea.
+- Eucalyptus Drooling, vomiting and diarrhoea, tiredness.
+- Ficus Skin irritation, sore mouth, drooling, vomiting and diarrhoea.
+- French marigold Tagetes Vomiting and diarrhoea, skin irritation.
+- Gladiolus Drooling, vomiting and diarrhoea, tiredness, unsteady walking.
+- Grape hyacinth Muscari Vomiting and diarrhoea.
+- Holly Ilex aquifolium Drooling, vomiting and diarrhoea, sore mouth.
+- Hosta Vomiting and diarrhoea, tiredness.
+- Hydrangea Vomiting and diarrhoea, stomach pain, tiredness.
+- I Inch plant Tradescantia Skin irritation, sore mouth, vomiting and diarrhoea.
+- Iris Drooling, vomiting and diarrhoea, tiredness.
+- Ivy Hedera helix Vomiting and diarrhoea, drooling, stomach pain, skin irritation.
+- J Jade plant Crassula ovata Vomiting and diarrhoea, tiredness, unsteady walking.
+- Lavender Lavandula Vomiting and diarrhoea.
+- Monstera Sore mouth, drooling, vomiting and diarrhoea.
+- Peace lily Spathiphyllum Sore mouth, drooling, vomiting and diarrhoea.
+- Pelargonium Vomiting and diarrhoea, skin irritation, tiredness.
+- Peony Paeonia Vomiting and diarrhoea.
+- Peruvian lily Alstroemeria Vomiting and diarrhoea, drooling.
+- P Philodendron Sore mouth, drooling, vomiting and diarrhoea.
+- Poinsettia Euphorbia pulcherrima Drooling, vomiting and diarrhoea, skin irritation.
+- Pothos Epipremnum, Scindapsus Sore mouth, drooling, vomiting and diarrhoea.
+- Snake plant Dracaena trifasciata, Sansevieria Vomiting and diarrhoea, drooling, unsteady walking, wide pupils. Dog: usually only a mild upset (vomiting and diarrhoea, drooling).
+- S String of pearls Curio rowleyanus, Senecio rowleyanus Vomiting and diarrhoea, drooling, tiredness, skin irritation. Dog: usually only a mild upset (vomiting and diarrhoea, skin irritation).
+- Wood anemone and hepatica Anemone nemorosa, Hepatica nobilis Vomiting and diarrhoea, drooling, sore mouth.
+- Yucca Vomiting and diarrhoea, wide pupils.
+- Z ZZ plant Zamioculcas Drooling, vomiting and diarrhoea, sore mouth.
+
+##### Not known to be poisonous
+
+- A African violet Saintpaulia
+- Basil Ocimum basilicum
+- Bellflower Campanula
+- B Boston fern Nephrolepis exaltata
+- B Bromeliad Bromeliaceae, Guzmania
+- B Busy lizzie Impatiens
+- C Calathea and maranta Calathea, Goeppertia, Maranta
+- Cat grass Avena, Triticum, Hordeum
+- C Chinese money plant Pilea peperomioides
+- Christmas cactus Schlumbergera
+- E Echeveria and haworthia Echeveria, Haworthia
+- Freesia
+- Fuchsia
+- G Gerbera
+- Hibiscus
+- Hoya
+- Money tree Pachira aquatica
+- Nasturtium Tropaeolum
+- Orchid Phalaenopsis
+- Pansy Viola
+- Parlour palm and areca palm Chamaedorea elegans, Dypsis lutescens
+- P Peperomia
+- Petunia and million bells Petunia, Calibrachoa
+- Pot marigold Calendula officinalis
+- Rose Rosa
+- Rosemary Salvia rosmarinus, Rosmarinus officinalis
+- Snapdragon Antirrhinum majus
+- Spider plant Chlorophytum comosum
+- Sunflower Helianthus annuus
+This is a general guide and does not replace a vet’s advice. How ill a pet gets depends on the plant, the part, the amount and the animal. Nothing you type is saved.
 
 ### Lilies are the most dangerous
 
-True lilies (Lilium) and day lilies (Hemerocallis) cause sudden kidney failure in cats. Every part is poisonous — the flowers, leaves, stems and pollen — and so is the vase water. A cat can be poisoned by licking pollen off its fur or by nibbling a single leaf. Vomiting, drooling and tiredness come first, within hours, and kidney failure follows within one to three days. A cat that gets to the vet quickly, before the kidneys are damaged, usually recovers; if treatment starts only once the kidneys are failing, the outlook is poor. Do not keep lilies in a home or garden with a cat; “pollen-free” lilies are not safe either. Peace lilies and calla lilies are not true lilies and usually only irritate the mouth, but lily of the valley, Finland’s national flower, contains heart poisons and is dangerous too.
+True lilies (Lilium) and day lilies (Hemerocallis) cause sudden kidney failure in cats. Every part is poisonous — the flowers, leaves, stems and pollen — and so is the vase water. A cat can be poisoned by licking pollen off its fur or by nibbling a single leaf. Vomiting, drooling and tiredness come first, within hours. The cat may then seem better, but kidney failure follows within one to three days. A cat that gets to the vet quickly, before the kidneys are damaged, usually recovers; if treatment starts only once the kidneys are failing, the outlook is poor. Do not keep lilies in a home or garden with a cat; “pollen-free” lilies are not safe either. Peace lilies and calla lilies are not true lilies and usually only irritate the mouth, but lily of the valley, Finland’s national flower, contains heart poisons and is dangerous too.
 
 ### Christmas flowers
 
-The poinsettia is less dangerous than its reputation suggests: its sap usually only irritates the mouth and stomach. Amaryllis and hyacinth are more harmful, especially their bulbs, and can cause vomiting, diarrhoea and drooling. Christmas roses can cause drooling, stomach pain and diarrhoea, and azaleas can also affect the heart. Lilies in Christmas bouquets are the biggest danger.
+The poinsettia is less dangerous than its reputation suggests: its sap usually only irritates the mouth and stomach. Amaryllis and hyacinth are more harmful, especially their bulbs, and can cause vomiting, diarrhoea and drooling. Christmas roses can cause drooling, stomach pain and diarrhoea. Azaleas are more dangerous: even a few leaves can affect the heart, so go to a vet at once. Lilies in Christmas bouquets are the biggest danger.
 
 ### Common houseplants
 
-Many popular houseplants, such as monstera, dieffenbachia, philodendron and pothos, contain tiny crystals that cause mouth pain, drooling, pawing at the mouth and vomiting. This is unpleasant but rarely dangerous. Aloe vera and kalanchoe can cause vomiting and diarrhoea, and kalanchoe can, rarely, affect the heart. The sago palm is very poisonous and can cause liver failure. In spring, tulips and daffodils are poisonous too, especially their bulbs. Outdoors, lily of the valley, yew, foxglove and rhododendron are among the most dangerous plants.
+Many popular houseplants, such as monstera, philodendron and pothos, contain tiny crystals that cause mouth pain, drooling, pawing at the mouth and vomiting. This is unpleasant but rarely dangerous. Dieffenbachia is the worst of them: it can, rarely, make the throat swell, so call a vet. Aloe vera and kalanchoe can cause vomiting and diarrhoea, and kalanchoe can, rarely, affect the heart. The sago palm is very poisonous and can cause liver failure. In spring, tulips and daffodils are poisonous too, especially their bulbs. Outdoors, lily of the valley, yew, foxglove and rhododendron are among the most dangerous plants.
 
 ### Safer plants for a home with a cat
 
-Spider plants, Christmas cacti, moth orchids and African violets are listed as non-toxic to cats, and a pot of cat grass gives a cat something to nibble instead of your houseplants. Any plant, even grass, can still cause vomiting. Before buying a new plant, check it against a list of plants poisonous to pets, such as the ASPCA’s.
+Spider plants, Christmas cacti, moth orchids and African violets are listed as non-toxic to cats, and a pot of cat grass gives a cat something to nibble instead of your houseplants. Any plant, even grass, can still cause vomiting. Before you buy a new plant, look it up in the plant search above.
 
 ### If your cat has chewed a plant
 
-Call your vet. Say what the plant is, if you know, which part your cat ate and when, and take the plant, or a photo of it, with you. Do not try to make your cat vomit yourself. With lilies, do not wait for signs: wipe any pollen off your cat’s fur with a damp cloth so that it cannot lick off any more, and go to a vet straight away. Outside opening hours, call the regional out-of-hours emergency number, 0600 399 299. Read more about other poisons in our poisoning article.
+Call your vet. Say what the plant is, if you know, which part your cat ate and when, and take the plant, or a photo of it, with you. Do not try to make your cat vomit yourself. With lilies, and any plant the search marks “Go to a vet now”, do not wait for signs: go to a vet straight away. Wipe any lily pollen off your cat’s fur with a damp cloth so that it cannot lick off more. Outside opening hours, call the regional out-of-hours emergency number, 0600 399 299. Read more about other poisons in our poisoning article.
 
 ### Sources
 
 - International Cat Care: Lily poisoning in cats. icatcare.org/lily-poisoning-in-cats
 - US FDA: Lovely Lilies and Curious Cats: A Dangerous Combination. fda.gov
 - International Cat Care: Poisonous plants. icatcare.org/poisonous-plants
-- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com
+- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com/houseplants-and-ornamentals-toxic-to-ani
 - Bennett A.J., Reineke E.L. (2013): Outcome following gastrointestinal tract decontamination and intravenous fluid diuresis in cats with known lily ingestion: 25 cases (2001–2010). Journal of the American Veterinary Medical Association 242(8):1110–1116. pubmed.ncbi.nlm.nih.gov/23547675
 - Langston C.E. (2002): Acute renal failure caused by lily ingestion in six cats. Journal of the American Veterinary Medical Association 220(1):49–52. pubmed.ncbi.nlm.nih.gov/12680447
-- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com
+- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com/five-pet-poisoning-first-aid-misconcepti
 - ASPCA: Toxic and Non-Toxic Plant List – Cats. aspca.org/cats-plant-list
 - ASPCA: Lily. aspca.org/lily
 - ASPCA: Day Lilies. aspca.org/day-lilies-many-varieties
@@ -7303,6 +7428,16 @@ Call your vet. Say what the plant is, if you know, which part your cat ate and w
 - ASPCA: Christmas Cactus. aspca.org/christmas-cactus
 - ASPCA: Phalaenopsis Orchid. aspca.org/phalaenopsis-orchid
 - ASPCA: African Violet. aspca.org/african-violet
+- Veterinary Poisons Information Service, Animal PoisonLine (2023): Pet ‘safe’ plants. animalpoisonline.co.uk
+- Horticultural Trades Association, Veterinary Poisons Information Service (2022): HTA Guide to Potentially Harmful Plants. hta.org.uk
+- Pet Poison Helpline: Common Poison List. petpoisonhelpline.com/poisons
+- Merck Veterinary Manual: Poisonous Houseplants and Ornamentals (table). merckvetmanual.com/poisonous-houseplants-and-ornamentals
+- FirstVet: Which plants are toxic or safe for your dog and cat? firstvet.com
+- Cats Protection: Cat-safe plants guide. cats.org.uk
+- PDSA: Poisonous plants. pdsa.org.uk
+- Veterinærkatalogen: Planteforgiftninger. felleskatalogen.no
+- HUS Myrkytystietokeskus. hus.fi
+- Siroka Z. (2023): Toxicity of House Plants to Pet Animals. Toxins 15(5):346. pubmed.ncbi.nlm.nih.gov/37235380
 - thisisFINLAND: Iconic Finnish nature symbols stand out. finland.fi
 Related services: Internal Medicine
 Veterinarian in Vaasa — about our clinic →

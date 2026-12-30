@@ -4438,9 +4438,164 @@ const translations = {
     en: "Plants Poisonous to Cats – Lilies, Christmas Flowers and Houseplants"
   },
   "article.catplants.intro": {
-    fi: "Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta liljat voivat tappaa kissan. Jos kissa on pureskellut kasvia etkä ole varma, onko kasvi turvallinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.",
-    sv: "Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men liljor kan döda en katt. Om din katt har tuggat på en växt och du inte är säker på att den är ofarlig, ring veterinären och ta med växten, eller ett foto av den.",
-    en: "Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but lilies can kill a cat. If your cat has chewed a plant and you are not sure it is safe, call your vet and take the plant, or a photo of it, with you."
+    fi: "Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta jotkin voivat tappaa kissan, ja kaikkein vaarallisimpia ovat liljat. Jos kissa on pureskellut kasvia etkä tiedä, onko kasvi myrkyllinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.",
+    sv: "Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men en del kan vara dödliga, och farligast för katter är liljorna. Om din katt har tuggat på en växt och du inte vet om den är giftig, ring veterinären och ta med växten, eller ett foto av den.",
+    en: "Many cats like to nibble plants, and many common flowers and houseplants are poisonous to them. Most cause only a sore mouth, drooling or vomiting, but some can kill, and lilies are the most dangerous to cats. If your cat has chewed a plant and you do not know whether it is poisonous, call your vet and take the plant, or a photo of it, with you."
+  },
+  "article.catplants.search.title": {
+    fi: "Onko kasvi myrkyllinen kissalle tai koiralle?",
+    sv: "Är växten giftig för katt eller hund?",
+    en: "Is this plant poisonous to a cat or a dog?"
+  },
+  "article.catplants.search.lead": {
+    fi: "Kirjoita kasvin nimi suomeksi, ruotsiksi, englanniksi tai latinaksi. Vastauksesta näet, kuinka pian on syytä ottaa yhteyttä eläinlääkäriin.",
+    sv: "Skriv växtens namn på svenska, finska, engelska eller latin. Svaret visar hur bråttom det är att kontakta en veterinär.",
+    en: "Type the plant’s name in Finnish, Swedish, English or Latin. The answer tells you how soon to contact a vet."
+  },
+  "article.catplants.search.label": {
+    fi: "Kasvin nimi",
+    sv: "Växtens namn",
+    en: "Plant name"
+  },
+  "article.catplants.search.placeholder": {
+    fi: "esim. amaryllis",
+    sv: "t.ex. amaryllis",
+    en: "e.g. amaryllis"
+  },
+  "article.catplants.search.clear": {
+    fi: "Tyhjennä haku",
+    sv: "Rensa sökningen",
+    en: "Clear the search"
+  },
+  "article.catplants.search.many": {
+    fi: "Mikä näistä se on? Vaarallisimmat ovat ylimpänä. Jos omasi ei ole joukossa, soita eläinlääkärille.",
+    sv: "Vilken är det? De farligaste står först. Om din växt inte finns med, ring en veterinär.",
+    en: "Which one is it? The most dangerous come first. If yours is not here, call a vet."
+  },
+  "article.catplants.search.close": {
+    fi: "Tarkoititko jotakin näistä?",
+    sv: "Menade du någon av de här?",
+    en: "Did you mean one of these?"
+  },
+  "article.catplants.search.back": {
+    fi: "Takaisin hakutuloksiin",
+    sv: "Tillbaka till listan",
+    en: "Back to the list"
+  },
+  "article.catplants.search.status": {
+    fi: "Kasveja löytyi: {n}",
+    sv: "Antal träffar: {n}",
+    en: "Plants found: {n}"
+  },
+  "article.catplants.search.now.lead": {
+    fi: "Lähde heti eläinlääkärille",
+    sv: "Åk genast till en veterinär",
+    en: "Go to a vet now"
+  },
+  "article.catplants.search.now.text": {
+    fi: "Soita jo matkalta. Älä jää odottamaan oireita.",
+    sv: "Ring på vägen. Vänta inte på symtom.",
+    en: "Call on the way. Do not wait for signs."
+  },
+  "article.catplants.search.now.short": {
+    fi: "Lähde heti eläinlääkärille",
+    sv: "Åk genast till en veterinär",
+    en: "Go to a vet now"
+  },
+  "article.catplants.search.call.lead": {
+    fi: "Myrkyllinen: soita eläinlääkärille",
+    sv: "Giftig: ring en veterinär",
+    en: "Poisonous: call a vet"
+  },
+  "article.catplants.search.call.text": {
+    fi: "Soita, vaikka lemmikki näyttäisi vielä voivan hyvin.",
+    sv: "Ring även om djuret fortfarande verkar må bra.",
+    en: "Call even if your pet still seems fine."
+  },
+  "article.catplants.search.call.short": {
+    fi: "Soita eläinlääkärille",
+    sv: "Ring en veterinär",
+    en: "Call a vet"
+  },
+  "article.catplants.search.mild.lead": {
+    fi: "Yleensä vain lieviä oireita",
+    sv: "Oftast bara lindriga besvär",
+    en: "Usually only a mild upset"
+  },
+  "article.catplants.search.mild.text": {
+    fi: "Soita eläinlääkärille, jos lemmikki on syönyt kasvia paljon, jos se vaikuttaa sairaalta tai jos oireet eivät mene ohi.",
+    sv: "Ring en veterinär om djuret har ätit mycket av växten, verkar sjukt eller inte blir bättre.",
+    en: "Call a vet if your pet ate a lot, seems ill or does not get better."
+  },
+  "article.catplants.search.mild.short": {
+    fi: "Yleensä vain lieviä oireita",
+    sv: "Oftast bara lindriga besvär",
+    en: "Usually only a mild upset"
+  },
+  "article.catplants.search.none.lead": {
+    fi: "Ei tiettävästi myrkyllinen",
+    sv: "Inte känd som giftig",
+    en: "Not known to be poisonous"
+  },
+  "article.catplants.search.none.text": {
+    fi: "Mikä tahansa kasvi voi saada vatsan sekaisin. Soita eläinlääkärille, jos lemmikki vaikuttaa sairaalta.",
+    sv: "Vilken växt som helst kan reta magen. Ring en veterinär om djuret verkar sjukt.",
+    en: "Any plant can upset the stomach. Call a vet if your pet seems ill."
+  },
+  "article.catplants.search.none.short": {
+    fi: "Ei tiettävästi myrkyllinen",
+    sv: "Inte känd som giftig",
+    en: "Not known to be poisonous"
+  },
+  "article.catplants.search.nf.lead": {
+    fi: "Kasvia ei ole luettelossamme",
+    sv: "Finns inte på vår lista",
+    en: "Not on our list"
+  },
+  "article.catplants.search.nf.text": {
+    fi: "Se ei tarkoita, että kasvi olisi vaaraton. Jos lemmikki on pureskellut sitä, soita eläinlääkärille ja pidä kuva kasvista käsillä.",
+    sv: "Växten kan ändå vara giftig. Om djuret har tuggat på den, ring en veterinär och ha ett foto av växten till hands.",
+    en: "That does not mean it is harmless. If your pet has chewed it, call a vet and keep a photo of the plant at hand."
+  },
+  "article.catplants.search.cat": {
+    fi: "Kissa",
+    sv: "Katt",
+    en: "Cat"
+  },
+  "article.catplants.search.dog": {
+    fi: "Koira",
+    sv: "Hund",
+    en: "Dog"
+  },
+  "article.catplants.search.both": {
+    fi: "Kissa ja koira",
+    sv: "Katt och hund",
+    en: "Cat and dog"
+  },
+  "article.catplants.search.cancause": {
+    fi: "Mahdollisia oireita: {signs}.",
+    sv: "Kan ge: {signs}.",
+    en: "Can cause: {signs}."
+  },
+  "article.catplants.search.list.title": {
+    fi: "Kaikki {n} kasvia, kissalle vaarallisimmat ensin",
+    sv: "Alla {n} växter, de farligaste för katter först",
+    en: "All {n} plants, most dangerous to cats first"
+  },
+  "article.catplants.search.plate": {
+    fi: "Kasvipiirros yhdestä lajista. Omasi voi näyttää erilaiselta.",
+    sv: "Botanisk teckning av en sort. Din växt kan se annorlunda ut.",
+    en: "Botanical drawing of one kind. Yours may look different."
+  },
+  "article.catplants.search.button": {
+    fi: "Hae",
+    sv: "Sök",
+    en: "Search"
+  },
+  "article.catplants.search.note": {
+    fi: "Tämä on yleinen ohje, eikä se korvaa eläinlääkärin neuvoja. Oireiden vakavuus riippuu kasvista, syödystä osasta ja määrästä sekä eläimestä itsestään. Kirjoittamaasi ei tallenneta mihinkään.",
+    sv: "Det här är allmän vägledning och ersätter inte en veterinärs råd. Hur sjukt djuret blir beror på vilken växt det har ätit, vilken del och hur mycket, och på djuret självt. Inget av det du skriver sparas.",
+    en: "This is a general guide and does not replace a vet’s advice. How ill a pet gets depends on the plant, the part, the amount and the animal. Nothing you type is saved."
   },
   "article.catplants.lilies.title": {
     fi: "Liljat ovat vaarallisimpia",
@@ -4448,9 +4603,9 @@ const translations = {
     en: "Lilies are the most dangerous"
   },
   "article.catplants.lilies.text": {
-    fi: "Aidot liljat (Lilium) ja päivänliljat (Hemerocallis) aiheuttavat kissalle äkillisen munuaisten vajaatoiminnan. Niiden kaikki osat ovat myrkyllisiä – kukat, lehdet, varret ja siitepöly – ja myös maljakon vesi on myrkyllistä. Kissa voi myrkyttyä jo nuolemalla siitepölyä turkistaan tai näykkimällä yhtä lehteä. Ensin tulevat tuntien kuluessa oksentelu, kuolaaminen ja väsymys, ja munuaisten vajaatoiminta seuraa 1–3 vuorokauden kuluessa. Kissa, joka pääsee eläinlääkärille nopeasti, ennen kuin munuaiset vaurioituvat, toipuu yleensä. Jos hoito aloitetaan vasta, kun munuaiset ovat jo pettämässä, ennuste on huono. Älä pidä liljoja kodissa tai puutarhassa, jossa on kissa. Myöskään ”siitepölyttömät” liljat eivät ole turvallisia. Viirivehkat ja kallat eivät ole aitoja liljoja, ja ne ärsyttävät yleensä vain suuta, mutta Suomen kansalliskukka kielo sisältää sydämeen vaikuttavia myrkkyjä ja on sekin vaarallinen.",
-    sv: "Äkta liljor (Lilium) och dagliljor (Hemerocallis) orsakar plötslig njursvikt hos katter. Alla delar är giftiga – blommorna, bladen, stjälkarna och pollenet – och detsamma gäller vattnet i vasen. En katt kan förgiftas av att slicka i sig pollen från pälsen eller av att tugga på ett enda blad. Först kommer kräkningar, dregling och trötthet inom några timmar, och inom ett till tre dygn följer njursvikt. En katt som snabbt kommer till veterinären, innan njurarna har skadats, återhämtar sig oftast; om behandlingen inleds först när njurarna sviktar är prognosen dålig. Ha inga liljor hemma eller i trädgården om du har katt – inte heller ”pollenfria” liljor är säkra. Fredskalla och kalla är inte äkta liljor och irriterar oftast bara munnen, men liljekonvaljen, Finlands nationalblomma, innehåller hjärtgifter och är också farlig.",
-    en: "True lilies (Lilium) and day lilies (Hemerocallis) cause sudden kidney failure in cats. Every part is poisonous — the flowers, leaves, stems and pollen — and so is the vase water. A cat can be poisoned by licking pollen off its fur or by nibbling a single leaf. Vomiting, drooling and tiredness come first, within hours, and kidney failure follows within one to three days. A cat that gets to the vet quickly, before the kidneys are damaged, usually recovers; if treatment starts only once the kidneys are failing, the outlook is poor. Do not keep lilies in a home or garden with a cat; “pollen-free” lilies are not safe either. Peace lilies and calla lilies are not true lilies and usually only irritate the mouth, but lily of the valley, Finland’s national flower, contains heart poisons and is dangerous too."
+    fi: "Aidot liljat (Lilium) ja päivänliljat (Hemerocallis) aiheuttavat kissalle äkillisen munuaisten vajaatoiminnan. Niiden kaikki osat ovat myrkyllisiä – kukat, lehdet, varret ja siitepöly – ja myös maljakon vesi on myrkyllistä. Kissa voi myrkyttyä jo nuolemalla siitepölyä turkistaan tai näykkimällä yhtä lehteä. Ensin tulevat tuntien kuluessa oksentelu, kuolaaminen ja väsymys. Sitten kissan vointi voi näyttää kohenevan, mutta munuaisten vajaatoiminta seuraa 1–3 vuorokauden kuluessa. Kissa, joka pääsee eläinlääkärille nopeasti, ennen kuin munuaiset vaurioituvat, toipuu yleensä. Jos hoito aloitetaan vasta, kun munuaiset ovat jo pettämässä, ennuste on huono. Älä pidä liljoja kodissa tai puutarhassa, jossa on kissa. Myöskään ”siitepölyttömät” liljat eivät ole turvallisia. Viirivehkat ja kallat eivät ole aitoja liljoja, ja ne ärsyttävät yleensä vain suuta, mutta Suomen kansalliskukka kielo sisältää sydämeen vaikuttavia myrkkyjä ja on sekin vaarallinen.",
+    sv: "Äkta liljor (Lilium) och dagliljor (Hemerocallis) orsakar plötslig njursvikt hos katter. Alla delar är giftiga – blommorna, bladen, stjälkarna och pollenet – och detsamma gäller vattnet i vasen. En katt kan förgiftas av att slicka i sig pollen från pälsen eller av att tugga på ett enda blad. Först kommer kräkningar, dregling och trötthet inom några timmar. Därefter kan katten verka må bättre, men inom ett till tre dygn följer njursvikt. En katt som snabbt kommer till veterinären, innan njurarna har skadats, återhämtar sig oftast; om behandlingen inleds först när njurarna sviktar är prognosen dålig. Ha inga liljor hemma eller i trädgården om du har katt – inte heller ”pollenfria” liljor är säkra. Fredskalla och kalla är inte äkta liljor och irriterar oftast bara munnen, men liljekonvaljen, Finlands nationalblomma, innehåller hjärtgifter och är också farlig.",
+    en: "True lilies (Lilium) and day lilies (Hemerocallis) cause sudden kidney failure in cats. Every part is poisonous — the flowers, leaves, stems and pollen — and so is the vase water. A cat can be poisoned by licking pollen off its fur or by nibbling a single leaf. Vomiting, drooling and tiredness come first, within hours. The cat may then seem better, but kidney failure follows within one to three days. A cat that gets to the vet quickly, before the kidneys are damaged, usually recovers; if treatment starts only once the kidneys are failing, the outlook is poor. Do not keep lilies in a home or garden with a cat; “pollen-free” lilies are not safe either. Peace lilies and calla lilies are not true lilies and usually only irritate the mouth, but lily of the valley, Finland’s national flower, contains heart poisons and is dangerous too."
   },
   "article.catplants.christmas.title": {
     fi: "Joulukukat",
@@ -4458,9 +4613,9 @@ const translations = {
     en: "Christmas flowers"
   },
   "article.catplants.christmas.text": {
-    fi: "Joulutähti on mainettaan vaarattomampi: sen maitiaisneste yleensä vain ärsyttää suuta ja mahaa. Amaryllis ja hyasintti ovat haitallisempia, etenkin niiden sipulit, ja ne voivat aiheuttaa oksentelua, ripulia ja kuolaamista. Jouluruusu voi aiheuttaa kuolaamista, vatsakipua ja ripulia, ja atsalea voi vaikuttaa myös sydämeen. Suurin vaara ovat joulukimppujen liljat.",
-    sv: "Julstjärnan är mindre farlig än sitt rykte: växtsaften irriterar oftast bara munnen och magen. Amaryllisar och hyacinter är skadligare, särskilt lökarna, och kan ge kräkningar, diarré och dregling. Julrosor kan ge dregling, magsmärtor och diarré, och azaleor kan också påverka hjärtat. Liljor i julbuketter är den största faran.",
-    en: "The poinsettia is less dangerous than its reputation suggests: its sap usually only irritates the mouth and stomach. Amaryllis and hyacinth are more harmful, especially their bulbs, and can cause vomiting, diarrhoea and drooling. Christmas roses can cause drooling, stomach pain and diarrhoea, and azaleas can also affect the heart. Lilies in Christmas bouquets are the biggest danger."
+    fi: "Joulutähti on mainettaan vaarattomampi: sen maitiaisneste yleensä vain ärsyttää suuta ja mahaa. Amaryllis ja hyasintti ovat haitallisempia, etenkin niiden sipulit, ja ne voivat aiheuttaa oksentelua, ripulia ja kuolaamista. Jouluruusu voi aiheuttaa kuolaamista, vatsakipua ja ripulia. Atsalea on vaarallisempi: jo muutama lehti voi vaikuttaa sydämeen, joten lähde heti eläinlääkärille. Suurin vaara ovat joulukimppujen liljat.",
+    sv: "Julstjärnan är mindre farlig än sitt rykte: växtsaften irriterar oftast bara munnen och magen. Amaryllisar och hyacinter är skadligare, särskilt lökarna, och kan ge kräkningar, diarré och dregling. Julrosor kan ge dregling, magsmärtor och diarré. Azaleor är farligare: redan några få blad kan påverka hjärtat, så åk genast till en veterinär. Liljor i julbuketter är den största faran.",
+    en: "The poinsettia is less dangerous than its reputation suggests: its sap usually only irritates the mouth and stomach. Amaryllis and hyacinth are more harmful, especially their bulbs, and can cause vomiting, diarrhoea and drooling. Christmas roses can cause drooling, stomach pain and diarrhoea. Azaleas are more dangerous: even a few leaves can affect the heart, so go to a vet at once. Lilies in Christmas bouquets are the biggest danger."
   },
   "article.catplants.houseplants.title": {
     fi: "Tavalliset huonekasvit",
@@ -4468,9 +4623,9 @@ const translations = {
     en: "Common houseplants"
   },
   "article.catplants.houseplants.text": {
-    fi: "Monet suositut huonekasvit, kuten peikonlehti, kirjovehka (Dieffenbachia), köynnösvehka (Philodendron) ja kultaköynnös, sisältävät pieniä kiteitä, jotka aiheuttavat suun kipua, kuolaamista, suun raapimista tassulla ja oksentelua. Oireet ovat ikäviä mutta harvoin vaarallisia. Aloe vera ja tulilatva voivat aiheuttaa oksentelua ja ripulia, ja tulilatva voi harvinaisissa tapauksissa vaikuttaa sydämeen. Japaninkäpypalmu on hyvin myrkyllinen ja voi aiheuttaa maksan vajaatoiminnan. Keväällä myös tulppaanit ja narsissit eli pääsiäisliljat ovat myrkyllisiä, etenkin niiden sipulit. Ulkona vaarallisimpia kasveja ovat muun muassa kielo, marjakuusi, sormustinkukka ja alppiruusu.",
-    sv: "Många populära krukväxter, som monstera, dieffenbachia, filodendron och gullranka, innehåller små kristaller som ger smärta i munnen, dregling och kräkningar, och som får katten att krafsa med tassen mot munnen. Det är obehagligt men sällan farligt. Aloe vera och våreld (kalanchoe) kan ge kräkningar och diarré, och våreld kan i sällsynta fall påverka hjärtat. Kottepalmen är mycket giftig och kan orsaka leversvikt. På våren är också tulpaner och påskliljor giftiga, särskilt lökarna. Utomhus hör liljekonvalj, idegran, fingerborgsblomma och rhododendron till de farligaste växterna.",
-    en: "Many popular houseplants, such as monstera, dieffenbachia, philodendron and pothos, contain tiny crystals that cause mouth pain, drooling, pawing at the mouth and vomiting. This is unpleasant but rarely dangerous. Aloe vera and kalanchoe can cause vomiting and diarrhoea, and kalanchoe can, rarely, affect the heart. The sago palm is very poisonous and can cause liver failure. In spring, tulips and daffodils are poisonous too, especially their bulbs. Outdoors, lily of the valley, yew, foxglove and rhododendron are among the most dangerous plants."
+    fi: "Monet suositut huonekasvit, kuten peikonlehti, köynnösvehka (Philodendron) ja kultaköynnös, sisältävät pieniä kiteitä, jotka aiheuttavat suun kipua, kuolaamista, suun raapimista tassulla ja oksentelua. Oireet ovat ikäviä mutta harvoin vaarallisia. Pahin näistä kasveista on kirjovehka (Dieffenbachia): se voi harvinaisissa tapauksissa saada nielun turpoamaan, joten soita eläinlääkärille. Aloe vera ja tulilatva voivat aiheuttaa oksentelua ja ripulia, ja tulilatva voi harvinaisissa tapauksissa vaikuttaa sydämeen. Japaninkäpypalmu on hyvin myrkyllinen ja voi aiheuttaa maksan vajaatoiminnan. Keväällä myös tulppaanit ja narsissit eli pääsiäisliljat ovat myrkyllisiä, etenkin niiden sipulit. Ulkona vaarallisimpia kasveja ovat muun muassa kielo, marjakuusi, sormustinkukka ja alppiruusu.",
+    sv: "Många populära krukväxter, som monstera, filodendron och gullranka, innehåller små kristaller som ger smärta i munnen, dregling och kräkningar, och som får katten att krafsa med tassen mot munnen. Det är obehagligt men sällan farligt. Dieffenbachian är värst av dem: i sällsynta fall kan den få svalget att svullna, så ring en veterinär. Aloe vera och våreld (kalanchoe) kan ge kräkningar och diarré, och våreld kan i sällsynta fall påverka hjärtat. Kottepalmen är mycket giftig och kan orsaka leversvikt. På våren är också tulpaner och påskliljor giftiga, särskilt lökarna. Utomhus hör liljekonvalj, idegran, fingerborgsblomma och rhododendron till de farligaste växterna.",
+    en: "Many popular houseplants, such as monstera, philodendron and pothos, contain tiny crystals that cause mouth pain, drooling, pawing at the mouth and vomiting. This is unpleasant but rarely dangerous. Dieffenbachia is the worst of them: it can, rarely, make the throat swell, so call a vet. Aloe vera and kalanchoe can cause vomiting and diarrhoea, and kalanchoe can, rarely, affect the heart. The sago palm is very poisonous and can cause liver failure. In spring, tulips and daffodils are poisonous too, especially their bulbs. Outdoors, lily of the valley, yew, foxglove and rhododendron are among the most dangerous plants."
   },
   "article.catplants.safe.title": {
     fi: "Turvallisempia kasveja kotiin, jossa on kissa",
@@ -4478,9 +4633,9 @@ const translations = {
     en: "Safer plants for a home with a cat"
   },
   "article.catplants.safe.text": {
-    fi: "Rönsylilja, joulukaktus, perhosorkidea ja saintpaulia on luokiteltu kissoille myrkyttömiksi, ja ruukullinen kissanruohoa antaa kissalle muuta näykittävää kuin huonekasvit. Mikä tahansa kasvi, jopa ruoho, voi silti aiheuttaa oksentelua. Ennen kuin ostat uuden kasvin, tarkista se lemmikeille myrkyllisten kasvien luettelosta, esimerkiksi ASPCA:n listasta.",
-    sv: "Ampelliljor, julkaktusar, fjärilsorkidéer och saintpaulior anges som ogiftiga för katter, och en kruka kattgräs ger katten något att knapra på i stället för krukväxterna. Vilken växt som helst, även gräs, kan ändå ge kräkningar. Kontrollera nya växter mot en lista över växter som är giftiga för husdjur, till exempel ASPCA:s, innan du köper dem.",
-    en: "Spider plants, Christmas cacti, moth orchids and African violets are listed as non-toxic to cats, and a pot of cat grass gives a cat something to nibble instead of your houseplants. Any plant, even grass, can still cause vomiting. Before buying a new plant, check it against a list of plants poisonous to pets, such as the ASPCA’s."
+    fi: "Rönsylilja, joulukaktus, perhosorkidea ja saintpaulia on luokiteltu kissoille myrkyttömiksi, ja ruukullinen kissanruohoa antaa kissalle muuta näykittävää kuin huonekasvit. Mikä tahansa kasvi, jopa ruoho, voi silti aiheuttaa oksentelua. Ennen kuin ostat uuden kasvin, tarkista se yllä olevasta kasvihausta.",
+    sv: "Ampelliljor, julkaktusar, fjärilsorkidéer och saintpaulior anges som ogiftiga för katter, och en kruka kattgräs ger katten något att knapra på i stället för krukväxterna. Vilken växt som helst, även gräs, kan ändå ge kräkningar. Slå upp nya växter i växtsökningen här ovanför innan du köper dem.",
+    en: "Spider plants, Christmas cacti, moth orchids and African violets are listed as non-toxic to cats, and a pot of cat grass gives a cat something to nibble instead of your houseplants. Any plant, even grass, can still cause vomiting. Before you buy a new plant, look it up in the plant search above."
   },
   "article.catplants.todo.title": {
     fi: "Jos kissa on pureskellut kasvia",
@@ -4488,9 +4643,9 @@ const translations = {
     en: "If your cat has chewed a plant"
   },
   "article.catplants.todo.text": {
-    fi: "Soita eläinlääkärille. Kerro kasvin nimi, jos tiedät sen, sekä mitä osaa kissa söi ja milloin. Ota kasvi tai valokuva siitä mukaan. Älä yritä oksennuttaa kissaa itse. Jos kyse on liljasta, älä odota oireita: pyyhi mahdollinen siitepöly kissan turkista kostealla liinalla, jottei kissa nuole sitä lisää, ja lähde heti eläinlääkärille. Aukioloaikojen ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299. Muista myrkyistä voit lukea lisää <a href=\"/articles/myrkytys.html\">myrkytysartikkelistamme</a>.",
-    sv: "Ring veterinären. Berätta vilken växt det är, om du vet det, vilken del katten har ätit och när, och ta med växten eller ett foto av den. Försök inte själv att få katten att kräkas. Gäller det liljor ska du inte vänta på symtom: torka bort pollen från kattens päls med en fuktig trasa så att den inte kan slicka i sig mer, och åk genast till en veterinär. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Läs mer om andra gifter i vår <a href=\"/sv/artiklar/forgiftning.html\">artikel om förgiftningar</a>.",
-    en: "Call your vet. Say what the plant is, if you know, which part your cat ate and when, and take the plant, or a photo of it, with you. Do not try to make your cat vomit yourself. With lilies, do not wait for signs: wipe any pollen off your cat’s fur with a damp cloth so that it cannot lick off any more, and go to a vet straight away. Outside opening hours, call the regional out-of-hours emergency number, 0600 399 299. Read more about other poisons in our <a href=\"/en/articles/poisoning.html\">poisoning article</a>."
+    fi: "Soita eläinlääkärille. Kerro kasvin nimi, jos tiedät sen, sekä mitä osaa kissa söi ja milloin. Ota kasvi tai valokuva siitä mukaan. Älä yritä oksennuttaa kissaa itse. Jos kyse on liljasta tai kasvista, jonka kohdalla haussa lukee ”Lähde heti eläinlääkärille”, älä odota oireita, vaan lähde saman tien. Pyyhi mahdollinen liljan siitepöly kissan turkista kostealla liinalla, jottei kissa nuole sitä lisää. Aukioloaikojen ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299. Muista myrkyistä voit lukea lisää <a href=\"/articles/myrkytys.html\">myrkytysartikkelistamme</a>.",
+    sv: "Ring veterinären. Berätta vilken växt det är, om du vet det, vilken del katten har ätit och när, och ta med växten eller ett foto av den. Försök inte själv att få katten att kräkas. Gäller det liljor, eller någon annan växt som i sökningen får svaret ”Åk genast till en veterinär”, ska du inte vänta på symtom utan åka direkt. Torka bort liljepollen från kattens päls med en fuktig trasa så att den inte kan slicka i sig mer. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Läs mer om andra gifter i vår <a href=\"/sv/artiklar/forgiftning.html\">artikel om förgiftningar</a>.",
+    en: "Call your vet. Say what the plant is, if you know, which part your cat ate and when, and take the plant, or a photo of it, with you. Do not try to make your cat vomit yourself. With lilies, and any plant the search marks “Go to a vet now”, do not wait for signs: go to a vet straight away. Wipe any lily pollen off your cat’s fur with a damp cloth so that it cannot lick off more. Outside opening hours, call the regional out-of-hours emergency number, 0600 399 299. Read more about other poisons in our <a href=\"/en/articles/poisoning.html\">poisoning article</a>."
   },
 
   // Article: Dog coughing (new 2026-11)

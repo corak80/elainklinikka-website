@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 // Interactive blocks inside generated articles (article.widget). See widgets/*.js.
 const ABOUT_CONTENT = require('./about-content.js');
-const WIDGETS = { chocCalc: require('./widgets/choc-calc.js') };
+const WIDGETS = { chocCalc: require('./widgets/choc-calc.js'), plantSearch: require('./widgets/plant-search.js') };
 
 const ROOT = __dirname;
 const ARTICLES_DIR = path.join(ROOT, 'articles');
@@ -925,6 +925,8 @@ const articles = [
     sections: ['intro', 'lilies.title', 'lilies.text', 'christmas.title', 'christmas.text', 'houseplants.title', 'houseplants.text', 'safe.title', 'safe.text', 'todo.title', 'todo.text'],
     htmlSections: ['todo.text'],
     prefix: 'article.catplants',
+    // Plant search for cats and dogs after the intro (widgets/plant-search.*, docs/superpowers/specs/2026-12-30-plant-search-design.md)
+    widget: { name: 'plantSearch', after: 'intro' },
     sources: [
       { text: 'International Cat Care: Lily poisoning in cats.', url: 'https://icatcare.org/articles/lily-poisoning-in-cats', label: 'icatcare.org' },
       { text: 'US FDA: Lovely Lilies and Curious Cats: A Dangerous Combination.', url: 'https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination', label: 'fda.gov' },
@@ -947,6 +949,16 @@ const articles = [
       { text: 'ASPCA: Christmas Cactus.', url: 'https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus', label: 'aspca.org' },
       { text: 'ASPCA: Phalaenopsis Orchid.', url: 'https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid', label: 'aspca.org' },
       { text: 'ASPCA: African Violet.', url: 'https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet', label: 'aspca.org' },
+      { text: 'Veterinary Poisons Information Service, Animal PoisonLine (2023): Pet ‘safe’ plants.', url: 'https://www.animalpoisonline.co.uk/wp-content/uploads/2024/07/Pet-safe-plants-version-1.pdf', label: 'animalpoisonline.co.uk' },
+      { text: 'Horticultural Trades Association, Veterinary Poisons Information Service (2022): HTA Guide to Potentially Harmful Plants.', url: 'https://hta.org.uk/poisonousplants', label: 'hta.org.uk' },
+      { text: 'Pet Poison Helpline: Common Poison List.', url: 'https://www.petpoisonhelpline.com/poisons/', label: 'petpoisonhelpline.com' },
+      { text: 'Merck Veterinary Manual: Poisonous Houseplants and Ornamentals (table).', url: 'https://www.merckvetmanual.com/multimedia/table/poisonous-houseplants-and-ornamentals', label: 'merckvetmanual.com' },
+      { text: 'FirstVet: Which plants are toxic or safe for your dog and cat?', url: 'https://firstvet.com/uk/articles/toxic-and-safe-plants-pets', label: 'firstvet.com' },
+      { text: 'Cats Protection: Cat-safe plants guide.', url: 'https://www.cats.org.uk/media/gb1jkhcr/cats_protection-safe-plants-guide.pdf', label: 'cats.org.uk' },
+      { text: 'PDSA: Poisonous plants.', url: 'https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/poisonous-plants', label: 'pdsa.org.uk' },
+      { text: 'Veterinærkatalogen: Planteforgiftninger.', url: 'https://www.felleskatalogen.no/medisin-vet/forgiftninger/planter/r', label: 'felleskatalogen.no' },
+      { text: 'HUS Myrkytystietokeskus.', url: 'https://www.hus.fi/haku/myrkytystietokeskus', label: 'hus.fi' },
+      { text: 'Siroka Z. (2023): Toxicity of House Plants to Pet Animals. Toxins 15(5):346.', url: 'https://pubmed.ncbi.nlm.nih.gov/37235380/', label: 'pubmed.ncbi.nlm.nih.gov' },
       { text: 'thisisFINLAND: Iconic Finnish nature symbols stand out.', url: 'https://finland.fi/life-society/iconic-finnish-nature-symbols-stand-out/', label: 'finland.fi' }
     ],
     metaDesc: {

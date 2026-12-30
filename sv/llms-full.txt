@@ -5924,7 +5924,7 @@ Ring Boka tid
 # Veterinärmedicinska artiklar | Djurklinik Saari
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/
-Last updated: 2026-12-18
+Last updated: 2026-12-30
 
 ## Artiklar
 
@@ -6079,7 +6079,7 @@ Akutvård
 
 ### Giftiga växter för katter – liljor, julblommor och krukväxter
 
-Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men liljor kan döda en katt. Om din katt har tuggat på en växt och du inte är säker på att den är ofarlig, ring veterinären och ta med växten, eller ett foto av den.
+Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men en del kan vara dödliga, och farligast för katter är liljorna. Om din katt har tuggat på en växt och du inte vet om den är giftig, ring veterinären och ta med växten, eller ett foto av den.
 Husdjurshälsa
 20.11.2026
 
@@ -7240,7 +7240,7 @@ Tillbaka till startsidan
 # Giftiga växter för katter – liljor, julblommor, krukväxter
 
 URL: https://elainklinikkasaari.fi/sv/artiklar/giftiga-vaxter-for-katter.html
-Last updated: 2026-11-20
+Last updated: 2026-12-30
 
 Akutvård
 20.11.2026
@@ -7248,37 +7248,162 @@ Akutvård
 ## Giftiga växter för katter – liljor, julblommor och krukväxter
 
 Veterinär Assaf Wydra, Eläinklinikka Saari
-Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men liljor kan döda en katt. Om din katt har tuggat på en växt och du inte är säker på att den är ofarlig, ring veterinären och ta med växten, eller ett foto av den.
+Många katter tycker om att knapra på växter, och många vanliga blommor och krukväxter är giftiga för dem. De flesta ger bara ont i munnen, dregling eller kräkningar, men en del kan vara dödliga, och farligast för katter är liljorna. Om din katt har tuggat på en växt och du inte vet om den är giftig, ring veterinären och ta med växten, eller ett foto av den.
+
+#### Alla 108 växter, de farligaste för katter först
+
+16 Åk genast till en veterinär 24 Giftig: ring en veterinär 39 Oftast bara lindriga besvär 29 Inte känd som giftig
+
+##### Åk genast till en veterinär
+
+- Azalea Rhododendron simsii Hjärtproblem, kräkningar och diarré, dregling, trötthet.
+- Daglilja Hemerocallis Njursvikt, kräkningar och diarré, trötthet. Hund: oftast bara lindriga besvär (dregling, kräkningar och diarré).
+- Fingerborgsblomma Digitalis Hjärtproblem, darrningar eller kramper, kräkningar och diarré, trötthet.
+- Gullregn Laburnum Darrningar eller kramper, ostadig gång, kräkningar och diarré, ont i magen.
+- Idegran Taxus Hjärtproblem, darrningar eller kramper, andningssvårigheter, kräkningar och diarré.
+- K Kottepalm Cycas revoluta Leversvikt, darrningar eller kramper, kräkningar och diarré, trötthet.
+- Lilja Lilium Njursvikt, kräkningar och diarré, trötthet. Hund: oftast bara lindriga besvär (dregling, kräkningar och diarré).
+- Liljekonvalj Convallaria majalis Hjärtproblem, darrningar eller kramper, kräkningar och diarré, dregling.
+- Oleander Nerium oleander Hjärtproblem, kräkningar och diarré, dregling, trötthet.
+- Rhododendron Hjärtproblem, kräkningar och diarré, dregling, trötthet.
+- Ricin Ricinus communis Njursvikt, darrningar eller kramper, kräkningar och diarré, trötthet.
+- Sprängört Cicuta virosa Hjärtproblem, darrningar eller kramper, andningssvårigheter, dregling.
+- Stormhatt Aconitum Hjärtproblem, andningssvårigheter, kräkningar och diarré, dregling.
+- Tidlösa Colchicum Njursvikt, kräkningar och diarré, ont i magen, trötthet.
+- Tobak Nicotiana Hjärtproblem, darrningar eller kramper, kräkningar och diarré, dregling.
+- Änglatrumpet och spikklubba Brugmansia, Datura Hjärtproblem, darrningar eller kramper, stora pupiller, kräkningar och diarré.
+
+##### Giftig: ring en veterinär
+
+- A Aloe vera Kräkningar och diarré, trötthet.
+- Amaryllis Hippeastrum Dregling, kräkningar och diarré, ont i magen, darrningar eller kramper.
+- Blåstjärna Scilla Kräkningar och diarré, ont i magen, hjärtproblem.
+- Cannabis Trötthet, ostadig gång, kräkningar och diarré, darrningar eller kramper.
+- Cyklamen Cyclamen Dregling, kräkningar och diarré, hjärtproblem, darrningar eller kramper.
+- Dieffenbachia Ont i munnen, dregling, kräkningar och diarré, andningssvårigheter.
+- D Dracena Dracaena Kräkningar och diarré, dregling, ostadig gång, stora pupiller. Hund: ring en veterinär (kräkningar och diarré, dregling, trötthet, ostadig gång).
+- Hyacint Hyacinthus orientalis Kräkningar och diarré, dregling, trötthet.
+- Julros Helleborus Dregling, kräkningar och diarré, ont i magen, hjärtproblem.
+- Jätteloka Heracleum Irriterad hud, ont i munnen, kräkningar och diarré.
+- Kejsarkrona Fritillaria Kräkningar och diarré.
+- L Lobelia Kräkningar och diarré, dregling, trötthet, andningssvårigheter.
+- Lupin Lupinus Andningssvårigheter, darrningar eller kramper.
+- Lök, vitlök och gräslök Allium Kräkningar och diarré, trötthet, blodbrist, andningssvårigheter.
+- Mistel Viscum album Kräkningar och diarré, dregling, ostadig gång, hjärtproblem.
+- Narciss Narcissus Kräkningar och diarré, dregling, trötthet, hjärtproblem.
+- Rabarber Rheum Kräkningar och diarré, dregling, darrningar eller kramper, njursvikt.
+- Riddarsporre Delphinium, Consolida Kräkningar och diarré, dregling, trötthet, darrningar eller kramper.
+- Snödroppe Galanthus Dregling, kräkningar och diarré, ont i magen, ostadig gång.
+- Tibast Daphne mezereum Ont i munnen, dregling, kräkningar och diarré, irriterad hud.
+- Tomat och potatis (gröna delar) Solanum lycopersicum, Solanum tuberosum Kräkningar och diarré, dregling, trötthet, ostadig gång.
+- Trolldruva Actaea Ont i munnen, kräkningar och diarré.
+- Tulpan Tulipa Kräkningar och diarré, dregling, trötthet.
+- V Våreld Kalanchoe Kräkningar och diarré, dregling, trötthet, hjärtproblem.
+
+##### Oftast bara lindriga besvär
+
+- Alokasia Alocasia, Colocasia Ont i munnen, dregling, kräkningar och diarré.
+- Alströmeria Alstroemeria Kräkningar och diarré, dregling.
+- Begonia Ont i munnen, dregling, kräkningar och diarré, irriterad hud.
+- Brudslöja Gypsophila Kräkningar och diarré, trötthet.
+- Dahlia Kräkningar och diarré, irriterad hud.
+- Eukalyptus Eucalyptus Dregling, kräkningar och diarré, trötthet.
+- Fikus Ficus Irriterad hud, ont i munnen, dregling, kräkningar och diarré.
+- F Filodendron Philodendron Ont i munnen, dregling, kräkningar och diarré.
+- F Fjädersparris Asparagus densiflorus, Asparagus setaceus Kräkningar och diarré, irriterad hud.
+- Flamingoblomma Anthurium Ont i munnen, dregling.
+- Fredskalla Spathiphyllum Ont i munnen, dregling, kräkningar och diarré.
+- Funkia Hosta Kräkningar och diarré, trötthet.
+- G Garderobsblomma Zamioculcas Dregling, kräkningar och diarré, ont i munnen.
+- Gladiolus Dregling, kräkningar och diarré, trötthet, ostadig gång.
+- Gullranka Epipremnum, Scindapsus Ont i munnen, dregling, kräkningar och diarré.
+- Hortensia Hydrangea Kräkningar och diarré, ont i magen, trötthet.
+- Iris Dregling, kräkningar och diarré, trötthet.
+- Julgran Abies, Picea Ont i munnen, dregling, kräkningar och diarré.
+- Julstjärna Euphorbia pulcherrima Dregling, kräkningar och diarré, irriterad hud.
+- Järnek Ilex aquifolium Dregling, kräkningar och diarré, ont i munnen.
+- Kalla Zantedeschia Ont i munnen, dregling, kräkningar och diarré.
+- Krokus Crocus Dregling, kräkningar och diarré.
+- Krysantemum Chrysanthemum Kräkningar och diarré, dregling.
+- Lavendel Lavandula Kräkningar och diarré.
+- Monstera Ont i munnen, dregling, kräkningar och diarré.
+- Murgröna Hedera helix Kräkningar och diarré, dregling, ont i magen, irriterad hud.
+- Nejlika Dianthus Kräkningar och diarré, irriterad hud.
+- P Paradisträd Crassula ovata Kräkningar och diarré, trötthet, ostadig gång.
+- Pelargon Pelargonium Kräkningar och diarré, irriterad hud, trötthet.
+- Pion Paeonia Kräkningar och diarré.
+- Pärlhyacint Muscari Kräkningar och diarré.
+- Smörblomma och kalvleka Ranunculus, Caltha palustris Ont i munnen, dregling, kräkningar och diarré.
+- Svärmorstunga Dracaena trifasciata, Sansevieria Kräkningar och diarré, dregling, ostadig gång, stora pupiller. Hund: oftast bara lindriga besvär (kräkningar och diarré, dregling).
+- Syngonium Ont i munnen, dregling, kräkningar och diarré.
+- Tagetes Kräkningar och diarré, irriterad hud.
+- T Tradescantia Irriterad hud, ont i munnen, kräkningar och diarré.
+- Vitsippa och blåsippa Anemone nemorosa, Hepatica nobilis Kräkningar och diarré, dregling, ont i munnen.
+- Yuccapalm Yucca Kräkningar och diarré, stora pupiller.
+- Ä Ärtor på tråd Curio rowleyanus, Senecio rowleyanus Kräkningar och diarré, dregling, trötthet, irriterad hud. Hund: oftast bara lindriga besvär (kräkningar och diarré, irriterad hud).
+
+##### Inte känd som giftig
+
+- Ampellilja Chlorophytum comosum
+- Basilika Ocimum basilicum
+- Bergpalm och guldpalm Chamaedorea elegans, Dypsis lutescens
+- Blomsterkrasse Tropaeolum
+- Blåklocka Campanula
+- B Bromelia Bromeliaceae, Guzmania
+- C Calathea och maranta Calathea, Goeppertia, Maranta
+- E Echeveria och haworthia Echeveria, Haworthia
+- F Flitiga lisa Impatiens
+- Fresia Freesia
+- Fuchsia
+- G Gerbera
+- Hibiskus Hibiscus
+- Julkaktus Schlumbergera
+- Kattgräs Avena, Triticum, Hordeum
+- Lejongap Antirrhinum majus
+- Orkidé Phalaenopsis
+- Pensé Viola
+- P Peperomia
+- Petunia och småpetunia Petunia, Calibrachoa
+- P Pilea Pilea peperomioides
+- Porslinsblomma Hoya
+- Ringblomma Calendula officinalis
+- Ros Rosa
+- Rosmarin Salvia rosmarinus, Rosmarinus officinalis
+- S Saintpaulia
+- Solros Helianthus annuus
+- S Spjutbräken Nephrolepis exaltata
+- Strandkastanj Pachira aquatica
+Det här är allmän vägledning och ersätter inte en veterinärs råd. Hur sjukt djuret blir beror på vilken växt det har ätit, vilken del och hur mycket, och på djuret självt. Inget av det du skriver sparas.
 
 ### Liljor är farligast
 
-Äkta liljor (Lilium) och dagliljor (Hemerocallis) orsakar plötslig njursvikt hos katter. Alla delar är giftiga – blommorna, bladen, stjälkarna och pollenet – och detsamma gäller vattnet i vasen. En katt kan förgiftas av att slicka i sig pollen från pälsen eller av att tugga på ett enda blad. Först kommer kräkningar, dregling och trötthet inom några timmar, och inom ett till tre dygn följer njursvikt. En katt som snabbt kommer till veterinären, innan njurarna har skadats, återhämtar sig oftast; om behandlingen inleds först när njurarna sviktar är prognosen dålig. Ha inga liljor hemma eller i trädgården om du har katt – inte heller ”pollenfria” liljor är säkra. Fredskalla och kalla är inte äkta liljor och irriterar oftast bara munnen, men liljekonvaljen, Finlands nationalblomma, innehåller hjärtgifter och är också farlig.
+Äkta liljor (Lilium) och dagliljor (Hemerocallis) orsakar plötslig njursvikt hos katter. Alla delar är giftiga – blommorna, bladen, stjälkarna och pollenet – och detsamma gäller vattnet i vasen. En katt kan förgiftas av att slicka i sig pollen från pälsen eller av att tugga på ett enda blad. Först kommer kräkningar, dregling och trötthet inom några timmar. Därefter kan katten verka må bättre, men inom ett till tre dygn följer njursvikt. En katt som snabbt kommer till veterinären, innan njurarna har skadats, återhämtar sig oftast; om behandlingen inleds först när njurarna sviktar är prognosen dålig. Ha inga liljor hemma eller i trädgården om du har katt – inte heller ”pollenfria” liljor är säkra. Fredskalla och kalla är inte äkta liljor och irriterar oftast bara munnen, men liljekonvaljen, Finlands nationalblomma, innehåller hjärtgifter och är också farlig.
 
 ### Julblommor
 
-Julstjärnan är mindre farlig än sitt rykte: växtsaften irriterar oftast bara munnen och magen. Amaryllisar och hyacinter är skadligare, särskilt lökarna, och kan ge kräkningar, diarré och dregling. Julrosor kan ge dregling, magsmärtor och diarré, och azaleor kan också påverka hjärtat. Liljor i julbuketter är den största faran.
+Julstjärnan är mindre farlig än sitt rykte: växtsaften irriterar oftast bara munnen och magen. Amaryllisar och hyacinter är skadligare, särskilt lökarna, och kan ge kräkningar, diarré och dregling. Julrosor kan ge dregling, magsmärtor och diarré. Azaleor är farligare: redan några få blad kan påverka hjärtat, så åk genast till en veterinär. Liljor i julbuketter är den största faran.
 
 ### Vanliga krukväxter
 
-Många populära krukväxter, som monstera, dieffenbachia, filodendron och gullranka, innehåller små kristaller som ger smärta i munnen, dregling och kräkningar, och som får katten att krafsa med tassen mot munnen. Det är obehagligt men sällan farligt. Aloe vera och våreld (kalanchoe) kan ge kräkningar och diarré, och våreld kan i sällsynta fall påverka hjärtat. Kottepalmen är mycket giftig och kan orsaka leversvikt. På våren är också tulpaner och påskliljor giftiga, särskilt lökarna. Utomhus hör liljekonvalj, idegran, fingerborgsblomma och rhododendron till de farligaste växterna.
+Många populära krukväxter, som monstera, filodendron och gullranka, innehåller små kristaller som ger smärta i munnen, dregling och kräkningar, och som får katten att krafsa med tassen mot munnen. Det är obehagligt men sällan farligt. Dieffenbachian är värst av dem: i sällsynta fall kan den få svalget att svullna, så ring en veterinär. Aloe vera och våreld (kalanchoe) kan ge kräkningar och diarré, och våreld kan i sällsynta fall påverka hjärtat. Kottepalmen är mycket giftig och kan orsaka leversvikt. På våren är också tulpaner och påskliljor giftiga, särskilt lökarna. Utomhus hör liljekonvalj, idegran, fingerborgsblomma och rhododendron till de farligaste växterna.
 
 ### Säkrare växter i ett hem med katt
 
-Ampelliljor, julkaktusar, fjärilsorkidéer och saintpaulior anges som ogiftiga för katter, och en kruka kattgräs ger katten något att knapra på i stället för krukväxterna. Vilken växt som helst, även gräs, kan ändå ge kräkningar. Kontrollera nya växter mot en lista över växter som är giftiga för husdjur, till exempel ASPCA:s, innan du köper dem.
+Ampelliljor, julkaktusar, fjärilsorkidéer och saintpaulior anges som ogiftiga för katter, och en kruka kattgräs ger katten något att knapra på i stället för krukväxterna. Vilken växt som helst, även gräs, kan ändå ge kräkningar. Slå upp nya växter i växtsökningen här ovanför innan du köper dem.
 
 ### Om katten har tuggat på en växt
 
-Ring veterinären. Berätta vilken växt det är, om du vet det, vilken del katten har ätit och när, och ta med växten eller ett foto av den. Försök inte själv att få katten att kräkas. Gäller det liljor ska du inte vänta på symtom: torka bort pollen från kattens päls med en fuktig trasa så att den inte kan slicka i sig mer, och åk genast till en veterinär. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Läs mer om andra gifter i vår artikel om förgiftningar.
+Ring veterinären. Berätta vilken växt det är, om du vet det, vilken del katten har ätit och när, och ta med växten eller ett foto av den. Försök inte själv att få katten att kräkas. Gäller det liljor, eller någon annan växt som i sökningen får svaret ”Åk genast till en veterinär”, ska du inte vänta på symtom utan åka direkt. Torka bort liljepollen från kattens päls med en fuktig trasa så att den inte kan slicka i sig mer. Utanför öppettiderna ringer du den regionala veterinärjouren på 0600 399 299. Läs mer om andra gifter i vår artikel om förgiftningar.
 
 ### Källor
 
 - International Cat Care: Lily poisoning in cats. icatcare.org/lily-poisoning-in-cats
 - US FDA: Lovely Lilies and Curious Cats: A Dangerous Combination. fda.gov
 - International Cat Care: Poisonous plants. icatcare.org/poisonous-plants
-- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com
+- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com/houseplants-and-ornamentals-toxic-to-ani
 - Bennett A.J., Reineke E.L. (2013): Outcome following gastrointestinal tract decontamination and intravenous fluid diuresis in cats with known lily ingestion: 25 cases (2001–2010). Journal of the American Veterinary Medical Association 242(8):1110–1116. pubmed.ncbi.nlm.nih.gov/23547675
 - Langston C.E. (2002): Acute renal failure caused by lily ingestion in six cats. Journal of the American Veterinary Medical Association 220(1):49–52. pubmed.ncbi.nlm.nih.gov/12680447
-- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com
+- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com/five-pet-poisoning-first-aid-misconcepti
 - ASPCA: Toxic and Non-Toxic Plant List – Cats. aspca.org/cats-plant-list
 - ASPCA: Lily. aspca.org/lily
 - ASPCA: Day Lilies. aspca.org/day-lilies-many-varieties
@@ -7293,6 +7418,16 @@ Ring veterinären. Berätta vilken växt det är, om du vet det, vilken del katt
 - ASPCA: Christmas Cactus. aspca.org/christmas-cactus
 - ASPCA: Phalaenopsis Orchid. aspca.org/phalaenopsis-orchid
 - ASPCA: African Violet. aspca.org/african-violet
+- Veterinary Poisons Information Service, Animal PoisonLine (2023): Pet ‘safe’ plants. animalpoisonline.co.uk
+- Horticultural Trades Association, Veterinary Poisons Information Service (2022): HTA Guide to Potentially Harmful Plants. hta.org.uk
+- Pet Poison Helpline: Common Poison List. petpoisonhelpline.com/poisons
+- Merck Veterinary Manual: Poisonous Houseplants and Ornamentals (table). merckvetmanual.com/poisonous-houseplants-and-ornamentals
+- FirstVet: Which plants are toxic or safe for your dog and cat? firstvet.com
+- Cats Protection: Cat-safe plants guide. cats.org.uk
+- PDSA: Poisonous plants. pdsa.org.uk
+- Veterinærkatalogen: Planteforgiftninger. felleskatalogen.no
+- HUS Myrkytystietokeskus. hus.fi
+- Siroka Z. (2023): Toxicity of House Plants to Pet Animals. Toxins 15(5):346. pubmed.ncbi.nlm.nih.gov/37235380
 - thisisFINLAND: Iconic Finnish nature symbols stand out. finland.fi
 Relaterade tjänster: Internmedicin
 Veterinär i Vasa – läs mer om kliniken →

@@ -6331,7 +6331,7 @@ Soita Varaa aika
 # Artikkelit | Eläinklinikka Saari
 
 URL: https://elainklinikkasaari.fi/artikkelit/
-Last updated: 2026-12-18
+Last updated: 2026-12-30
 
 ## Artikkelit
 
@@ -6486,7 +6486,7 @@ Päivystys
 
 ### Kissalle myrkylliset kasvit – liljat, joulukukat ja huonekasvit
 
-Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta liljat voivat tappaa kissan. Jos kissa on pureskellut kasvia etkä ole varma, onko kasvi turvallinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.
+Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta jotkin voivat tappaa kissan, ja kaikkein vaarallisimpia ovat liljat. Jos kissa on pureskellut kasvia etkä tiedä, onko kasvi myrkyllinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.
 Lemmikkien terveys
 20.11.2026
 
@@ -7647,7 +7647,7 @@ Takaisin etusivulle
 # Kissalle myrkylliset kasvit – liljat ja huonekasvit
 
 URL: https://elainklinikkasaari.fi/articles/kissalle-myrkylliset-kasvit.html
-Last updated: 2026-11-20
+Last updated: 2026-12-30
 
 Päivystys
 20.11.2026
@@ -7655,37 +7655,162 @@ Päivystys
 ## Kissalle myrkylliset kasvit – liljat, joulukukat ja huonekasvit
 
 Eläinlääkäri Assaf Wydra, Eläinklinikka Saari
-Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta liljat voivat tappaa kissan. Jos kissa on pureskellut kasvia etkä ole varma, onko kasvi turvallinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.
+Moni kissa näykkii mielellään kasveja, ja monet tavalliset kukat ja huonekasvit ovat kissoille myrkyllisiä. Useimmat aiheuttavat vain suun arkuutta, kuolaamista tai oksentelua, mutta jotkin voivat tappaa kissan, ja kaikkein vaarallisimpia ovat liljat. Jos kissa on pureskellut kasvia etkä tiedä, onko kasvi myrkyllinen, soita eläinlääkärille ja ota kasvi tai valokuva siitä mukaan.
+
+#### Kaikki 108 kasvia, kissalle vaarallisimmat ensin
+
+16 Lähde heti eläinlääkärille 24 Myrkyllinen: soita eläinlääkärille 39 Yleensä vain lieviä oireita 29 Ei tiettävästi myrkyllinen
+
+##### Lähde heti eläinlääkärille
+
+- Alppiruusu Rhododendron Sydänongelmat, oksentelu ja ripuli, kuolaaminen, väsymys.
+- Atsalea Rhododendron simsii Sydänongelmat, oksentelu ja ripuli, kuolaaminen, väsymys.
+- J Japaninkäpypalmu Cycas revoluta Maksan vajaatoiminta, vapina tai kouristukset, oksentelu ja ripuli, väsymys.
+- Kielo Convallaria majalis Sydänongelmat, vapina tai kouristukset, oksentelu ja ripuli, kuolaaminen.
+- Kultasade Laburnum Vapina tai kouristukset, horjuva kävely, oksentelu ja ripuli, vatsakipu.
+- Lilja Lilium Munuaisten vajaatoiminta, oksentelu ja ripuli, väsymys. Koira: yleensä vain lieviä oireita (kuolaaminen, oksentelu ja ripuli).
+- Marjakuusi Taxus Sydänongelmat, vapina tai kouristukset, hengitysvaikeudet, oksentelu ja ripuli.
+- Myrkkykeiso Cicuta virosa Sydänongelmat, vapina tai kouristukset, hengitysvaikeudet, kuolaaminen.
+- Oleanteri Nerium oleander Sydänongelmat, oksentelu ja ripuli, kuolaaminen, väsymys.
+- Pasuunakukka ja hulluruoho Brugmansia, Datura Sydänongelmat, vapina tai kouristukset, laajentuneet pupillit, oksentelu ja ripuli.
+- Päivänlilja Hemerocallis Munuaisten vajaatoiminta, oksentelu ja ripuli, väsymys. Koira: yleensä vain lieviä oireita (kuolaaminen, oksentelu ja ripuli).
+- Risiini Ricinus communis Munuaisten vajaatoiminta, vapina tai kouristukset, oksentelu ja ripuli, väsymys.
+- Sormustinkukka Digitalis Sydänongelmat, vapina tai kouristukset, oksentelu ja ripuli, väsymys.
+- Syysmyrkkylilja Colchicum Munuaisten vajaatoiminta, oksentelu ja ripuli, vatsakipu, väsymys.
+- Tupakka Nicotiana Sydänongelmat, vapina tai kouristukset, oksentelu ja ripuli, kuolaaminen.
+- Ukonhattu Aconitum Sydänongelmat, hengitysvaikeudet, oksentelu ja ripuli, kuolaaminen.
+
+##### Myrkyllinen: soita eläinlääkärille
+
+- A Aloe vera Oksentelu ja ripuli, väsymys.
+- Amaryllis Hippeastrum Kuolaaminen, oksentelu ja ripuli, vatsakipu, vapina tai kouristukset.
+- Hyasintti Hyacinthus orientalis Oksentelu ja ripuli, kuolaaminen, väsymys.
+- Jouluruusu Helleborus Kuolaaminen, oksentelu ja ripuli, vatsakipu, sydänongelmat.
+- Jättiputki Heracleum Ihoärsytys, suun arkuus, oksentelu ja ripuli.
+- Kannabis Cannabis Väsymys, horjuva kävely, oksentelu ja ripuli, vapina tai kouristukset.
+- Keisarinpikarililja Fritillaria Oksentelu ja ripuli.
+- Kirjovehka Dieffenbachia Suun arkuus, kuolaaminen, oksentelu ja ripuli, hengitysvaikeudet.
+- Konnanmarja Actaea Suun arkuus, oksentelu ja ripuli.
+- L Lobelia Oksentelu ja ripuli, kuolaaminen, väsymys, hengitysvaikeudet.
+- Lumikello Galanthus Kuolaaminen, oksentelu ja ripuli, vatsakipu, horjuva kävely.
+- Lupiini Lupinus Hengitysvaikeudet, vapina tai kouristukset.
+- Misteli Viscum album Oksentelu ja ripuli, kuolaaminen, horjuva kävely, sydänongelmat.
+- Narsissi Narcissus Oksentelu ja ripuli, kuolaaminen, väsymys, sydänongelmat.
+- Näsiä Daphne mezereum Suun arkuus, kuolaaminen, oksentelu ja ripuli, ihoärsytys.
+- Raparperi Rheum Oksentelu ja ripuli, kuolaaminen, vapina tai kouristukset, munuaisten vajaatoiminta.
+- Ritarinkannus Delphinium, Consolida Oksentelu ja ripuli, kuolaaminen, väsymys, vapina tai kouristukset.
+- Sinililja Scilla Oksentelu ja ripuli, vatsakipu, sydänongelmat.
+- Sipuli, valkosipuli ja ruohosipuli Allium Oksentelu ja ripuli, väsymys, anemia, hengitysvaikeudet.
+- Syklaami Cyclamen Kuolaaminen, oksentelu ja ripuli, sydänongelmat, vapina tai kouristukset.
+- Tomaatti ja peruna (vihreät osat) Solanum lycopersicum, Solanum tuberosum Oksentelu ja ripuli, kuolaaminen, väsymys, horjuva kävely.
+- T Traakkipuu Dracaena Oksentelu ja ripuli, kuolaaminen, horjuva kävely, laajentuneet pupillit. Koira: soita eläinlääkärille (oksentelu ja ripuli, kuolaaminen, väsymys, horjuva kävely).
+- T Tulilatva Kalanchoe Oksentelu ja ripuli, kuolaaminen, väsymys, sydänongelmat.
+- Tulppaani Tulipa Oksentelu ja ripuli, kuolaaminen, väsymys.
+
+##### Yleensä vain lieviä oireita
+
+- Alokasia Alocasia, Colocasia Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Anopinkieli Dracaena trifasciata, Sansevieria Oksentelu ja ripuli, kuolaaminen, horjuva kävely, laajentuneet pupillit. Koira: yleensä vain lieviä oireita (oksentelu ja ripuli, kuolaaminen).
+- Begonia Suun arkuus, kuolaaminen, oksentelu ja ripuli, ihoärsytys.
+- Daalia Dahlia Oksentelu ja ripuli, ihoärsytys.
+- Eukalyptus Eucalyptus Kuolaaminen, oksentelu ja ripuli, väsymys.
+- Fiikus Ficus Ihoärsytys, suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Flamingokukka Anthurium Suun arkuus, kuolaaminen.
+- Gladiolus Kuolaaminen, oksentelu ja ripuli, väsymys, horjuva kävely.
+- Helmililja Muscari Oksentelu ja ripuli.
+- H Helmivillakko Curio rowleyanus, Senecio rowleyanus Oksentelu ja ripuli, kuolaaminen, väsymys, ihoärsytys. Koira: yleensä vain lieviä oireita (oksentelu ja ripuli, ihoärsytys).
+- H Hienohelma ja unelma Asparagus densiflorus, Asparagus setaceus Oksentelu ja ripuli, ihoärsytys.
+- Hortensia Hydrangea Oksentelu ja ripuli, vatsakipu, väsymys.
+- Iiris Iris Kuolaaminen, oksentelu ja ripuli, väsymys.
+- Inkalilja Alstroemeria Oksentelu ja ripuli, kuolaaminen.
+- Joulukuusi Abies, Picea Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Joulutähti Euphorbia pulcherrima Kuolaaminen, oksentelu ja ripuli, ihoärsytys.
+- Jukkapalmu Yucca Oksentelu ja ripuli, laajentuneet pupillit.
+- J Juoru Tradescantia Ihoärsytys, suun arkuus, oksentelu ja ripuli.
+- Kalla Zantedeschia Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Krookus Crocus Kuolaaminen, oksentelu ja ripuli.
+- Krysanteemi Chrysanthemum Oksentelu ja ripuli, kuolaaminen.
+- Kultakorva Syngonium Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Kultaköynnös Epipremnum, Scindapsus Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Kuunlilja Hosta Oksentelu ja ripuli, väsymys.
+- K Köynnösvehka Philodendron Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Laventeli Lavandula Oksentelu ja ripuli.
+- Leinikki ja rentukka Ranunculus, Caltha palustris Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Morsiusharso Gypsophila Oksentelu ja ripuli, väsymys.
+- Muratti Hedera helix Oksentelu ja ripuli, kuolaaminen, vatsakipu, ihoärsytys.
+- Neilikka Dianthus Oksentelu ja ripuli, ihoärsytys.
+- Orjanlaakeri Ilex aquifolium Kuolaaminen, oksentelu ja ripuli, suun arkuus.
+- P Palmuvehka Zamioculcas Kuolaaminen, oksentelu ja ripuli, suun arkuus.
+- Peikonlehti Monstera Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+- Pelargoni Pelargonium Oksentelu ja ripuli, ihoärsytys, väsymys.
+- Pioni Paeonia Oksentelu ja ripuli.
+- R Rahapuu Crassula ovata Oksentelu ja ripuli, väsymys, horjuva kävely.
+- Samettikukka Tagetes Oksentelu ja ripuli, ihoärsytys.
+- Valkovuokko ja sinivuokko Anemone nemorosa, Hepatica nobilis Oksentelu ja ripuli, kuolaaminen, suun arkuus.
+- Viirivehka Spathiphyllum Suun arkuus, kuolaaminen, oksentelu ja ripuli.
+
+##### Ei tiettävästi myrkyllinen
+
+- A Ahkeraliisa Impatiens
+- Auringonkukka Helianthus annuus
+- Basilika Ocimum basilicum
+- B Bromelia Bromeliaceae, Guzmania
+- C Calathea (maija) ja nukkumatti Calathea, Goeppertia, Maranta
+- Freesia
+- G Gerbera
+- Joulukaktus Schlumbergera
+- Kehäkukka Calendula officinalis
+- Kellokukka Campanula
+- Kiinanruusu Hibiscus
+- K Kilpipiilea Pilea peperomioides
+- Kissanruoho Avena, Triticum, Hordeum
+- Köynnöskrassi Tropaeolum
+- Leijonankita Antirrhinum majus
+- M Mehiruusuke ja haworthia Echeveria, Haworthia
+- M Muorinkukka Peperomia
+- Orvokki Viola
+- Perhosorkidea Phalaenopsis
+- Petunia ja miljoonakello Petunia, Calibrachoa
+- Posliinikukka Hoya
+- Rosmariini Salvia rosmarinus, Rosmarinus officinalis
+- Ruusu Rosa
+- Rönsylilja Chlorophytum comosum
+- S Saintpaulia
+- S Sulkasaniainen Nephrolepis exaltata
+- Sutipuu Pachira aquatica
+- Verenpisara Fuchsia
+- Vuoripalmu ja kultapalmu Chamaedorea elegans, Dypsis lutescens
+Tämä on yleinen ohje, eikä se korvaa eläinlääkärin neuvoja. Oireiden vakavuus riippuu kasvista, syödystä osasta ja määrästä sekä eläimestä itsestään. Kirjoittamaasi ei tallenneta mihinkään.
 
 ### Liljat ovat vaarallisimpia
 
-Aidot liljat (Lilium) ja päivänliljat (Hemerocallis) aiheuttavat kissalle äkillisen munuaisten vajaatoiminnan. Niiden kaikki osat ovat myrkyllisiä – kukat, lehdet, varret ja siitepöly – ja myös maljakon vesi on myrkyllistä. Kissa voi myrkyttyä jo nuolemalla siitepölyä turkistaan tai näykkimällä yhtä lehteä. Ensin tulevat tuntien kuluessa oksentelu, kuolaaminen ja väsymys, ja munuaisten vajaatoiminta seuraa 1–3 vuorokauden kuluessa. Kissa, joka pääsee eläinlääkärille nopeasti, ennen kuin munuaiset vaurioituvat, toipuu yleensä. Jos hoito aloitetaan vasta, kun munuaiset ovat jo pettämässä, ennuste on huono. Älä pidä liljoja kodissa tai puutarhassa, jossa on kissa. Myöskään ”siitepölyttömät” liljat eivät ole turvallisia. Viirivehkat ja kallat eivät ole aitoja liljoja, ja ne ärsyttävät yleensä vain suuta, mutta Suomen kansalliskukka kielo sisältää sydämeen vaikuttavia myrkkyjä ja on sekin vaarallinen.
+Aidot liljat (Lilium) ja päivänliljat (Hemerocallis) aiheuttavat kissalle äkillisen munuaisten vajaatoiminnan. Niiden kaikki osat ovat myrkyllisiä – kukat, lehdet, varret ja siitepöly – ja myös maljakon vesi on myrkyllistä. Kissa voi myrkyttyä jo nuolemalla siitepölyä turkistaan tai näykkimällä yhtä lehteä. Ensin tulevat tuntien kuluessa oksentelu, kuolaaminen ja väsymys. Sitten kissan vointi voi näyttää kohenevan, mutta munuaisten vajaatoiminta seuraa 1–3 vuorokauden kuluessa. Kissa, joka pääsee eläinlääkärille nopeasti, ennen kuin munuaiset vaurioituvat, toipuu yleensä. Jos hoito aloitetaan vasta, kun munuaiset ovat jo pettämässä, ennuste on huono. Älä pidä liljoja kodissa tai puutarhassa, jossa on kissa. Myöskään ”siitepölyttömät” liljat eivät ole turvallisia. Viirivehkat ja kallat eivät ole aitoja liljoja, ja ne ärsyttävät yleensä vain suuta, mutta Suomen kansalliskukka kielo sisältää sydämeen vaikuttavia myrkkyjä ja on sekin vaarallinen.
 
 ### Joulukukat
 
-Joulutähti on mainettaan vaarattomampi: sen maitiaisneste yleensä vain ärsyttää suuta ja mahaa. Amaryllis ja hyasintti ovat haitallisempia, etenkin niiden sipulit, ja ne voivat aiheuttaa oksentelua, ripulia ja kuolaamista. Jouluruusu voi aiheuttaa kuolaamista, vatsakipua ja ripulia, ja atsalea voi vaikuttaa myös sydämeen. Suurin vaara ovat joulukimppujen liljat.
+Joulutähti on mainettaan vaarattomampi: sen maitiaisneste yleensä vain ärsyttää suuta ja mahaa. Amaryllis ja hyasintti ovat haitallisempia, etenkin niiden sipulit, ja ne voivat aiheuttaa oksentelua, ripulia ja kuolaamista. Jouluruusu voi aiheuttaa kuolaamista, vatsakipua ja ripulia. Atsalea on vaarallisempi: jo muutama lehti voi vaikuttaa sydämeen, joten lähde heti eläinlääkärille. Suurin vaara ovat joulukimppujen liljat.
 
 ### Tavalliset huonekasvit
 
-Monet suositut huonekasvit, kuten peikonlehti, kirjovehka (Dieffenbachia), köynnösvehka (Philodendron) ja kultaköynnös, sisältävät pieniä kiteitä, jotka aiheuttavat suun kipua, kuolaamista, suun raapimista tassulla ja oksentelua. Oireet ovat ikäviä mutta harvoin vaarallisia. Aloe vera ja tulilatva voivat aiheuttaa oksentelua ja ripulia, ja tulilatva voi harvinaisissa tapauksissa vaikuttaa sydämeen. Japaninkäpypalmu on hyvin myrkyllinen ja voi aiheuttaa maksan vajaatoiminnan. Keväällä myös tulppaanit ja narsissit eli pääsiäisliljat ovat myrkyllisiä, etenkin niiden sipulit. Ulkona vaarallisimpia kasveja ovat muun muassa kielo, marjakuusi, sormustinkukka ja alppiruusu.
+Monet suositut huonekasvit, kuten peikonlehti, köynnösvehka (Philodendron) ja kultaköynnös, sisältävät pieniä kiteitä, jotka aiheuttavat suun kipua, kuolaamista, suun raapimista tassulla ja oksentelua. Oireet ovat ikäviä mutta harvoin vaarallisia. Pahin näistä kasveista on kirjovehka (Dieffenbachia): se voi harvinaisissa tapauksissa saada nielun turpoamaan, joten soita eläinlääkärille. Aloe vera ja tulilatva voivat aiheuttaa oksentelua ja ripulia, ja tulilatva voi harvinaisissa tapauksissa vaikuttaa sydämeen. Japaninkäpypalmu on hyvin myrkyllinen ja voi aiheuttaa maksan vajaatoiminnan. Keväällä myös tulppaanit ja narsissit eli pääsiäisliljat ovat myrkyllisiä, etenkin niiden sipulit. Ulkona vaarallisimpia kasveja ovat muun muassa kielo, marjakuusi, sormustinkukka ja alppiruusu.
 
 ### Turvallisempia kasveja kotiin, jossa on kissa
 
-Rönsylilja, joulukaktus, perhosorkidea ja saintpaulia on luokiteltu kissoille myrkyttömiksi, ja ruukullinen kissanruohoa antaa kissalle muuta näykittävää kuin huonekasvit. Mikä tahansa kasvi, jopa ruoho, voi silti aiheuttaa oksentelua. Ennen kuin ostat uuden kasvin, tarkista se lemmikeille myrkyllisten kasvien luettelosta, esimerkiksi ASPCA:n listasta.
+Rönsylilja, joulukaktus, perhosorkidea ja saintpaulia on luokiteltu kissoille myrkyttömiksi, ja ruukullinen kissanruohoa antaa kissalle muuta näykittävää kuin huonekasvit. Mikä tahansa kasvi, jopa ruoho, voi silti aiheuttaa oksentelua. Ennen kuin ostat uuden kasvin, tarkista se yllä olevasta kasvihausta.
 
 ### Jos kissa on pureskellut kasvia
 
-Soita eläinlääkärille. Kerro kasvin nimi, jos tiedät sen, sekä mitä osaa kissa söi ja milloin. Ota kasvi tai valokuva siitä mukaan. Älä yritä oksennuttaa kissaa itse. Jos kyse on liljasta, älä odota oireita: pyyhi mahdollinen siitepöly kissan turkista kostealla liinalla, jottei kissa nuole sitä lisää, ja lähde heti eläinlääkärille. Aukioloaikojen ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299. Muista myrkyistä voit lukea lisää myrkytysartikkelistamme.
+Soita eläinlääkärille. Kerro kasvin nimi, jos tiedät sen, sekä mitä osaa kissa söi ja milloin. Ota kasvi tai valokuva siitä mukaan. Älä yritä oksennuttaa kissaa itse. Jos kyse on liljasta tai kasvista, jonka kohdalla haussa lukee ”Lähde heti eläinlääkärille”, älä odota oireita, vaan lähde saman tien. Pyyhi mahdollinen liljan siitepöly kissan turkista kostealla liinalla, jottei kissa nuole sitä lisää. Aukioloaikojen ulkopuolella soita alueen eläinlääkäripäivystykseen numeroon 0600 399 299. Muista myrkyistä voit lukea lisää myrkytysartikkelistamme.
 
 ### Lähteet
 
 - International Cat Care: Lily poisoning in cats. icatcare.org/lily-poisoning-in-cats
 - US FDA: Lovely Lilies and Curious Cats: A Dangerous Combination. fda.gov
 - International Cat Care: Poisonous plants. icatcare.org/poisonous-plants
-- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com
+- Merck Veterinary Manual: Houseplants and Ornamentals Toxic to Animals. merckvetmanual.com/houseplants-and-ornamentals-toxic-to-ani
 - Bennett A.J., Reineke E.L. (2013): Outcome following gastrointestinal tract decontamination and intravenous fluid diuresis in cats with known lily ingestion: 25 cases (2001–2010). Journal of the American Veterinary Medical Association 242(8):1110–1116. pubmed.ncbi.nlm.nih.gov/23547675
 - Langston C.E. (2002): Acute renal failure caused by lily ingestion in six cats. Journal of the American Veterinary Medical Association 220(1):49–52. pubmed.ncbi.nlm.nih.gov/12680447
-- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com
+- Pet Poison Helpline: Five Pet Poisoning First Aid Misconceptions. petpoisonhelpline.com/five-pet-poisoning-first-aid-misconcepti
 - ASPCA: Toxic and Non-Toxic Plant List – Cats. aspca.org/cats-plant-list
 - ASPCA: Lily. aspca.org/lily
 - ASPCA: Day Lilies. aspca.org/day-lilies-many-varieties
@@ -7700,6 +7825,16 @@ Soita eläinlääkärille. Kerro kasvin nimi, jos tiedät sen, sekä mitä osaa 
 - ASPCA: Christmas Cactus. aspca.org/christmas-cactus
 - ASPCA: Phalaenopsis Orchid. aspca.org/phalaenopsis-orchid
 - ASPCA: African Violet. aspca.org/african-violet
+- Veterinary Poisons Information Service, Animal PoisonLine (2023): Pet ‘safe’ plants. animalpoisonline.co.uk
+- Horticultural Trades Association, Veterinary Poisons Information Service (2022): HTA Guide to Potentially Harmful Plants. hta.org.uk
+- Pet Poison Helpline: Common Poison List. petpoisonhelpline.com/poisons
+- Merck Veterinary Manual: Poisonous Houseplants and Ornamentals (table). merckvetmanual.com/poisonous-houseplants-and-ornamentals
+- FirstVet: Which plants are toxic or safe for your dog and cat? firstvet.com
+- Cats Protection: Cat-safe plants guide. cats.org.uk
+- PDSA: Poisonous plants. pdsa.org.uk
+- Veterinærkatalogen: Planteforgiftninger. felleskatalogen.no
+- HUS Myrkytystietokeskus. hus.fi
+- Siroka Z. (2023): Toxicity of House Plants to Pet Animals. Toxins 15(5):346. pubmed.ncbi.nlm.nih.gov/37235380
 - thisisFINLAND: Iconic Finnish nature symbols stand out. finland.fi
 Aiheeseen liittyvät palvelumme: Sisätaudit
 Eläinlääkäri Vaasassa – tutustu klinikkaamme →
